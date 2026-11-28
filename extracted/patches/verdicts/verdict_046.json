@@ -1,0 +1,98 @@
+[
+ {
+  "line": 108,
+  "verdict": "OK",
+  "reason": "saym: ФИРИСТОДАН посылать, отправлять; mru: посылать send, dispatch; присылать send; пересылать send — every en item (to send/dispatch/forward/send out) renders one of the ru glosses, and присылать/пересылать/направлять/высылать are transparent extensions of the book's посылать/отправлять; pos v with 'to ' on every sense."
+ },
+ {
+  "line": 109,
+  "verdict": "OK",
+  "reason": "saym: ХАЛҚ 1. народ; 2. народность; mru: народ people; население population; men: population (народо)население; жители — en people/nation/population each render a ru item (люди/население/жители are the population sense, corroborated by men); pos n correct."
+ },
+ {
+  "line": 112,
+  "verdict": "OK",
+  "reason": "saym: ШУДАН 1. становиться, делаться; 2. быть, происходить, случаться; mru: делаться 1. become 2. happen; men: become = делаться, становиться — en become/get/happen render the ru items and 'to turn out' covers saym's случаться; pos v with 'to ' throughout."
+ },
+ {
+  "line": 116,
+  "verdict": "OK",
+  "reason": "saym: ЯКҶОЯ 2. вместе, совместно; ~ амал кардан действовать совместно; mru: вместе together; совместно in common, jointly; сообща together; men: jointly = совместно, сообща — en together/jointly/collectively map to ru items, 'all together' to всё сразу; pos adv fits the adverbial body."
+ },
+ {
+  "line": 119,
+  "verdict": "OK",
+  "reason": "saym: НАҒЗ 1. хороший, прекрасный; 2. красивый, изящный; mru: славный 2. разг. nice; красивый beautiful, pretty — en good/nice/fine/well each render one of the four ru items ('fine' = excellent/beautiful); pos adj, no verb-form rule."
+ },
+ {
+  "line": 123,
+  "verdict": "REVIEW",
+  "reason": "saym: АММО союз но, а; хотя, однако; впрочем — ru item 6 'что же касается' is in no book body (osi is the homograph 'слепота'), and its en counterpart 'as for' rests only on the men snippet for 'as' (as adv/cj/pron = как), not the phrase; the attested five ru senses cannot be rebuilt into a parallel 6-item pair."
+ },
+ {
+  "line": 125,
+  "verdict": "OK",
+  "reason": "saym: АНДАК 1. мало, немного; 2. небольшой, незначительный; mru: небольшой small; малый little; незначительный insignificant — en little/small/slight/brief/a little/slightly render the six ru glosses as a set (мало/немного = a little/slightly); pos adj fits sense 2."
+ },
+ {
+  "line": 126,
+  "verdict": "OK",
+  "reason": "saym: АНДОХТАН 1. класть; 2. бросать, кидать; 3. насыпать, подсыпать; mru: кидать throw; валить throw down — en to throw/to cast/to throw down/to put/to put in/to pour in map onto бросать/кидать/валить/класть/насыпать/подсыпать; pos v with 'to ' on all senses."
+ },
+ {
+  "line": 132,
+  "verdict": "OK",
+  "reason": "saym: БЕҲУДА 1. бесполезный; напрасный; бессмысленный; гапи ~ пустой разговор; mru: бесполезный useless; напрасный vain; нелепый absurd; men: senseless = бессмысленный — en useless/vain/absurd/purposeless/senseless/in vain track the ru items (впустую also in phr); pos adj."
+ },
+ {
+  "line": 134,
+  "verdict": "OK",
+  "reason": "saym: БОЗ II 1. опять, снова, ещё; 2. вдобавок, сверх того; mru: опять again; снова again; вновь again — en again/more/still/once more all render book-attested ru items (more/still = ещё, дополнительно = вдобавок); pos adv correct."
+ },
+ {
+  "line": 135,
+  "verdict": "OK",
+  "reason": "saym: БОР I груз, ноша, багаж, поклажа; БОР II плод; БОР III раз — all six ru glosses are book-attested; mru: груз load; ноша burden; багаж luggage; men: load = груз, бремя; cargo = груз — en load/cargo/luggage/burden/time/fruit map onto the ru set; pos n."
+ },
+ {
+  "line": 138,
+  "verdict": "REVIEW",
+  "reason": "mru: обширный extensive, vast; вместительный spacious; saym attests only широкий/обширный/просторный (~ кардан = расширять) — en item 4 'vast' is paired with ru 'вместительный' (mru: spacious), 'broad' with обширный (mru: extensive/vast), and item 6 'enlarged' duplicates 'expanded' for расширенный while ru 'привольный' has no mru entry; no book-supported parallel pair can be stated."
+ },
+ {
+  "line": 140,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "поворачивать; вращать; крутить; переворачивать; превращать; делать",
+  "en": "to turn; to rotate; to twist; to turn over; to turn into; to make",
+  "reason": "mru: крутить twist, twirl; вращать turn, rotate; men: to rotate v вращать(ся). 'to twist' is the book rendering of ru item 3 'крутить', so en items 3-5 must run twist (крутить); turn over (переворачивать); turn into (превращать) — the row mispairs 'to turn over' with крутить."
+ },
+ {
+  "line": 148,
+  "verdict": "OK",
+  "reason": "saym: ДИГАР 1. другой, иной; 2. остальной, следующий; 3. ещё, больше, кроме этого; mru: иной (an)other; прочий other — en other/another/the rest of/next/as well/more each render a book-attested ru sense; pos pron correct."
+ },
+ {
+  "line": 149,
+  "verdict": "OK",
+  "reason": "saym: ДИДАН 1. видеть; смотреть; рассматривать; 3. встречаться — ru видеть/увидеть form an aspect pair and испытать/изведать are synonyms, so the three en items (to see; to look at; to experience) collapse the five ru glosses without losing a sense; pos v with 'to ' on every item."
+ },
+ {
+  "line": 150,
+  "verdict": "OK",
+  "reason": "saym: ДОДАН 1. давать, вручать; раъй ~ отдавать голос; ба шавҳар ~ отдавать замуж; mru: дать to give, ~ взаймы to lend; отдавать give away, return; подавать give, serve; men: to give — en give/hand over/return/issue/serve/lend render the six ru glosses; pos v."
+ },
+ {
+  "line": 151,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "иметь; держать; обладать; содержать; придерживаться",
+  "en": "to have; to hold; to possess; to keep; to hold to",
+  "reason": "mru: обладать possess — ru item 3 'обладать' is mispaired with en 'to keep', and 'to possess' is mispaired with 'содержать'; saym: 2. держать; содержать в себе gives содержать = to keep; mru: придерживаться keep to, hold to supplies the fifth en item."
+ },
+ {
+  "line": 154,
+  "verdict": "REVIEW",
+  "reason": "saym: ДУРУСТ 1. правильный, верный; 2. хороший, порядочный; 5. правильно, верно, точно — ru item 6 'правильно' (adverb) is paired with en 'quite good', which duplicates item 5 'not bad' for неплохой; mru's правильный snippet is a garbled fragment with no adverb gloss, so no book-supported en for 'правильно' can be stated."
+ }
+]

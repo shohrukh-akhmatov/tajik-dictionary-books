@@ -1,0 +1,121 @@
+[
+ {
+  "line": 53,
+  "verdict": "OK",
+  "reason": "saym: НЕ частица не, нет; ~, ман имрӯз намеравам нет, я сегодня не пойду — both ru items are verbatim; en no/not map 1:1 to нет/не; pos part. det's S3 flag ('не not in farhangi body') is a false positive; the mru['не'] sample is noisy Russian homograph noise, not counter-evidence."
+ },
+ {
+  "line": 54,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "сидеть; садиться; опускаться; оседать",
+  "en": "to sit; to sit down; to go down; to settle",
+  "reason": "saym: НИШАСТАН 1. сидеть на чём-л. 2. сидеть, пребывать, находиться 3. садиться, опускаться (о солнце); офтоб нишаст солнце село 4. оседать, осаждаться. 'сесть' is not a sense — it only occurs inside the example «офтоб нишаст солнце село», and it left ru 5 / en 4 with 'to settle' misaligned against 'сесть'; mru: садиться sit (down), take a seat; оседать settle."
+ },
+ {
+  "line": 56,
+  "verdict": "OK",
+  "reason": "saym: ОН I мест. 1. тот, та, то; те; ~ китоб та книга — ru 'тот; то' renders sense 1, and 'тот; то' are masc/neut forms of one English 'that', so the 2:1 shape is a gender-form split and loses no sense; pos pron."
+ },
+ {
+  "line": 59,
+  "verdict": "OK",
+  "reason": "saym: ТУ мест. ты; ~ кистӣ? ты кто?; mru: ты you — ru 'ты' 1:1; en 'you (singular)' is the sense and 'thou (archaic)' is a labelled archaic variant of the same pronoun, not a reordered sense; pos pron."
+ },
+ {
+  "line": 64,
+  "verdict": "OK",
+  "reason": "saym: ШУМО вы; ~ гуфтан обращаться на \"вы\"; ~ён вы (обращение к нескольким лицам); mru: вы you — ru 'вы' 1:1 and en 'you (plural or polite)' matches saym's 'обращение на вы'; pos pron."
+ },
+ {
+  "line": 66,
+  "verdict": "OK",
+  "reason": "saym: Ӯ он; она. ru 'он; она; его; её; ему' are nominative plus oblique forms of the same third-person pronoun and en 'he; she; him; her' covers them (the extra ru 'ему' is the dative of en 'him', so no sense is lost). det's unattested_english flag rests on the noisy mru['он'] sample; pos pron suits the paradigm row."
+ },
+ {
+  "line": 70,
+  "verdict": "OK",
+  "reason": "saym: КАС 1. человек, лицо, личность; ...; 2. друг, приятель, помощник — ru 'человек; лицо (о человеке); особа' renders sense 1 and en person/human/individual is the same synonym cluster; mru: особа person; men: human n человек; person. det flags are noisy-sample false positives; pos n."
+ },
+ {
+  "line": 72,
+  "verdict": "REVIEW",
+  "reason": "ru 'палата' / en 'chamber' rest on mru палата (больничная) ward, (учреждение) chamber, but saym: УТОҚ комната; кабинет; ~и пазироӣ приёмная; ~и кор рабочий кабинет and osi give only 'комната; кабинет'. A hospital-ward/chamber sense may be a current extension of утоқ, so the defect cannot be proven; a human should rule."
+ },
+ {
+  "line": 73,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "смеяться; хохотать; засмеяться; насмехаться",
+  "en": "to laugh; to roar with laughter; to burst out laughing; to mock",
+  "reason": "mru: смеяться laugh; ~ над кем-либо mock at smb; хохотать laugh, roar with laughter; засмеяться laugh, burst out laughing — one gloss per ru item, replacing the 4-ru/3-en split where 'to laugh at' duplicated 'to mock'; saym: ХАНДИДАН 1. смеяться, хохотать; 2. насмехаться."
+ },
+ {
+  "line": 74,
+  "verdict": "OK",
+  "reason": "saym: ЧАНД 1. сколько; 2. несколько; ~ бор несколько раз; ~ сӯм? сколько стоит? — ru covers both Farhangi senses ('некоторый' in the '~ дараҷа' adverbial use); en splits сколько into 'how many; how much' (count vs mass, a normal 1:2), then several/some match несколько/некоторый; pos pron."
+ },
+ {
+  "line": 76,
+  "verdict": "OK",
+  "reason": "saym: ЯК 1. один; единица; ~ бор один раз; 2. в составн. наречиях ... — ru 'один; некий' and en 'a; an; one' match the numeral plus indefinite-article use (en a/an = the article value, one = один); pos part is defensible for the article value, and 'некий' (mru: некий some, a certain) is a non-contradicting extension."
+ },
+ {
+  "line": 77,
+  "verdict": "OK",
+  "reason": "saym: Ё I союз или, или же; либо; ~ ту биё, ~ ман равам — ru 'или; либо' verbatim; en 'or; either' 1:1 (men: either II cj 1. или); pos conj. det's S2 flag comes from the noisy mru['или'] sample, not from the row."
+ },
+ {
+  "line": 79,
+  "verdict": "OK",
+  "reason": "saym: ҚАВӢ 1. сильный, могучий, крепкий; твёрдый; азми ~ твёрдое намерение — ru 'сильный; крепкий; мощный' is that one synonym cluster ('мощный' ≈ могучий, mru: мощный powerful) and en strong/powerful/firm maps onto сильный/могучий/крепкий-твёрдый; pos adj; no sense is contradicted."
+ },
+ {
+  "line": 83,
+  "verdict": "OK",
+  "reason": "saym: ШИШТАН см. нишастан — senses 1. сидеть, 2. сидеть, пребывать, находиться, 3. садиться, опускаться, 4. оседать — which ru mirrors; en 'to sit; to sit down; to stay; to reside; to settle' matches mru: садиться sit (down); находиться be; пребывать stay; be; pos v, every en item a to-form."
+ },
+ {
+  "line": 87,
+  "verdict": "OK",
+  "reason": "saym: БОЯД 1. надо, должно, следует, необходимо; ман ~ равам я должен идти; 2. возможно, может быть — supports ru 'должен; надо; нужно; следует' (нужно = необходимо); en 'must; should; ought to' is the same modal cluster with no cross-mapped item; pos part suits a modal word."
+ },
+ {
+  "line": 89,
+  "verdict": "OK",
+  "reason": "saym: ДАСТГИРӢ помощь; поддержка; опора — ru 'поддержка; помощь; содействие' is that cluster (mru: содействие assistance); en support/backing/assistance aligns (men: backing n 1. поддержка; support 1. поддерживать); pos n; 3 ru / 3 en."
+ },
+ {
+  "line": 92,
+  "verdict": "OK",
+  "reason": "saym: МУРДАН 1. умирать; умереть; скончаться; 2. гаснуть, затухнуть (об огне, лампе) — ru 'умирать; умереть; скончаться; гаснуть; угасать' and en 'to die; to pass away; to die out; to go out (fire)' map as the same two clusters (mru: умирать die; скончаться die, pass away); all en items are to-forms; pos v."
+ },
+ {
+  "line": 93,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "важный; значительный; существенный; серьёзный",
+  "en": "important; significant; essential; serious",
+  "reason": "saym: МУҲИМ(М) 1. важный, значительный; серьёзный; существенный; вазифаи ~ важная задача; кори ~ важное дело — no 'решающий' anywhere in the entry, and mru: решающий decisive is only the RU→EN headword, which does not attest tg муҳим; en 'crucial' followed that unsupported item. The four kept pairs are verbatim saym senses."
+ },
+ {
+  "line": 95,
+  "verdict": "REVIEW",
+  "reason": "6 ru / 6 en but the pairing drifts: en 'to look' sits against ru 'виднеться' (be seen) and en 'to show' against ru 'являться'. saym: НАМУДАН 1. показывать; указывать; 2. показываться, обнаруживаться; 3. казаться; выглядеть — so 'показывать' and 'выглядеть' are the Farhangi senses while ru 'делать' is not among them (mru/osi give no support). Needs a human re-cut of the sense list."
+ },
+ {
+  "line": 100,
+  "verdict": "REVIEW",
+  "reason": "verb_without_to flag: en 'can; could' are modal auxiliaries that cannot carry 'to', so the row cannot satisfy the to-prefix rule as written. saym: ТАВОНИСТАН мочь, быть в состоянии; уметь only, while ru adds the aspect forms 'суметь; смочь' and en adds 'to manage'; the rule conflict plus the unsupported items need a human decision."
+ },
+ {
+  "line": 103,
+  "verdict": "OK",
+  "reason": "saym: ТАОМ еда, пища, кушанье; ~и чошт обед; ~ додан подавать еду — ru 'еда; пища; кушанье; блюдо' is that cluster (блюдо via mru: блюдо dish) and en 'food; meal; dish' covers еда/пища, and кушанье/блюдо; pos n; nothing contradicted."
+ },
+ {
+  "line": 107,
+  "verdict": "OK",
+  "reason": "saym: УСТОД 1. учитель, наставник; 2. мастер; 3. преподаватель (вуза); профессор — ru 'учитель; наставник; мастер; знаток' and en 'teacher; mentor; master; expert' align 1:1 on the first four (mru: наставник mentor; мастер ... expert); the trailing en 'guru' is an extra informal gloss of устод, not a reordering or contradiction; pos n."
+ }
+]

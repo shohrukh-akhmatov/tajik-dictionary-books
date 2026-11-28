@@ -1,0 +1,139 @@
+[
+ {
+  "line": 7250,
+  "verdict": "OK"
+ },
+ {
+  "line": 7296,
+  "verdict": "OK",
+  "reason": "men hit is the homograph English 'maxim' = сентенция, афоризм (a different lexeme, not the gun); ru disambiguates with '(станковый пулемёт)' and en 'Maxim gun' names the same M1910 machine gun, so nothing in the embedded evidence contradicts the row."
+ },
+ {
+  "line": 7330,
+  "verdict": "REVIEW",
+  "reason": "count mismatch: ru has 3 items ('потребности; необходимое; нужное') but en only 2 ('needs; necessary'); 'нужное' has no English counterpart, and en 'necessary' is an adjective where ru 'необходимое' is a noun (men: necessary II n 1. необходимое). saym and mru are empty for 'матлубот', so no book-supported pair can be written."
+ },
+ {
+  "line": 7384,
+  "verdict": "OK"
+ },
+ {
+  "line": 7437,
+  "verdict": "OK",
+  "reason": "ru 'мультипликация' and en 'animation' are the same single sense; men lists only animation = (во)одушевление/живость, i.e. a gap in the snippet, not a contradiction, and no alternative English form is book-attested."
+ },
+ {
+  "line": 7544,
+  "verdict": "OK"
+ },
+ {
+  "line": 7554,
+  "verdict": "OK"
+ },
+ {
+  "line": 7645,
+  "verdict": "OK",
+  "reason": "ru 'край; каёмка вышивки' and en 'edge; embroidery hem' are parallel sense-for-sense; the men snippet ('embroidery n вышивание; ~ frame пяльцы') simply lacks the compound, so it neither supports nor contradicts, and no embedded body offers a better pair."
+ },
+ {
+  "line": 7741,
+  "verdict": "OK"
+ },
+ {
+  "line": 7809,
+  "verdict": "OK"
+ },
+ {
+  "line": 7911,
+  "verdict": "REVIEW",
+  "reason": "sense order shifts from item 2: 'firmly' sits on 'устойчиво', 'steadfastly' on 'твёрдо', 'unshakably' on 'стойко', so 'insistently' lands on 'непоколебимо' and ru item 6 'настойчиво' is double-rendered (insistently/persistently). men: firmly adv решительно, настойчиво supports the drift; no saym/mru body exists for 'саботкорона', so no book-backed pair."
+ },
+ {
+  "line": 8057,
+  "verdict": "REVIEW",
+  "reason": "1 ru item ('занятый') against 2 en items: 'busy with something' renders занятый, but 'keen on something' is the distinct sense увлечённый (чем-л.) which the Russian gloss does not select. saym, mru and men are all empty for 'сокӯл', so no book-supported pair can be produced."
+ },
+ {
+  "line": 8088,
+  "verdict": "OK"
+ },
+ {
+  "line": 8093,
+  "verdict": "OK"
+ },
+ {
+  "line": 8196,
+  "verdict": "REVIEW",
+  "reason": "count mismatch: ru has 4 items but en 5 ('interpretation; explication; exegesis; prediction; prophesy'); 'exegesis' and 'prophesy' are extra English glosses with no ru counterpart. saym/mru are empty for 'таъбиркунӣ' and men covers only interpretation/explication, so the parallel pair cannot be restored from the books."
+ },
+ {
+  "line": 8207,
+  "verdict": "OK"
+ },
+ {
+  "line": 8281,
+  "verdict": "REVIEW",
+  "reason": "men attests only nominal for this sense: 'nominal a ... ~ sentence [назывное предложение]'; en item 1 'nominative' is the case term (именительный падеж), absent from every embedded body, and ru carries 1 item against 2 en items. No saym/mru for 'унвонӣ', so the extra en sense can be neither confirmed nor rewritten from the books."
+ },
+ {
+  "line": 8291,
+  "verdict": "OK"
+ },
+ {
+  "line": 8348,
+  "verdict": "OK"
+ },
+ {
+  "line": 8352,
+  "verdict": "OK"
+ },
+ {
+  "line": 8445,
+  "verdict": "OK"
+ },
+ {
+  "line": 8478,
+  "verdict": "OK"
+ },
+ {
+  "line": 8705,
+  "verdict": "OK"
+ },
+ {
+  "line": 8743,
+  "verdict": "OK"
+ },
+ {
+  "line": 9599,
+  "verdict": "OK"
+ },
+ {
+  "line": 9604,
+  "verdict": "OK"
+ },
+ {
+  "line": 9606,
+  "verdict": "OK"
+ },
+ {
+  "line": 9609,
+  "verdict": "REVIEW",
+  "reason": "en gives one item ('to reset') for two ru senses ('сбрасывать (настройки); перезагружать'): 'перезагружать' (= reload/reboot) has no English counterpart. saym, mru and men are all empty for this phrase, so the missing sense cannot be filled from the books."
+ },
+ {
+  "line": 9616,
+  "verdict": "OK"
+ },
+ {
+  "line": 9632,
+  "verdict": "OK"
+ },
+ {
+  "line": 9643,
+  "verdict": "OK"
+ },
+ {
+  "line": 9653,
+  "verdict": "OK"
+ }
+]

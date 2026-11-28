@@ -78,6 +78,10 @@ def main() -> int:
                     help="sample rate for the control-sample OK rows (1.0 = all)")
     ap.add_argument("--seed", type=int, default=20261128)
     ap.add_argument("--unit-size", type=int, default=20)
+    ap.add_argument("--start-index", type=int, default=-1,
+                    help="first pack number; -1 = continue after existing packs")
+    ap.add_argument("--skip-reviewed", action="store_true", default=True,
+                    help="do not re-queue lines that already have a QA verdict")
     args = ap.parse_args()
 
     rows = load_rows()
@@ -153,8 +157,28 @@ def main() -> int:
     items = sorted(best.values(), key=lambda x: x["line"])
 
     os.makedirs(QA_DIR, exist_ok=True)
-    for p in glob.glob(os.path.join(QA_DIR, "*.json")):
-        os.remove(p)
+    existing = sorted(glob.glob(os.path.join(QA_DIR, "qa_*.json")))
+    start = args.start_index
+    if start < 0:
+        start = len(existing)
+        for p in existing:  # a fresh run replaces the previous worklist
+            os.remove(p)
+    elif start == 0:
+        for p in existing:
+            os.remove(p)
+
+    if args.skip_reviewed:
+        reviewed = set()
+        for vp in glob.glob(os.path.join(PATCHES, "qa_verdicts", "*.json")):
+            try:
+                for a in json.load(open(vp, encoding="utf-8")):
+                    if isinstance(a, dict) and a.get("line") is not None:
+                        reviewed.add(int(a["line"]))
+            except Exception:
+                continue
+        before = len(items)
+        items = [it for it in items if it["line"] not in reviewed]
+        print(f"[ok] skipped {before - len(items)} already-reviewed lines")
 
     units = []
     for i in range(0, len(items), args.unit_size):
@@ -162,20 +186,22 @@ def main() -> int:
         for it in unit:
             it["row"] = {"tg": rows[it["line"]]["tg"], "pos": rows[it["line"]]["pos"],
                          "evidence": book_evidence(rows[it["line"]])}
-        name = f"qa_{i // args.unit_size:03d}.json"
+        name = f"qa_{start + i // args.unit_size:03d}.json"
         path = os.path.join(QA_DIR, name)
         with open(path, "w", encoding="utf-8") as f:
             json.dump(unit, f, ensure_ascii=False, indent=0)
         units.append({"pack": name, "rows": len(unit), "bytes": os.path.getsize(path),
                       "line_min": unit[0]["line"], "line_max": unit[-1]["line"]})
 
-    with open(QA_MANIFEST, "w", encoding="utf-8") as f:
+    manifest_path = QA_MANIFEST if start == 0 else os.path.join(
+        PATCHES, f"qa_manifest_run{start:03d}.json")
+    with open(manifest_path, "w", encoding="utf-8") as f:
         json.dump({"sources": dict(src_counts), "items": len(items),
                    "units": len(units), "packs": units}, f, ensure_ascii=False, indent=1)
 
     print(f"[ok] worklist: {len(items):,} items  {dict(src_counts)}")
     print(f"[ok] wrote {len(units)} QA packs (~{args.unit_size} rows each) -> {QA_DIR}")
-    print(f"[ok] manifest -> {QA_MANIFEST}")
+    print(f"[ok] manifest -> {manifest_path}")
     assert len(units) >= 1, "empty QA worklist — did the merge run?"
     return 0
 

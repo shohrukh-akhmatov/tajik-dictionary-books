@@ -1,0 +1,137 @@
+[
+ {
+  "line": 9658,
+  "verdict": "OK"
+ },
+ {
+  "line": 9667,
+  "verdict": "OK"
+ },
+ {
+  "line": 9672,
+  "verdict": "OK"
+ },
+ {
+  "line": 9680,
+  "verdict": "REVIEW",
+  "reason": "parallel: ru 1 item ('несанкционированный') vs en 2 ('unauthorized; unauthorised'), which are spelling variants of one sense; men: unauthorized a 1. неразрешенный; 2. неправомочный gives no second English sense, so the ru/en pair cannot be verified item by item (tg 'беиҷозат' has no saym body)."
+ },
+ {
+  "line": 9689,
+  "verdict": "OK"
+ },
+ {
+  "line": 9690,
+  "verdict": "OK"
+ },
+ {
+  "line": 9696,
+  "verdict": "OK"
+ },
+ {
+  "line": 9701,
+  "verdict": "OK"
+ },
+ {
+  "line": 9716,
+  "verdict": "OK"
+ },
+ {
+  "line": 9725,
+  "verdict": "OK"
+ },
+ {
+  "line": 9726,
+  "verdict": "OK"
+ },
+ {
+  "line": 9730,
+  "verdict": "OK"
+ },
+ {
+  "line": 9749,
+  "verdict": "OK"
+ },
+ {
+  "line": 9778,
+  "verdict": "REVIEW",
+  "reason": "parallel: ru has 2 items ('тушёное мясо; рагу') but en only 1 ('stew'); ev none and no saym, mru or men body for димлама/stew/рагу, so no book-supported 1:1 pair can be built."
+ },
+ {
+  "line": 9798,
+  "verdict": "OK"
+ },
+ {
+  "line": 9824,
+  "verdict": "OK"
+ },
+ {
+  "line": 9834,
+  "verdict": "OK"
+ },
+ {
+  "line": 9861,
+  "verdict": "OK"
+ },
+ {
+  "line": 9877,
+  "verdict": "OK"
+ },
+ {
+  "line": 9887,
+  "verdict": "OK"
+ },
+ {
+  "line": 9891,
+  "verdict": "REVIEW",
+  "reason": "parallel: ru 2 items ('домашняя работа; рутинное дело') vs en 1 ('chore'); ev none; saym has only КОР 'дело, работа' and ХОНА 'комната...', nothing for 'рутинное дело', and no mru/men body for 'chore'."
+ },
+ {
+  "line": 9894,
+  "verdict": "OK"
+ },
+ {
+  "line": 9919,
+  "verdict": "OK"
+ },
+ {
+  "line": 9923,
+  "verdict": "OK"
+ },
+ {
+  "line": 9924,
+  "verdict": "OK"
+ },
+ {
+  "line": 9932,
+  "verdict": "OK"
+ },
+ {
+  "line": 9939,
+  "verdict": "OK"
+ },
+ {
+  "line": 9945,
+  "verdict": "OK"
+ },
+ {
+  "line": 9960,
+  "verdict": "OK"
+ },
+ {
+  "line": 9975,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "стиральная машина",
+  "en": "washing machine",
+  "reason": "saym: МОШИН(А) ~и ҷомашӯӣ стиральная машина; men: washing machine n стиральная машина (men: washer n 1. промыватель, мойка; 2. тех. шайба, прокладка; стиральная машина). Muller's headword for this Russian phrase is 'washing machine', not the hybrid 'washer (machine)'."
+ },
+ {
+  "line": 9990,
+  "verdict": "OK"
+ },
+ {
+  "line": 9999,
+  "verdict": "OK"
+ }
+]

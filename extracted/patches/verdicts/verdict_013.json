@@ -1,0 +1,162 @@
+[
+ {
+  "line": 15271,
+  "verdict": "OK",
+  "reason": "1:1 ru 'защитные очки' / en 'goggles', both plural; айнак (glasses) + муҳофиз (protector) maps to the same meaning; pos n; ev=none but the row is internally consistent and nothing contradicts it."
+ },
+ {
+  "line": 15276,
+  "verdict": "OK",
+  "reason": "1:1 ru 'акриловый' / en 'acrylic'; the Tajik -ӣ adjective corresponds to the Russian -овый attributive and English 'acrylic' used attributively; pos adj; ev=none, no contradictory body."
+ },
+ {
+  "line": 15277,
+  "verdict": "OK",
+  "reason": "men: seaweed n морская водоросль — supports en 'seaweed' = ru 'морские водоросли' (only singular/plural differ, and the Tajik 'алафи баҳрӣ' is a mass collective); pos n; 1:1; nothing contradicts."
+ },
+ {
+  "line": 15286,
+  "verdict": "OK",
+  "reason": "one ru item 'аналоговый' vs en 'analog; analogue' — two spellings of a single sense, not a sense split, so the 1-vs-2 count is spelling variation (same treatment as line 13639); pos adj; ev=none, nothing contradicts."
+ },
+ {
+  "line": 15295,
+  "verdict": "OK",
+  "reason": "1:1 loanword identical on all three sides: tg 'андроид' / ru 'андроид' / en 'android'; pos n; ev=none, no mru/men body and nothing to contradict."
+ },
+ {
+  "line": 15297,
+  "verdict": "OK",
+  "reason": "1:1 'аниме' = 'anime'; kak 'anime' corroborates the English side; pos n (mass noun); ev=kaikki-only with no mru/men body, but the transliteration pair is exact and nothing contradicts."
+ },
+ {
+  "line": 15306,
+  "verdict": "REVIEW",
+  "reason": "ev=none: tg 'арраи барқӣ' is an ELECTRIC saw (барқӣ = electric) while ru 'бензопила' / en 'chainsaw' name a petrol-powered saw, so the power source encoded in the Tajik compound is contradicted; no saym/mru/men body in the chunk, so a book-quoted PATCH cannot be written and it is unclear which side to fix."
+ },
+ {
+  "line": 15313,
+  "verdict": "OK",
+  "reason": "men: wand n 1. жезл; прут, палочка; 2. уст. скипетр — 'палочка' supports en 'wand' and ru 'волшебная палочка' (асо = staff/stick + ҷодугарӣ = magic); pos n; 1:1, nothing contradicts."
+ },
+ {
+  "line": 15330,
+  "verdict": "REVIEW",
+  "reason": "count mismatch: ru has 2 items ('явно; недвусмысленно') but en has 1 ('explicitly', which covers only недвусмысленно), so 'явно' has no parallel English item and rule-3 pairing cannot hold; ev=none and no saym/mru/men body is present to justify a corrected ru/en pair."
+ },
+ {
+  "line": 15331,
+  "verdict": "OK",
+  "reason": "men: enlist v 1. вербовать или поступать на военную службу — verbatim the ru 'поступать на военную службу'; en 'to enlist' is 'to '-prefixed for pos v; 'ба хизмат дохил шудан' = to enter service; 1:1."
+ },
+ {
+  "line": 15332,
+  "verdict": "OK",
+  "reason": "men: maximize v увеличивать до крайности, до предела backs ru 'максимизировать'; en 'to maximize; to maximise' are spellings of one sense (cf. line 13639) and both are 'to '-prefixed; pos v; ev=muller-only, nothing contradicts."
+ },
+ {
+  "line": 15333,
+  "verdict": "OK",
+  "reason": "men: prosecute v 1. вести, выполнять; продолжать ... 2. пре… (body truncated mid-sense) — the ru given, 'преследовать в судебном порядке', is exactly the judicial sense of 'prosecute', and en 'to prosecute' is 'to '-prefixed; pos v; 1:1, nothing contradicts."
+ },
+ {
+  "line": 15339,
+  "verdict": "OK",
+  "reason": "1:1 ru 'межрасовый' / en 'interracial'; байни (between) + нажод (race) matches both sides morpheme for morpheme; pos adj; ev=none, no contradictory body."
+ },
+ {
+  "line": 15348,
+  "verdict": "OK",
+  "reason": "1:1 ru 'шпионская программа' / en 'spyware'; барнома (program) + ҷосусӣ (spy, espionage) supports both; pos n; ev=none, internally consistent."
+ },
+ {
+  "line": 15353,
+  "verdict": "OK",
+  "reason": "1:1 ru 'возобновляемый' / en 'renewable'; the Tajik -шаванда passive-participle suffix corresponds to the Russian -емый form; pos adj; ev=none, nothing contradicts."
+ },
+ {
+  "line": 15388,
+  "verdict": "OK",
+  "reason": "1:1 identical loanword 'блендер' = 'blender'; pos n; ev=none with no mru/men body for either side, but the pair is exact and nothing contradicts."
+ },
+ {
+  "line": 15389,
+  "verdict": "OK",
+  "reason": "1:1 identical loanword 'блогер' = 'blogger'; pos n; ev=none, no mru/men body, nothing to contradict."
+ },
+ {
+  "line": 15390,
+  "verdict": "OK",
+  "reason": "1:1 ru 'ведение блога' / en 'blogging'; блог + нависӣ (writing) corresponds to the Russian gerund phrase and the English gerund; pos n; ev=none, nothing contradicts."
+ },
+ {
+  "line": 15407,
+  "verdict": "OK",
+  "reason": "1:1 plural ru 'радиоактивные осадки' / en 'fallout (radioactive)'; боришҳо (precipitation, plural) matches 'осадки'; parenthesis pair balanced; pos n; ev=none, no contradiction."
+ },
+ {
+  "line": 15415,
+  "verdict": "OK",
+  "reason": "1:1 identical loanword 'браузер' = 'browser'; pos n; ev=none, no mru/men body, nothing to contradict."
+ },
+ {
+  "line": 15416,
+  "verdict": "OK",
+  "reason": "1:1 ru 'брауни (пирожное)' / en 'brownie'; the Russian parenthetical disambiguates the dessert (not the colour sense), parens balanced; pos n; ev=none, nothing contradicts."
+ },
+ {
+  "line": 15421,
+  "verdict": "OK",
+  "reason": "men: bungalow n одноэтажная дача, дом с верандой, бунгало — ru 'бунгало' appears literally in the body and en 'bungalow' is the headword; pos n; 1:1, nothing contradicts."
+ },
+ {
+  "line": 15423,
+  "verdict": "OK",
+  "reason": "1:1 identical loanword 'буррито' = 'burrito'; pos n; ev=none, no mru/men body, nothing to contradict."
+ },
+ {
+  "line": 15438,
+  "verdict": "OK",
+  "reason": "1:1 ru 'обеденное время' / en 'lunchtime'; вақти (time of) + хӯроки нисфирӯзӣ (midday meal) maps onto the same meaning; pos n; ev=none, nothing contradicts."
+ },
+ {
+  "line": 15440,
+  "verdict": "OK",
+  "reason": "men: webcam n комп. сетевая камера backs en 'webcam'; ru 'веб-камера' is the same loanword as the Tajik headword, and men's 'сетевая камера' is a descriptive synonym, not a contradiction; pos n; 1:1."
+ },
+ {
+  "line": 15441,
+  "verdict": "OK",
+  "reason": "1:1 identical loanword 'веган' = 'vegan'; pos n; ev=none, no mru/men body, nothing to contradict."
+ },
+ {
+  "line": 15442,
+  "verdict": "OK",
+  "reason": "men: camcorder n видеокамера — verbatim support for ru 'видеокамера' and en 'camcorder' (the trailing 'came past от come' is header bleed from the next entry, not part of this sense); pos n; 1:1."
+ },
+ {
+  "line": 15443,
+  "verdict": "REVIEW",
+  "reason": "ev=none: tg 'видеокассета' is a video CASSETTE, but ru 'видеоплёнка' / en 'videotape' name the tape medium, so the ru/en pair is internally consistent yet shifted from the headword; no saym/mru/men body is present to show which side the books support, so no book-quoted PATCH is possible."
+ },
+ {
+  "line": 15456,
+  "verdict": "OK",
+  "reason": "men: wager II v 1. держать пари — verbatim the ru 'держать пари'; en 'to wager' is 'to '-prefixed for pos v; 'гарав бастан' = to bet/pledge; 1:1, nothing contradicts."
+ },
+ {
+  "line": 15461,
+  "verdict": "OK",
+  "reason": "1:1 ru 'губная гармошка' / en 'harmonica'; гармоника + даҳонӣ (mouth, oral) matches 'губная' (lip); pos n; ev=none, no contradictory body."
+ },
+ {
+  "line": 15467,
+  "verdict": "OK",
+  "reason": "men: brigadier n воен. 1. бригадир; 2. бригадный генерал — sense 2 is exactly ru 'бригадный генерал' and en 'brigadier'; 'генерали бригада' (general of brigade) is the same rank; pos n; 1:1."
+ },
+ {
+  "line": 15477,
+  "verdict": "OK",
+  "reason": "1:1 identical loanword 'гоблин' = 'goblin'; pos n; ev=none, no mru/men body, nothing to contradict."
+ }
+]

@@ -1,0 +1,113 @@
+[
+ {
+  "line": 18397,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "образ (кн.); способ (кн.); обычай (кн.); подобие (кн.)",
+  "en": "manner (literary); way (literary); custom (literary); likeness (literary)",
+  "reason": "saym: СОН I образ, способ, обычай (обычай missing from row; сходство not a book sense — body only has ба ~и … подобно). mru: обычай — custom; образ — manner; способ — way; подобие — likeness, similarity."
+ },
+ {
+  "line": 18427,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "рука",
+  "en": "hand",
+  "reason": "saym: ЯД кн. рука (single sense, only ~и тӯло / ~и байзо уст.); osi same. ru senses 2–5 (могущество; сила; мощь; власть) are in no book body; mru: рука — hand, могущество — might, power (Russian side only)."
+ },
+ {
+  "line": 18429,
+  "verdict": "REVIEW",
+  "reason": "saym: ЯМИНАН кн. 1. направо; 2. справа only — ru 'с правого фланга' unattested; en 'align right' is a UI string, not a gloss. mru: направо/вправо/справа all 'to the right', so no attested distinct English for items 2–4."
+ },
+ {
+  "line": 18466,
+  "verdict": "OK",
+  "reason": "saym: ходьба на лыжах; men: skiing — ходьба, катание на лыжах; mru: лыжный спорт — skiing. Senses supported."
+ },
+ {
+  "line": 18470,
+  "verdict": "OK",
+  "reason": "saym: 3. виза; ~ додан накладывать/давать визу; mru: виза — visa; men: entry — въезд, ~ visa въездная виза (entry permit = въездная виза gloss)."
+ },
+ {
+  "line": 3,
+  "verdict": "OK",
+  "reason": "saym: мест. этот, эта; эти; mru: этот — this, that. ru 'это' is the neuter form of the same pronoun, not a separate sense."
+ },
+ {
+  "line": 4,
+  "verdict": "OK",
+  "reason": "saym: мест. я; mru: меня/мне fragments. en 'I; me' covers nominative/oblique case forms of the same pronoun."
+ },
+ {
+  "line": 8,
+  "verdict": "OK",
+  "reason": "saym: мать; mru: мать — mother, мама — mother, mum."
+ },
+ {
+  "line": 9,
+  "verdict": "OK",
+  "reason": "saym: не существует; не имеется; ~ бод! …; mru/мен hits for нет/не существует. en senses all to- prefixed; pos v (negative copula) acceptable."
+ },
+ {
+  "line": 10,
+  "verdict": "OK",
+  "reason": "saym: 1. вода, влага; жидкость; men: water — water; mru: вода (sea-water etc.). Single sense matches."
+ },
+ {
+  "line": 11,
+  "verdict": "OK",
+  "reason": "saym: отец; mru: папа1 (отец) — father, daddy."
+ },
+ {
+  "line": 12,
+  "verdict": "OK",
+  "reason": "saym: 1. идти; ходить; ехать; 2. отправляться; уходить, уезжать; mru: уходить — go away, leave, depart; men: go/depart. пойти is the aspect partner of идти."
+ },
+ {
+  "line": 15,
+  "verdict": "OK",
+  "reason": "saym: 1. что; 2. какой, каков; ~ тавр/~ хел — как, каким образом; mru: что/какой/как attested; kak: what."
+ },
+ {
+  "line": 24,
+  "verdict": "REVIEW",
+  "reason": "saym: ХӯРДАН 1. есть, кушать; 2. пить; 3. разъедать; 4. присваивать — ru 'питаться' not in body; mru: питаться — live (on), feed (on), so en 'to consume' does not match the selected ru sense; book sense 'пить' (drink) also missing — corrected pair ambiguous."
+ },
+ {
+  "line": 31,
+  "verdict": "OK",
+  "reason": "saym: дитя, ребёнок; младенец; mru: дитя — child, малыш — kid; men: baby — ребенок, младенец."
+ },
+ {
+  "line": 33,
+  "verdict": "OK",
+  "reason": "saym: писать; mru: писать — write, написать — 1 write 2 (картину) paint. Aspect pair merged in en."
+ },
+ {
+  "line": 41,
+  "verdict": "OK",
+  "reason": "saym: 1. понимать, постигать, воспринимать; 2. узнавать, выяснять; mru: понять см. понимать, осознавать — realize, соображать — understand, догадываться — guess."
+ },
+ {
+  "line": 46,
+  "verdict": "OK",
+  "reason": "saym: 1. частица да; так; конечно; mru: да1 — 1 yes."
+ },
+ {
+  "line": 47,
+  "verdict": "OK",
+  "reason": "saym: 1. быть; существовать; 2. присутствовать; находиться; 3. жить, проживать; mru: находиться — be, иметься — be, существовать — exist. 'to stay' covers sense 3."
+ },
+ {
+  "line": 51,
+  "verdict": "OK",
+  "reason": "saym: 1. делать, производить; совершать; 4. всп. глаг.; mru: совершать — 1 do 2 commit, ~ ошибку make a mistake (to make); оказать/оказывать is the light-verb (всп. глаг.) use."
+ },
+ {
+  "line": 52,
+  "verdict": "OK",
+  "reason": "saym: мест. мы; mru: мы — we; men: we (косв. us). en 'we; us' covers case forms."
+ }
+]

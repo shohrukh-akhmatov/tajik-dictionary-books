@@ -1,0 +1,84 @@
+[
+ {
+  "line": 9287,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9381,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9446,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9485,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9653,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9689,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9749,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9762,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9905,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9945,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9960,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9975,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10097,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10148,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10178,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10231,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10260,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10292,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10383,
+  "qa_status": "REJECTED",
+  "code": "unsupported_translation",
+  "reason": "New sense 'авторское право' / 'copyright' appears in no embedded book body: saym_2006, osimi_1985 and kaikki_en are all empty for this row, and the only body present (muller_en_ru 'royalty', sense 6) glosses 'авторский гонорар' - i.e. it attests the OLD gloss, not the replacement. Auditor's cited saym 'ҳуқуқи муаллифӣ' and kak 'ҳуқуқи муаллиф' strings are absent from the pack."
+ },
+ {
+  "line": 10406,
+  "qa_status": "APPROVED"
+ }
+]

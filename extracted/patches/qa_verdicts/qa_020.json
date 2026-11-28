@@ -1,0 +1,84 @@
+[
+ {
+  "line": 16338,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16380,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16522,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16548,
+  "qa_status": "REJECTED",
+  "code": "no_effective_change",
+  "reason": "change.ru/change.en are byte-identical to old/old_en ('находящийся в обращении; ходячий (о монете); ходкий; имеющий спрос (о товаре)' / 'being in circulation; current (coin); best-selling; in demand (product)'). The only stated defect (pos 'n' vs adjectival glosses) is not applied in the change, and the ru/en lists are already 4:4 parallel and saym/muller-supported, so the patch makes no effective change."
+ },
+ {
+  "line": 16555,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16752,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16765,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16767,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16828,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16834,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16942,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16983,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16984,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16985,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 17065,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 17101,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 17288,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 17346,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 17490,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 17538,
+  "qa_status": "APPROVED"
+ }
+]

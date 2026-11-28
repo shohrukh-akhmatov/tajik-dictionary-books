@@ -1,0 +1,122 @@
+[
+ {
+  "line": 17766,
+  "verdict": "OK",
+  "reason": "saym: кн. 1. порядок, расположение; 2. образ, способ, манера; 3. наказание — ru items 1-3 verbatim; 'вид' is a synonym of образ; mru: 'образ лит. image', 'вид … view, appearance', 'расположение … order'; en 4:4 parallel."
+ },
+ {
+  "line": 17779,
+  "verdict": "OK",
+  "reason": "saym: кн. 1. род, потомство; 2. результат — ru род/потомство verbatim; 'семя' is the Russian figurative gloss for потомство (mru: семя seed); mru: род … genus; потомство posterity; en 3:3 parallel."
+ },
+ {
+  "line": 17785,
+  "verdict": "OK",
+  "reason": "saym: 1. негодный, непригодный; вышедший из строя; 2. бракованный, дефектный — ru негодный/непригодный/с браком covered; 'ненужный' near-synonym (mru: ненужный unnecessary; men: needless = ненужный); en 4:4."
+ },
+ {
+  "line": 17848,
+  "verdict": "REVIEW",
+  "reason": "saym/osi: быстротечный; тленный — no book support for 'с быстрым; лёгким ходом; быстроходный; легковой' (the phrase 'с быстрым; лёгким ходом' is one phrase split in two); mru: быстроходный high-speed, легковой автомобиль car, but nothing to rebuild en for быстротечный/тленный."
+ },
+ {
+  "line": 17879,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "земля, оставленная под паром; целина",
+  "en": "fallow land; virgin land",
+  "reason": "saym: обл. 1. земля, оставленная под паром; 2. целина — book phrase comma-split into 'земля; оставленная под паром'; bare 'пар' unsupported (mru: пар1 steam). mru: целина virgin land. Restored 2 book senses, 2:2 parallel."
+ },
+ {
+  "line": 17927,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. ходьба; 2. поведение; обхождение; 3. жизнь суфия…; подвижническая аскетическая жизнь — ru item 6 'подвижническая' truncated; 'путь' unsupported; book sense 1 ходьба missing; en 'selfless' has no mru/men body; osi unrelated."
+ },
+ {
+  "line": 17931,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "кувшин; графин с узким горлышком",
+  "en": "jug; decanter",
+  "reason": "saym: кн. графин; row had 3 en for 2 ru. mru: кувшин jug; pitcher (большой); mru: 'графин с узким горлышком' → графин decanter; men: decanter n графин. Dropped duplicated 'carafe'/'narrow-necked flagon'; 2:2."
+ },
+ {
+  "line": 17941,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. зарубка, зазубрина; бороздка на конце стрелы…; 2. отверстие — 'рана; рубец' (en wound; scar) unsupported by saym (osi is only 'см. сӯфор'); ru 6 vs en 5; mru: зарубка/зазубрина notch, отверстие opening — no body for wound/scar."
+ },
+ {
+  "line": 17950,
+  "verdict": "REVIEW",
+  "reason": "saym: кн. норовистый, с норовом; упрямый (о лошади) — item 4 'чистокровный (о коне)'/'purebred' absent from saym; mru: 'чистокровный thoroughbred' backs the Russian word only, not the Tajik headword; cannot confirm the extra sense."
+ },
+ {
+  "line": 18043,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. навязчивый; назойливый; нахальный; 2. своевольный; 3. многословный, болтун — 'излишний; избыточный; чрезмерный' lack book support (mru: излишний superfluous; men: excessive = чрезмерный cover the Russian words); ru 5 vs en 3."
+ },
+ {
+  "line": 18045,
+  "verdict": "REVIEW",
+  "reason": "saym: кн. 1. табун лошадей; 2. конница, кавалерия; 3. войско, отряд; полк; 4. род, племя — ru adds 'группа' and 'армия' while cavalry/полк/род/племя are missing; en 'gang' does not render косяк (no mru body); mru: группа group, отряд detachment."
+ },
+ {
+  "line": 18066,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "втихомолку, тайком, по секрету; контрабандой; конспиративно, нелегально",
+  "en": "secretly; on the sly; illegally",
+  "reason": "mru: контрабандой on the sly — row's en 'as a contraband' is not Muller's rendering; saym groups 'втихомолку, тайком, по секрету; конспиративно, нелегально'; mru: втихомолку on the quiet, тайком secretly. Restored 3:3 parallel (was 6 ru vs 4 en)."
+ },
+ {
+  "line": 18104,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "город; замок",
+  "en": "city, town; castle",
+  "reason": "saym: кн. 1. см. шаҳристон 1, 2; 2. замок или дворец… — 2 book senses (город; замок) but 3 en items. mru: город town (общий термин…); city (большой…); piv.muller: замок2 castle. Restored 2:2 (first ru item gets 'city, town')."
+ },
+ {
+  "line": 18114,
+  "verdict": "REVIEW",
+  "reason": "saym: кн., см. нисор (cross-ref only); нисор: 1. пожертвование, жертва; 2. осыпание дарами, драгоценностями, деньгами — ru items 3-4 are comma-split fragments; ru 4 vs en 2; mru: пожертвование donation, жертва 1 sacrifice 2 victim — no en body for the fragments."
+ },
+ {
+  "line": 18124,
+  "verdict": "OK",
+  "reason": "saym: по одному часу (ru item 3 verbatim); mru: часовой1 воен. sentinel is the noun homograph, not the row's 'hourly' (часовой2); en hourly; one-hour; one hour 3:3 parallel; no book contradiction."
+ },
+ {
+  "line": 18138,
+  "verdict": "REVIEW",
+  "reason": "saym: рел. гази, борец за веру — 'победитель; герой' (winner; hero) absent; ru 4 vs en 3 (nothing renders 'участник священной войны'); mru: 'борец за веру' → борец спорт. wrestler (wrong homograph); mru: победитель victor, герой hero."
+ },
+ {
+  "line": 18192,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "богатырь, прославившийся на весь мир",
+  "en": "world-famous hero",
+  "reason": "saym: кн. богатырь, прославившийся на весь мир — one sense, but comma-split into 3 ru items ('прославившийся…'; 'герой с мировой славой' is a paraphrase absent from the body); en 'world-famous hero'; mru: богатырь hero, strong man. Restored 1:1."
+ },
+ {
+  "line": 18210,
+  "verdict": "OK",
+  "reason": "saym: см. бадхӯ(й) — target БАДХӮ(Й): грубый; с плохим характером; злонравный; сварливый; неуживчивый; 'дерзкий' is synonym-level (men: audacious a дерзкий, наглый; ill-natured a дурного нрава); en 2:2 parallel."
+ },
+ {
+  "line": 18278,
+  "verdict": "OK",
+  "reason": "saym: кн. 1. племя; род; клан (у кочевников); 2. покорный, подчинённый — ru племя/род supported; 'народ (уст.)' synonym-level (mru: народ people); mru: племя tribe; род … clan; en 3:3 parallel."
+ },
+ {
+  "line": 18327,
+  "verdict": "OK",
+  "reason": "saym: кн., поэт., см. аз — аз = из/от/с (book: 'из кармана вынул очки'); ru из; от; с supported; en from; of; out of 3:3 parallel (mru: из … out of a room); 'of' renders аз in partitive phrases."
+ },
+ {
+  "line": 18352,
+  "verdict": "REVIEW",
+  "reason": "saym: кн. населённая, возделанная местность — ru items 1-2 are comma-split dangling adjectives; 'мир; вселенная' unsupported by saym/osi (mru мир truncated to мир1 peace); en 4 vs ru 5; cannot prove the extra classical sense wrong."
+ }
+]

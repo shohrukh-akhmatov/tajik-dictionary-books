@@ -1,0 +1,86 @@
+[
+ {
+  "line": 11757,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 11843,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 11857,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 11876,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 11890,
+  "qa_status": "REJECTED",
+  "code": "unsupported_translation",
+  "reason": "The patch adds the English item 'with a moon-like face', which appears in no embedded body: saym_2006 is only the cross-reference 'см. моҳрӯ(й)' (no gloss at all), the only men body is 'beauty n ... красавица', and the men hit under 'with a moon-like face' is an unrelated 'with a loan ...' fragment; the auditor's cited source is dictionary row 11843, which is not a book body. New en = moon-faced; with a moon-like face; beauty for ru = луноликая; с лицом, подобным луне; красавица is therefore not traceable."
+ },
+ {
+  "line": 12015,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12153,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "Leaving this row untouched kept a broken parallel list: ru has 5 items ('ищущий хлеба; заработка; работы; ищущий выгоды; барыша') but en has 4 ('seeking bread; earnings; work; seeking profit'). Item 4 'ищущий выгоды' is paired with 'seeking profit', so item 5 'барыша' (gain, profit) is left with no English gloss; counts must match item for item."
+ },
+ {
+  "line": 12157,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12197,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12451,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12643,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12720,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12942,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12985,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13065,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13547,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13584,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13607,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13690,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13814,
+  "qa_status": "APPROVED"
+ }
+]

@@ -1,0 +1,134 @@
+[
+ {
+  "line": 16043,
+  "verdict": "OK"
+ },
+ {
+  "line": 16044,
+  "verdict": "OK"
+ },
+ {
+  "line": 16046,
+  "verdict": "OK"
+ },
+ {
+  "line": 16048,
+  "verdict": "OK"
+ },
+ {
+  "line": 16049,
+  "verdict": "OK"
+ },
+ {
+  "line": 16050,
+  "verdict": "OK"
+ },
+ {
+  "line": 16053,
+  "verdict": "OK"
+ },
+ {
+  "line": 16061,
+  "verdict": "OK"
+ },
+ {
+  "line": 16085,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: ev none (saym/mru/men empty). tg тасвири хира = 'dim image' (тасвир=image, хира=dim/indistinct), but ru 'размытое пятно' is a blurred *spot/stain* and en 'blur' is a state, not an image; the noun 'пятно' has no counterpart in the tg phrase and no book field supports the triple, so the alignment is unverifiable."
+ },
+ {
+  "line": 16086,
+  "verdict": "OK"
+ },
+ {
+  "line": 16104,
+  "verdict": "OK"
+ },
+ {
+  "line": 16107,
+  "verdict": "OK"
+ },
+ {
+  "line": 16108,
+  "verdict": "OK"
+ },
+ {
+  "line": 16111,
+  "verdict": "OK"
+ },
+ {
+  "line": 16113,
+  "verdict": "REVIEW",
+  "reason": "no_evidence + semantic mismatch: ev none; tg трансгендер is the loan of 'transgender', whereas ru 'транссексуал' / en 'transsexual' are the older clinical category and are not equivalent. No saym/mru/men evidence, so a book-supported correction cannot be stated."
+ },
+ {
+  "line": 16116,
+  "verdict": "OK"
+ },
+ {
+  "line": 16132,
+  "verdict": "OK"
+ },
+ {
+  "line": 16150,
+  "verdict": "OK"
+ },
+ {
+  "line": 16159,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: tg хирси қаҳваранг literally 'brown(-coloured) bear' (қаҳваранг = coffee/brown colour), while ru 'гризли' / en 'grizzly (bear)' name a specific North-American bear; no saym/mru/men evidence, so the narrowing can be neither confirmed nor corrected from the books."
+ },
+ {
+  "line": 16160,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: tg хобидагӣ is an abstract noun (sleepiness/dormancy), while ru 'спящий' is a participle used substantivally and en 'sleeper' (men: sleeper n 1. спящий) denotes a sleeping person; pos n fits only the en, and with saym empty the tg↔ru link is unattested."
+ },
+ {
+  "line": 16164,
+  "verdict": "OK"
+ },
+ {
+  "line": 16165,
+  "verdict": "OK"
+ },
+ {
+  "line": 16167,
+  "verdict": "OK"
+ },
+ {
+  "line": 16182,
+  "verdict": "OK"
+ },
+ {
+  "line": 16183,
+  "verdict": "OK"
+ },
+ {
+  "line": 16186,
+  "verdict": "OK"
+ },
+ {
+  "line": 16188,
+  "verdict": "OK"
+ },
+ {
+  "line": 16193,
+  "verdict": "OK"
+ },
+ {
+  "line": 16194,
+  "verdict": "OK"
+ },
+ {
+  "line": 16197,
+  "verdict": "OK"
+ },
+ {
+  "line": 16201,
+  "verdict": "OK"
+ },
+ {
+  "line": 16204,
+  "verdict": "OK"
+ }
+]

@@ -1,0 +1,168 @@
+[
+ {
+  "line": 14357,
+  "verdict": "OK",
+  "reason": "2/2 parallel (пора→pore, поры→pores); saym: МАСОМАДОР 'пористый', МАСОМОТ 'мн. от масам; ~и пӯсти бадан поры тела' back the pore sense; pos n; tg not a Farhangi headword but nothing contradicts."
+ },
+ {
+  "line": 14382,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "лишённый",
+  "en": "deprived of",
+  "reason": "mru: лишенный deprived of; saym: МАҲРУМ '1. лишённый; 2. обездоленный; ~ шудан аз чизе лишаться чего-л.' (bodies from Farhangi 2006 / Muller, not embedded in chunk). 'void' (= недействительный) renders neither Russian sense, so en corrected to Muller's gloss."
+ },
+ {
+  "line": 14389,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "намерен",
+  "en": "to intend",
+  "reason": "saym: ХОСТАН '1. хотеть, желать, намереваться'; men: intend v '1. намереваться' (bodies from Farhangi 2006 / Muller). 'мехоҳам' is the 1sg form of хостан, so pos n is wrong; with pos v the English must take the 'to ' form."
+ },
+ {
+  "line": 14449,
+  "verdict": "OK",
+  "reason": "1 ru / 2 en synonyms (тягота≈burden, weight); saym: МУШКИЛӢ 'трудность; затруднение' backs the hardship sense of the plural 'мушкилиҳо'; pos n; nothing contradicted."
+ },
+ {
+  "line": 14464,
+  "verdict": "REVIEW",
+  "reason": "count mismatch/order: ru 2 ('в таком случае; а не то') vs en 4 ('if so; then; in this case; not that'); 'not that' does not render 'а не то', and the men hits ('in a person’s eyes…', 'not') are noise; no saym/mru body to write a corrected pair."
+ },
+ {
+  "line": 14499,
+  "verdict": "OK",
+  "reason": "1:1 ru 'полдень' / en 'noon'; men: noon n 1. полдень backs it exactly; pos n; no saym headword but nothing contradicts."
+ },
+ {
+  "line": 14582,
+  "verdict": "OK",
+  "reason": "ru 1 'пятёрка' is expanded by 3 en items; mru: пятерка 'five; “excellent” mark' backs en 'five; excellent', and 'five-rouble note' is a further sense of the same Russian word; pos n."
+ },
+ {
+  "line": 14587,
+  "verdict": "OK",
+  "reason": "1:1 ru 'прилёт' / en 'arrival'; mru: прилет arrival; pos n; no saym headword for 'паридаоӣ' but nothing contradicts."
+ },
+ {
+  "line": 14606,
+  "verdict": "OK",
+  "reason": "ru 2 / en 3: 'platform' is a synonym expansion of 'tribune'; mru: кафедра chair, трибуна tribune back the ru→en pairing (mobile chair / mobile tribune); pos n."
+ },
+ {
+  "line": 14677,
+  "verdict": "OK",
+  "reason": "1 ru phrase rendered by 3 en synonyms (ground; surface; ground-based); attributive sense of 'находящийся на поверхности земли'; pos adj; no body contradicts."
+ },
+ {
+  "line": 14713,
+  "verdict": "OK",
+  "reason": "1:1 attributive: ru 'настольный' → en 'table; desk'; pos adj; no book body for 'саристолӣ' and nothing contradicts."
+ },
+ {
+  "line": 14734,
+  "verdict": "OK",
+  "reason": "2/2 parallel (лёгкость→easiness, незатруднительность→ease); pos n; ev none, no internal contradiction."
+ },
+ {
+  "line": 14736,
+  "verdict": "REVIEW",
+  "reason": "ru 3 items vs en 1: ru item 3 'раскатанный на одну лепёшку' is a dangling continuation of item 2 ('кусок теста'), and en 'small apple' leaves the dough sense untranslated; no saym/mru/men body for 'себак' to source a corrected pair."
+ },
+ {
+  "line": 14749,
+  "verdict": "OK",
+  "reason": "saym: СИЛА '~ кардан гладить, поглаживать; ласкать'; osi: '~ кардан гладить, поглаживать; ласкать'; ru 'поглаживание; ласкание' / en 'stroking; caressing' 2/2 parallel; pos n."
+ },
+ {
+  "line": 14750,
+  "verdict": "OK",
+  "reason": "saym: СИЛОҲДОР 'вооружённый, имеющий оружие'; men: armed a вооруженный; ru 'вооружённый; с оружием' / en 'armed; with weapons' 2/2 parallel; pos adj."
+ },
+ {
+  "line": 14760,
+  "verdict": "OK",
+  "reason": "men: zero n '1. нуль'; mru: нуль nought, zero; ru 'нулевой' / en 'zero' (attributive) 1:1; pos adj."
+ },
+ {
+  "line": 14784,
+  "verdict": "OK",
+  "reason": "kak: 'Solomon … equivalent to English Solomon' backs both items; ru 'Сулейман; Соломон' / en 'Suleyman; Solomon' 2/2 parallel; pos n for the proper name."
+ },
+ {
+  "line": 14891,
+  "verdict": "OK",
+  "reason": "kak: 'alternative form of Ӯзбекистон'; ru 'Узбекистан' / en 'Uzbekistan' 1:1; pos n for the place name; no forbidden orthographic character in tg."
+ },
+ {
+  "line": 14905,
+  "verdict": "OK",
+  "reason": "men: faculty n 2. факультет; mru: факультет faculty; ru 'факультетский' / en 'faculty' attributive 1:1; pos adj."
+ },
+ {
+  "line": 14909,
+  "verdict": "OK",
+  "reason": "1:1 ru 'назавтра' / en 'the next day'; saym: ФАРДО 'завтра' backs the фардо base; pos adv; ev none but nothing contradicts."
+ },
+ {
+  "line": 15038,
+  "verdict": "OK",
+  "reason": "ru 2 / en 3 where 'streamlet' is a synonym of 'tiny brook' for the same ru 'ручеёк'; men: streamlet n ручеек backs it; pos n."
+ },
+ {
+  "line": 15049,
+  "verdict": "OK",
+  "reason": "saym: НОШУКУФТА '2. негашёный; оҳаки ~ негашёная известь' — the positive шукуфта is the slaked-lime term, matching ru 'гашёный (об извести)' / en 'slaked (lime)'; pos adj, parens balanced."
+ },
+ {
+  "line": 15081,
+  "verdict": "OK",
+  "reason": "men: fir n бот. '1. пихта; распр. ель' backs 'fir/firtree' for ёлка; mru: елка 'Christmas tree' is an additional cultural sense, not a contradiction; pos n."
+ },
+ {
+  "line": 15093,
+  "verdict": "OK",
+  "reason": "saym: ҒАЛТ '~ задан, ~ хӯрдан течь волнами, литься, струиться (о воде)'; osi same; ru 'волнами' / en 'in waves' 1:1; pos adv."
+ },
+ {
+  "line": 15221,
+  "verdict": "REVIEW",
+  "reason": "parallel mismatch: ru 2 ('голубчик; голубушка', masc/fem) vs 3 masculine-only en items; the feminine sense has no English counterpart and the men hits for 'my dear fellow' are noise ('my pron…'); no book body to write a replacement."
+ },
+ {
+  "line": 15239,
+  "verdict": "OK",
+  "reason": "1:1 attributive (аэрокосмический → aerospace); pos adj; no body for 'авиакайҳонӣ' and nothing contradicts."
+ },
+ {
+  "line": 15240,
+  "verdict": "OK",
+  "reason": "1:1 (автодом → camper (van)); parens balanced; pos n; no body, nothing contradicts."
+ },
+ {
+  "line": 15247,
+  "verdict": "OK",
+  "reason": "pos v with 'to ' prefix ('to deport') matches ru 'депортировать' 1:1; phrase 'аз кишвар бадар кардан' = expel from the country; no body, nothing contradicts."
+ },
+ {
+  "line": 15251,
+  "verdict": "OK",
+  "reason": "pos v, en 'to rethink' ↔ ru 'переосмыслить' 1:1; 'аз нав андеша кардан' = think again; 'to ' form correct."
+ },
+ {
+  "line": 15253,
+  "verdict": "OK",
+  "reason": "men: remarry v 'вступить в повторный брак' matches ru exactly; en 'to remarry' has the required 'to ' prefix; pos v."
+ },
+ {
+  "line": 15258,
+  "verdict": "OK",
+  "reason": "pos v, en 'to restructure' ↔ ru 'реструктурировать' 1:1; 'аз нав сохтор додан' = rebuild the structure; 'to ' form correct."
+ },
+ {
+  "line": 15262,
+  "verdict": "OK",
+  "reason": "pos v, en 'to overdo' ↔ ru 'перестараться' 1:1; 'to ' prefix present; no body for the phrase, nothing contradicts."
+ }
+]

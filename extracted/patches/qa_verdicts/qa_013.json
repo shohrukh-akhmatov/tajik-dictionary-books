@@ -1,0 +1,88 @@
+[
+ {
+  "line": 318,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 687,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 691,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: the row is cross-paired against the books. saym тор I gives '1. нить; нитка ... 3. струна', muller_ru_en gives нитка 'thread', струна 'string', прядь 'lock', yet ru item 4 бечёвка is paired with en 'string' (= струна) and ru item 5 струна with 'strand', while ru item 6 прядь is left with no gloss; 'бечёвка' appears in no embedded body (saym has only нить/нитка/волос/струна/тор). The 6 ru vs 5 en lists are shifted, not parallel."
+ },
+ {
+  "line": 697,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 705,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1248,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: ru item 5 'чудовищный' is paired with en 'awfully', but muller_ru_en has чудовищный = 'monstrous' and muller_en_ru awfully is an adverb ('adv 1. ужасно; 2. разг. очень'), while ru item 6 is the adverb 'жутко' paired with adjectival 'spooky'. The last two slots are swapped and mixed in part of speech inside a pos=adj entry; saym attests only 'ужасающий, страшный, подвергающий в ужас', so the adverbial 'жутко' has no adjective basis."
+ },
+ {
+  "line": 1307,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1824,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1872,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1927,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1969,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2899,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2958,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "Leaving it untouched kept a 5-ru/6-en cross-paired list: muller gives недостаток 'lack (отсутствие); defect', брак1 'marriage', брак2 'techn. spoilage', повод 2 'occasion, reason, ground, cause', yet ru3 недостаток is paired with 'vice' (muller: порок, a sense saym I.1 has but the ru list omits), ru4 брак with 'lack', ru5 повод with 'reject' (no body glosses брак as 'reject'; muller only has the verb 'забраковывать'), and 'reason' (en6) is left unpaired."
+ },
+ {
+  "line": 3101,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3490,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3937,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4272,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4617,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4787,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4811,
+  "qa_status": "APPROVED"
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "line": 15480,
+  "verdict": "OK",
+  "reason": "ev=none: no saym/mru/men body for 'граффити'. ru 'граффити' and en 'graffiti' are the identical international term, 1:1 and parallel, pos n, tg orthography clean; nothing in the chunk contradicts the row and no attested alternative exists to patch toward."
+ },
+ {
+  "line": 15489,
+  "verdict": "OK",
+  "reason": "ev=none: no book body for 'гунаҳбардор'. ru 'козёл отпущения' / en 'scapegoat' is a fixed 1:1 equivalent pair (pos n); saym/mru empty, nothing contradicts, and no attested alternative exists to patch toward."
+ },
+ {
+  "line": 15496,
+  "verdict": "OK",
+  "reason": "men: jerky a '1. двигающийся резкими толчками; тряский; 2. отрывистый' is the adjective homograph only, so it neither confirms nor contradicts the food sense; the row is 1:1 (ru 'вяленое мясо' / en 'jerky (meat)') and the parenthetical already disambiguates the homograph, so no defect is provable and no attested alternative exists."
+ },
+ {
+  "line": 15502,
+  "verdict": "OK",
+  "reason": "men: proven a 'доказанный' and justified a 'имеющий оправдание' back the 1st and 3rd slots; ru 3 = en 3 in order (доказанный→proven, аргументированный→reasoned, обоснованный→justified), pos adj; saym/mru empty for 'далелдор' but nothing contradicts."
+ },
+ {
+  "line": 15504,
+  "verdict": "REVIEW",
+  "reason": "men: herein adv 'в этом; здесь, при сем (в документах)' is the only body and it is document-register; ru item 2 'настоящим' has no counterpart in it and ru has 2 items vs 1 en, so the pair is not parallel; saym/mru are empty for 'дар ин ҷо' (= 'here'), so no attested corrected pair can be built."
+ },
+ {
+  "line": 15507,
+  "verdict": "OK",
+  "reason": "men: nationally adv 'с общенациональной (общегосударственной) точки зрения' backs the 1:1 pair ru 'в национальном масштабе' / en 'nationally'; pos adv; saym/mru empty for the phrase but nothing contradicts."
+ },
+ {
+  "line": 15509,
+  "verdict": "OK",
+  "reason": "men: heartache n 'душевная боль, страдание' matches ru 'душевная боль' and en 'heartache' exactly, 1:1 parallel, pos n; saym/mru empty for 'дарди дил' but the book body corroborates."
+ },
+ {
+  "line": 15518,
+  "verdict": "OK",
+  "reason": "men: ledger n 'гроссбух' attests the ledger sense; ru 'бухгалтерская книга' is a broader but compatible rendering of the account book and en 'ledger' is 1:1 with it, pos n; no contradiction."
+ },
+ {
+  "line": 15540,
+  "verdict": "OK",
+  "reason": "men: painkiller n 'болеутоляющее средство' matches ru 'болеутоляющее' / en 'painkiller' 1:1, pos n; nothing contradicts."
+ },
+ {
+  "line": 15541,
+  "verdict": "OK",
+  "reason": "men: sedative II n 'успокаивающее или снотворное средство' matches ru 'успокоительное' / en 'sedative' 1:1, pos n; nothing contradicts."
+ },
+ {
+  "line": 15558,
+  "verdict": "OK",
+  "reason": "ev=none: no saym/mru/men body for 'задухӯрди ниҳоӣ'. ru 'решающая схватка' / en 'showdown' are 1:1, parallel and internally consistent (pos n); nothing in the chunk contradicts and no attested alternative exists to patch toward."
+ },
+ {
+  "line": 15564,
+  "verdict": "REVIEW",
+  "reason": "men gives only gold I n 'золото' and brocade n 'парча' (loose compound provenance, no 'gold thread embroidery master'); ru has 3 items (золотошвей; ткач; ткущий парчу) vs 2 en, so 'ткач' is unpaired and no attested English exists for it; saym/mru empty for 'зарбоф'."
+ },
+ {
+  "line": 15575,
+  "verdict": "OK",
+  "reason": "ev=none: no body for 'зинахона'. ru 'лестничная клетка' / en 'stairwell' 1:1 and consistent, pos n; nothing in the chunk contradicts and no attested alternative exists to patch toward."
+ },
+ {
+  "line": 15590,
+  "verdict": "OK",
+  "reason": "men: unsigned a 'неподписанный' matches ru 'неподписанный' / en 'unsigned' exactly, 1:1, pos adj."
+ },
+ {
+  "line": 15594,
+  "verdict": "OK",
+  "reason": "ev=none: no body for 'имплант'. ru 'имплантат' / en 'implant' are the same international pair, 1:1 and parallel, pos n; nothing contradicts."
+ },
+ {
+  "line": 15597,
+  "verdict": "OK",
+  "reason": "men: intercom n разг. '1. внутренняя телефонная или селекторная связь…' attests the device/system sense; ru 'домофон; интерком' are two names for that same device and en 'intercom' covers both, so no ru item is left without an English counterpart; pos n (men body cut at '2. ~ switch')."
+ },
+ {
+  "line": 15598,
+  "verdict": "OK",
+  "reason": "ev=none: no body for 'интернети фарохмаҷро'. ru 'широкополосный доступ' / en 'broadband' are 1:1 for broadband internet, pos n; nothing contradicts."
+ },
+ {
+  "line": 15601,
+  "verdict": "REVIEW",
+  "reason": "ev=none: no saym/mru/men body for 'интиқомгири худсар'. ru has 2 items (линчеватель; мститель-одиночка) vs 1 en 'vigilante'; 'линчеватель' names the lynching agent, which 'vigilante' does not cover and which no book body here attests, so no attested corrected pair can be built."
+ },
+ {
+  "line": 15602,
+  "verdict": "OK",
+  "reason": "men: intranet n комп. 'Интранет, тип локальной сети' matches ru 'интранет' / en 'intranet' 1:1, pos n."
+ },
+ {
+  "line": 15622,
+  "verdict": "OK",
+  "reason": "men: teal n зоол. 'чирок' is the bird homograph only, so it neither confirms nor contradicts the colour use; the row is 1:1 (ru 'сине-зелёный' / en 'teal', pos adj) and 'teal' is the standard English colour term for that sense, so no defect is provable and no attested alternative exists to patch toward."
+ },
+ {
+  "line": 15626,
+  "verdict": "OK",
+  "reason": "ev=none: no body for 'калидвожа'. ru 'ключевое слово' / en 'keyword' 1:1 and parallel, pos n; nothing in the chunk contradicts."
+ },
+ {
+  "line": 15641,
+  "verdict": "OK",
+  "reason": "ev=none: no body for 'капучино'. ru 'капучино' / en 'cappuccino' are the same international term, 1:1, pos n; nothing contradicts."
+ },
+ {
+  "line": 15643,
+  "verdict": "OK",
+  "reason": "men: kale n '1. капуста листовая' attests the plant sense; ru 'кудрявая капуста; кейл' are two names for that same plant and en 'kale' covers both, so no ru item is unpaired; pos n (men senses 2 'щи из свежей капусты', 3 'деньги' are not claimed by the row)."
+ },
+ {
+  "line": 15654,
+  "verdict": "OK",
+  "reason": "ev=none: no body for 'квитансионӣ'. ru 'квитанционный' / en 'receipt' are 1:1 with English rendering the adjective attributively (receipt book), pos adj; nothing in the chunk contradicts."
+ },
+ {
+  "line": 15657,
+  "verdict": "OK",
+  "reason": "ev=none: no body for 'квотербек'. ru 'квотербек' / en 'quarterback' are the same international term, 1:1, pos n; nothing contradicts."
+ },
+ {
+  "line": 15658,
+  "verdict": "OK",
+  "reason": "ev=none: no body for 'кексча'. ru 'капкейк' / en 'cupcake' 1:1 and parallel, pos n; nothing contradicts."
+ },
+ {
+  "line": 15662,
+  "verdict": "OK",
+  "reason": "ev=none: no body for 'китоби муқаддас'. ru 'священное писание' / en 'scripture' 1:1 and parallel, pos n; nothing in the chunk contradicts."
+ },
+ {
+  "line": 15664,
+  "verdict": "OK",
+  "reason": "men: freighter n 'фрахтовщик; перевозчик' records the agent sense only and so neither confirms nor contradicts the vessel sense; the row is 1:1 (ru 'грузовое судно' / en 'freighter', pos n), 'freighter' is the standard English term for a cargo ship, so no defect is provable and saym/mru are empty."
+ },
+ {
+  "line": 15667,
+  "verdict": "OK",
+  "reason": "men: coyote n зоол. 'луговой волк, койот' matches ru 'койот' / en 'coyote' 1:1, pos n."
+ },
+ {
+  "line": 15670,
+  "verdict": "OK",
+  "reason": "men: commodore n мор. 'коммодор, капитан первого ранга' matches ru 'коммодор' / en 'commodore' 1:1, pos n."
+ },
+ {
+  "line": 15672,
+  "verdict": "OK",
+  "reason": "ev=none: no body for 'коммунистка'. ru 'коммунистка' / en 'communist (female)' 1:1 with the parenthetical marking feminine gender, pos n; parens balanced, nothing contradicts."
+ },
+ {
+  "line": 15676,
+  "verdict": "OK",
+  "reason": "ev=none: no body for 'консерж'. ru 'консьерж' / en 'concierge' are the same international pair, 1:1, pos n; nothing contradicts."
+ }
+]

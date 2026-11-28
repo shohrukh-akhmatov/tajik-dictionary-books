@@ -1,0 +1,84 @@
+[
+ {
+  "line": 13950,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14069,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14169,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK was not defensible: ru has 5 items but en has 6. The unpaired en item 'by origin' renders saym sense 2 of ЗОТАН ('2. родом откуда-л.; по происхождению'), which has no item in the Russian list; the row still ships an English sense the Russian side cannot render (ru 'по сути дела' only loosely covers 'на самом деле'). The ru/en chains were left out of step, so a fill/merge of 'по происхождению' was needed."
+ },
+ {
+  "line": 14182,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14231,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14284,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14291,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14443,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14461,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14621,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14738,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14805,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 15070,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 15096,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 15187,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 15226,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 15852,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16256,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16275,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16325,
+  "qa_status": "APPROVED"
+ }
+]

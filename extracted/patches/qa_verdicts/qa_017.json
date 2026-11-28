@@ -1,0 +1,84 @@
+[
+ {
+  "line": 10448,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10472,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10490,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10700,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10716,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10869,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10907,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10929,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10932,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10967,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "Leaving this row untouched kept two defects: ru item 5 'бунтарь' / en 'rebel' appears in no body for гарданкаш (saym_2006 and osimi_1985 give only '1. упрямый, строптивый; своевольный, непослушный; 2. пер. могучий, сильный'), and the book's sense 2 «могучий, сильный» is missing from both lists; en 'obstinate' is also cross-paired with ru 'строптивый' (muller: строптивый = refractory, obstinate = упрямый)."
+ },
+ {
+  "line": 10975,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 11212,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 11296,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 11405,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 11449,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 11476,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 11533,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 11596,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 11634,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 11651,
+  "qa_status": "APPROVED"
+ }
+]

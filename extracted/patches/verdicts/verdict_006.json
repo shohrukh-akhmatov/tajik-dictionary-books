@@ -1,0 +1,165 @@
+[
+ {
+  "line": 10262,
+  "verdict": "OK",
+  "reason": "ru gives two synonyms (перепродавец; реселлер) of the one sense that en 'reseller' renders, so no sense is unpaired; saym phrase 'ташкилотҳои миёнарав - посреднические' shows миёнарав = intermediary; pos n correct for the noun phrase 'фурӯшандаи миёнарав'."
+ },
+ {
+  "line": 10268,
+  "verdict": "OK",
+  "reason": "loanword 'хакер' with ru 'хакер' / en 'hacker', 1:1; pos n correct. Absent from the 2006 saym/osi bodies (post-2006 computing term), which is not a defect and nothing in the books contradicts."
+ },
+ {
+  "line": 10269,
+  "verdict": "OK",
+  "reason": "men: flyer n разг. 1. летчик, пилот - en 'flyer; pilot' is Muller's own synonym pair for the single ru sense 'лётчик', so the 1-vs-2 count adds no sense; pos n correct."
+ },
+ {
+  "line": 10278,
+  "verdict": "OK",
+  "reason": "n phrase 'хароҷоти умумӣ'; ru 'накладные расходы' / en 'overhead; overheads' - the two en items are the singular and plural of one lexeme, not two senses; pos n correct, nothing in the books contradicts."
+ },
+ {
+  "line": 10282,
+  "verdict": "OK",
+  "reason": "men: runway n 1. ав. стартовая дорожка supports the aviation sense of ru 'взлётно-посадочная полоса' / en 'runway', 1:1; Muller's other senses (спуск для гидросамолетов, подъездной путь) are simply not selected; pos n correct."
+ },
+ {
+  "line": 10292,
+  "verdict": "OK",
+  "reason": "men: royalty n 2. член(ы) королевской семьи - exactly ru 'королевская семья', and the en gloss carries the same sense in parentheses; 1:1, pos n correct."
+ },
+ {
+  "line": 10299,
+  "verdict": "OK",
+  "reason": "adj 'хурдҷусса'; ru lists two synonyms of one sense (миниатюрная; маленькая), which en 'petite' covers, and the feminine ru forms agree with 'petite'; no saym/mru body contradicts."
+ },
+ {
+  "line": 10312,
+  "verdict": "OK",
+  "reason": "'чӯткаи дандон' = ru 'зубная щётка' / en 'toothbrush', 1:1; pos n correct and the tg spelling is post-1998 orthography."
+ },
+ {
+  "line": 10334,
+  "verdict": "OK",
+  "reason": "men: glimpse I n 2. мимолетное впечатление; at a ~ с первого взгляда - supports ru 'мимолётный взгляд' / en 'glimpse'; pos n consistent with the noun gloss; 1:1."
+ },
+ {
+  "line": 10353,
+  "verdict": "OK",
+  "reason": "mru: сутенер pimp - ru 'сутенёр' / en 'pimp' are parallel 1:1 and pos n is correct. No saym/osi body for 'қавод' (not in the 2006 index), so the headword itself is unverified, but no book contradicts the row."
+ },
+ {
+  "line": 10366,
+  "verdict": "OK",
+  "reason": "'қувваи корӣ' = ru 'рабочая сила' / en 'workforce', 1:1; pos n correct for the noun phrase; nothing in saym/mru/men contradicts (Muller has no entry for this phrase)."
+ },
+ {
+  "line": 10374,
+  "verdict": "OK",
+  "reason": "'ҳавлии қафо' = ru 'задний двор' / en 'backyard', 1:1; pos n correct; mru: двор courtyard, yard, court, area is compatible and no book body contradicts."
+ },
+ {
+  "line": 10383,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "авторское право",
+  "en": "copyright",
+  "reason": "saym: ҳуқуқи муаллифӣ - авторское право; mru: авторское право copyright; kak: ҳуқуқи муаллиф - copyright. tg 'ҳаққи муаллиф' is the author's right (copyright), not a fee: men royalty 6 'авторский гонорар' is the royalty/fee concept and was misapplied here."
+ },
+ {
+  "line": 10387,
+  "verdict": "OK",
+  "reason": "loanword 'ҳолокост' with ru 'холокост' / en 'holocaust', 1:1; pos n correct. It is a 20th-century term absent from the 2006 saym/osi bodies, which is not a defect, and no book body contradicts the row (only the minor case of the English capitalisation)."
+ },
+ {
+  "line": 10392,
+  "verdict": "OK",
+  "reason": "men: documentation n 1. документация, подтверждение документами - exact match for ru 'документация' / en 'documentation'; 1:1, pos n correct for 'ҳуҷҷатгузорӣ'."
+ },
+ {
+  "line": 10393,
+  "verdict": "OK",
+  "reason": "men: payroll n платежная ведомость - exact match for ru 'платёжная ведомость' / en 'payroll'; 1:1, pos n correct for 'ҷадвали музд'."
+ },
+ {
+  "line": 10394,
+  "verdict": "OK",
+  "reason": "ru 'основное направление; мейнстрим' are two renderings of one sense that en 'mainstream' covers, so no sense is left unpaired; pos n correct for 'ҷараёни асосӣ'; no book body contradicts."
+ },
+ {
+  "line": 10396,
+  "verdict": "OK",
+  "reason": "loanword 'ҷекпот'; ru 'джекпот' / en 'jackpot' parallel 1:1, pos n correct. Post-2006 gambling term absent from saym/mru, which is not a defect and nothing contradicts."
+ },
+ {
+  "line": 10397,
+  "verdict": "OK",
+  "reason": "men: felony n юр. уголовное преступление backs the legal sense of en 'felony' for ru 'тяжкое преступление'; saym has the ҷиноятӣ family and pos n is correct for the phrase 'ҷинояти вазнин'; 1:1."
+ },
+ {
+  "line": 10399,
+  "verdict": "OK",
+  "reason": "'ҷои кор' = ru 'рабочее место' / en 'workplace', 1:1; pos n correct for the noun phrase; no saym/mru/men body contradicts (Muller has no entry for рабочее место)."
+ },
+ {
+  "line": 10400,
+  "verdict": "REVIEW",
+  "reason": "sense counts diverge: ru lists two distinct senses ('рабочее место' = workplace; 'рабочая станция' = workstation) while en 'workstation' renders only the second. mru lacks рабочее место/рабочая станция and men lacks workplace/workstation, so the corrected pair (en 'workplace; workstation') cannot be book-backed - needs a human."
+ },
+ {
+  "line": 10406,
+  "verdict": "OK",
+  "reason": "saym phrase 'шахси манфиатдор - заинтересованное' confirms манфиатдор = interested; ru 'заинтересованная сторона' / en 'stakeholder' are parallel 1:1 and pos n is correct."
+ },
+ {
+  "line": 10410,
+  "verdict": "REVIEW",
+  "reason": "saym: ҷумлаи пайрав - придаточное предложение (raw 'ҷумлаи ~ придаточное предложение') confirms the ru gloss exactly, but en 'clause (grammar)' gives only the hypernym and drops 'придаточное' (= subordinate). No mru/men body supplies an English form for придаточное, so the English side needs human confirmation."
+ },
+ {
+  "line": 10539,
+  "verdict": "OK",
+  "reason": "adj 'абсолютӣ'; ru 'абсолютный' / en 'absolute' parallel 1:1, pos adj correct; no saym/mru body to contradict."
+ },
+ {
+  "line": 10549,
+  "verdict": "OK",
+  "reason": "men: agriculture n сельское хозяйство; земледелие; агрономия - en 'agriculture' matches ru 'агрикультура' (rare Russian form of the same word), 1:1; pos n correct."
+ },
+ {
+  "line": 10556,
+  "verdict": "OK",
+  "reason": "pos v and both en items carry the 'to ' prefix (to eat up; to finish off); men: eat ... ~ away съедать, пожирать supports the 'eat up' sense, and ru 'подъесть' is the matching colloquial Russian; 1 ru sense matched by two en synonyms."
+ },
+ {
+  "line": 10564,
+  "verdict": "REVIEW",
+  "reason": "saym: аз ҷо бархостан - встать с места shows 'аз ҷо' is getting up from a seat, so ru 'поднимание с места; подъём' is right, but en 'picking up; lifting' renders lifting objects rather than making someone get up. No mru/men entry gives an English form, so the en cannot be corrected from the books."
+ },
+ {
+  "line": 10574,
+  "verdict": "REVIEW",
+  "reason": "en item 1 'of act' is not idiomatic English and its only support is spurious: the men key 'of act' carries the body of the entry for 'of' ('~ killed the cat'), not of act. mru: акт театр. act; (документ) document leaves ru 'актовый' (of an act/document) with no idiomatic English gloss in the books; men 'official' is a different Russian (служебный; официальный)."
+ },
+ {
+  "line": 10600,
+  "verdict": "OK",
+  "reason": "mru: славный 1 glorious, famous and благородный noble support ru 'славнейший; благороднейший' / en 'glorious; noble' item for item (2:2), and men: glorious a славный, великолепный backs the first pair; pos adj correct."
+ },
+ {
+  "line": 10640,
+  "verdict": "OK",
+  "reason": "ru 'полководец' matched by en 'commander; military leader', two renderings of the one sense; men: leader n ... командир corroborates 'commander' (the 'military leader' key in the chunk is a mis-keyed 'military' body, so it adds nothing); pos n correct."
+ },
+ {
+  "line": 10642,
+  "verdict": "OK",
+  "reason": "men: armed a вооруженный; усиленный, укрепленный - exact match for ru 'вооружённый' / en 'armed'; 1:1, pos adj correct."
+ },
+ {
+  "line": 10700,
+  "verdict": "OK",
+  "reason": "toponym 'Бадахшон'; kak: Badakhshan; Gorno-Badakhshan corroborates it, and the ru/en parenthetical glosses ('(область Памира)' / '(Pamir region)') are parallel; pos n correct."
+ }
+]

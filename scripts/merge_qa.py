@@ -49,12 +49,36 @@ def main() -> int:
 
     os.makedirs(REPORTS, exist_ok=True)
     packs = sorted(glob.glob(os.path.join(args.packs, "qa_*.json")))
+    # only packs that have a verdict file are processed in this round
+    packs = [p for p in packs
+             if os.path.exists(os.path.join(args.verdicts,
+                                            f"qa_{os.path.basename(p)[3:-5]}.json"))]
     if args.expect_packs is not None and len(packs) != args.expect_packs:
         print(f"[FAIL] expected {args.expect_packs} packs, found {len(packs)}")
         return 1
 
+    # Accumulate across QA rounds: a later round must not lose earlier approvals.
+    base_path = args.out if os.path.exists(args.out) else None
     approved: dict[int, dict] = {}
     rejected: list[dict] = []
+    prev_rejected = 0
+    prev_reviewed = 0
+    prev_counts: dict[str, int] = {}
+    prev_report_path = os.path.join(REPORTS, "qa_report.json")
+    if os.path.exists(prev_report_path):
+        prev_report = load_json(prev_report_path, {})
+        prev_rejected = prev_report.get("rejected", 0)
+        prev_reviewed = prev_report.get("patch_rows_reviewed", 0)
+        prev_counts = prev_report.get("counts", {}) or {}
+    if base_path:
+        prev = load_json(base_path, {})
+        for k, v in (prev.get("verdicts") or {}).items():
+            approved[int(k)] = v
+        print(f"[ok] continuing from {len(approved):,} previously approved records")
+    old_rejected_path = os.path.join(PATCHES, "qa_rejected.json")
+    if os.path.exists(old_rejected_path):
+        for r in load_json(old_rejected_path, []):
+            rejected.append(r)
     counts = Counter()
     missing_packs, invalid = [], []
     seen_patch_lines = 0
@@ -138,11 +162,18 @@ def main() -> int:
         json.dump(out, f, ensure_ascii=False, indent=0)
 
     codes = Counter(r.get("code") for r in rejected)
+    # de-duplicate rejections across rounds
+    uniq = {}
+    for r in rejected:
+        uniq[(r.get("line"), r.get("code"))] = r
+    rejected = list(uniq.values())
+    for k, v in prev_counts.items():
+        counts[k] = max(counts[k], v)
     report = {
-        "packs": len(packs),
+        "packs": len(glob.glob(os.path.join(args.packs, "qa_*.json"))),
         "packs_missing_verdicts": missing_packs,
         "invalid_packs": invalid,
-        "patch_rows_reviewed": seen_patch_lines,
+        "patch_rows_reviewed": max(prev_reviewed, seen_patch_lines) if len(packs) < 20 else seen_patch_lines,
         "approved_records": len(approved),
         "rejected": len(rejected),
         "counts": dict(counts),

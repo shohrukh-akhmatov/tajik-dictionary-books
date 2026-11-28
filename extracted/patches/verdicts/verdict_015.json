@@ -1,0 +1,162 @@
+[
+ {
+  "line": 15692,
+  "verdict": "OK",
+  "reason": "1 ru / 2 en synonym set ('sneaker', BrE 'trainer') for the one tg=ru loanword 'кроссовка'; pos n; men: trainer n 1. инструктор; тренер; дрессировщик — Muller's article has no footwear sense, but nothing in the chunk contradicts the pair."
+ },
+ {
+  "line": 15697,
+  "verdict": "OK",
+  "reason": "1 ru / 2 en spelling variants ('backseat; back seat') covering the single sense; pos n; saym: курсӣ — табурет; стул; кресло supports the compound 'курсии ақиб'; ev=none, nothing contradictory."
+ },
+ {
+  "line": 15698,
+  "verdict": "OK",
+  "reason": "men: rocking chair n кресло качалка and rocker n … 2. кресло-качалка both back ru 'кресло-качалка' / en 'rocking chair; rocker'; saym: курсӣ — кресло/стул; pos n, 1:2 synonym set."
+ },
+ {
+  "line": 15699,
+  "verdict": "OK",
+  "reason": "tg=ru loanword 'курсор' / en 'cursor' 1:1; pos n; saym/mru/men empty in the chunk and nothing contradicts the pair."
+ },
+ {
+  "line": 15707,
+  "verdict": "OK",
+  "reason": "saym: лавозимот — необходимые принадлежности; ~и хатнависӣ письменные принадлежности; men: stationery n 1. канцелярские принадлежности — ru 'канцелярские товары' expresses the same sense; pos n, 1:1."
+ },
+ {
+  "line": 15719,
+  "verdict": "OK",
+  "reason": "tg=ru loanword 'латте' / en 'latte' 1:1; pos n; no body in the chunk contradicts."
+ },
+ {
+  "line": 15744,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: no saym/mru/osi/kak body for 'макрангез' (absent from the 2006 headword index too); pairing a Persianate tg adjective with the modern ru 'манипулятивный' / en 'manipulative' is attested nowhere in the chunk, so the gloss cannot be verified."
+ },
+ {
+  "line": 15745,
+  "verdict": "OK",
+  "reason": "tg=ru 'макрос' / en 'macro' 1:1; pos n; loanword with no conflicting body in the chunk."
+ },
+ {
+  "line": 15751,
+  "verdict": "OK",
+  "reason": "1 ru 'манёвр' / 2 en spelling variants 'maneuver; manoeuvre' for the same sense; pos n; no saym/mru/men body in the chunk and nothing contradictory."
+ },
+ {
+  "line": 15763,
+  "verdict": "OK",
+  "reason": "adj/adj 1:1: ru 'концептуальный' / en 'conceptual'; pos adj correct; no saym body for 'мафҳумӣ' and nothing in the chunk contradicts."
+ },
+ {
+  "line": 15764,
+  "verdict": "OK",
+  "reason": "loanword 1:1 'мачете' / 'machete'; pos n; no saym/mru/men body and nothing contradictory."
+ },
+ {
+  "line": 15769,
+  "verdict": "OK",
+  "reason": "men: legislature n законодательная власть matches ru 'законодательная власть' / en 'legislature' exactly; pos n, 1:1; tg 'мақомоти қонунгузор' is the corresponding plural body."
+ },
+ {
+  "line": 15775,
+  "verdict": "REVIEW",
+  "reason": "en/ru selection unverified: men: metropolis n 1. столица; 2. метрополия — the only book body for en 'metropolis' gives столица/метрополия, not 'мегаполис', and mru has no 'мегаполис' body; cannot confirm or correct the pair."
+ },
+ {
+  "line": 15779,
+  "verdict": "OK",
+  "reason": "tg=ru loanword 'мейнфрейм' / en 'mainframe' 1:1; pos n; no body in the chunk and nothing contradictory."
+ },
+ {
+  "line": 15792,
+  "verdict": "OK",
+  "reason": "1:1 'миқдори аз ҳад зиёд' / 'передозировка' / 'overdose'; the tg phrase (amount beyond the limit) is consistent with the single ru/en sense; pos n; no body contradicts."
+ },
+ {
+  "line": 15795,
+  "verdict": "OK",
+  "reason": "tg=ru loanword 'модем' / en 'modem' 1:1; pos n; no body in the chunk and nothing contradictory."
+ },
+ {
+  "line": 15804,
+  "verdict": "OK",
+  "reason": "men: typewriter n 1. пишущая машинка matches ru exactly (sense 2 'машинистка' not selected); pos n, 1:1; saym has no 'мошинаи чопӣ' headword and nothing contradicts."
+ },
+ {
+  "line": 15806,
+  "verdict": "OK",
+  "reason": "men: dishwasher n 1. посудомоечная машина matches ru exactly; pos n, 1:1; no conflicting body."
+ },
+ {
+  "line": 15807,
+  "verdict": "OK",
+  "reason": "men: goldfish n 1. золотая рыбка matches ru exactly; pos n, 1:1; tg 'моҳии тиллоӣ' is the literal compound; nothing contradicts."
+ },
+ {
+  "line": 15822,
+  "verdict": "OK",
+  "reason": "men: practitioner n 1. практикующий врач или юрист — ru 'практикующий специалист' is the general form of that same sense and fits tg 'мутахассиси амалӣ'; narrowing ru to the book's wording is not a defect, so no patch."
+ },
+ {
+  "line": 15823,
+  "verdict": "REVIEW",
+  "reason": "en side unverifiable: the only men body in the chunk is 'flare I v' (verb: ярко вспыхивать…), i.e. the verb homograph, and mru has no 'сигнальная ракета'; ru is backed by saym (мушак — ракета) but no book attests noun 'flare (signal)'."
+ },
+ {
+  "line": 15858,
+  "verdict": "OK",
+  "reason": "saym: нозир — блюститель, наблюдатель; инспектор supports ru 'наблюдающий на экзамене' for 'нозири имтиҳон'; men: proctor n 1. проктор; инспектор студентов backs the en noun 'proctor' (exam/university officer); 1:1, nothing contradictory."
+ },
+ {
+  "line": 15866,
+  "verdict": "OK",
+  "reason": "saym: нуқта — точка; пункт supports 'нуқтаи назоратӣ' as a control point; ru 'контрольно-пропускной пункт' / en 'checkpoint' 1:1; pos n, nothing contradicts."
+ },
+ {
+  "line": 15867,
+  "verdict": "OK",
+  "reason": "1:1 'нӯшанда' / 'пьющий' / 'drinker'; pos n correct for the agent noun; no saym/mru/men body in the chunk and nothing contradictory."
+ },
+ {
+  "line": 15871,
+  "verdict": "OK",
+  "reason": "saym: овоз — голос supports 'овози паси парда' = voice behind the screen; ru 'закадровый голос' / en 'voice-over' 1:1; pos n; nothing contradicts."
+ },
+ {
+  "line": 15872,
+  "verdict": "OK",
+  "reason": "1:1 'одамаки барфӣ' / 'снеговик' / 'snowman'; pos n; no saym/mru/men body in the chunk and nothing contradictory."
+ },
+ {
+  "line": 15873,
+  "verdict": "OK",
+  "reason": "men: manslaughter n … 2. юр. непредумышленное убийство matches ru exactly; tg 'одамкушии беқасд' = unpremeditated killing; pos n, 1:1."
+ },
+ {
+  "line": 15881,
+  "verdict": "OK",
+  "reason": "men: oxide n хим. окись, окисел — ru 'оксид' is the modern equivalent of the same chemical sense; pos n, 1:1; no conflicting body."
+ },
+ {
+  "line": 15886,
+  "verdict": "OK",
+  "reason": "1 ru 'артефакт' / 2 en spelling variants 'artifact; artefact' for the single sense; pos n; no body in the chunk contradicts."
+ },
+ {
+  "line": 15893,
+  "verdict": "REVIEW",
+  "reason": "no chunk evidence (ev=none); the 2006 book gives only 'оҳу' — зоол. газель; серна; косуля — so ru 'олень-самец' / en 'stag' (deer) may be a wrong narrowing, and the compound 'оҳуи нар' itself is not in the book; cannot confirm."
+ },
+ {
+  "line": 15895,
+  "verdict": "OK",
+  "reason": "pos v with every en sense prefixed 'to ' ('to sprain'); saym: пай I анат. сухожилие backs 'пай кашидан' = растянуть (связку) 1:1; nothing contradicts."
+ },
+ {
+  "line": 15896,
+  "verdict": "OK",
+  "reason": "2 ru items 'разъём; соединитель' are one concept rendered by the single en 'connector' (synonym set, same as other rows); pos n; no saym/mru/men body in the chunk and nothing contradictory."
+ }
+]

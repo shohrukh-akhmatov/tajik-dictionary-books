@@ -1,0 +1,162 @@
+[
+ {
+  "line": 15907,
+  "verdict": "OK",
+  "reason": "men: poultry n 1. домашняя птица — exactly ru 'домашняя птица' / en 'poultry'; 1:1 parallel, pos n correct; nothing contradicts."
+ },
+ {
+  "line": 15915,
+  "verdict": "REVIEW",
+  "reason": "saym: ПАҲНО 1. ширина, so tg reads 'ширина полосы', while ru 'пропускная способность' (throughput/capacity) and en 'bandwidth' mix two distinct though related concepts; ev none and no mru/men body for the phrase, so a human should confirm the intended sense."
+ },
+ {
+  "line": 15919,
+  "verdict": "OK",
+  "reason": "Loanword: tg педофил = ru педофил; en 'pedophile; paedophile' are two spellings of the same English word, so a 1:2 split does not reorder senses; pos n; nothing contradicts."
+ },
+ {
+  "line": 15920,
+  "verdict": "OK",
+  "reason": "men: pager n пейджер — exact 1:1 with ru пейджер / en pager; pos n correct."
+ },
+ {
+  "line": 15921,
+  "verdict": "OK",
+  "reason": "Loanword row: tg пентхаус = ru пентхаус = en penthouse, 1:1, pos n; ev none, nothing contradicts."
+ },
+ {
+  "line": 15922,
+  "verdict": "OK",
+  "reason": "men: peso n (pl os) песо (латиноамериканская денежная единица) — 1:1 with ru песо / en peso; pos n."
+ },
+ {
+  "line": 15924,
+  "verdict": "OK",
+  "reason": "men: screwdriver 1. отвертка backs ru отвёртка / en screwdriver 1:1; tg печтоб has no saym headword (ev muller-only), pos n, nothing contradicts."
+ },
+ {
+  "line": 15930,
+  "verdict": "REVIEW",
+  "reason": "tg -хона is a locative suffix, so пивохона normally names a beer hall/пивная, while ru 'пивоварня' / en 'brewery' (men: brewery n пивоваренный завод) is the production site; saym has no пивохона headword (only ПИВО пиво, ПИВОФУРӮШӢ дӯкони пивной ларёк), so the tg↔ru link needs a human."
+ },
+ {
+  "line": 15933,
+  "verdict": "OK",
+  "reason": "men: pixel n комп. пиксел — same term; ru пиксель is the standard Russian spelling, 1:1 with en pixel; pos n."
+ },
+ {
+  "line": 15937,
+  "verdict": "OK",
+  "reason": "Loanword 1:1: tg полимер = ru полимер = en polymer; pos n; ev none, nothing contradicts."
+ },
+ {
+  "line": 15938,
+  "verdict": "OK",
+  "reason": "Loanword 1:1: tg полиэстер = ru полиэстер = en polyester; pos n; ev none, nothing contradicts."
+ },
+ {
+  "line": 15948,
+  "verdict": "OK",
+  "reason": "men: postage n почтовая оплата, почтовые расходы — exact match to ru; saym: ПОЧТА почта supports the tg phrase 'пули почта'; 1:1, pos n."
+ },
+ {
+  "line": 15953,
+  "verdict": "OK",
+  "reason": "saym: РАВОН ~ кардан отправлять, направлять backs ru 'направление'; en 'referral' is its 1:1 English rendering, pos n; '(к врачу)' is a disambiguator, not an extra sense."
+ },
+ {
+  "line": 15973,
+  "verdict": "OK",
+  "reason": "Loanword 1:1: tg ремикс = ru ремикс = en remix; pos n; ev none, nothing contradicts."
+ },
+ {
+  "line": 15974,
+  "verdict": "OK",
+  "reason": "men: reproductive a воспроизводительный; ~ organs органы размножения — ru 'репродуктивный' is the standard Russian adjective for this sense; adj 1:1, nothing contradicts."
+ },
+ {
+  "line": 15975,
+  "verdict": "OK",
+  "reason": "1:1: tg ретсептор (spelled without ц per post-1998 tg orthography) = ru рецептор = en receptor; pos n; no book body but nothing contradicts."
+ },
+ {
+  "line": 15977,
+  "verdict": "OK",
+  "reason": "Acronym row: tg = ru РИА, en RIA, 1:1, pos n; no book body exists for acronyms, nothing contradicts."
+ },
+ {
+  "line": 15978,
+  "verdict": "OK",
+  "reason": "Loanword 1:1: tg ризотто = ru ризотто = en risotto; pos n; ev none, nothing contradicts."
+ },
+ {
+  "line": 15980,
+  "verdict": "OK",
+  "reason": "saym: РИШТА I нить, нитка backs 'риштаи дандон' = зубная нить; ru/en are the 1:1 pair (en 'floss' is the usual short form of dental floss); pos n."
+ },
+ {
+  "line": 15982,
+  "verdict": "OK",
+  "reason": "Adjective from робот: ru роботизированный / en robotic 1:1; pos adj correct; no saym headword (post-2006 formation), nothing contradicts."
+ },
+ {
+  "line": 15984,
+  "verdict": "OK",
+  "reason": "men: rocker 3. рокер (4. поклонник рок-музыки) backs ru рокер / en rocker (music); 1:1, pos n."
+ },
+ {
+  "line": 15987,
+  "verdict": "OK",
+  "reason": "ru 'маршрутизатор; роутер' are two synonyms for the one device that en 'router' names, so no sense is missing or reordered; pos n; ev none, nothing contradicts."
+ },
+ {
+  "line": 15992,
+  "verdict": "REVIEW",
+  "reason": "Row gives only the Byzantine sense, but saym: РУМӢ I 1. византийский and РУМӢ II кн. 1. римский, and the idiom шаҳри Рум = город Рим shows Рум covers both Rome and Byzantium; kak: Rome, Roman Empire; no mru/men body here to decide, so a human must confirm whether a second sense is needed."
+ },
+ {
+  "line": 15997,
+  "verdict": "OK",
+  "reason": "men: doomsday n день страшного суда = ru 'судный день'; ru's 'конец света' is the same eschatological sense, so 2:1 loses nothing; saym: ҚИЁМ то ~и қиёмат всегда, вечно; pos n."
+ },
+ {
+  "line": 15998,
+  "verdict": "OK",
+  "reason": "saym: РӮЙХАТ список, опись, перечень backs the 'list' element; ru плейлист / en playlist are its 1:1 modern rendering; pos n."
+ },
+ {
+  "line": 16006,
+  "verdict": "OK",
+  "reason": "Loanword 1:1: tg салями = ru салями = en salami; pos n; ev none, nothing contradicts."
+ },
+ {
+  "line": 16016,
+  "verdict": "OK",
+  "reason": "saym: САТҲ 3. уровень backs 'сатҳи ...' = уровень; ru исходный уровень / en baseline are the 1:1 pair; pos n."
+ },
+ {
+  "line": 16020,
+  "verdict": "OK",
+  "reason": "men: sedan 2. авт. седан (тип закрытого кузова) backs ru седан / en sedan (car); 1:1, pos n."
+ },
+ {
+  "line": 16026,
+  "verdict": "OK",
+  "reason": "Loanword 1:1: tg серфер = ru серфер = en surfer; pos n; ev none, nothing contradicts."
+ },
+ {
+  "line": 16028,
+  "verdict": "OK",
+  "reason": "1:1: tg сианид (spelled without ц per post-1998 tg orthography) = ru цианид = en cyanide; pos n; nothing contradicts."
+ },
+ {
+  "line": 16037,
+  "verdict": "OK",
+  "reason": "Loanword 1:1: tg скейтборд = ru скейтборд = en skateboard; pos n; ev none, nothing contradicts."
+ },
+ {
+  "line": 16040,
+  "verdict": "OK",
+  "reason": "Loanword 1:1: tg смузи = ru смузи = en smoothie; pos n; ev none, nothing contradicts."
+ }
+]

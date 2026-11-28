@@ -1,0 +1,86 @@
+[
+ {
+  "line": 5287,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5331,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5611,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5614,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5697,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5699,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5719,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5741,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6239,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6240,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6301,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6340,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6553,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6656,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK was not defensible: ru has 4 items but en only 3, so the lists are out of parallel order (wave-1 rule 3). muller: благовоспитанность 'good breeding; good manners' has no en counterpart, while en 'tactfulness' is the rendering of тактичность (mru: тактичность tact), not of учтивость (mru: учтивость civility, courtesy): item 2 благовоспитанность is paired with courtesy and item 3 учтивость with tactfulness. Needs a 4=4 pair (e.g. ru kept, en 'politeness; good breeding; courtesy; tactfulness')."
+ },
+ {
+  "line": 6669,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6716,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6741,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK was not defensible: ru 4 items vs en 5 (wave-1 rule 3). en 'facility' (item 2, paired with средство) is contradicted by the pack's own muller body — facility n 1. легкость; 2. способность, дар; 3. удобства; 4. оборудование — and en item 5 'resource' has no ru counterpart. saym body gives only '1. орудие, средство; способ; 2. посредник' (sense 2 посредник unrepresented) and does not contain 'рычаг', which is paired with lever. Needs a 4=4 parallel pair and a supportable gloss for средство."
+ },
+ {
+  "line": 6771,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6835,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6838,
+  "qa_status": "APPROVED"
+ }
+]

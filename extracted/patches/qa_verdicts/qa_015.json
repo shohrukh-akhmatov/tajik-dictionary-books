@@ -1,0 +1,88 @@
+[
+  {
+    "line": 6848,
+    "qa_status": "APPROVED"
+  },
+  {
+    "line": 7141,
+    "qa_status": "APPROVED"
+  },
+  {
+    "line": 7183,
+    "qa_status": "APPROVED"
+  },
+  {
+    "line": 7335,
+    "qa_status": "APPROVED"
+  },
+  {
+    "line": 7535,
+    "qa_status": "APPROVED"
+  },
+  {
+    "line": 7554,
+    "qa_status": "APPROVED"
+  },
+  {
+    "line": 7741,
+    "qa_status": "APPROVED"
+  },
+  {
+    "line": 7809,
+    "qa_status": "APPROVED"
+  },
+  {
+    "line": 8055,
+    "qa_status": "APPROVED"
+  },
+  {
+    "line": 8093,
+    "qa_status": "APPROVED"
+  },
+  {
+    "line": 8148,
+    "qa_status": "APPROVED"
+  },
+  {
+    "line": 8259,
+    "qa_status": "APPROVED"
+  },
+  {
+    "line": 8414,
+    "qa_status": "APPROVED"
+  },
+  {
+    "line": 8540,
+    "qa_status": "REJECTED",
+    "code": "missed_defect",
+    "reason": "en has 6 items for 4 ru and ru 3 'остроумный'/en 3 'witty' is supported by no Tajik body: saym_2006 and osimi_1985 both give exactly '1. красноречивый; сладкоречивый; 2. ласковый (в обращении)', while mru 'остроумный witty' is only a RU->EN lookup of the existing gloss, not evidence for ширинзабон. en 5 'endearing' appears in no body and the tender/affectionate/endearing cluster leaves items unpaired, so leaving the row untouched kept an unsupported sense plus a parallel-count defect."
+  },
+  {
+    "line": 8664,
+    "qa_status": "APPROVED"
+  },
+  {
+    "line": 8705,
+    "qa_status": "APPROVED"
+  },
+  {
+    "line": 8743,
+    "qa_status": "APPROVED"
+  },
+  {
+    "line": 8853,
+    "qa_status": "APPROVED"
+  },
+  {
+    "line": 8919,
+    "qa_status": "REJECTED",
+    "code": "missed_defect",
+    "reason": "en 3 'gratuity' sits opposite ru 3 'подношение', but the embedded mru body gives подношение 'gift; tribute' and gratuity 'премия, чаевые', so the pair is wrong; and ru 4 'посвящение'/en 4 'dedication' appears in no Tajik body (saym_2006 and osimi_1985 list подарок, дар; приношение, подношение; жребий; прощение; милость; дарение — no посвящение). Leaving it untouched left a wrong sense pair and an unsupported sense."
+  },
+  {
+    "line": 9018,
+    "qa_status": "REJECTED",
+    "code": "missed_defect",
+    "reason": "ru has 6 items but en only 5, and the en list is shifted: mru gives застревать 'stick, get stuck' and застрять 'см. застревать', yet en 3 'to stick' is opposite ru 3 'попадать в безвыходное положение' and en 5 'to get stuck' opposite ru 5 'задеть'; ru 6 'застрять' is left unglossed. saym_2006 groups цепляться/застревать/споткнуться as sense 1 and не справляться/попадать в безвыходное/становиться в тупик as sense 2, which the current pairing contradicts."
+  }
+]

@@ -1,0 +1,109 @@
+[
+ {
+  "line": 17344,
+  "verdict": "REVIEW",
+  "reason": "saym for ҳампеша is only a cross-reference 'см. ҳамкасб' (no body), so no ru gloss can be checked; ru splits 3 items vs en 2 because 'по ремеслу' is a dangling continuation of 'коллега по профессии', and mru['по ремеслу'] is a 'по струнам' stub, so no book-quoted pair is possible."
+ },
+ {
+  "line": 17346,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "происхождение из одного кишлака; из одной деревни; односельчанин; земляк",
+  "en": "being from one kishlak; from one village; fellow villager; fellow countryman",
+  "reason": "ru has 4 items vs en 3; Muller supplies the missing English for ru4 'земляк': mru: земляк '(fellow)countyman; (по городу) fellow-townsman; (по деревне) fellow-villager' (men: fellow citizen согражданин), so appending item 4 'fellow countryman' restores parallel order; ru unchanged."
+ },
+ {
+  "line": 17390,
+  "verdict": "REVIEW",
+  "reason": "saym: 'ист. 1. арк, цитадель; крепость (внутри города); 2. акрополь' has no 'замок' and no 'арка' sense, while en item 2 'stronghold' faces ru 'замок' and mru['замок'] returns only the lock homograph 'замок1 lock; под замком under lock and key'; no book-quoted corrected pair."
+ },
+ {
+  "line": 17448,
+  "verdict": "REVIEW",
+  "reason": "saym: 'кн. 1. непосредственно; на деле; 2.обычно; на самом деле, действительно' contains no 'по привычке' nor 'по обыкновению'; mru['по привычке'] is the 'по струнам' stub and men['out of habit'] a frost stub, so ru items 3-4 and en 'out of habit; as usual' have no book support and no quoted correction exists."
+ },
+ {
+  "line": 17483,
+  "verdict": "OK",
+  "reason": "saym/osi are a bare cross-reference 'кн., см. гулъузор' (no conflicting body); ru/en are parallel 3:3; mru: красавица 'beautiful woman, beauty' and men: beauty '2. красавица' back en 3, while 'with rose-like face; rosy-cheeked' is the literal of the adj headword; pos adj fits the -изор pattern."
+ },
+ {
+  "line": 17490,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "кожаный пояс; кушак; портупея; ремень от уздечки; повод",
+  "en": "leather belt; sash; sword belt; bridle belt; halter",
+  "reason": "ru has 5 items vs en 4: item 5 'повод' has no English while mru: повод '1 halter (конский); у кого-либо на ~у перен. under one's thumb' supplies 'halter'; mru: кушак 'sash, girdle' and портупея 'sword-belt, waist-belt' already back items 2-3, so appending item 5 restores ru/en parallelism."
+ },
+ {
+  "line": 17508,
+  "verdict": "REVIEW",
+  "reason": "ru 4 vs en 3 with no English for 'огорчённый' (not in the mru keys); saym: 'кн. причиняющий душевную боль' = 'causing heartache', while ru/en ('с разбитым сердцем; heartbroken') describe the sufferer; mru only gives грустный 'sad', печальный 'sad, mournful', so no book-quoted pair can settle the sense direction."
+ },
+ {
+  "line": 17527,
+  "verdict": "REVIEW",
+  "reason": "saym: 'кн. ошибка, заблуждение' attests exactly two senses; ru adds a third 'отклонение от истинного пути' (3 items vs en 2) and mru['отклонение от истинного пути'] returns only 'отклонение deviation; refusal, declin ing; deflection', no phrase-level English; deleting a gloss is not a book-stated correction."
+ },
+ {
+  "line": 17538,
+  "verdict": "OK",
+  "reason": "saym/osi are cross-references 'см. лӯхтакмонанд' (doll-like); ru/en are parallel 3:3; mru: кукольный 'doll, puppet' backs en 2-3 and men: puppet 'n марионетка' backs en 3; pos adj fits the -монанд compound."
+ },
+ {
+  "line": 17582,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "состоятельность; независимость от других; великодушие",
+  "en": "solvency; independence; generosity",
+  "reason": "en item 1 'independence' does not render ru item 1 'состоятельность': mru: состоятельность1 '(платежеспособность) solvency'; item 2 'независимость от других' -> mru: независимость 'independence' (men: independence 'независимость (от), самостоятельность'); item 3 великодушие -> mru: великодушие 'generosity'."
+ },
+ {
+  "line": 17603,
+  "verdict": "OK",
+  "reason": "ru/en are parallel 5:5 and each en item is the Muller gloss of its ru item (mru: страна 'country', округ 'district; избирательный ~ electoral district, constituency', покровительство 'patronage, protec tion'); saym backs 'сторона' (3. сторона, направление, место) and 'покровительство, защита' (2); the absent 'крыло; перо' is an omission, not a wrong gloss."
+ },
+ {
+  "line": 17609,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "одежда; платье; наружность, внешний вид",
+  "en": "clothes; dress; appearance",
+  "reason": "ru has 4 items but 'наружность' and 'внешний вид' are one sense carried by the single English 'appearance' (men: appearance '2. (внешний) вид; 3. наружность'; mru: наружность 'appearance'), so items 3-4 are joined and ru/en become parallel 3:3; saym: 'кн. одежда, платье' unchanged."
+ },
+ {
+  "line": 17621,
+  "verdict": "REVIEW",
+  "reason": "saym: '1. возвышенная часть; 2. пик; вершина горы; 3. седельная лука; 4. высокая волна; 5. наступление; 6. спина (животных)' has no горб/холка/выступ, and ru/en are skewed: en 5 'saddle' faces ru 5 'возвышенная часть горы' while ru 6 'седло' faces en 6 'saddle bow', which is saym's separate item 'седельная лука'."
+ },
+ {
+  "line": 17632,
+  "verdict": "REVIEW",
+  "reason": "ru 4 vs en 5: en 'as a result of' and 'for this reason' both render ru 4 'по этой причине' (mru: поэтому 'therefore, that's why, conse quently'; потому 'that is why'; вследствие 'in consequence of, owing to' back items 1-3), so one en item is redundant, but the book does not state which one to drop."
+ },
+ {
+  "line": 17668,
+  "verdict": "OK",
+  "reason": "saym: 'кн. 1. дело, работа; занятие; 2.шум, гам, крик'; ru/en are parallel 4:4 and mru backs занятие '1 occupation 2 (учебное) lesson' and времяпрепровождение 'pastime'; the mru 'дело' body is the 'дело' homograph stub (noise), not evidence against 'business'; pos n correct."
+ },
+ {
+  "line": 17671,
+  "verdict": "REVIEW",
+  "reason": "pos is adj with adjectival ru/en, but saym: 'кн. введение в заблуждение; запутывание (вопроса, дела); ~ додан ... ввести в заблуждение' is a nominal body (verbal noun), and mru['вызывающий сомнение'] is a 'вызывающий defiant (привлекающий внимание)' stub, so neither the pos nor the doubt sense is verifiable from the book."
+ },
+ {
+  "line": 17695,
+  "verdict": "OK",
+  "reason": "saym: '1. то, что имеется в готовом виде; то, что имеется под рукой; 2. мохазар (небольшое угощение, которое подается сразу по приходе гостя)' matches ru 'угощение на скорую руку; то, что есть под рукой' item by item; mru['угощение на скорую руку'] = 'угощение food (and drink); refresh ments' backs en 2; ru/en parallel 2:2, pos n."
+ },
+ {
+  "line": 17700,
+  "verdict": "REVIEW",
+  "reason": "ru 5 vs en 4: saym: '1. управление, заведование; 2. самостоятельное доведение ...; 3. совокупление; 4. супружество' attests only ru 1-2; 'занятие делами' has no English (mru['занятие делами'] returns 'занятие 1 occupation 2 (учебное) les son') and en 'household part' for 'хозяйственная часть' has no book support, so no parallel book-quoted pair."
+ },
+ {
+  "line": 17753,
+  "verdict": "REVIEW",
+  "reason": "saym: 'рел. моджахед; борец за веру' is a noun entry, but pos is adj and ru items 1-3 'прилагающий усилия; старающийся; борющийся' are not in the body; mru['борец за веру'] returns the sport homograph 'борец спорт. wrestler', so neither pos nor the English of items 1-3 is book-supported."
+ }
+]

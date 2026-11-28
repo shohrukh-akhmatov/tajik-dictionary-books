@@ -1,0 +1,162 @@
+[
+ {
+  "line": 13335,
+  "verdict": "OK",
+  "reason": "intj 'э-ҳа' ~ ru 'ха' ~ en 'ha'; men: ha int ха! (выражает удивление, подозрение, торжество) backs the ru/en interjection pair; 1/1 parallel, no saym body in chunk but nothing contradicts."
+ },
+ {
+  "line": 13338,
+  "verdict": "OK",
+  "reason": "men: economic $ a 1. экономический; хозяйственный backs en 'economic' = ru 'экономический' exactly (adj/adj); ev=muller-only, saym empty, cannot check tg side further but no defect."
+ },
+ {
+  "line": 13339,
+  "verdict": "OK",
+  "reason": "same men body: economic $ a 1. экономический, so ru 'экономический' / en 'economic' is the book-attested first sense; no evidence to prefer 'экономичный' for 'экономӣ' and no contradictory body."
+ },
+ {
+  "line": 13342,
+  "verdict": "OK",
+  "reason": "men: expert II a опытный, искусный — English 'expert' is the standard attributive form of ru 'экспертный' (expert opinion); no mru body for 'экспертный', nothing contradicts the pair."
+ },
+ {
+  "line": 13367,
+  "verdict": "OK",
+  "reason": "men: anniversary I n годовщина (II a ежегодный) backs en 'anniversary' as the noun; mru has no 'юбилей' article in this chunk, so the ru->en selection cannot be checked further and no alternative English form (e.g. 'jubilee') is book-attested — no PATCH possible."
+ },
+ {
+  "line": 13409,
+  "verdict": "OK",
+  "reason": "ru/en both split into 2 parallel items (получающий помощь = receiving help; поддержку = support); men: support I v 1. поддерживать corroborates the support sense; saym/mru empty for 'ёрдамгир', nothing contradicts."
+ },
+ {
+  "line": 13448,
+  "verdict": "OK",
+  "reason": "4/4 parallel items (навевание грусти = causing sadness; печали = sorrow; тоски = gloom; причинение огорчения = inflicting anguish); men: sorrow I n 1. печаль, горе, скорбь backs the sorrow sense; no saym/mru body, no contradiction."
+ },
+ {
+  "line": 13499,
+  "verdict": "OK",
+  "reason": "ev=none and det NO_EVIDENCE, but the row is internally consistent: pos n, 2/2 parallel items (точка = whetting; натачивание (с помощью бруска) = sharpening (using a whetstone)), parens balanced; no book body can be quoted either way and nothing contradicts."
+ },
+ {
+  "line": 13536,
+  "verdict": "OK",
+  "reason": "proper name: ru 'Кори Ишкамба' / en 'Kori Ishkamba' are consistent transliterations of 'Қориишкамба'; pos n, 1/1, nothing to contradict (ev=none)."
+ },
+ {
+  "line": 13547,
+  "verdict": "OK",
+  "reason": "2/2 parallel (горячий = hot; перемешанный с горячими углями (о золе) = mixed with hot coals (about ash)); men: mixed a 1. смешанный, перемешанный corroborates the 'mixed' part; parens balanced."
+ },
+ {
+  "line": 13584,
+  "verdict": "OK",
+  "reason": "men: adventure n приключение; ~ story приключенческий роман — i.e. attributive 'adventure' = ru 'приключенческий', exactly the row's pair; 1/1, pos adj ok."
+ },
+ {
+  "line": 13607,
+  "verdict": "OK",
+  "reason": "ev=none, but ru 'правый' and en 'right' both carry the just/rightful sense that 'ҳақнок' (ҳақ = right) has; 1/1, pos adj; no book body to quote and no provable defect."
+ },
+ {
+  "line": 13617,
+  "verdict": "OK",
+  "reason": "2/2 parallel (индианка = Indian; индуска = Hindu (girl)); men: Indian II n 1. индиец / I a 1. индийский, индусский backs both English items; pos n, parens balanced."
+ },
+ {
+  "line": 13618,
+  "verdict": "OK",
+  "reason": "2/2 parallel (индианка = Indian; индуска (женщина) = Hindu (woman)); same men Indian body (I a 1. индийский, индусский; II n 1. индиец) backs the pair; pos n, parens balanced."
+ },
+ {
+  "line": 13636,
+  "verdict": "REVIEW",
+  "reason": "count mismatch: ru has 2 items ('искусства; таланта') vs 3 en ('manifestation of skill; mastery; talent'). The ru side is a bare genitive fragment with no head noun, so no parallel pair can be formed. men gives manifestation n 1. проявление and mastery n 2. мастерство, but no Russian headword for 'ҳунарнишондиҳӣ' and saym/mru are empty — cannot write a book-supported PATCH."
+ },
+ {
+  "line": 13639,
+  "verdict": "OK",
+  "reason": "en 'hurrah; hurray' are two spellings of the single interjection that matches one ru 'ура'; the 1-vs-2 split is spelling variation, not sense misalignment, so no re-pairing is warranted (ev=none, no mru/men body to quote)."
+ },
+ {
+  "line": 13644,
+  "verdict": "OK",
+  "reason": "4/4 parallel (атакующий = attacking; штурмующий = assaulting; ударный = shock; наступающий = advancing); pos adj matches the participial Russian glosses; ev=none but internally consistent, nothing contradicted."
+ },
+ {
+  "line": 13647,
+  "verdict": "OK",
+  "reason": "men: oats pl n овес, овсяная крупа, овсяная каша backs ru 'овёс' = en 'oats'; 1/1, pos n; saym/mru empty for 'ҷавсар' but no contradiction."
+ },
+ {
+  "line": 13673,
+  "verdict": "OK",
+  "reason": "abbreviation row: ru 'ООО' and en 'Private limited company' both expand the same company form; men: private I a 1. частный, личный backs the 'private' component; 1/1, nothing contradicts (saym/mru empty)."
+ },
+ {
+  "line": 13794,
+  "verdict": "REVIEW",
+  "reason": "pos/gloss conflict: 'қурбониён' is the plural noun form of 'қурбонӣ' (-ён), yet pos is adj and ru 'павший' is a singular participle whose English 'the fallen' is a nominalised plural; ev=none, so no saym/mru/men body can support a corrected pos+ru+en payload — escalate instead of inventing one."
+ },
+ {
+  "line": 13806,
+  "verdict": "OK",
+  "reason": "attributive 'advance' = ru 'авансовый' (advance payment); men only shows advance as v (I v 1. подвигаться вперед...) in this snippet, i.e. a snippet gap, not a contradiction; 1/1, pos adj."
+ },
+ {
+  "line": 13814,
+  "verdict": "OK",
+  "reason": "2/2 parallel (численно = in number; количественно = in quantity); the men hits for 'in number'/'in quantity' are unrelated dictionary junk ('in a person's eyes...'), so no book support, but pos adv and the pairing are internally consistent."
+ },
+ {
+  "line": 13817,
+  "verdict": "OK",
+  "reason": "ev=none; ru 'справедливый' = en 'fair' is the standard just/fair sense of 'адолатнок' (адолат = justice); 1/1, pos adj, nothing contradicted."
+ },
+ {
+  "line": 13818,
+  "verdict": "REVIEW",
+  "reason": "count mismatch: ru has 2 items ('святые; благочестивые') vs 1 en ('saints'); 'благочестивые' (pious) has no English counterpart. ev=none — saym, mru and men are all absent, so no book-supported parallel ru/en pair can be written."
+ },
+ {
+  "line": 14030,
+  "verdict": "OK",
+  "reason": "men: cherry n вишня, черешня; ~ orchard вишневый сад — attributive 'cherry' = ru 'черешневый'; 1/1, pos adj; ev=muller-only but the pair is book-attested."
+ },
+ {
+  "line": 14084,
+  "verdict": "OK",
+  "reason": "men: hamlet n деревня, деревушка backs ru 'деревушка' = en 'hamlet'; 1/1, pos n; saym/mru empty for 'деҳача' but nothing contradicts."
+ },
+ {
+  "line": 14177,
+  "verdict": "OK",
+  "reason": "kak: alternative form of Изад / Эзид — i.e. the theonym, matching ru 'бог' / en 'God'; 1/1, pos n; saym/mru empty, no contradiction."
+ },
+ {
+  "line": 14180,
+  "verdict": "REVIEW",
+  "reason": "count mismatch: single ru 'благоговеть' vs four en items ('to revere; to hold in reverence; to regard with reverence; to venerate'). Verb form is fine (all 'to '), but the men snippet for 'to hold in reverence' is corrupt ('hold behemoth ( n библ. бегемот'), so the English list cannot be verified and no book-supported parallel pair can be written."
+ },
+ {
+  "line": 14192,
+  "verdict": "OK",
+  "reason": "men: inspector n 1. инспектор, ревизор, контролер — attributive 'inspector' = ru 'инспекторский'; 1/1, pos adj; saym/mru empty for 'инспекторӣ', nothing contradicts."
+ },
+ {
+  "line": 14219,
+  "verdict": "OK",
+  "reason": "men: participation n участие; соучастие backs ru 'участие' = en 'participation'; 1/1, pos n; saym/mru empty for 'иштироккунӣ' but no contradiction."
+ },
+ {
+  "line": 14229,
+  "verdict": "OK",
+  "reason": "2/2 parallel (високосный год = leap year; високосный = leap); osi: соли ~ високосный год and men: leap year n високосный год both back the first item; pos n, nothing contradicted."
+ },
+ {
+  "line": 14354,
+  "verdict": "REVIEW",
+  "reason": "count mismatch: ru 'населённость; заселённость' (2) vs en 'population' (1); men: population n (народо)население, жители glosses 'population' as 'население', not 'населённость', so the selected Russian sense is not the one the English word covers and no book-supported parallel pair can be written."
+ }
+]
