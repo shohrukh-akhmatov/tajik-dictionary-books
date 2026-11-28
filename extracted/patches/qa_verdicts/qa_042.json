@@ -1,0 +1,5 @@
+[
+{"line": 16714, "qa_status": "APPROVED"},
+{"line": 17343, "qa_status": "REJECTED", "code": "missed_defect", "reason": "OK not defensible: ru has 5 items (очевидно; несомненно; возможно; по-видимому; должно быть) but en only 4, so ru 5 'должно быть' is left with no English gloss though the pack's muller_ru_en gives должно быть = probably (and по-видимому = apparently for ru 4). Wave-1 rule 3 requires item i to correspond to item i; the complete en list would be 'obviously; undoubtedly; possibly; apparently; probably'. (The body's sense 2 'мгновенно, сразу, тотчас' is also absent, but the decisive defect is the unpaired ru item.)"},
+{"line": 18470, "qa_status": "APPROVED"}
+]

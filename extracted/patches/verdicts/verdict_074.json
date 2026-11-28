@@ -1,0 +1,116 @@
+[
+ {
+  "line": 1809,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "рост; стан; фигура",
+  "en": "height; stature; figure",
+  "reason": "saym: 1. стан, фигура; сложение; 2. рост; mru: рост tallness, стан=(фигура) figure, фигура figure. No saym/mru/men body supports ru 'поза' or 'осанка' (the row had 5 ru items for 4 en, 'поза' unpaired; en 'posture' had no book sense)."
+ },
+ {
+  "line": 1813,
+  "verdict": "REVIEW",
+  "reason": "Sense order broken and fix not book-determined: saym 1. вызывающий желание, охоту (ru splits it into 2 items, en 'will'='охоту'); saym 2. вызывающий интерес, интересный, занимательный, увлекательный, while ru has 'занятный' (absent from saym/mru) and en jumps 'interesting/entertaining/fascinating/funny' one item off."
+ },
+ {
+  "line": 1814,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "шутка; забава; насмешка; острота",
+  "en": "joke; amusement; mockery; witticism",
+  "reason": "mru: забава amusement, sport; насмешка mockery; острота (остроумное выражение) joke, witticism. No saym/mru/men body contains 'jet' for ҳазл (4 ru senses vs 5 en items), so the extra en gloss is unsupported noise; saym: шутка, острота."
+ },
+ {
+  "line": 1815,
+  "verdict": "OK",
+  "reason": "saym 1. светлость, величество; 2. его (ваше) святейшество; 3. господин; почтеннейший; mru величество majesty, высочество Highness; men majesty=величество, highness=высочество. All four ru senses have en coverage (Highness/Majesty/most respectable/lordship)."
+ },
+ {
+  "line": 1825,
+  "verdict": "OK",
+  "reason": "saym: гибель, погибель; mru гибель ruin, катастрофа catastrophe; men perdition=гибель, погибель, misfortune=несчастье. 5 ru / 5 en; near-synonym ordering only, senses all attested."
+ },
+ {
+  "line": 1827,
+  "verdict": "OK",
+  "reason": "saym 1. всегдашний, постоянный; 2. постоянство, вечность; mru постоянный constant, permanent; постоянство constancy; неизменность invariability, immutability (one mru entry split into two en items). Content complete."
+ },
+ {
+  "line": 1831,
+  "verdict": "REVIEW",
+  "reason": "Counts 6 ru / 5 en: ru 'припадок' is unpaired, and en 'invasion' matches no ru sense (mru: нападение attack, assault; атака attack; натиск onslaught; men invasion=вторжение, нашествие). saym has нападение, атака, наступление, натиск, вылазка; 'припадок/приступ (болезни)' absent from saym/mru, so no book-determined pair."
+ },
+ {
+  "line": 1836,
+  "verdict": "OK",
+  "reason": "saym 1. скопище, толпа, сборище; 2. весёлая компания; весёлая беседа; mru скопище crowd, gathering; толпа crowd; происшествие incident; en 6 / ru 6 in parallel order."
+ },
+ {
+  "line": 1837,
+  "verdict": "REVIEW",
+  "reason": "Counts 6 ru / 4 en: 'опасаться' and 'забояться' have no saym support (saym: бояться, страшиться; пугаться) and no mru head entry; mru covers страшиться be afraid, пугаться be frightened, остерегаться beware. Which senses to drop is not book-determined, so not a safe PATCH."
+ },
+ {
+  "line": 1840,
+  "verdict": "OK",
+  "reason": "saym: обязательный, безусловный, непременный; mru необходимый necessary, indispensable; непременный indispensable; обязательный compulsory; men indispensable=необходимый/обязательный. 3 ru / 3 en parallel; pos adj correct."
+ },
+ {
+  "line": 1845,
+  "verdict": "OK",
+  "reason": "saym: истинный, подлинный, действительный, верный; mru истинный true, настоящий real; men real=действительный, настоящий, истинный. 6 ru / 6 en, all senses attested (непритворный→unfeigned is the only mru gap, same sense family)."
+ },
+ {
+  "line": 1846,
+  "verdict": "OK",
+  "reason": "saym: сатирический; mru сатирический satirical, юмористический humorous, comic; men satirical=сатирический, humorous=юмористический. 2 ru / 2 en parallel."
+ },
+ {
+  "line": 1851,
+  "verdict": "REVIEW",
+  "reason": "Counts 5 ru / 4 en and en order shifted: 'advocacy' corresponds to ru 'пропаганда (идей)' (last ru item), leaving 'охрана' unpaired; saym has 1. защита, заступничество, охрана; 2. покровительство, поддержка, опека; 3. воен. прикрытие (no 'пропаганда'); mru lacks охрана/пропаганда head entries, so realignment is not book-determined."
+ },
+ {
+  "line": 1854,
+  "verdict": "OK",
+  "reason": "saym: современный; настоящий (замони ~ грам. настоящее время); mru теперешний present, нынешний present, modern, current, настоящий (о времени) present; men present-day=современный. The nominalized 'настоящее' is covered by en 'present'."
+ },
+ {
+  "line": 1855,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "правитель; наместник; губернатор; господствующий, правящий",
+  "en": "ruler; viceregent; governor; ruling",
+  "reason": "saym: 1. ист. правитель; наместник; повелитель; 2. господствующий, правящий (adjectives are one comma-item); mru: правитель ruler, наместник viceregent, губернатор governor. Old en had misspelled 'governour', wrong 'vicar' for viceregent, and 'governor' standing where ru has 'правящий'."
+ },
+ {
+  "line": 1868,
+  "verdict": "OK",
+  "reason": "saym 1. таблица, график; схема, расписание; 2. линейка; mru линейка ruler, графа column, расписание timetable, schedule; 6 ru / 6 en, senses attested (line/column/schedule/table/chart families)."
+ },
+ {
+  "line": 1870,
+  "verdict": "OK",
+  "reason": "ev book-stem matches noun ҷамъ, but the verb glosses are mru-attested: собрать gather, collect, muster; складывать add (up); набирать/набрать; men gather=собирать, add up. All en senses carry the required 'to ' prefix for pos v."
+ },
+ {
+  "line": 1874,
+  "verdict": "OK",
+  "reason": "saym 1. скандалист; драчун; забияка; 2. драчливый, задиристый; mru скандалист brawler, trouble-maker, rowdy; забияка bully, rowdy; задира quarrelsome person; men brawler=скандалист, pugnacious=драчливый. 6 ru / 6 en."
+ },
+ {
+  "line": 1877,
+  "verdict": "OK",
+  "reason": "saym 1. господин; 2. превосходительство; 3. уст. сударь, барин; mru господин gentleman, Mr.; сударь sir; барин landowner, master; men gentleman=джентльмен. 6 ru / 6 en, all title senses covered."
+ },
+ {
+  "line": 1882,
+  "verdict": "OK",
+  "reason": "saym: звон; позванивание, позвякивание; mru звон ringing; звучание sound(ing), phonation; лязг clank. 3 ru / 3 en exactly parallel."
+ },
+ {
+  "line": 1883,
+  "verdict": "OK",
+  "reason": "saym: 1. штраф; пеня; 2. кн. проступок; mru штраф fine; взыскание penalty, exaction; конфискация confiscation; men penalty=наказание, взыскание, штраф. 3 ru / 3 en, fine/penalty/forfeit cover the senses."
+ }
+]

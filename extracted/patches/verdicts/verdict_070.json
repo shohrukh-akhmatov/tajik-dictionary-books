@@ -1,0 +1,124 @@
+[
+ {
+  "line": 1536,
+  "verdict": "REVIEW",
+  "reason": "ru 'макияж; косметика' has no saym support (saym: 1. украшение, убранство, убор, наряд; 3. отделка; облицовка; 4. оформление; декорация), en pairs are shifted (наряд<->makeup, косметика<->trim (decoration)) and 'make-up' duplicates 'makeup'; unclear whether the modern cosmetic senses were added deliberately or are noise."
+ },
+ {
+  "line": 1537,
+  "verdict": "OK",
+  "reason": "saym: 1. спокойствие, тишина, безмятежность; 3. выдержанность, невозмутимость; mru: тишина calm, quiet; тишь silence, calm; men: imperturbability n невозмутимость — 'тишь' is a synonym of saym's тишина, all four pairs align."
+ },
+ {
+  "line": 1540,
+  "verdict": "OK",
+  "reason": "saym: 2. спокойный, мирный, тихий; mru: тихий quiet; мирный peaceful; благополучный successful; men: peaceful a мирный, спокойный; 6 ru = 6 en in the same order."
+ },
+ {
+  "line": 1542,
+  "verdict": "OK",
+  "reason": "ru 4 vs en 6, but the extra en items are synonyms, not new senses: 'hind' = задний, 'latest'/'latter' = последний; mru: последний last; предельный maximum, utmost; конечный final; men: ultimate a ... последний, конечный; 4. максимальный, so every ru sense is covered."
+ },
+ {
+  "line": 1545,
+  "verdict": "OK",
+  "reason": "saym is only 'см. ошкор', but the leading pairs match mru (явный evident, obvious; очевидный obvious; ясный clear, bright); 6 ru = 6 en, same order, no book contradiction."
+ },
+ {
+  "line": 1547,
+  "verdict": "OK",
+  "reason": "saym: 1. приготовление пищи; варка плова; 2. занятие, профессия повара; mru: кулинария cookery; занятие 1 occupation; men: cooking n приготовление пищи — 5 ru = 5 en, 'being a cook' renders the занятие повара sense."
+ },
+ {
+  "line": 1549,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "столовая; кухня; закусочная",
+  "en": "dining-room; kitchen; snack bar",
+  "reason": "saym: 1. столовая; 2. кухня (no кафетерий); mru: кухня kitchen; закусочная snack bar. en had 5 items for 4 ru and 'canteen'/'kitchen' sat one position off, leaving кухня without its mru gloss 'kitchen'."
+ },
+ {
+  "line": 1553,
+  "verdict": "OK",
+  "reason": "saym: см. ҳолат 3; mru: падеж грам. case; one-to-one ru/en."
+ },
+ {
+  "line": 1555,
+  "verdict": "OK",
+  "reason": "saym: 2. непрерывный, постоянный; 3. непрерывно, постоянно; mru: перманентный permanent; постоянный constant; men: continuous a непрерывный — 6 ru = 6 en in the same order (перманентный is an mru-attested synonym of постоянный)."
+ },
+ {
+  "line": 1556,
+  "verdict": "OK",
+  "reason": "saym: 1. связывать, соединять; 2. связываться, соединяться; присоединяться; mru: соединять join, unite; скреплять fasten; смыкать close; pos v with every en sense prefixed 'to '."
+ },
+ {
+  "line": 1561,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "совет; наставление; нотация; нравоучение; внушение",
+  "en": "advice; instruction; reprimand; moralizing; suggestion",
+  "reason": "mru: совет (наставление) advice; наставление directions, instructions; нотация reprimand — so 'notation' is a false friend for нотация; saym: совет; наставление; нравоучение; увещевание back the ru list, and men: advice n 1. совет."
+ },
+ {
+  "line": 1562,
+  "verdict": "REVIEW",
+  "reason": "en shifted from item 4 on (приют<->cover, прикрытие<->protection, защита<->patronage), and ru 'прикрытие' has no saym support (saym: 1. прибежище, убежище, пристанище; приют; 2. защита, покровительство); mru: прибежище refuge; пристанище refuge, haven; (убежище) asylum; men: shelter n приют, кров — the ru defect makes several corrected pairings possible."
+ },
+ {
+  "line": 1563,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. прибежище; убежище, пристанище; приют; 2. оплот, опора; 3. воен. укрытие; блиндаж; en items 4-6 are misplaced (приют<->cover, прикрытие<->dugout, укрытие<->stronghold) and 'stronghold' renders saym sense 2 оплот, which ru omits; ru also keeps прикрытие, absent from saym."
+ },
+ {
+  "line": 1573,
+  "verdict": "OK",
+  "reason": "saym: косматый, лохматый; взъерошенный; mru: косматый shaggy; лохматый dishevelled, shaggy; взъерошенный dishevelled; men: dishevelled a растрепанный, всклокоченный, взъерошенный; fluffy a 1. пушистый — the en cluster covers the ru synonyms."
+ },
+ {
+  "line": 1574,
+  "verdict": "OK",
+  "reason": "saym: 1. шерсть; 2. волосяной покров; пушок; mru: шерсть wool; руно fleece; men: fleece n 1. руно; овечья шерсть — en 'fleece' covers both руно and флис (fleece fabric), so the 3 ru / 2 en difference is a synonym cluster."
+ },
+ {
+  "line": 1580,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "предсказание; пророчество; прогноз",
+  "en": "prediction; prophecy; forecast",
+  "reason": "3 ru vs 5 en; mru: предсказание prediction, prophecy; пророчество prophecy; прогноз prognosis; forecast (о погоде); men: prediction n 1. предсказание — 'projection' is not an mru gloss of прогноз and the row carries two competing glosses for the same sense."
+ },
+ {
+  "line": 1584,
+  "verdict": "OK",
+  "reason": "saym: мальчик; парень; mru: мальчик boy, lad; мальчишка urchin; парнишка lad; men: boy n 1. мальчик; парень — en 'boy' is the shared English sense for the three ru synonyms."
+ },
+ {
+  "line": 1585,
+  "verdict": "OK",
+  "reason": "saym [I]: 1. грудь (женская); 2. вымя; нӯги ~ сосок; mru: грудь breast (женская); вымя udder; сосок анат. nipple, teat; men: udder n вымя — the ru/en triple is exact (saym homograph [II] воен. пистон is a separate sense)."
+ },
+ {
+  "line": 1587,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "босой; босоногий; босиком; босяк",
+  "en": "barefooted; barefoot; barefoot; tramp",
+  "reason": "mru: босой barefooted; босоногий barefooted; босиком barefoot; men: barefoot I a босой; II adv босиком — 'tramp' sat on босиком, so the adverb had no English gloss; saym: 1. босой, босоногий; 2. босиком; 3. бедняк, hence tramp belongs to босяк."
+ },
+ {
+  "line": 1588,
+  "verdict": "OK",
+  "reason": "saym: 1. вознаграждение; награда; возмещение; 3. возмездие; расплата; mru: компенсация compensation; возмещение compensation, reimbursement; вознаграждение reward, recompense; men: retribution n возмездие, воздаяние — 5 ru = 5 en in order."
+ },
+ {
+  "line": 1590,
+  "verdict": "OK",
+  "reason": "saym: основание стены; фундамент; ~и иморат фундамент здания; mru: фундамент foundation; база base, basis; men: substructure n фундамент, основание — en 'base of the wall' covers основание стены/база and 'substructure' the основание sense."
+ },
+ {
+  "line": 1592,
+  "verdict": "REVIEW",
+  "reason": "pos adv, but saym sense 1 is adjectival (1. чистый, опрятный; 2. чисто, опрятно); en is shifted (аккуратный<->cleanly, чисто<->tidily, чистоплотно<->neatly) while mru: чистоплотный clean; опрятный tidy, neat; аккуратный neat, tidy (опрятный); men: neat a 1. чистый, опрятный — several pairings possible and the pos itself is in doubt."
+ }
+]

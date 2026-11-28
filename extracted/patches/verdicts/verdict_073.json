@@ -1,0 +1,126 @@
+[
+ {
+  "line": 1755,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "семейный; женатый; замужняя",
+  "en": "family; married; married woman",
+  "reason": "mru: семейный — family; женатый — married; замужняя — ~ married woman. saym: семейный, женатый. en 'having a home' is in no book, and 3 ru items need 3 en items."
+ },
+ {
+  "line": 1759,
+  "verdict": "OK",
+  "reason": "saym: сообразительный, понятливый; mru: сообразительный quick-witted, понятливый quick-witted; men: intelligent — понятливый, shrewd — проницательный. 3:3 order holds (extra ru synonym проницательный is mru/men-attested)."
+ },
+ {
+  "line": 1761,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "капать; падать каплями; сочиться; протекать",
+  "en": "to drip; to fall in drops; to ooze; to leak",
+  "reason": "saym: 1. капать, падать каплями, сочиться; 2. протекать — no 'капнуть/накапать'. mru: капать drip, сочиться ooze, протекать leak. ru had 6 items vs 4 en; dropping the two unattested perfectives restores 4:4."
+ },
+ {
+  "line": 1766,
+  "verdict": "OK",
+  "reason": "saym: загадка; mru: загадка puzzle, riddle; головоломка brain-teaser; men: enigma — загадка; kak: riddle, puzzle. en synonyms all attested for the two ru senses."
+ },
+ {
+  "line": 1774,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "поражение; разгром; поломка; повреждение",
+  "en": "defeat; rout; breakage; damage",
+  "reason": "saym: 1. поражение, разгром; 2. поломка, повреждение (no 'слом'); mru: поражение defeat, разгром rout, поломка breakage. ru had 5 items vs 4 en with 'слом' orphaned, so it is dropped."
+ },
+ {
+  "line": 1776,
+  "verdict": "OK",
+  "reason": "saym: устный; mru: устный oral, словесный verbal, oral; men: spoken — устный, oral — устный, словесный. en 'spoken' is men-attested for the first sense."
+ },
+ {
+  "line": 1777,
+  "verdict": "REVIEW",
+  "reason": "parallel: ru 5 items vs en 4. saym has 'стекать' (течь, струиться, литься; стекать) with no en counterpart, and en 'to pour' has no mru support for литься (mru: литься flow, stream); no book evidence for the English of стекать, so no 1:1 pair can be built."
+ },
+ {
+  "line": 1778,
+  "verdict": "OK",
+  "reason": "saym: 2. ж.-д. ветка (1. см. шох 2,3,4); mru: ветвь branch, ветка branch/twig, ответвление offshoot; en branch/twig/offshoot is a 3:3 match."
+ },
+ {
+  "line": 1779,
+  "verdict": "OK",
+  "reason": "saym: см. ситод; mru: штаб staff, headquarters; men: headquarters — штаб. 'headquarters; staff' are the two mru synonyms of the single ru item."
+ },
+ {
+  "line": 1782,
+  "verdict": "OK",
+  "reason": "saym: протест, возражение; mru: протест protest, несогласие disagreement; men: objection — возражение. ru 3 : en 3 in order."
+ },
+ {
+  "line": 1783,
+  "verdict": "REVIEW",
+  "reason": "parallel: ru 4 items ('уважение; почтение; почёт; честь') vs en 3 ('respect; esteem; honour'). mru gives уважение respect, почтение respect/esteem, but has no usable body for почёт and its честь entry is column-bled ('честь to honour... 5 (проходить дистанцию)'), so the last two ru items cannot be matched 1:1 to English from the books."
+ },
+ {
+  "line": 1785,
+  "verdict": "OK",
+  "reason": "saym: упрямый, несговорчивый; своевольный; mru: упрямый obstinate, упорный persistent, настойчивый persistent; men: stubborn — упрямый/упорный, obstinate — упрямый/настойчивый. en synonyms fit the ru set (headstrong/self-willed render своевольный)."
+ },
+ {
+  "line": 1787,
+  "verdict": "OK",
+  "reason": "saym: усердие, рвение, пыл; mru: усилие effort, усердие zeal; men: energy — энергия, effort — усилие. 'diligence' covers рвение/старание from saym; ru 5 vs en 4 is synonym spread, not a missing sense."
+ },
+ {
+  "line": 1789,
+  "verdict": "OK",
+  "reason": "saym: 1. неестественный, искусственный; 2. необычный, ненормальный; mru: неестественный unnatural, искусственный artificial, сверхъестественный supernatural; men: unnatural, supernatural. 5:5 order holds."
+ },
+ {
+  "line": 1790,
+  "verdict": "OK",
+  "reason": "saym: забота, участливость; чуткость; mru: забота care, заботливость care/solicitude; men: attention — внимание; tenderness — нежность. 5:5, en items are close renderings of the ru set, no book contradicts."
+ },
+ {
+  "line": 1793,
+  "verdict": "OK",
+  "reason": "saym: [II] см. қоз — goose; mru: гусь goose; kak: goose. Cross-reference entry, so ru not being a saym body is expected; en matches."
+ },
+ {
+  "line": 1796,
+  "verdict": "OK",
+  "reason": "saym: см. най; mru: камыш rush, reed; тростник reed, сахарный ~ sugarcane; men: reed — тростник, камыш. en reed/rush/cane are attested renderings of the two ru items."
+ },
+ {
+  "line": 1797,
+  "verdict": "REVIEW",
+  "reason": "parallel: ru 5 ('кнут; плеть; нагайка; бич; хлыст') vs en 4 ('whip; lash; horsewhip; scourge'). saym body has only кнут, плётка, нагайка and mru only кнут whip, плеть lash, нагайка whip; neither 'бич/хлыст' nor 'scourge/horsewhip' is book-attested, and no evidence shows which item to cut."
+ },
+ {
+  "line": 1798,
+  "verdict": "OK",
+  "reason": "saym: удовлетворение, удовлетворённость; довольство; mru: довольство contentment, нетребовательность simple tastes; men: contentment, satisfaction. 4:4, order holds."
+ },
+ {
+  "line": 1800,
+  "verdict": "OK",
+  "reason": "saym: намерение, цель; умысел; mru: замысел device, scheme, design (intention); men: intention — намерение, умысел. en intention/purpose/design/intent match ru 4:4."
+ },
+ {
+  "line": 1803,
+  "verdict": "OK",
+  "reason": "saym: 1. героизм; подвиг; ~ кардан проявлять геройство; mru: героизм heroism, геройство heroism, храбрость courage; men: heroism, bravery — храбрость. en set renders the ru synonyms (feat = подвиг, saym)."
+ },
+ {
+  "line": 1805,
+  "verdict": "OK",
+  "reason": "saym: кишлак; селение, село; mru: деревня village, селение village/hamlet; kak: qishlaq, village; men: settlement. ru 3 : en 3 in order (kishlak = transliteration, kak)."
+ },
+ {
+  "line": 1808,
+  "verdict": "OK",
+  "reason": "saym: правило; обычный порядок, норма; обычай; mru: норма norm, порядок order, men: regulation — предписание, правило; norm — норма. ru 6 : en 6, item order holds."
+ }
+]

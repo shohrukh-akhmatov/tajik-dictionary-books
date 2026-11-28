@@ -1,0 +1,132 @@
+[
+ {
+  "line": 1884,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "рана; ранение; травма; нарыв; язва",
+  "en": "wound; injury; trauma; abscess; ulcer",
+  "reason": "mru: рана wound; ранение injury, wound; травма trauma. men: abscess абсцесс, нарыв, гнойник. ru has 5 senses but en only 4, so 'травма' had no English counterpart and 'abscess' stood opposite ru sense 4 'нарыв'; added mru's 'trauma' to restore 1:1 order."
+ },
+ {
+  "line": 1885,
+  "verdict": "OK",
+  "reason": "saym I обрыв; пропасть, круча matches ru 6-5; ru ров/лог/овраг are each attested by mru (ров ditch; лог ravine; овраг ravine) and en 6 items pair 1:1 with ru 6."
+ },
+ {
+  "line": 1886,
+  "verdict": "OK",
+  "reason": "saym 1. смелость, отвага, храбрость; решимость; 2. дерзость; mru: смелость courage; храбрость courage; отвага bravery — ru/en both 6 and parallel."
+ },
+ {
+  "line": 1889,
+  "verdict": "OK",
+  "reason": "saym смелый, отважный, храбрый; решительный; бравый; mru: храбрый brave, courageous; смелый courageous, daring; men: brave храбрый, gallant храбрый, доблестный — 6:6 parallel."
+ },
+ {
+  "line": 1890,
+  "verdict": "OK",
+  "reason": "saym 1. плотный; соприкасающийся, тесно примыкающий; 2. тесный; убористый; mru: плотный dense, compact, close, tight; смежный adjacent; contiguous/adjacent en match, 6:6."
+ },
+ {
+  "line": 1891,
+  "verdict": "OK",
+  "reason": "saym праздник, празднество, торжество, юбилей, пир; mru: праздник holiday; празднество festival; торжество celebrations — en holiday/festival/celebrations/anniversary/feast/banquet pairs 1:1."
+ },
+ {
+  "line": 1892,
+  "verdict": "OK",
+  "reason": "saym старание, усилия; mru: старание effort; diligence (усердие); усердие zeal; усилие effort — ru/en both 3 and parallel (diligence; zeal; effort)."
+ },
+ {
+  "line": 1894,
+  "verdict": "REVIEW",
+  "reason": "mismatch: ru 4 senses vs en 3. mru: невежество dense ignorance; темнота darkness; некультурность lack of culture. en 'unculturedness' is the gloss of ru 3, so ru 2 'темнота' is left without Muller's gloss, and 'бескультурье' has no saym/mru entry; no book-supported 1:1 re-pair."
+ },
+ {
+  "line": 1895,
+  "verdict": "OK",
+  "reason": "saym 1. серьёзный, важный, существенный; значительный; 2. острый, напряжённый; mru: веский weighty; men: serious серьёзный; важный; weighty важный, веский — en pairs with ru 6:6."
+ },
+ {
+  "line": 1897,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "преступление; злодейство; проступок; правонарушение",
+  "en": "crime; villainy; misconduct; offence",
+  "reason": "ru has 4 senses but en 5: 'offense' and 'offence' are the US/UK spellings of one word, double-listed for the single ru sense 'правонарушение'. mru: злодейство crime, evil deed; проступок misdemeanour. Removed the duplicate spelling so en pairs 1:1 with ru."
+ },
+ {
+  "line": 1898,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "преступник; злоумышленник; злодей; преступный",
+  "en": "criminal; malefactor; villain; felonious",
+  "reason": "ru has 4 senses but en 5: 'felon' repeats 'criminal' for ru sense 1 'преступник' (mru: преступник criminal; злоумышленник malefactor; злодей villain), while ru sense 4 'преступный' is the adjective — men: felonious a юр. преступный. Removed the duplicate 'felon'."
+ },
+ {
+  "line": 1899,
+  "verdict": "OK",
+  "reason": "saym колдун; волшебник, чародей; mru: колдун wizard; волшебник magician; кудесник sorcerer; men: sorcerer колдун, чародей, волшебник — ru/en 6:6, both orders attested."
+ },
+ {
+  "line": 1901,
+  "verdict": "OK",
+  "reason": "saym 1. невежественный; невоспитанный; глупый; 2. невежда, неуч; mru: невежественный ignorant; невоспитанный ill-bred; невежда ignoramus; men: ill-mannered невоспитанный — 4:4 parallel."
+ },
+ {
+  "line": 1902,
+  "verdict": "REVIEW",
+  "reason": "mismatch: ru 4 vs en 3. mru: невежество dense ignorance; невежественность ignorance; невоспитанность ill breeding; bad manners — ru senses 1-2 share the one English gloss 'ignorance', so the 4:3 pair cannot be repaired without either inventing a distinct English sense or deleting a saym-listed synonym."
+ },
+ {
+  "line": 1903,
+  "verdict": "OK",
+  "reason": "saym 1. отдельный, раздельный, обособленный; изолированный; разрозненный; 2. отдельно, порознь; mru: отдельный separate; individual; особый special — en 6 items pair with the 6 ru senses."
+ },
+ {
+  "line": 1904,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "разделительный; отличительный; разлучник",
+  "en": "dividing, separating; distinctive; rival in love",
+  "reason": "ru has 3 senses but en 4: mru gives разделительный as 'dividing, separating' — two English glosses of one Russian sense, not two senses; mru отличительный distinctive corresponds to en 3. Merged the pair so en items pair 1:1 with ru."
+ },
+ {
+  "line": 1905,
+  "verdict": "REVIEW",
+  "reason": "mismatch: ru 5 vs en 6. saym has отдельность, обособленность, изолированность, разобщённость, отчуждённость, уединённость, разлука but no 'разбивка (по категориям)', and mru gives разбивка only as (планировка) laying out; en also splits 'разлука' into 'parting; separation' (mru: separation, parting)."
+ },
+ {
+  "line": 1906,
+  "verdict": "OK",
+  "reason": "saym 1. частичный; незначительный; мелкий; 2. частный, отдельный, единичный; mru: частичный partial; мелочный petty; незначительный insignificant — 6:6 parallel."
+ },
+ {
+  "line": 1907,
+  "verdict": "REVIEW",
+  "reason": "mismatch: ru 4 vs en 3. mru: смелость courage, audacity, daring; мужество courage — ru 1-2 share one English gloss; saym body has no 'мужество' (смелость, храбрость, решимость; дерзость) and mru has no entry for 'дерзость' (en 'boldness'), so the pair cannot be repaired from the books."
+ },
+ {
+  "line": 1908,
+  "verdict": "REVIEW",
+  "reason": "sense order: en 'reconnoitering' (mru: разведка воен. reconnaissance) stands at item 3 where ru has 'изыскания', while en 4 'pursuit (of)' is mru's gloss for 'поиски'; mru has no entry for изыскания or стремление, so items 3-6 cannot be re-paired from book evidence."
+ },
+ {
+  "line": 1912,
+  "verdict": "REVIEW",
+  "reason": "mismatch: ru 6 vs en 5. mru: кипеть boil; закипать begin boil; be in full swing; клокотать bubble, gurgle; men: rage I n … — no mru entry for бурлить, бушевать or бродить, so en 4-6 (seethe/rage/ferment) cannot be assigned to specific ru senses; no book-supported repair."
+ },
+ {
+  "line": 1913,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "сварить; варить; сваривать",
+  "en": "to cook; to boil; to weld",
+  "reason": "saym кипятить; варить; об ~ кипятить воду; mru: варить boil; cook (готовить); сваривать weld; сварить 1 cook 2 тех. weld. en 'to brew' and 'to found metal' have no saym/mru support, ru has 3 senses vs 4 en; en reset to the three book-attested verbs."
+ },
+ {
+  "line": 1914,
+  "verdict": "OK",
+  "reason": "saym грядка, бороздка, канавка; mru: борозда furrow; бороздка furrow, (желобок) groove; колея rut; men: furrow борозда; колея; gutter сточная канава — ru/en 4:4 parallel."
+ }
+]

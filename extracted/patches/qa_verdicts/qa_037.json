@@ -1,0 +1,84 @@
+[
+ {
+  "line": 6644,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6653,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6713,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7111,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7250,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7633,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7715,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: saym_2006 and osimi_1985 give оғо only as '1. господин; сударь (почтительное обращение); 2. уст. евнух'. The row's second sense 'старший брат' / 'elder brother' appears in no body — the pack's supporting quote under 'старший брат' is actually muller's entry for the Russian adjective 'старший' ('older; oldest, eldest; senior'), not a Tajik sense — while the body-attested sense 'евнух' is absent. Also ru/en are misaligned: ru2 'старший брат' vs en2 'sir'. The row should be fixed, not left as OK."
+ },
+ {
+  "line": 7957,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8207,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9353,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9701,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9798,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9834,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9923,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9924,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9932,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9999,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10040,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10050,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10107,
+  "qa_status": "APPROVED"
+ }
+]

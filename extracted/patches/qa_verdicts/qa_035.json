@@ -1,0 +1,86 @@
+[
+ {
+  "line": 1244,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1245,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1246,
+  "qa_status": "REJECTED",
+  "code": "unsupported_translation",
+  "reason": "The ru side is book-attested (saym: 1. точный, верный, правильный; 2. тонкий; деликатный; 3. подробный, детальный, тщательный), but the new English items 'exact', 'subtle' and 'detailed' appear in no embedded body anywhere in the pack: muller_ru_en has only деликатный 'delicate, ticklish; considerate, tactful', there is no mru/men entry for точный, тонкий or подробный, and the auditor's cited bodies ('mru: точный exact', 'men: subtle a 1. тонкий', 'detailed a подробный, детальный') are absent from the pack. Only pair 3 (деликатный/delicate) is traceable, and the patch also drops the attested 'shrewd' (men shrewd 1. проницательный, умный; хитрый; тонкий)."
+ },
+ {
+  "line": 1259,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1269,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1314,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1320,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1326,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK was not defensible: ru has 3 items (местный; туземный; локальный) but en only 2 (local; native), so the flat lists are not parallel (wave-1 rule 3) and ru item 3 'локальный' (mru: локальный local) is left with no English slot; mru also gives туземный 'native, indigenous'. Leaving the row shipped an unglossed Russian sense."
+ },
+ {
+  "line": 1327,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1340,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1341,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1343,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1348,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1357,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1358,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1361,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1363,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1366,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1377,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1381,
+  "qa_status": "APPROVED"
+ }
+]

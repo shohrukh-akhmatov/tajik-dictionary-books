@@ -1,0 +1,23 @@
+[
+  {"line": 11613, "qa_status": "APPROVED"},
+  {"line": 11894, "qa_status": "APPROVED"},
+  {"line": 12317, "qa_status": "APPROVED"},
+  {"line": 12420, "qa_status": "APPROVED"},
+  {"line": 12438, "qa_status": "APPROVED"},
+  {"line": 12724, "qa_status": "APPROVED"},
+  {"line": 12745, "qa_status": "APPROVED"},
+  {"line": 12785, "qa_status": "APPROVED"},
+  {"line": 12972, "qa_status": "APPROVED"},
+  {"line": 13090, "qa_status": "APPROVED"},
+  {"line": 13215, "qa_status": "APPROVED"},
+  {"line": 13307, "qa_status": "APPROVED"},
+  {"line": 13335, "qa_status": "APPROVED"},
+  {"line": 13448, "qa_status": "APPROVED"},
+  {"line": 13618, "qa_status": "APPROVED"},
+  {"line": 13806, "qa_status": "APPROVED"},
+  {"line": 13824, "qa_status": "APPROVED"},
+  {"line": 13927, "qa_status": "REJECTED", "code": "missed_defect",
+   "reason": "saym_2006/osimi_1985 (verbatim, exact) gloss бедимоғ as 'раздражённый; расстроенный; унылый; ~ шудан расстроиться; захандрить' — sense 'унылый' (gloomy/dejected) appears nowhere in the row, while the row's items 3-4 'скучный / boring' and 'печальный / sad' are not in the Tajik-word body: 'скучный'(boring) is only an ru→en pairing in muller (скучный boring, dull / boring a скучный), which attests the Russian word, not бедимоғ. Leaving the row untouched kept a wrong sense (a person-state adjective rendered as en 'boring') and dropped the book's attested 'унылый'; it should read 'раздражённый; расстроенный; унылый' / 'irritated; upset; gloomy, dejected'."},
+  {"line": 13968, "qa_status": "APPROVED"},
+  {"line": 14192, "qa_status": "APPROVED"}
+]

@@ -1,0 +1,134 @@
+[
+ {
+  "line": 1918,
+  "verdict": "OK",
+  "reason": "saym: '1. чудо, диво, диковинка, удивительная вещь; 2. аномалия'; osi: 'урод, страшилище' backs the monster sense; mru: чудовище monster; монстр monster; ru 4 / en 4 set-faithful (wonder, marvel, peculiar thing, monster); pos n."
+ },
+ {
+  "line": 1921,
+  "verdict": "OK",
+  "reason": "saym: '3. пакет, свёрток, узел; 4. пачка, стопка, связка; 5. бандероль' backs the five senses; mru: узел knot; связка bunch; пакет packet, parcel; men: roll 1. свиток; сверток; связка; 5/5 parallel (узел→knot … посылка→parcel)."
+ },
+ {
+  "line": 1926,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "нарушать; портить; искажать; развращать",
+  "en": "to infringe; to spoil; to pervert; to corrupt",
+  "reason": "men: to infringe = infringe v нарушать (закон, обещание); mru: портить spoil; искажать pervert, distort; развращать corrupt, deprave; saym (вайрон): '2. испорченный, неисправный, сломанный; … 4. пер. безнравственный, развращённый'. Old en had 6 items against 5 ru and no 'to spoil' for портить."
+ },
+ {
+  "line": 1928,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "область; провинция",
+  "en": "region; province",
+  "reason": "saym: '1. область; ~и ҳамсоя соседняя область; маркази ~ областной центр; 2. провинция; 3. кн. правление'; mru: область region, district; province; kak: province. ru 'графство' (mru: county) and 'округ' (mru: district) are not saym senses, and en 'province' was left paired with ru 'округ' rather than with провинция."
+ },
+ {
+  "line": 1932,
+  "verdict": "OK",
+  "reason": "saym: 'разг. папа, отец'; mru: папа1 (отец) father, daddy; папочка ласк. daddy; en father/dad/papa/daddy all render дада (3 ru synonyms vs 4 en synonyms, no wrong sense); pos n."
+ },
+ {
+  "line": 1935,
+  "verdict": "OK",
+  "reason": "saym: 'урок; … ~ гирифтан учиться, заниматься'; mru: урок lesson; занятие (учебное) lesson; en lesson/class faithful; pos n."
+ },
+ {
+  "line": 1947,
+  "verdict": "OK",
+  "reason": "saym: 'рел. евангелие'; mru: Библия Bible; kak: the Bible; ru Библия/Евангелие ↔ en Bible/gospel, 2/2 parallel; pos n."
+ },
+ {
+  "line": 1948,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "письменное разрешение; пропуск; лицензия; разрешение",
+  "en": "written permission; pass; license; permission",
+  "reason": "saym: '1. письменное разрешение; 2. пропуск'; mru: пропуск (документ) pass; лицензия эк. licence; разрешение 1 (позволение) permission. Old en had 5 items for 4 ru, duplicating 'license; licence' for the single ru 'лицензия', leaving 'разрешение' without a parallel English gloss."
+ },
+ {
+  "line": 1951,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "ремесло; занятие; профессия; специальность",
+  "en": "craft; occupation; profession; specialty",
+  "reason": "saym: '1. профессия, специальность; ~у кор занятие, дело; профессия; ~у ҳунар специальность, профессия; … 2. кн. получение, приобр[етение]' — no 'карьера'; mru: ремесло trade, handicraft; занятие occupation; профессия profession; men: craft 2. ремесло. Dropped the unsupported карьера/career pair."
+ },
+ {
+  "line": 1953,
+  "verdict": "OK",
+  "reason": "saym cross-ref 'см. кафзанӣ 2'; mru: аплодисменты applause; men: applause 1. аплодисменты; 1/1 parallel; pos n."
+ },
+ {
+  "line": 1954,
+  "verdict": "OK",
+  "reason": "saym: '1. кашида (вышитое тамбурным швом покрывало ручной или машинной работы)'; mru: вышивка embroidery; вышивание embroidery, needlework; 3/3 faithful; pos n."
+ },
+ {
+  "line": 1955,
+  "verdict": "REVIEW",
+  "reason": "no_evidence for the pron reading: the only saym bodies are the noun homograph киро ('[I] наём; аренда; прокат; пули ~ …; [II] ~и чизе накардан …'), and mru gives only кого whom, so ru 'кому' (dative, 2 ru items vs 1 en) has no support; row may be the noun киро, which cannot be decided from the chunk."
+ },
+ {
+  "line": 1958,
+  "verdict": "REVIEW",
+  "reason": "sense_mismatch: 6 ru vs 5 en; en 'career' has no Russian counterpart and no saym sense 'карьера' exists; mru: чин rank, grade; ранг class, rank; звание rank, title, but mru has no entry for степень/должность/пост, so the parallel pair cannot be rebuilt from book evidence."
+ },
+ {
+  "line": 1964,
+  "verdict": "REVIEW",
+  "reason": "count_mismatch: 5 ru vs 2 en; mru: наблюдать watch, observe; контролировать check; следить 1 watch; en 'to monitor'/'to oversee' are not book-attested, and ru 'курировать' is absent from saym ('~ кардан наблюдать, надзирать, присматривать, контролировать'); rebuilding would require inventing senses."
+ },
+ {
+  "line": 1984,
+  "verdict": "OK",
+  "reason": "saym: '1. сундук; ларь, ящик' backs сундук/ящик/ларь; mru: сундук trunk, chest; шкатулка box, casket; en chest/box/casket/bin render the same set (bin = ларь, container), no wrong sense; pos n."
+ },
+ {
+  "line": 1985,
+  "verdict": "OK",
+  "reason": "saym: '1. голова'; mru: башка head; en head renders both ru synonyms голова/башка (mru 'голова' entry is the mayor homograph, so it cannot be used); pos n."
+ },
+ {
+  "line": 1990,
+  "verdict": "OK",
+  "reason": "saym: 'лечение; врачевание; ~ кардан лечить'; mru: лечение medical treatment; терапия therapy; men: treatment 3. лечение; 3/3 parallel; pos n."
+ },
+ {
+  "line": 1997,
+  "verdict": "OK",
+  "reason": "saym: '1. сам; сама; само; … 2. свой'; mru: сам self, himself, itself; en oneself/self render the reflexiv set; pos pron; no evidence contradicts the extra synonyms себя/ourselves."
+ },
+ {
+  "line": 2001,
+  "verdict": "OK",
+  "reason": "saym cross-ref 'см. чандбора'; mru: многократный repeated; en repeated (+multiple, a synonym of the same single ru sense); pos adj."
+ },
+ {
+  "line": 2004,
+  "verdict": "REVIEW",
+  "reason": "pairing_broken: en 2 'ticket' matches ru 2 'свидетельство (письменное)', but mru: свидетельство 2 (документ) certificate, licence; ru 'права' and 'показания под присягой' are not in saym ('удостоверение; свидетельство; аттестат; диплом'); en certificate appears twice, so no book-supported parallel pair can be stated."
+ },
+ {
+  "line": 2011,
+  "verdict": "OK",
+  "reason": "saym: 'прыгать, скакать, подпрыгивать; аз болои монеа ~ перепрыгивать через препятствие'; mru: подскакивать 1 run up (to), jump 2 gallop up (to); прыгать jump; скакать jump, leap, gallop; all en 'to '-prefixed; pos v."
+ },
+ {
+  "line": 2015,
+  "verdict": "OK",
+  "reason": "saym: 'достойный, уважаемый; дорогой; почитаемый, благородный'; mru: достойный worthy, deserving; уважаемый respected; дорогой dear; men: precious 1. драгоценный; 7 ru / 7 en, set-faithful (thesaurus-like order); pos adj."
+ },
+ {
+  "line": 2017,
+  "verdict": "OK",
+  "reason": "saym: 'скрепление, соединение; связывание; ~ кардан … соединять'; mru: соединение junction, combination; слияние blending, merging; men: connection 1. связь; соединение; 4/4 faithful; pos n."
+ },
+ {
+  "line": 2019,
+  "verdict": "OK",
+  "reason": "saym: 'письменное свидетельство; свидетельское показание в письменной форме'; mru: свидетельство (документ) certificate, licence; удостоверение identification card; сертификат (savings) certificate; en certificate/license/credentials render the set; pos n."
+ }
+]

@@ -1,0 +1,127 @@
+[
+ {
+  "line": 2020,
+  "verdict": "OK"
+ },
+ {
+  "line": 2022,
+  "verdict": "OK"
+ },
+ {
+  "line": 2028,
+  "verdict": "REVIEW",
+  "reason": "saym/osi give only adjectival senses ('1. молотый; размолотый; рубленый; гӯшти ~ мясной фарш; 2. пер. разбитый, усталый'), so pos n with фрикаделька/тефтеля/котлета is unattested for кӯфта; mru glosses exist for the ru words (фрикаделька meat-ball; котлета cutlet; тефтели meat-balls) but ru 4 vs en 3 and en 'rissole' has no mru/men body, so no book-sourced pair can be written."
+ },
+ {
+  "line": 2030,
+  "verdict": "REVIEW",
+  "reason": "saym and osi give only 'справочник'; ru adds 'справка; удостоверение', whose mru glosses (справка reference, certificate; удостоверение identification card) agree with en but appear in no book body for маълумотнома, and en has 4 items for 3 ru (reference book and directory both render справочник). Cannot decide whether the document senses are real modern extensions or noise."
+ },
+ {
+  "line": 2034,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "влага; сырость",
+  "en": "moisture; dampness",
+  "reason": "mru: влага moisture; сырость dampness; men: moisture n влажность, сырость; влага. en item 2 'humidity' renders ru влажность (saym sense 2), not the selected ru sense сырость, so the parallel pair is broken; saym: сырость, влажность supports both ru items."
+ },
+ {
+  "line": 2035,
+  "verdict": "OK"
+ },
+ {
+  "line": 2036,
+  "verdict": "REVIEW",
+  "reason": "saym: район; округ, окрестность — ru adds область/край/участок with no Farhangi support, en has 5 items for 6 ru, and mru gives glosses only for район district, область region, участок plot/district/sector while 'area'/'precinct'/'borough' have no mru body; no book-supported parallel pair can be written."
+ },
+ {
+  "line": 2037,
+  "verdict": "OK"
+ },
+ {
+  "line": 2040,
+  "verdict": "OK"
+ },
+ {
+  "line": 2045,
+  "verdict": "OK"
+ },
+ {
+  "line": 2049,
+  "verdict": "OK"
+ },
+ {
+  "line": 2050,
+  "verdict": "OK"
+ },
+ {
+  "line": 2051,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "партнёр; компаньон; соучастник; товарищ; сообщник",
+  "en": "partner; companion; participant; comrade; accomplice",
+  "reason": "mru: компаньон companion, partner; соучастник participant; accomplice (сообщник); товарищ comrade; mate, fellow; saym: 1. соучастник, компаньон, партнёр; напарник; 2. разг. друг. From item 3 on en was one sense off (соучастник/associate, товарищ/confederate) leaving сообщник unpaired; 'associate' and 'confederate' are in no mru body, so en is realigned to the ru order with the Muller glosses."
+ },
+ {
+  "line": 2054,
+  "verdict": "REVIEW",
+  "reason": "en runs one sense behind ru from item 3 on (целый/wholesale, оптовый/entirely, целиком/completely) and ru has 6 items vs en 5; the mru bodies are usable only for цельный whole and оптовый wholesale (the 'целый' body is corrupt: 'all (the) day, the whole day'), so the ru/en pairs cannot be rebuilt from the books."
+ },
+ {
+  "line": 2055,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "скобка; дуга; Стрелец",
+  "en": "bracket; arc; Sagittarius",
+  "reason": "mru: скобка bracket; дуга arc; men: Sagittarius n Стрелец (созвездие и знак зодиака); saym: 1. дуга; 2. скобка, скобки; 3. астр. Стрелец. en 'parenthesis' sat over ru дуга, which mru glosses 'arc' (men: parenthesis n = круглые скобки), so item 2 is repointed to the Muller gloss."
+ },
+ {
+  "line": 2060,
+  "verdict": "OK"
+ },
+ {
+  "line": 2063,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "излагать; выражать; высказывать",
+  "en": "to state; to express; to say",
+  "reason": "mru: излагать expound, state, set forth; выражать express; высказывать state, say; saym: ~ кардан изложить; описывать, рассказывать. en items 1-2 were inverted ('to express' over излагать, 'to state' over выражать) and ru item 3 высказывать had no English; en is realigned to the ru order with the Muller glosses."
+ },
+ {
+  "line": 2069,
+  "verdict": "OK"
+ },
+ {
+  "line": 2071,
+  "verdict": "OK"
+ },
+ {
+  "line": 2075,
+  "verdict": "OK"
+ },
+ {
+  "line": 2080,
+  "verdict": "OK"
+ },
+ {
+  "line": 2082,
+  "verdict": "OK"
+ },
+ {
+  "line": 2083,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "алыча; вишня (кислая); слива (мелкая)",
+  "en": "cherry plum; sour cherry; plum",
+  "reason": "mru: алыча (дерево и плод) cherry-plum; вишня 1 cherry; слива 1 plum; men: cherry n вишня, черешня; saym: бот. алыча; ~и зард мирабель. en item 1 'cherry' rendered вишня while ru item 1 is алыча (mru cherry-plum, saym's headword sense), and ru item 3 слива (мелкая) had no plum, so en is re-aligned."
+ },
+ {
+  "line": 2087,
+  "verdict": "OK"
+ },
+ {
+  "line": 2093,
+  "verdict": "REVIEW",
+  "reason": "saym has [I] бот. карагач and [II] отряд из ста человек, сотня; neither supports ru 'век; столетие' (mru: век age, century; столетие century) nor en 'Sada (festival)'; looks like a homograph merge, and the correct tg sense cannot be decided from the books."
+ }
+]

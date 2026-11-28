@@ -1,0 +1,23 @@
+[
+ {"line": 1425, "verdict": "PATCH", "pos": "v", "ru": "ласкать; нежить; лелеять; играть", "en": "to caress; to indulge; to cherish; to play", "reason": "saym: 1. ласкать, нежить, лелеять; 2. играть (на музыкальном инструменте); mru: нежить indulge, pamper; ласкать caress, pet; лелеять cherish. en was shifted from item 2 (to cherish paired with нежить), leaving нежить without a gloss; ru приласкать/занежить are aspect forms of items 1-2 and are not in the saym body."},
+ {"line": 1429, "verdict": "OK"},
+ {"line": 1430, "verdict": "OK"},
+ {"line": 1434, "verdict": "OK"},
+ {"line": 1435, "verdict": "OK"},
+ {"line": 1440, "verdict": "OK"},
+ {"line": 1441, "verdict": "OK"},
+ {"line": 1444, "verdict": "OK"},
+ {"line": 1446, "verdict": "OK"},
+ {"line": 1447, "verdict": "OK"},
+ {"line": 1451, "verdict": "OK"},
+ {"line": 1452, "verdict": "REVIEW", "reason": "mismatch: en is one sense behind from item 4 — ru 'проект; предначертание; задача' vs en 'plan; project; predestination' (mru: план plan; проект project, design; men: draft 1. чертёж, план). ru 'задача' has no en counterpart and no embedded book gloss for it, so no complete book-supported parallel list can be stated."},
+ {"line": 1455, "verdict": "PATCH", "pos": "adj", "ru": "спасательный; освободительный", "en": "rescue; emancipatory", "reason": "mru: спасательный rescue; освободительный emancipatory; liberation; men: life-saving a ам. спасательный. en item 2 'life-saving' is only a second gloss of спасательный, so ru item 2 освободительный had no counterpart; en item 2 corrected to emancipatory."},
+ {"line": 1456, "verdict": "OK"},
+ {"line": 1458, "verdict": "OK"},
+ {"line": 1459, "verdict": "REVIEW", "reason": "mismatch: en items 5-6 'defense; intercession' do not match ru 'сбережение; защита' — intercession = заступничество, and men: protection n 1. ограждение, защита shows защита = protection/defense. saym is only 'см. нигаҳдорӣ' (no body) and mru has no сбережение entry, so no book-supported complete pair is available."},
+ {"line": 1460, "verdict": "OK"},
+ {"line": 1462, "verdict": "PATCH", "pos": "adj", "ru": "сделанный наполовину; недоделанный; незаконченный; частично; наполовину; начерно; небрежно", "en": "half done; unfinished; incomplete; partly; half; roughly; carelessly", "reason": "saym: 1. сделанный наполовину; незавершённый, незаконченный; 2. частично, наполовину, вчерне; 3. небрежно, кое-как; mru: незаконченный incomplete, unfinished; частично partly, in part. en was shifted from item 3 (partially for незаконченный) and 'carelessly' (saym sense 3) had no ru counterpart — added небрежно."},
+ {"line": 1466, "verdict": "OK"},
+ {"line": 1470, "verdict": "OK"},
+ {"line": 1471, "verdict": "OK"}
+]

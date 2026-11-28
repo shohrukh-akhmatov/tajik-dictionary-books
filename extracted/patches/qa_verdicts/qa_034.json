@@ -1,0 +1,90 @@
+[
+ {
+  "line": 1078,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1082,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1098,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1102,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1105,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1107,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1110,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1116,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1127,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1135,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: ru has 5 items (верить; поверить; доверять; положиться; доверить) but en only 3 (to believe; to trust; to commit), so item i no longer matches item i (wave-1 rule 3): 'поверить' is paired with 'to trust' and 'доверять' with 'to commit', while 'положиться' is left unglossed. mru: поверить believe, доверять entrust/trust, положиться rely (on) — the en list must be rebuilt 1:1."
+ },
+ {
+  "line": 1138,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1139,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1143,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: ru item 5 'голос' appears in no body — saym_2006/osimi_1985 give only 'вопль; возглас; звук; крик; зов' — and en items 4-5 are cross-paired: 'call' (= зов) sits on ru 4 'звук' while mru gives звук = sound, so 'sound' sits on ru 5 'голос' (mru голос = voice, which the en list never gives)."
+ },
+ {
+  "line": 1152,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1166,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1183,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1186,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1194,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible — the row ships a cross-paired list. mru: пучина gulf; abyss; the deep and круговорот rotation, succession, yet en 3 'rotation' sits on ru 3 'пучина' and en 4 'eddy' (mru водоворот whirlpool; eddy) on ru 4 'круговорот', leaving пучина without its own English; 'вихрь' (en 'vortex') appears in no saym body."
+ },
+ {
+  "line": 1203,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1239,
+  "qa_status": "REJECTED",
+  "code": "drops_valid_sense",
+  "reason": "saym_2006 in the pack contains the third homograph body 'кухонные рукавицы', which is exactly ru item 5 / en 'oven mitts' that this patch deletes, so the stated ground ('appears in no book body') is contradicted by the pack's own evidence; the untouched row was already parallel 5/5 (mru: покровитель patron, protector; помощник help/assistant)."
+ }
+]

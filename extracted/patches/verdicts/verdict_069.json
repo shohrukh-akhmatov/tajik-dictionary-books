@@ -1,0 +1,112 @@
+[
+ {
+  "line": 1476,
+  "verdict": "OK"
+ },
+ {
+  "line": 1477,
+  "verdict": "REVIEW",
+  "reason": "divergence: saym body is nominal (1. блюститель, наблюдатель; 2. инспектор, контролёр; 3. ист. министр; 4. делопроизводитель, управляющий) while pos is adj and ru mixes participles (наблюдающий, надзирающий) with nouns; en 'warder' conflicts with mru: надзиратель = supervisor. Whether to re-tag pos or re-gloss en is not determined by the books."
+ },
+ {
+  "line": 1479,
+  "verdict": "OK"
+ },
+ {
+  "line": 1480,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "недостаточный; малый; мало",
+  "en": "insufficient; small; few",
+  "reason": "saym: 1. недостаточный, малый; 2. недостаточно, мало (no sense скудный); ru had 4 items vs 3 in en, so the unpaired 'скудный' is dropped and item i now pairs with item i: mru недостаточный insufficient; mru мало little, not enough, few."
+ },
+ {
+  "line": 1482,
+  "verdict": "OK"
+ },
+ {
+  "line": 1483,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "непонятный; неясный; необъяснимый",
+  "en": "incomprehensible; unclear; inexplicable",
+  "reason": "saym: непонятный, неясный, неразборчивый (no adverbial 'непонятно'); mru: непонятный incomprehensible, необъяснимый inexplicable; men: unclear a 1. неясный. ru had 4 items vs 2 in en; trimmed the unattested adverb and restored the inexplicable gloss so item i pairs with item i."
+ },
+ {
+  "line": 1485,
+  "verdict": "REVIEW",
+  "reason": "parallel mismatch: ru items 4-6 (список, индекс, указатель) do not match en items 4-6 (index, catalog, nomenclature); mru: перечень list, перечисление enumeration, опись list, inventory. saym also has каталог/реестр which ru lacks, so a corrected parallel pair cannot be built from the books without inventing an English gloss."
+ },
+ {
+  "line": 1486,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "нелюбящий; неласковый; нелюбезный; недружелюбный",
+  "en": "unloving; cold; ungracious; unfriendly",
+  "reason": "mru: неласковый cold; нелюбезный ungracious, cold; недружелюбный unfriendly — en was shifted one place ('unkind' stood for неласковый, 'unfriendly' for нелюбезный, 'hostile' for недружелюбный). saym: нелюбящий; неласковый, нелюбезный, недружелюбный (no неприязненный), so the unpaired 5th item is dropped and en realigned."
+ },
+ {
+  "line": 1495,
+  "verdict": "REVIEW",
+  "reason": "count/parallel mismatch 6 ru vs 4 en; saym senses 2 (неудобный, стесняющий) and 4 (неловко, неудобно) are absent from ru while ru adds волнующийся/взволнованно, glossed only by mru взволнованно 'with emotion, with agitation' — no book-supported parallel pair can be stated."
+ },
+ {
+  "line": 1496,
+  "verdict": "OK"
+ },
+ {
+  "line": 1499,
+  "verdict": "OK"
+ },
+ {
+  "line": 1500,
+  "verdict": "OK"
+ },
+ {
+  "line": 1505,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "недостойный; неприличествующий; бестактный; неблагородный",
+  "en": "unworthy; unseemly; tactless; base",
+  "reason": "ru had 5 items vs 4 en: item 5 'неприлично' is an adverb with no en counterpart and saym gives no adverbial sense (1. недостойный, неприличествующий; 2. неподобающий, неприличный; 3. ругань). mru: недостойный unworthy, бестактный tactless, неблагородный ignoble, base; men: unseemly = неподобающий."
+ },
+ {
+  "line": 1510,
+  "verdict": "OK"
+ },
+ {
+  "line": 1515,
+  "verdict": "REVIEW",
+  "reason": "ru items 3-4 (верный; закадычный) and en (faithful; bosom) have no saym support — saym gives only водонепроницаемый, водоотталкивающий; непромокаемый; влагонепроницаемый — and counts differ 4/3; the figurative sense can be neither confirmed nor refuted from the embedded body."
+ },
+ {
+  "line": 1520,
+  "verdict": "REVIEW",
+  "reason": "pairing broken: en item 3 'busy with something' renders saym sense 2 занятый чем-л., but ru item 3 is бродящий; ru items 1-2 (обеспокоенный, озабоченный) are absent from saym (1. бродяга, скиталец; 2. занятый; 3. охваченный, одержимый; 4. беглец); no determinate book-supported repair."
+ },
+ {
+  "line": 1521,
+  "verdict": "OK"
+ },
+ {
+  "line": 1524,
+  "verdict": "OK"
+ },
+ {
+  "line": 1527,
+  "verdict": "OK"
+ },
+ {
+  "line": 1530,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "высший; высокий; верховный; превосходный; ценный; драгоценный",
+  "en": "highest; high; supreme; superior; valuable; precious",
+  "reason": "saym: 1. высший, высокий; 2. верховный; 3. отличный, превосходный, великолепный, замечательный — ru item 4 was misspelled 'превосхдный' (not a Russian word), corrected to the book form превосходный; en 'superior' already matches (men: superior = ... превосходный)."
+ },
+ {
+  "line": 1531,
+  "verdict": "REVIEW",
+  "reason": "evidence missing: mru snippet for 'имя нарицательное' is the unrelated 'имя' entry, so en 'common name' cannot be checked; saym supports всеобщий/массовый (sense 1) and простонародье (sense 3) only, and 'common name' vs 'common noun' is undecidable from the books."
+ }
+]

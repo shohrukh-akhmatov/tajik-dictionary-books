@@ -1,0 +1,22 @@
+[
+  {"line": 444, "qa_status": "APPROVED"},
+  {"line": 517, "qa_status": "APPROVED"},
+  {"line": 566, "qa_status": "APPROVED"},
+  {"line": 577, "qa_status": "APPROVED"},
+  {"line": 617, "qa_status": "APPROVED"},
+  {"line": 642, "qa_status": "APPROVED"},
+  {"line": 661, "qa_status": "APPROVED"},
+  {"line": 677, "qa_status": "APPROVED"},
+  {"line": 694, "qa_status": "APPROVED"},
+  {"line": 744, "qa_status": "APPROVED"},
+  {"line": 805, "qa_status": "REJECTED", "code": "missed_defect", "reason": "ru item 2 'толчок' is paired with 'strike', and item 3 'урон' with 'hit', but mru gives удар 'blow, stroke, hit, knock', толчок 'push; shock; перен. impetus' and урон 'losses, casualties'. So 'strike'/'hit' merely duplicate 'blow' for удар, while толчок is left with no English gloss and no body supports push/jolt/impetus anywhere in the en list; 'loss' renders потеря only."},
+  {"line": 820, "qa_status": "APPROVED"},
+  {"line": 827, "qa_status": "APPROVED"},
+  {"line": 837, "qa_status": "APPROVED"},
+  {"line": 841, "qa_status": "APPROVED"},
+  {"line": 851, "qa_status": "APPROVED"},
+  {"line": 858, "qa_status": "APPROVED"},
+  {"line": 887, "qa_status": "APPROVED"},
+  {"line": 894, "qa_status": "APPROVED"},
+  {"line": 907, "qa_status": "APPROVED"}
+]

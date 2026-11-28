@@ -1,0 +1,86 @@
+[
+ {
+  "line": 3,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 53,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 56,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 77,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 184,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 209,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 242,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 260,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 270,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: the row carries a sense pair no body attests. шавқовар's complete saym_2006 entry is 'вызывающий интерес; увлекательный, захватывающий, интересный, занимательный' (osimi repeats it; kaikki_en only 'interesting'), so ru item 5 'любопытный' is in no Tajik->Russian body, and muller_ru_en merely translates that Russian headword as 'curious, inquisitive'. The paired English slot 'engaging' occurs in no body at all (muller_ru_en gives увлекательный 'fascinating', занимательный 'entertaining'; muller_en_ru and kaikki_en have no 'engaging'). Untouched, the row keeps an invented gloss pair for an unattested sense; it should be cut to the four body-attested items."
+ },
+ {
+  "line": 280,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 339,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 374,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 384,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 398,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 401,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 407,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 409,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 415,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: ru item 4 'кружок' and its English slot 'club' are in no body. доира's complete saym_2006/osimi entry is '1. круг, окружность ... 2. зона, кольцо; сфера ... 3. рамки, предел, границы ... 4. круги, слои (общества)' plus 'дойра, бубен' - no кружок and no club; muller_ru_en renders кружок only as 'circle', and muller_en_ru 'club' is Russian 'клуб' (club I n ... 3. клуб), not кружок. The 5-ru/6-en list is also offset from slot 2 on because an extra 'ring' (a second gloss of круг per muller 'круг circle, round, ring') was inserted: 'ring' then sits against окружность (muller: circumference) and every later item is mispaired. Should be ru 'круг; окружность; сфера; бубен' / en 'circle; circumference; sphere; tambourine'."
+ },
+ {
+  "line": 432,
+  "qa_status": "APPROVED"
+ }
+]

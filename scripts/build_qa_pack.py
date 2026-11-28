@@ -160,8 +160,17 @@ def main() -> int:
     existing = sorted(glob.glob(os.path.join(QA_DIR, "qa_*.json")))
     start = args.start_index
     if start < 0:
-        start = len(existing)
-        for p in existing:  # a fresh run replaces the previous worklist
+        # never reuse a number that already has a verdict file: merge_qa maps by name
+        used = []
+        for pat in (os.path.join(QA_DIR, "qa_*.json"),
+                    os.path.join(PATCHES, "qa_verdicts", "qa_*.json")):
+            for f in glob.glob(pat):
+                try:
+                    used.append(int(os.path.basename(f)[3:-5]))
+                except ValueError:
+                    pass
+        start = (max(used) + 1) if used else 0
+        for p in existing:  # a fresh run replaces the previous worklist files
             os.remove(p)
     elif start == 0:
         for p in existing:
