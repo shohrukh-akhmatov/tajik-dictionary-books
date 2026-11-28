@@ -1,0 +1,37 @@
+# Data-extraction artefacts
+# The reproducer scripts live in scripts/ and ARE tracked; their large outputs are not.
+# Re-create everything with:
+#   python scripts/phase0_guardrails.py
+#   python scripts/extract_muller_2007.py
+#   python scripts/extract_farhangi_2006.py
+#   python scripts/extract_supporting.py
+#   python scripts/build_trilingual_shards.py
+#   python scripts/preclassify.py
+#   python scripts/build_review_chunks.py
+
+# Regenerable from the source books with pip-installed pypdfium2
+extracted/*.json
+extracted/*.txt
+
+# Rebuildable intermediate: 93 shards repacked from the CSV + extracted/
+extracted/shards/
+
+# Review work queue and packing; rebuildable from the shards
+extracted/patches/preclass.json
+extracted/patches/review_queue.json
+extracted/patches/bridge_homographs.json
+extracted/patches/review_chunks/
+
+# Snapshots of data/source/dictionary.csv + dictionary.sqlite, restorable from git
+extracted/backup/
+
+# KEEP (small, hand-authored, not regenerable):
+#   extracted/*_stats.json          extraction statistics / quality-gate results
+#   extracted/baseline/             entry-id baseline + headword id map
+#   extracted/patches/*_stats.json
+#   extracted/patches/verdicts/     agent audit output (work in progress)
+#   extracted/audit_report.md
+
+# Python
+__pycache__/
+*.pyc

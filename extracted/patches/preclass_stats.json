@@ -1,0 +1,22 @@
+{
+ "built_at": "2026-11-28T07:16:13+00:00",
+ "rows": 18487,
+ "tiers": {
+  "A_AUTO_OK": 7783,
+  "B_REVIEW_HIGH": 5202,
+  "C_REVIEW_LOW": 4225,
+  "D_REVIEW_HOMOGRAPH": 1277
+ },
+ "signals": {
+  "sense_count_mismatch": 6872,
+  "no_tj_ru_source": 4172,
+  "muller_only_end": 3830,
+  "verb_stem_only": 1074,
+  "no_evidence": 296,
+  "verb_without_to": 2
+ },
+ "review_queue": 7747,
+ "bridge_homograph_cases": 1277,
+ "control_sample_rate": 0.05,
+ "low_sample_rate": 0.2
+}
