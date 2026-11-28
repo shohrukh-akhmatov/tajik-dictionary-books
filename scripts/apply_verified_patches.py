@@ -31,12 +31,8 @@ import sys
 from collections import Counter
 from datetime import datetime, timezone
 
-EXT = r"D:\Projects\booksofdictionary\extracted"
-PATCH_DIR = os.path.join(EXT, "patches")
-BACKUP = os.path.join(EXT, "backup")
+from config import EXT, PATCHES as PATCH_DIR, BACKUP, IOS_CSV, AND_CSV
 
-IOS_CSV = r"D:\Projects\tajikdictionaryios\data\source\dictionary.csv"
-AND_CSV = r"D:\Projects\tajikdictionaryandroid\data\source\dictionary.csv"
 
 PATCHABLE = ("pos", "ru", "en", "topic", "example_tg", "example_ru", "example_en")
 VALID_POS = {"n", "v", "adj", "adv", "pron", "num", "prep", "conj", "intj", "part", "phr"}

@@ -1,0 +1,86 @@
+[
+ {
+  "line": 12111,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12131,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12150,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12256,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12268,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12336,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12346,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12349,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12355,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12360,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12370,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12372,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12394,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12434,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12446,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12499,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: ru item2 «инструкция» is paired with en item2 «guide» (mru: инструкция = instructions, directions; the 'instruction' gloss sits at en item4, so the flat lists are misaligned), and en «handbook; guide; manual» appear in no body — mru glosses «руководство (письменное)» only as 'guidance, leadership', so those three items are unattested."
+ },
+ {
+  "line": 12533,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12542,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12553,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12565,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: the saym_2006/osimi_1985 body (verbatim) reads '1. камедь; 2. пер. жёлтый; красноватый', but the row's ru sense1 «сандарак» / en «sandarac» appear in no embedded body; the attested sense «камедь» (gum) is missing and replaced by an untraceable botanical name."
+ }
+]

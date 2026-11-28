@@ -1,0 +1,122 @@
+[
+ {
+  "line": 16828,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "посвященный в тайну, знающий тайну (секрет); верный друг",
+  "en": "initiated into secret, knowing the secret; true friend",
+  "reason": "saym: «1. посвящённый в тайну, знающий тайну (секрет); 2. верный, задушевный друг» — 'секрет' is only the parenthetical gloss of sense 1, not a separate sense (ru had 4 items vs en 3). Merged to two parallel items, keeping the existing en wording."
+ },
+ {
+  "line": 16834,
+  "verdict": "OK",
+  "reason": "saym only cross-references 'см. саропо(й)', no contradicting body; mru: «сплошь entirely; everywhere» and «целиком wholly, entirely, completely» — en 'from head to foot; entirely' renders ru 'с головы до ног; сплошь; целиком' with сплошь/целиком collapsed to 'entirely'."
+ },
+ {
+  "line": 16942,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "горизонт; горизонты; страны света; внешний мир",
+  "en": "horizon; horizons; cardinal points; external world",
+  "reason": "mru: «страны ~а four cardinal points; ни за что на ~е not for the world» — 'страны света' is not 'countries of the world'. saym: «(мн. от уфуқ) страны (света); мир» confirms the sense. Fixed only en sense 3."
+ },
+ {
+  "line": 16959,
+  "verdict": "OK",
+  "reason": "ru/en are 6-for-6 parallel and supported: mru «оппортунизм opportunism», «лад harmony», «уживчивость easy disposition», men «concord n согласие, соглашение»; saym only cross-ref 'см. созишкорӣ'. No defect provable."
+ },
+ {
+  "line": 16983,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "некрасивый; неприятный на вид; непривлекательный внешне",
+  "en": "ugly; unpleasant in appearance; unattractive",
+  "reason": "mru: «некрасивый ugly», «неприятный unpleasant, disagreeable», «непривлекательный unattractive, un inviting»; men: «homely a простой, обыденный; домашний, уютный» — so en 'homely'/'unappealing' are not the glosses of these Russian senses."
+ },
+ {
+  "line": 16984,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "некрасивый; неприятный на вид; непривлекательный внешне",
+  "en": "ugly; unpleasant in appearance; unattractive",
+  "reason": "same block as line 16983: mru «некрасивый ugly», «неприятный unpleasant, disagreeable», «непривлекательный unattractive, un inviting»; men gives «homely a простой, обыденный; домашний, уютный», not 'некрасивый'."
+ },
+ {
+  "line": 16985,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "некрасивый; неприятный на вид; непривлекательный внешне",
+  "en": "ugly; unpleasant in appearance; unattractive",
+  "reason": "same block as lines 16983/16984: mru «некрасивый ugly», «неприятный unpleasant, disagreeable», «непривлекательный unattractive, un inviting»; men: «homely a простой, обыденный; домашний, уютный» — 'homely' unsupported here."
+ },
+ {
+  "line": 17010,
+  "verdict": "OK",
+  "reason": "saym: «причитание, оплакивание покойника» supports both ru items (плач по умершему = оплакивание покойника); mru «причитание lamentation, плач weeping»; en order (lamentation; keen) matches the two funeral-lament senses."
+ },
+ {
+  "line": 17040,
+  "verdict": "REVIEW",
+  "reason": "ru has 5 items vs en 4; en[1] 'fold' contradicts mru: «загиб 1 bend 2 разг. (преувеличение) exaggeration»; ru[4] искажение has no mru/men gloss; saym («1. отклонение от правильного пути; 2. загиб, перегиб») is too short to rebuild a fully book-backed parallel pair."
+ },
+ {
+  "line": 17063,
+  "verdict": "OK",
+  "reason": "ru/en 6-for-6 parallel; mru «взволнованный agitated, uneasy», «встревоженный alarmed», «неустроенный unsettled, not put on or der»; men «excited a возбужденный, взволнованный». saym only cross-ref 'см. парешонаҳвол'. No provable defect."
+ },
+ {
+  "line": 17065,
+  "verdict": "OK",
+  "reason": "identical block to line 17063: ru/en 6-for-6 parallel, mru «встревоженный alarmed», «неустроенный unsettled…», men «excited a возбужденный, взволнованный»; saym cross-ref only ('см. парешонаҳвол')."
+ },
+ {
+  "line": 17101,
+  "verdict": "OK",
+  "reason": "mru: «красноречивый eloquent», «остроумный witty», «ласковый в обращении affectionate, tender»; men: «smooth-tongued a сладкоречивый, льстивый». The two extra en items (affectionate; endearing) merely repeat the last ru sense; no wrong meaning."
+ },
+ {
+  "line": 17107,
+  "verdict": "OK",
+  "reason": "mru: «музыкант musician»; saym cross-ref 'см. ғижжакнавоз'. en 'musician playing ghijak' covers both ru items ('музыкант' and 'играющий на гиджаке'); no book evidence contradicts the row."
+ },
+ {
+  "line": 17115,
+  "verdict": "OK",
+  "reason": "ru/en content is faithful (last two ru items жаждущий / страдающий от жажды are synonyms sharing 'thirsty'); men «heartbroken a убитый горем; с разбитым сердцем» matches; mru has no conflicting entry. saym cross-ref only ('см. ҷигарреш')."
+ },
+ {
+  "line": 17174,
+  "verdict": "REVIEW",
+  "reason": "ru item 4 'недостаточной осведомлённости' is a dangling genitive fragment of item 3; ru[0] вынужденный vs en[0] 'not daring to tell' (mru: «вынужденный forced»); saym is only 'см. забонкӯтоҳ', so the correct pair cannot be settled from the books."
+ },
+ {
+  "line": 17191,
+  "verdict": "OK",
+  "reason": "saym: «1. получающий зарплату (жалованье); 2. живущий на определённый месячный оклад» supports the two ru items; en 'salaried; receiving a salary or pension' corresponds; mru returns nothing usable, but no book statement is contradicted."
+ },
+ {
+  "line": 17263,
+  "verdict": "REVIEW",
+  "reason": "en list is shifted: ru[2] необеспеченность vs en[2] 'bankruptcy' (mru: «необеспеченность precariousness; neediness»), ru[3..5] vs insecurity/joyless life/stinginess; last ru item 'отказ от обеспеченной жизни' (not in saym) has no mru/men gloss, so no full corrected pair is book-backed."
+ },
+ {
+  "line": 17288,
+  "verdict": "OK",
+  "reason": "ru/en 6-for-6 parallel; saym: «1. не боящийся бога; 2. безбожник; не верящий в бога; 3.богоотступник» supports senses 1-2 and 6; mru «богоотступник церк. apostate», «неверный … (изменивший) unfaithful» match en[5] and en[2]."
+ },
+ {
+  "line": 17304,
+  "verdict": "REVIEW",
+  "reason": "pos is adv but ru lists adjective senses (жалобный, недовольный, сетующий); en order not parallel — en[1] 'mournful' vs mru «недовольный discontented, dissatisfied»; cannot fix the en list without also fixing the mixed pos, and saym is only 'см. шикоятомез'."
+ },
+ {
+  "line": 17310,
+  "verdict": "OK",
+  "reason": "mru: «однокомнатный one-room», «однозначный1 мат. simple»; men: «unambiguous a недвусмысленный»; ru/en 4-for-4 parallel and saym cross-ref 'см. якҳуҷрагӣ' does not contradict. Odd but book-verbatim and unattributable as an error."
+ },
+ {
+  "line": 17343,
+  "verdict": "OK",
+  "reason": "saym: «1. очевидно, несомненно; возможно, повидимому, должно быть» supports ru senses 1-4; mru «очевидно evidently, apparently», «несомненно undoubtedly», «возможно possibly»; en drops a separate 'probably' for должно быть but no disclosed meaning is wrong."
+ }
+]

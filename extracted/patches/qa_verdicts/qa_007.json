@@ -1,0 +1,88 @@
+[
+ {
+  "line": 8160,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "leaving it untouched kept a sense-order defect: item 5 ru 'вид' is paired with en 'loveliness' and item 6 'миловидность' with 'beauty', but mru gives вид 'aspect, look, appearance, air, view' (no beauty word) and миловидность 'prettiness'; the en list carries only face/image/appearance/look for the five look-senses лицо/образ/наружность/внешность/вид, so item i of ru does not match item i of en."
+ },
+ {
+  "line": 8163,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8418,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8517,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8518,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8527,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8613,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8657,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8695,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8822,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8827,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8837,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8852,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "row is cross-paired and was left untouched: mru введение = 'introduction, preface' and установление = 'establishment', yet en item 3 is 'implementation' and item 4 'imposition' (men imposition = 'наложение, возложение; обложение, налог'), while the attested 'introduction' sits at item 5; ru item 4 'установление' is also not a sense saym gives for ҷоришавӣ (saym 2: проведение в жизнь, введение в практику, осуществление)."
+ },
+ {
+  "line": 8880,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8904,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9067,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "en items 2-3 are swapped against ru: mru квинтэссенция = 'quintessence' is ru item 3, but 'quintessence' is en item 2 paired with ru 'отборная часть' (saym: лучшая, отборная часть), and 'elite' (en item 3) is paired with 'квинтэссенция'; item i of ru still does not match item i of en."
+ },
+ {
+  "line": 9077,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9114,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9191,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9293,
+  "qa_status": "APPROVED"
+ }
+]

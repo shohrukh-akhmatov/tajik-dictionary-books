@@ -1,0 +1,86 @@
+[
+ {
+  "line": 13704,
+  "verdict": "OK"
+ },
+ {
+  "line": 13736,
+  "verdict": "REVIEW",
+  "reason": "saym: КОРОЗМОӢ «знание дела, опытность; квалификация; профессионализм» — no 'проверка' and no 'в работе'; ru gives 5 items but en only 4, en 'at work' is the sole counterpart of 'в работе', and mru['проверка'] is a different sense (verification; examination). No unambiguous book-backed pair without guessing the source of the extra glosses."
+ },
+ {
+  "line": 13792,
+  "verdict": "REVIEW",
+  "reason": "saym: ҒАЙРИМАТЛУБ «1. нежелательный; неприемлемый; 2. ненужный; неуместный» — no 'не по душе', no 'опасный'; counts differ (6 ru vs 5 en) and en order is shifted ('неуместный' paired with 'dangerous', 'ненужный' with 'odious'); en 'odious' appears in no embedded body."
+ },
+ {
+  "line": 13823,
+  "verdict": "OK"
+ },
+ {
+  "line": 13824,
+  "verdict": "OK"
+ },
+ {
+  "line": 13884,
+  "verdict": "OK"
+ },
+ {
+  "line": 13927,
+  "verdict": "OK"
+ },
+ {
+  "line": 13950,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "не имеющий мелких костей (о рыбе); безостый (о злаках); неколкий, неколючий (о словах); мягкий по характеру; легко поддающийся уговорам",
+  "en": "without bones (e.g. a fish); awnless (cereals); not prickly; soft; easily persuaded",
+  "reason": "saym: БЕҚИЛТИҚ «…3. пер. неколкий, неколючий (о словах); 4. пер. мягкий, податливый, послушный (о ком-л.)» — sense 3 is one book item, but ru split it into two, so ru (6) and en (5) fell out of step ('soft' sat on 'неколючий', 'easily persuaded' on 'мягкий по характеру'); merged to restore parallel order."
+ },
+ {
+  "line": 13968,
+  "verdict": "OK"
+ },
+ {
+  "line": 13969,
+  "verdict": "OK"
+ },
+ {
+  "line": 13989,
+  "verdict": "REVIEW",
+  "reason": "saym: БОҚУВВАТӢ «1. сила, мощь; 2. стойкость; твёрдость» — no 'крепость'/'питательность', and en 'fortress' is the wrong Muller sense for this 'крепость' (mru: крепость воен. fortress; (сила) strength, i.e. here 'firmness'). No book-attested English for 'стойкость/твёрдость' is embedded, so no corrected pair can be formed."
+ },
+ {
+  "line": 14017,
+  "verdict": "OK"
+ },
+ {
+  "line": 14069,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "мешать; чинить препятствия; озадачивать; ставить в тупик",
+  "en": "to interfere; to cause obstacles; to perplex; to nonplus",
+  "reason": "saym: ДАРМОНОНДАН «1. мешать, чинить препятствия; 2. озадачивать, ставить в тупик» — exactly these four Russian glosses, matching the four en items. 'перемешать' comes from the other Muller homograph (mru: помешать1 (размешать) stir) and 'помешать' has no en item, so both were removed (6 ru -> 4)."
+ },
+ {
+  "line": 14135,
+  "verdict": "REVIEW",
+  "reason": "saym: ЗАБОНДАРОЗ «1. с длинным языком; 2. уверенный в своей правоте; языкастый» — the leading ru 'ничем себя не опорочивший; незапятнанный; своё превосходство перед другими' and their en items are in none of the books; pos n also conflicts with the adjectival book glosses. A correct en for 'языкастый/с длинным языком' is not embedded."
+ },
+ {
+  "line": 14157,
+  "verdict": "OK"
+ },
+ {
+  "line": 14169,
+  "verdict": "OK"
+ },
+ {
+  "line": 14182,
+  "verdict": "PATCH",
+  "pos": "prep",
+  "ru": "кроме; помимо; исключая; за исключением",
+  "en": "except; besides; excluding; with the exception of",
+  "reason": "saym: ИЛЛО «кроме, помимо; исключая; за исключением; ~ ту кроме тебя; ва ~ иначе, а не то» (osi identical) — the books know only the 'except' meaning, so ru 'до' / en 'before' are unsupported: mru['до'] is only 'до1 муз. do' (piv also had до2 'before'), a Russian homograph with no Tajik link. ru/en replaced with the book glosses."
+ }
+]

@@ -1,0 +1,258 @@
+[
+ {
+  "line": 16532,
+  "tg": "нопайдо",
+  "pos": "adj",
+  "verdict": "OK"
+ },
+ {
+  "line": 16579,
+  "tg": "чашмдид",
+  "pos": "adj",
+  "verdict": "OK"
+ },
+ {
+  "line": 16588,
+  "tg": "шаъшаапош",
+  "pos": "adj",
+  "verdict": "OK"
+ },
+ {
+  "line": 16599,
+  "tg": "ҳиндувона",
+  "pos": "adj",
+  "verdict": "OK"
+ },
+ {
+  "line": 16605,
+  "tg": "ҷилвагоҳ",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 16626,
+  "tg": "вайрона",
+  "pos": "n",
+  "verdict": "PATCH",
+  "reason": "muller: место (no homograph split — pivot 'место' bodies are idiom fragments, ru gloss is the anchor); saym: вайрона = развалины, руины; опустошённое место. ru items 1-2 are one sense split on '; '; en item 2 'destroyed' is an adjective, not the noun sense of руины.",
+  "ru": "развалины, руины; опустошённое место",
+  "en": "ruins; ruined place"
+ },
+ {
+  "line": 16635,
+  "tg": "даштрӯя",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 16645,
+  "tg": "забондон",
+  "pos": "adj",
+  "verdict": "OK"
+ },
+ {
+  "line": 16666,
+  "tg": "маслиҳатандеш",
+  "pos": "adj",
+  "verdict": "OK"
+ },
+ {
+  "line": 16695,
+  "tg": "пуштора",
+  "pos": "n",
+  "verdict": "PATCH",
+  "reason": "muller: на (preposition, not a homograph — junk body); anchor is ru+saym: saym: пуштора = ноша, груз (на спине); вьюк; вязанка дров. en 'bundle' keeps only the вязанка sense and drops ноша/груз (на спине); ru items 1-2 are one sense split on '; '.",
+  "ru": "ноша, носимая на спине; вязанка",
+  "en": "load carried on the back; bundle"
+ },
+ {
+  "line": 16729,
+  "tg": "хӯлагин",
+  "pos": "adj",
+  "verdict": "OK"
+ },
+ {
+  "line": 16738,
+  "tg": "яхмолак",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 16744,
+  "tg": "қумзор",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 16747,
+  "tg": "қуроқӣ",
+  "pos": "adj",
+  "verdict": "OK"
+ },
+ {
+  "line": 16748,
+  "tg": "ҳамрангӣ",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 16760,
+  "tg": "абҷад",
+  "pos": "n",
+  "verdict": "PATCH",
+  "reason": "muller: счёт (empty body) / по (preposition, not a homograph); anchor is saym: абджад (система счёта, основанная на числовом значении букв арабского алфавита); ҳисоби абджад = счёт по абджаду. ru garbled by a Tajik residue ('хисоби -счёт по абджаду') and en 'abjad' drops the second sense.",
+  "ru": "абджад (система счёта по числовому значению букв арабского алфавита); счёт по абджаду",
+  "en": "abjad (letter-numeral counting system); counting by abjad"
+ },
+ {
+  "line": 16778,
+  "tg": "даҳанбанд",
+  "pos": "n",
+  "verdict": "PATCH",
+  "reason": "muller: из (preposition, not a homograph); anchor is saym: даҳанбанд = 1. намордник; 2. кляп; 3. верёвка, стягивающая отверстие (мешка, сумки). en keeps only the rope sense and drops намордник; ru items 1-2 are one sense split on '; '.",
+  "ru": "верёвка, стягивающая отверстие (мешка, сумки); плетёный из тростника намордник",
+  "en": "rope tightening the opening (of a bag); muzzle plaited from reeds"
+ },
+ {
+  "line": 16847,
+  "tg": "талхак",
+  "pos": "adj",
+  "verdict": "REVIEW",
+  "reason": "Evidence conflicts: saym says талхак 2. = колоцинт, колоквит (colocynth), but ru says 'вид очень горькой травы; горчак' and en offers 'bitterling; smartweed' (bitterling is a fish; горчак names both a plant and a fish). Muller 'вид' = вид1 aspect/species vs вид2 (to pretend) — no split settles the plant name. Needs a botanical source check."
+ },
+ {
+  "line": 16890,
+  "tg": "ҷаҳонтоб",
+  "pos": "adj",
+  "verdict": "OK"
+ },
+ {
+  "line": 16926,
+  "tg": "мадфан",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 16935,
+  "tg": "назарфиребӣ",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 16957,
+  "tg": "сарпиёз",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 17081,
+  "tg": "торнавоз",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 17104,
+  "tg": "яктинӣ",
+  "pos": "adj",
+  "verdict": "OK"
+ },
+ {
+  "line": 17108,
+  "tg": "ғуломвор",
+  "pos": "adv",
+  "verdict": "OK"
+ },
+ {
+  "line": 17146,
+  "tg": "гулбон",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 17156,
+  "tg": "дӯшоб",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 17158,
+  "tg": "иснод",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 17279,
+  "tg": "уқобона",
+  "pos": "adv",
+  "verdict": "OK"
+ },
+ {
+  "line": 17287,
+  "tg": "хонапулӣ",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 17308,
+  "tg": "яккилограммӣ",
+  "pos": "adj",
+  "verdict": "OK"
+ },
+ {
+  "line": 17342,
+  "tg": "ҳамкасб",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 17345,
+  "tg": "ҳамшаҳрӣ",
+  "pos": "adj",
+  "verdict": "OK"
+ },
+ {
+  "line": 17519,
+  "tg": "дудмон",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 17534,
+  "tg": "зиё",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 17554,
+  "tg": "илтизом",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 17563,
+  "tg": "инс",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 17571,
+  "tg": "иршод",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 17581,
+  "tg": "истишора",
+  "pos": "n",
+  "verdict": "OK"
+ },
+ {
+  "line": 17611,
+  "tg": "корафтода",
+  "pos": "adj",
+  "verdict": "PATCH",
+  "reason": "muller: по (preposition, not a homograph); anchor is saym: корафтода = 1. нуждающийся в ком-л., чём-л.; 2. испытавший сам, переживший сам. en 'in need of experienced' is ungrammatical and fuses two ru senses, losing items 3-4 (знающий по собственному опыту; бывалый).",
+  "ru": "нуждающийся; испытавший; знающий по собственному опыту; бывалый",
+  "en": "in need (of somebody or something); having gone through it oneself; knowing from one's own experience; worldly-wise"
+ }
+]

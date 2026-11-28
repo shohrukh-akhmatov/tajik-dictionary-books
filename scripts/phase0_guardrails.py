@@ -12,21 +12,13 @@ import subprocess
 import sys
 from datetime import datetime, timezone
 
-EXT = r"D:\Projects\booksofdictionary\extracted"
+from config import (EXT, IOS, AND, IOS_CSV, AND_CSV, IOS_SUP, AND_SUP, IOS_DB, AND_DB)
 BACKUP = os.path.join(EXT, "backup")
 BASELINE = os.path.join(EXT, "baseline")
 SHARDS = os.path.join(EXT, "shards")
 PATCHES = os.path.join(EXT, "patches")
 
-IOS = r"D:\Projects\tajikdictionaryios"
-AND = r"D:\Projects\tajikdictionaryandroid"
 
-IOS_CSV = os.path.join(IOS, r"data\source\dictionary.csv")
-AND_CSV = os.path.join(AND, r"data\source\dictionary.csv")
-IOS_SUP = os.path.join(IOS, r"data\source\dictionary_supplement.csv")
-AND_SUP = os.path.join(AND, r"data\source\dictionary_supplement.csv")
-IOS_DB = os.path.join(IOS, r"TajikDictionary\Resources\dictionary.sqlite")
-AND_DB = os.path.join(AND, r"app\src\main\assets\dictionary.sqlite")
 
 
 def sha256(path):

@@ -1,0 +1,220 @@
+[
+ {
+  "line": 6545,
+  "tg": "барқад",
+  "verdict": "OK"
+ },
+ {
+  "line": 6554,
+  "tg": "бачабонӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 6725,
+  "tg": "ваҷҳ",
+  "verdict": "OK"
+ },
+ {
+  "line": 6754,
+  "tg": "гарданпеч",
+  "verdict": "OK"
+ },
+ {
+  "line": 6786,
+  "tg": "гулшан",
+  "verdict": "OK"
+ },
+ {
+  "line": 6792,
+  "tg": "гуногуншакл",
+  "verdict": "PATCH",
+  "ru": "разнообразный; разной формы; разный по форме; разнокалиберный; многообразный",
+  "en": "varied; multiform; of different form; of different calibres; diverse",
+  "reason": "muller ru-en: разный = different; разнокалиберный = of different calibres; многообразный = varied. en item 3 'of different calibres' is the rendering of ru item 4 (разнокалиберный) and was misplaced onto ru item 3 (разный по форме); inserted 'of different form'; saym: гуногуншакл = разнообразный; многообразный; разной формы."
+ },
+ {
+  "line": 6827,
+  "tg": "дасткаҷ",
+  "verdict": "OK"
+ },
+ {
+  "line": 6929,
+  "tg": "духтарона",
+  "verdict": "OK"
+ },
+ {
+  "line": 6964,
+  "tg": "зарбдорона",
+  "verdict": "REVIEW",
+  "reason": "ru has four items (ударно; по-ударному; ударный; передовой) but en only two ('at a higher tempo; high-powered'), and muller ru-en has no ударно/по-ударному entry; saym: зарбдорона = ударно, по-ударному; ударный, передовой — 'at a higher tempo' is not book-attested."
+ },
+ {
+  "line": 7028,
+  "tg": "инсонвор",
+  "verdict": "OK"
+ },
+ {
+  "line": 7047,
+  "tg": "ирқ",
+  "verdict": "PATCH",
+  "ru": "раса; род; происхождение; порода",
+  "en": "race; kin; origin; breed",
+  "reason": "muller: род = 'family, generation, kin, tribe, clan; genus; blood, stock', with 'грам. gender' as a labelled grammatical sense only; Tajik ирқ has the lineage sense, not the grammatical one. saym: ирқ = раса; род; происхождение; порода. en item 2 'gender' is the gram. sense leak — replaced by 'kin'."
+ },
+ {
+  "line": 7054,
+  "tg": "истгоҳ",
+  "verdict": "OK"
+ },
+ {
+  "line": 7107,
+  "tg": "кайҳон",
+  "verdict": "OK"
+ },
+ {
+  "line": 7118,
+  "tg": "калонсол",
+  "verdict": "OK"
+ },
+ {
+  "line": 7137,
+  "tg": "касодӣ",
+  "verdict": "PATCH",
+  "ru": "затишье; застой; застой в торговле; отсутствие спроса на товары; кризис в торговле",
+  "en": "calm; stagnation; stagnation in trade; lack of demand for goods; crisis in trade",
+  "reason": "muller ru-en: затишье = calm; застой = stagnation; отсутствие 2 (неимение) = lack (of); спрос = demand; кризис = crisis. ru item 4 «отсутствие спроса на товары» had no English and «crisis in trade» was pulled up into its slot; saym: касодӣ = затишье, застой; застой в торговле, отсутствие спроса."
+ },
+ {
+  "line": 7291,
+  "tg": "мазор",
+  "verdict": "OK"
+ },
+ {
+  "line": 7293,
+  "tg": "маишат",
+  "verdict": "OK"
+ },
+ {
+  "line": 7314,
+  "tg": "мармарин",
+  "verdict": "OK"
+ },
+ {
+  "line": 7320,
+  "tg": "маскан",
+  "verdict": "OK"
+ },
+ {
+  "line": 7428,
+  "tg": "муздурӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 7430,
+  "tg": "музтар",
+  "verdict": "OK"
+ },
+ {
+  "line": 7455,
+  "tg": "мурургоҳ",
+  "verdict": "PATCH",
+  "ru": "место перехода; переход",
+  "en": "crossing place; passage",
+  "reason": "muller: переход 1 passage; воен. march 2 (превращение) transition; conversion. мурургоҳ is a place noun (saym: переход, место перехода), so it takes переход sense 1 'passage' (place of crossing), not the abstract marked sense 2 'transition'."
+ },
+ {
+  "line": 7521,
+  "tg": "назр",
+  "verdict": "OK"
+ },
+ {
+  "line": 7550,
+  "tg": "нақб",
+  "verdict": "OK"
+ },
+ {
+  "line": 7651,
+  "tg": "обнусӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 7652,
+  "tg": "ободонӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 7668,
+  "tg": "одамизод",
+  "verdict": "OK"
+ },
+ {
+  "line": 7712,
+  "tg": "офтобӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 7790,
+  "tg": "подшоҳона",
+  "verdict": "OK"
+ },
+ {
+  "line": 7947,
+  "tg": "сангбур",
+  "verdict": "OK"
+ },
+ {
+  "line": 8028,
+  "tg": "симобӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 8158,
+  "tg": "талха",
+  "verdict": "REVIEW",
+  "reason": "muller: вид = 'kind, sort, species (род, сорт)' — the Tajik gloss «вид очень горькой травы» is a kind of herb, but en item 2 'bitterling' is the fish sense of горчак; saym attests only желчь, so the plant sense cannot be settled from the books."
+ },
+ {
+  "line": 8200,
+  "tg": "таърихдон",
+  "verdict": "OK"
+ },
+ {
+  "line": 8202,
+  "tg": "таърихшинос",
+  "verdict": "OK"
+ },
+ {
+  "line": 8459,
+  "tg": "чайла",
+  "verdict": "OK"
+ },
+ {
+  "line": 8472,
+  "tg": "чархзанӣ",
+  "verdict": "REVIEW",
+  "reason": "ru item 4 «точка» is itself ambiguous (point vs. sharpening/точение), en item 4 'turning on a grindstone' corresponds to ru item 5 «точение на точильном камне», and saym lists only 'верчение, кружение, вращение; круговорот' and 'прогулка, гуляние' — evidence does not settle the intended sense."
+ },
+ {
+  "line": 8493,
+  "tg": "чоршанбе",
+  "verdict": "OK"
+ },
+ {
+  "line": 8500,
+  "tg": "чӯббандӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 8526,
+  "tg": "шашӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 8527,
+  "tg": "шева",
+  "verdict": "PATCH",
+  "ru": "манера; образ действия; способ; кокетство; грация",
+  "en": "manner; mode of action; way; coquetry; grace",
+  "reason": "muller ru-en: кокетство = coquetry; грация = grace; способ = way, method. en had 'method' (second sense of способ, ru item 3) pulled into the кокетство slot and 'coquetry' into the грация slot; saym: шева = манера, образ действия; способ; кокетство; грация."
+ }
+]

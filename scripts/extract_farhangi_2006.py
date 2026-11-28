@@ -33,12 +33,9 @@ import zipfile
 from collections import defaultdict
 from datetime import datetime, timezone
 
-OUT_DIR = r"D:\Projects\booksofdictionary\extracted"
+from config import EXT as OUT_DIR, ZIP_PATH, CLEAN_TXT, BASE_JSON
 os.makedirs(OUT_DIR, exist_ok=True)
 
-ZIP_PATH = r"D:\Projects\booksofdictionary\books\farhangi_tojiki_rusi.zip"
-CLEAN_TXT = r"D:\Projects\booksofdictionary\books\saymiddinov2006_clean.txt"
-BASE_JSON = r"D:\Projects\booksofdictionary\books\saymiddinov2006_tj-ru.json"
 
 TJL = "а-яёғӣқӯҳҷ"
 TJU = "А-ЯЁҒӢҚӮҲҶ"

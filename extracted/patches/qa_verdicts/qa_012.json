@@ -1,0 +1,18 @@
+[
+ {"line": 18264, "qa_status": "APPROVED"},
+ {"line": 18281, "qa_status": "APPROVED"},
+ {"line": 18305, "qa_status": "AMENDED", "code": "unsupported_translation",
+  "ru": "небо; небесный свод; судьба, рок; мир (вселенная)",
+  "en": "sky; firmament; fate; world (universe)",
+  "reason": "The realignment is right: the cited muller marker exists (muller_ru_en 'мир2 world, universe (вселенная)'), so 'world'/'universe' belong to 'мир', and old en item 4 'рок' was wrongly glossed 'world'. But the new gloss 'doom' appears in no embedded body: muller gives only 'рок fate' and 'судьба fate (fortune)', muller_en_ru has no 'doom', saym/osimi give 'судьба, рок' without English. Amended to the attested 'fate' and the book's own grouping (saym sense 3 'судьба, рок', sense 2 'мир, вселенная' = muller мир2 'world, universe'), which also removes the forced 1:1 split that produced the original misalignment. No ru gloss is dropped: both судьба and рок are kept, and 'universe' is retained for мир (вселенная)."},
+ {"line": 18309, "qa_status": "APPROVED"},
+ {"line": 18333, "qa_status": "APPROVED"},
+ {"line": 18350, "qa_status": "APPROVED"},
+ {"line": 18354, "qa_status": "APPROVED"},
+ {"line": 18368, "qa_status": "APPROVED"},
+ {"line": 18419, "qa_status": "APPROVED"},
+ {"line": 18442, "qa_status": "REJECTED", "code": "missed_defect",
+  "reason": "Leaving this row untouched kept a cross-paired English list: ru has two items ('переселение; отъезд') but en has three ('relocation; resettlement; departure'). Item 2 'отъезд' is paired with 'resettlement', which muller attests only under 'переселение' ('переселение migration, emigration, transmigration; ... resettlement'), while 'departure' (muller 'отъезд departure') is left with no ru counterpart. 'Переселение' is thus rendered twice and 'отъезд' once, in the wrong slot; e.g. ru 'переселение; отъезд' / en 'relocation, resettlement; departure'."},
+ {"line": 18443, "qa_status": "APPROVED"},
+ {"line": 18488, "qa_status": "APPROVED"}
+]

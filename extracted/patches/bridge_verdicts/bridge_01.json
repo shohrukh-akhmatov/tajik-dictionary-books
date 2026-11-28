@@ -1,0 +1,257 @@
+[
+ {
+  "line": 608,
+  "tg": "манзара",
+  "pivot": "вид",
+  "verdict": "OK"
+ },
+ {
+  "line": 700,
+  "tg": "узв",
+  "pivot": "орган",
+  "verdict": "OK"
+ },
+ {
+  "line": 803,
+  "tg": "занона",
+  "pivot": "по",
+  "verdict": "OK"
+ },
+ {
+  "line": 1296,
+  "tg": "киро",
+  "pivot": "за",
+  "verdict": "OK"
+ },
+ {
+  "line": 1311,
+  "tg": "мардона",
+  "pivot": "по",
+  "verdict": "OK"
+ },
+ {
+  "line": 1393,
+  "tg": "муфтхӯр",
+  "pivot": "на",
+  "verdict": "PATCH",
+  "ru": "живущий на чужой счёт; дармоед; паразит",
+  "en": "living at others' expense; sponger; parasite",
+  "reason": "muller: на (предлог; bodies are preposition idiom fragments), счёт (empty) — no homograph split applies; saym: муфтхӯр = живущий за чужой счёт; дармоед, паразит — дармоед is a person, so gerund 'bumming' is the wrong part of speech; 'sponger' is the attested sense"
+ },
+ {
+  "line": 1474,
+  "tg": "ногувор",
+  "pivot": "на",
+  "verdict": "PATCH",
+  "ru": "неприятный на вкус; неприятный; неутешительный",
+  "en": "unpleasant to the taste; unpleasant; unconsoling",
+  "reason": "muller: на (предлог; no homograph split, bodies are preposition idiom fragments); saym: ногувор = 1. неприятный на вкус 2. неприятный, неутешительный — en 'bitter' (горький) is not attested, and position 1 must carry 'на вкус'"
+ },
+ {
+  "line": 1507,
+  "tg": "ноҳақ",
+  "pivot": "по",
+  "verdict": "OK"
+ },
+ {
+  "line": 1512,
+  "tg": "обакӣ",
+  "pivot": "по",
+  "verdict": "OK"
+ },
+ {
+  "line": 1513,
+  "tg": "оббурда",
+  "pivot": "в",
+  "verdict": "OK"
+ },
+ {
+  "line": 1548,
+  "tg": "оштӣ",
+  "pivot": "мир",
+  "verdict": "OK"
+ },
+ {
+  "line": 1567,
+  "tg": "партав",
+  "pivot": "свет",
+  "verdict": "OK"
+ },
+ {
+  "line": 1685,
+  "tg": "сарчашма",
+  "pivot": "ключ",
+  "verdict": "OK"
+ },
+ {
+  "line": 1687,
+  "tg": "саф",
+  "pivot": "ряд",
+  "verdict": "OK"
+ },
+ {
+  "line": 1830,
+  "tg": "ҳамкор",
+  "pivot": "по",
+  "verdict": "OK"
+ },
+ {
+  "line": 2059,
+  "tg": "амн",
+  "pivot": "мир",
+  "verdict": "OK"
+ },
+ {
+  "line": 2219,
+  "tg": "аскарӣ",
+  "pivot": "по",
+  "verdict": "OK"
+ },
+ {
+  "line": 2221,
+  "tg": "асосан",
+  "pivot": "в",
+  "verdict": "OK"
+ },
+ {
+  "line": 2228,
+  "tg": "атлас",
+  "pivot": "атлас",
+  "verdict": "OK"
+ },
+ {
+  "line": 2306,
+  "tg": "бародарона",
+  "pivot": "по",
+  "verdict": "OK"
+ },
+ {
+  "line": 2613,
+  "tg": "гарданбанд",
+  "pivot": "на",
+  "verdict": "OK"
+ },
+ {
+  "line": 2660,
+  "tg": "гумбуррос",
+  "pivot": "от",
+  "verdict": "OK"
+ },
+ {
+  "line": 2703,
+  "tg": "дарахтзор",
+  "pivot": "место",
+  "verdict": "OK"
+ },
+ {
+  "line": 2725,
+  "tg": "дастнавис",
+  "pivot": "от",
+  "verdict": "OK"
+ },
+ {
+  "line": 2765,
+  "tg": "дидор",
+  "pivot": "вид",
+  "verdict": "PATCH",
+  "ru": "вид; лицо; внешность; наружность; свидание; встреча",
+  "en": "look; face; appearance; looks; date; meeting",
+  "reason": "muller: вид1 (look, appearance, view) is the live homograph here, not вид2 (to pretend); saym: дидор = вид, внешность, наружность; свидание, встреча — en position 4 'date' cannot render наружность; 'date' belongs to свидание (position 5) and 'appointment' is not встреча"
+ },
+ {
+  "line": 2815,
+  "tg": "дукаса",
+  "pivot": "по",
+  "verdict": "OK"
+ },
+ {
+  "line": 2821,
+  "tg": "дупо",
+  "pivot": "на",
+  "verdict": "OK"
+ },
+ {
+  "line": 2853,
+  "tg": "забона",
+  "pivot": "язык",
+  "verdict": "PATCH",
+  "ru": "язык (пламени); стрелка (весов)",
+  "en": "tongue (of fire); needle (of scales)",
+  "reason": "muller: язык (single homograph; bodies are idiom fragments such as '~ ему дается легко', '~ возможность') — no split applies; saym: забона = 1. язык (пламени) 2. стрелка (весов) 3. бородка ключа — en 'arrow' renders стрела, not 'стрелка (весов)' = needle/pointer"
+ },
+ {
+  "line": 2937,
+  "tg": "зулф",
+  "pivot": "на",
+  "verdict": "OK"
+ },
+ {
+  "line": 2947,
+  "tg": "идона",
+  "pivot": "по",
+  "verdict": "OK"
+ },
+ {
+  "line": 3050,
+  "tg": "камбағалона",
+  "pivot": "по",
+  "verdict": "OK"
+ },
+ {
+  "line": 3112,
+  "tg": "кокул",
+  "pivot": "в",
+  "verdict": "OK"
+ },
+ {
+  "line": 3156,
+  "tg": "коғазӣ",
+  "pivot": "из",
+  "verdict": "OK"
+ },
+ {
+  "line": 3179,
+  "tg": "кӯдакона",
+  "pivot": "по",
+  "verdict": "OK"
+ },
+ {
+  "line": 3256,
+  "tg": "мабраз",
+  "pivot": "место",
+  "verdict": "OK"
+ },
+ {
+  "line": 3257,
+  "tg": "мавзеъ",
+  "pivot": "место",
+  "verdict": "OK"
+ },
+ {
+  "line": 3265,
+  "tg": "мавҷ",
+  "pivot": "вал",
+  "verdict": "OK"
+ },
+ {
+  "line": 3363,
+  "tg": "мағриб",
+  "pivot": "место",
+  "verdict": "OK"
+ },
+ {
+  "line": 3365,
+  "tg": "мақом",
+  "pivot": "место",
+  "verdict": "PATCH",
+  "ru": "место; местопребывание; жилище; пост; ранг; чин",
+  "en": "place; location; house; post; rank; grade",
+  "reason": "muller: место (no homograph split — bodies are idiom fragments 'sore (tender) spot' / 'platitude, commonplace'); saym: мақом = место, местопребывание, жилище; пост, ранг, чин — en 'estate' (поместье/сословие) is not чин = official grade"
+ },
+ {
+  "line": 3376,
+  "tg": "маҳрамона",
+  "pivot": "по",
+  "verdict": "OK"
+ }
+]

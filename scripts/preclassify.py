@@ -32,12 +32,9 @@ import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 
-EXT = r"D:\Projects\booksofdictionary\extracted"
-SHARD_DIR = os.path.join(EXT, "shards")
-PATCH_DIR = os.path.join(EXT, "patches")
+from config import EXT, SHARDS as SHARD_DIR, PATCHES as PATCH_DIR, IOS_CSV as CSV_PATH
 os.makedirs(PATCH_DIR, exist_ok=True)
 
-CSV_PATH = r"D:\Projects\tajikdictionaryios\data\source\dictionary.csv"
 VALID_POS = {"n", "v", "adj", "adv", "pron", "num", "prep", "conj", "intj", "part", "phr"}
 SOVIET = re.compile(r"[цщыьЦЩЫЬ]")
 TJL = "а-яёғӣқӯҳҷ"

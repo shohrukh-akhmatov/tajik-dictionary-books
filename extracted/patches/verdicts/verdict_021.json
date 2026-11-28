@@ -1,0 +1,99 @@
+[
+ {
+  "line": 1427,
+  "verdict": "OK",
+  "reason": "saym: 1. вид, разновидность; род; сорт; категория; разряд; 2. способ, образ; mru: вид kind, sort, species; сорт sort, kind; род genus; men: species = вид, род, разновидность, порода. en is the matching flattened set, pos n correct."
+ },
+ {
+  "line": 1437,
+  "verdict": "REVIEW",
+  "reason": "saym/osi give only 1. вид, внешность; наружность; ~ доштан выглядеть; 2. кн. образец, пример; ru 'картина'/'пейзаж' and en 'picture'/'landscape' are not in the Tajik bodies (mru does give картина picture), and the book's 'образец, пример' sense is absent from both ru and en — no certain corrected pair from the truncated body."
+ },
+ {
+  "line": 1606,
+  "verdict": "OK",
+  "reason": "saym: 1. символический; символичный; 2. иносказательный, аллегорический; 3. (за)шифрованный; кодовый; mru: символический symbolic; иносказательный allegorical; загадочный mysterious; men: mysterious = таинственный — en matches sense for sense (иносказательный/аллегорический merge into 'allegorical'); pos adj correct."
+ },
+ {
+  "line": 1696,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "третий; в-третьих",
+  "en": "third; thirdly",
+  "reason": "mru: третий third; mru: в-третьих вводн. сл. thirdly, in the third place; saym: 1. третий; 2. втретьих. ru has two senses but en had only 'third', leaving the adverbial sense without Muller's 'thirdly'."
+ },
+ {
+  "line": 1709,
+  "verdict": "OK",
+  "reason": "saym: 1. соответствие; 2. согласие, мир; 3. компромисс; соглашение; mru: мир1 peace; лад harmony; men: conformity = соответствие; concord = согласие, соглашение — ru and en pair 1:1; pos n correct."
+ },
+ {
+  "line": 1713,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "годовой; годичный",
+  "en": "annual; yearly",
+  "reason": "saym: 1. годовой, годичный; ежегодный; 2. ежегодно; mru: годовой annual; годичный annual; men: yearly = ежегодный. The third pair 'на год / for a year' is built from the Muller preposition entries (mru['на год'] = the 'на' article body), not a sense; dropping it keeps ru/en parallel."
+ },
+ {
+  "line": 1758,
+  "verdict": "OK",
+  "reason": "saym: конец, исход, завершение, окончание; финал; эпилог; mru: окончание end; завершение completion; исход issue; result; men: completion = завершение, окончание — en end; ending; completion; conclusion; finale is the same sense set with окончание/концовка merged into 'ending'; pos n correct."
+ },
+ {
+  "line": 1811,
+  "verdict": "OK",
+  "reason": "saym: арест; тюремное заключение; нахождение под стражей; предварительное/пожизненное заключение; mru: арест arrest; заключение imprisonment; men: detention = задержание, заключение; imprisonment = заключение — ru/en sets parallel (изоляция→confinement, нахождение под стражей→custody); pos n correct."
+ },
+ {
+  "line": 1817,
+  "verdict": "OK",
+  "reason": "saym: животные; вьючные/домашние животные; mru: фауна fauna; men: fauna = фауна — ru 'животные; животный мир; фауна' and en 'animals; fauna' are the same set with items 1-2 merged; pos n correct."
+ },
+ {
+  "line": 1824,
+  "verdict": "OK",
+  "reason": "saym: [I] 1. кроткий; мягкий; добродушный; обходительный; 2. терпеливый; mru: добродушный good-natured; симпатичный nice; славный 2. разг. (хороший) nice — en good-natured/nice covers the character senses; culinary [II] is a separate homonym not claimed here; pos adj correct."
+ },
+ {
+  "line": 1872,
+  "verdict": "OK",
+  "reason": "saym: 1. общество; 2. разг. толпа, сборище; mru: среда1 (окружение) surroundings; environment; окружение environment; men: society = общество; environment = окружение, окружающая среда — ru/en society + environment set corresponds ('milieu' renders the same окружение sense); pos n correct."
+ },
+ {
+  "line": 1937,
+  "verdict": "REVIEW",
+  "reason": "en 'deva' for ru 'див' is unsupported (kak gives 'daeva'; deva is a Hindu deity) and 'ogre' contradicts mru: демон demon and men: fiend = дьявол, демон; ru also spells the same spirit twice ('див'/'дэв'). The 6 ru vs 6 en glosses cannot be paired 1:1 from the embedded books."
+ },
+ {
+  "line": 2027,
+  "verdict": "OK",
+  "reason": "saym: 1. сведущий; знающий дело; умелый; 2. деловой, предприимчивый; mru: сведущий versed (in), knowledgeable; компетентный competent; умелый skilful, competent; men: competent = компетентный; skilful = искусный, умелый — en competent; knowledgeable; skilful; experienced covers the same sense set; pos adj correct."
+ },
+ {
+  "line": 2090,
+  "verdict": "REVIEW",
+  "reason": "parallel mismatch: ru has 5 items (кусок; ломоть; обрывок; часть; взятка) but en has 6; mru: обрывок scrap and ломоть hunk, chunk; slice, yet en item 3 'slice' sits on 'обрывок' while 'scrap' is absent and 'hunk' is unpaired; mru/men give no body for 'часть' or 'взятка' to build a corrected pair."
+ },
+ {
+  "line": 2223,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "лошадка; вид длинного муравья; карусель",
+  "en": "little horse; a kind of ant; merry-go-round horse",
+  "reason": "sense order wrong: saym: 1. лошадка; 2. лошадка (игрушка); 3. конь, лошадь (на карусели); mru: карусель merry-go-round; men: horsy = конский, напоминающий грума (not 'лошадка'). en had 'horsy' on 'лошадка' and 'a kind of ant' on 'карусель'; realigned so item i matches ru item i."
+ },
+ {
+  "line": 2246,
+  "verdict": "OK",
+  "reason": "saym: [II] лицо, внешность, внешний вид, наружность; ~у башара лицо; физиономия; mru: физиономия physionomy; внешность exterior, appearance; men: appearance = (внешний) вид, наружность; look — en physiognomy/appearance/look covers ru 1-5 (items 3-5 merged); pos n correct."
+ },
+ {
+  "line": 2325,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "приношение в подарок; прощение; извинение; отпущение грехов",
+  "en": "offering a gift; forgiveness; excuse (apology); absolution",
+  "reason": "mru: прощение forgiveness, pardon; mru: извинение excuse; apology — 'absolution' glosses ru item 4 'отпущение грехов', not item 3 'извинение' (ru 4 items vs en 3), so en item 3 was misaligned and the 'извинение' sense had no English."
+ }
+]

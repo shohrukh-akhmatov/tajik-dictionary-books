@@ -27,10 +27,9 @@ import unicodedata
 from collections import defaultdict
 from datetime import datetime, timezone
 
-OUT_DIR = r"D:\Projects\booksofdictionary\extracted"
+from config import EXT as OUT_DIR, PDF_GLOB
 os.makedirs(OUT_DIR, exist_ok=True)
 
-PDF_GLOB = r"D:\Projects\booksofdictionary\books\*Big-English*"
 
 # 0-indexed page ranges (inclusive start, exclusive end) — PDF pages 10..669 / 674..1000 / 1001..1006
 EN_RU_RANGE = (9, 669)

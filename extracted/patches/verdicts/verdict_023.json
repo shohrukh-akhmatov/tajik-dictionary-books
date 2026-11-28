@@ -1,0 +1,117 @@
+[
+ {
+  "line": 3006,
+  "verdict": "REVIEW",
+  "reason": "parallel mismatch: ru 5 (конец; окончание; исход; завершение; заканчивание) vs en 3; mru gives окончание 1 termination; end (конец) 2 грам. ending, завершение completion, men outcome = результат, исход, so the en set is right but 'outcome'/'completion' sit one slot early and 'окончание'/'заканчивание' have no attested English (mru/men have no body for 'заканчивание')."
+ },
+ {
+  "line": 3072,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "щи; борщ",
+  "en": "cabbage soup; borscht",
+  "reason": "saym: щи; борщ (verbatim, exactly two senses); mru: щи cabbage soup; борщ borsch. ru's leading 'суп из капусты' is a definition of щи repeated before it, which pushed en 'borscht' onto 'щи'; dropping the duplicate restores 1:1 sense order."
+ },
+ {
+  "line": 3101,
+  "verdict": "OK",
+  "reason": "saym: поступок; деяние; действие; mru: поведение behaviour, conduct; обхождение manners; treatment; men: action = действие, поступок. ru 5 and en 5 pair item for item (поведение→behavior, обхождение→treatment, поступок→act, действие→action, образ действия→modus operandi); pos n."
+ },
+ {
+  "line": 3103,
+  "verdict": "OK",
+  "reason": "saym: см. киро I; меҳнати ~ наёмный труд; men: hire I n 1. наем, прокат; lease I v сдавать/брать внаем, в аренду; mru: плата payment; fare (за проезд). ru 5 = en 5 in order (наём→hire … плата за проезд→fare); mru 'прокат' is the tech homonym, 'rent' rests on men; pos n."
+ },
+ {
+  "line": 3111,
+  "verdict": "OK",
+  "reason": "saym: космос; вселенная; mru: мир2 world, universe (вселенная) — the correct homonym, not мир1 peace — and вселенная universe. ru 3 = en 3 (всё сущее→all things, мир→world, вселенная→universe); pos n."
+ },
+ {
+  "line": 3189,
+  "verdict": "REVIEW",
+  "reason": "ru 5 vs en 4, and 'ward' sits on 'чертог' although mru gives чертог chamber, palace (men 'ward' body is a broken parse); 'mansion' belongs to ru item 5 'особняк' (men: mansion = большой особняк, дворец); no Muller body for 'палата' to attest an English for it, so no complete corrected pair."
+ },
+ {
+  "line": 3195,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "доска; пластинка; дощечка; вывеска; заставка в книге; картина; вид",
+  "en": "board; plate; small plank; signboard; headpiece; picture; view",
+  "reason": "en was shifted one slot from item 3: mru: дощечка small plank, board; men: signboard n вывеска; men: headpiece n 4. заставка (в книге); mru: пластинка plate; saym: 3. картина; вид, панорама. Realigned so item i matches ru item i; 'вид' added from the saym body."
+ },
+ {
+  "line": 3254,
+  "verdict": "REVIEW",
+  "reason": "ru 4 items vs en 3: 'tube' sits on 'подушка в виде валика' instead of 'трубка'; mru has трубка pipe, подушка pillow; cushion, but no body for 'труба', 'валик' or 'продолговатый' (the entry is the adjective), so no attested English exists for ru item 2 and no corrected pair can be built."
+ },
+ {
+  "line": 3294,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "ключ; ресурс",
+  "en": "source; resource",
+  "reason": "mru: ресурс resource; mru: ключ2 (источник) spring; men: source n 2. ключ, источник. 'spring' is a rendering of 'ключ' (source sense), not of 'ресурс', so en item 2 was misaligned; 'resource' is the attested English of ru item 2 and 'source' of ru item 1."
+ },
+ {
+  "line": 3315,
+  "verdict": "REVIEW",
+  "reason": "ru 6 items vs en 4 and items 2-4 do not match: 'finish' sits on 'предельный счёт' and 'change' on 'место'; mru gives финиш спорт. finish and раз, but место body is the 'sore spot' homonym and there is no Muller body for 'смена', 'очередь' or 'предельный счёт', so no corrected pair is possible from the embedded books."
+ },
+ {
+  "line": 3323,
+  "verdict": "OK",
+  "reason": "saym: 1. этап; стадия; ступень; фаза; 2. привал, место остановки; mru: этап stage; ступень (стадия) stage; men: phase n = фаза, период, стадия; момент moment. ru 6 = en 6 and items 3-6 (ступень/стадия/место остановки/привал ≈ phase/stopping place/halt/road hotel) are near-synonym renderings of the same senses; pos n."
+ },
+ {
+  "line": 3341,
+  "verdict": "OK",
+  "reason": "saym: 1. особо, особенно, в особенности; специально; 2. исключительно; mru: особенно especially, particularly, in particular; mru: нарочно on purpose; mru: именно precisely, just; men: specially 1. специально 2. особенно. Every en item is an attested rendering of one of the ru senses (специально→specially, нарочно→on purpose, именно/в частности→specifically); pos adv."
+ },
+ {
+  "line": 3349,
+  "verdict": "OK",
+  "reason": "saym: место поклонения; храм; святилище; mru: храм temple; mru: церковь church. ru 3 = en 3 in order (место поклонения→place of worship, храм→temple, церковь→church); pos n."
+ },
+ {
+  "line": 3379,
+  "verdict": "OK",
+  "reason": "saym: кружок; собрание; круг; mru: салон salon; saloon; собрание 1 meeting; кружок circle; men: meeting place. ru 5 = en 5 (место собрания→meeting place, салон→salon, собрание→meeting, общество→society, кружок→circle); pos n."
+ },
+ {
+  "line": 3420,
+  "verdict": "OK",
+  "reason": "saym: см. мисин; mru: медный copper. en 'copper' is the correct English of adj 'медный'; ru's second item 'из меди' is a definition of the same adjectival sense, not a separate sense, so the 2→1 shape is not a missing meaning; pos adj."
+ },
+ {
+  "line": 3490,
+  "verdict": "OK",
+  "reason": "saym: общение, связь; одоби ~ этикет; mru: общение contact; компания company; men: communication n 1. сообщение; коммуникация; связь; life n жизнь. ru 4 = en 4 (общение→communication, жизнь в обществе→life in society, компания→company, общество→society); pos n."
+ },
+ {
+  "line": 3496,
+  "verdict": "REVIEW",
+  "reason": "adv row with 6 ru items (two of them adjectival glosses) vs 5 en, misaligned from item 2: 'extremely' sits on 'мертвецки' and 'to the limit' on 'крайне'; saym gives only 1. подобный мертвецу; 2. см. мурданивор, and mru/men have no body for 'мертвецки' or 'привал', so the shift cannot be repaired from the embedded books."
+ },
+ {
+  "line": 3548,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "окружение; среда; океан",
+  "en": "environment; surroundings; ocean",
+  "reason": "en item 2 'ocean' sat on ru 'среда'; mru: среда1 (окружение) surroundings; environment; mru: окружение 1 environment; mru: океан ocean; men: environment = окружение, окружающая среда. 'surroundings' pairs with 'среда' and 'ocean' with ru item 3 'океан'."
+ },
+ {
+  "line": 3589,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "место демонстрации; экран; место выставки; выставка; витрина",
+  "en": "place of demonstration; screen; place of exhibition; exhibition; showcase",
+  "reason": "ru 5 vs en 6 and en was shifted: 'show' (no mru/men body at all) sat on 'экран' while mru: экран (в кино) … wide screen; mru: выставка exhibition; mru: витрина shop window; showcase (музейная); saym: 1. выставка; место выставления. Dropping the unattested 'show' restores 1:1 order with 'showcase' on 'витрина'."
+ },
+ {
+  "line": 3735,
+  "verdict": "OK",
+  "reason": "saym: обычно, обыкновенно, по обыкновению; по привычке; mru: обычно usually; generally, commonly; (как правило) as a rule; men: usually adv обычно, обыкновенно; as usual. en's 6 items cover the same sense set as ru's 5 (обыкновенно≈habitually, как правило≈commonly/typically) and no en gloss misstates a ru sense; pos adv."
+ }
+]

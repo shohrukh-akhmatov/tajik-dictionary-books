@@ -1,0 +1,82 @@
+[
+ {
+  "line": 8737,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. несение, ношение; 2. перевозка, транспортировка; 3. груз (перевозимый), ноша; 4. беременность. ru 'вьюк; кладь; бремя; плод в утробе' unsupported and primary senses 1-2 omitted; no mru body for несение/перевозка, so no book-backed repair possible"
+ },
+ {
+  "line": 8822,
+  "verdict": "OK"
+ },
+ {
+  "line": 8827,
+  "verdict": "OK"
+ },
+ {
+  "line": 8852,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "течение; протекание; введение; установление; внедрение; проведение в жизнь",
+  "en": "current; stream; introduction; establishment; inculcation; implementation",
+  "reason": "mru: введение introduction, preface; установление establishment; внедрение inculcation - en was misaligned (введение paired with 'implementation', внедрение with 'introduction'); saym: 1. течение, протекание; 2. проведение в жизнь, введение в практику, so implementation belongs to проведение в жизнь"
+ },
+ {
+  "line": 8853,
+  "verdict": "OK"
+ },
+ {
+  "line": 8880,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "вещь, сданная на хранение; временный; непостоянный",
+  "en": "thing given to storage; temporary; unstable",
+  "reason": "saym: 1. вещь, сданная на хранение, на сбережение... либо во временное пользование. ru split that single sense at ';' (4 ru items vs 3 en) and misspelt 'непостоянный'; mru: временный temporary; provisional, men: temporary a временный confirm en item 2"
+ },
+ {
+  "line": 8882,
+  "verdict": "OK"
+ },
+ {
+  "line": 8904,
+  "verdict": "REVIEW",
+  "reason": "saym: [I] предлог, употр. как ба; [II] ширина; широта - 'грудь; бок; сторона; суша; земля; плод' not in body; ru 6 items vs en 5 (сторона unpaired); mru has bodies for грудь/бок/суша but no Tajik link to them"
+ },
+ {
+  "line": 8919,
+  "verdict": "OK"
+ },
+ {
+  "line": 8989,
+  "verdict": "OK"
+ },
+ {
+  "line": 9018,
+  "verdict": "OK"
+ },
+ {
+  "line": 9067,
+  "verdict": "OK"
+ },
+ {
+  "line": 9077,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. собрание, сбор, сход; 2. общество, общественность - ru 'окружение; среда' not in body; ru 3 items vs en 2 (mru: среда1 surroundings, environment; окружение 1 environment) so pairing cannot be settled"
+ },
+ {
+  "line": 9086,
+  "verdict": "OK"
+ },
+ {
+  "line": 9126,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. потерявший сознание, упавший в обморок; 2. пер. удивлённый, изумлённый, поражённый - ru 'несообразительный; бестолковый' / en 'slow-witted; stupid' absent from body; no mru body for изумлённый to build a repair"
+ },
+ {
+  "line": 9191,
+  "verdict": "OK"
+ },
+ {
+  "line": 9213,
+  "verdict": "OK"
+ }
+]

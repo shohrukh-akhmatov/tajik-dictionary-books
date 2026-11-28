@@ -1,0 +1,99 @@
+[
+ {
+  "line": 7386,
+  "verdict": "REVIEW",
+  "reason": "saym: '(сокр. от амир) 1. ист. мир (титул сайидов); 2. ист. мир (правитель области); 4. мэр' — ru 'мир' is that title sense, but mru has only мир1 peace, мир2 world, so en has no counterpart for it (3 ru vs 2 en); ru 'князь' is in no body. No book-attested parallel pair can be built."
+ },
+ {
+  "line": 7393,
+  "verdict": "REVIEW",
+  "reason": "saym: 'линейка; трафарет; шаблон' (osi identical) — ru 'транспарант из картона' is in no body and its mru hit is a truncated fragment ('транспарант (натянутая на раму'); saym's 'трафарет; шаблон' have no mru English, so no attested corrected pair exists."
+ },
+ {
+  "line": 7436,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "с мягким, покладистым характером",
+  "en": "with a mild, obliging character",
+  "reason": "saym: 'с мягким, покладистым характером' (osi identical) — one sense; the CSV split it at its internal comma into 'с мягким' / 'покладистым характером' and added 'мягкий; приятный в обращении человек', which no body contains. men: mild a 1. мягкий; obliging a обязательный, услужливый, любезный."
+ },
+ {
+  "line": 7447,
+  "verdict": "OK"
+ },
+ {
+  "line": 7463,
+  "verdict": "REVIEW",
+  "reason": "saym: '1. исключение из (общего) правила; 2. исключительный; особый, из ряда вон выходящий'; en is shifted against ru ('exceptional/extravagant' sit on 'исключительный/из ряда вон выходящий', 'excepting; except' have no ru partner), and 'экстравагантный; за исключением' are not saym senses, so the 6-item pair cannot be re-aligned from book evidence."
+ },
+ {
+  "line": 7526,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "впитывающий в себя влагу; гигроскопический",
+  "en": "absorbing moisture; hygroscopic",
+  "reason": "saym: 'впитывающий в себя влагу; гигроскопический; влагоёмкий' (osi identical) — 'сырой; влажный' are in no body for намкаш (the word names what draws moisture, not what is wet); mru: гигроскопический hygroscopic. Dropping the two unattested leading senses leaves a 1:1 attested pair."
+ },
+ {
+  "line": 7535,
+  "verdict": "OK"
+ },
+ {
+  "line": 7540,
+  "verdict": "REVIEW",
+  "reason": "saym is only 'см. насиб I' (cross-reference, no body), so 'часть; доля; порция; удел; судьба; участь' cannot be checked; ru has 6 items vs en 4 and mru's 'часть' hit is an interior/внутренний fragment, so no attested parallel pair can be built."
+ },
+ {
+  "line": 7564,
+  "verdict": "OK"
+ },
+ {
+  "line": 7633,
+  "verdict": "OK"
+ },
+ {
+  "line": 7653,
+  "verdict": "REVIEW",
+  "reason": "saym is only 'см. ободонӣ' (cross-reference, no body). mru: благоустройство 'organization of public services' does not support en 'well-being; improvement'; only 'процветание prosperity' is corroborated, and 'заселённость; населённое место' have no mru English."
+ },
+ {
+  "line": 7680,
+  "verdict": "OK"
+ },
+ {
+  "line": 7715,
+  "verdict": "OK"
+ },
+ {
+  "line": 7717,
+  "verdict": "OK"
+ },
+ {
+  "line": 7754,
+  "verdict": "OK"
+ },
+ {
+  "line": 7843,
+  "verdict": "OK"
+ },
+ {
+  "line": 7844,
+  "verdict": "OK"
+ },
+ {
+  "line": 7913,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "внесение в список; регистрация",
+  "en": "listing; registration",
+  "reason": "saym: '1. внесение в список, в реестр; регистрация; 2. фиксирование, фиксация' (osi identical) — 'печатание' is not a sense of сабт in any body, so its en 'printing' (mru: печатание printing) had no ru partner; the remaining pair is backed by mru: регистрация registration."
+ },
+ {
+  "line": 7957,
+  "verdict": "OK"
+ },
+ {
+  "line": 8042,
+  "verdict": "OK"
+ }
+]

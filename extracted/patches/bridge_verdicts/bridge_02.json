@@ -1,0 +1,192 @@
+[
+ {
+  "line": 3469,
+  "verdict": "OK"
+ },
+ {
+  "line": 3550,
+  "verdict": "OK"
+ },
+ {
+  "line": 3577,
+  "verdict": "OK"
+ },
+ {
+  "line": 3579,
+  "verdict": "OK"
+ },
+ {
+  "line": 3597,
+  "verdict": "OK"
+ },
+ {
+  "line": 3631,
+  "verdict": "PATCH",
+  "tg": "некӣ",
+  "pivot": "дело",
+  "ru": [
+   "доброта",
+   "благо",
+   "доброе дело",
+   "благодеяние",
+   "добро"
+  ],
+  "en": [
+   "kindness",
+   "good",
+   "good deed",
+   "benefaction",
+   "good"
+  ],
+  "reason": "muller: дело — единственное тело, только идиомы («то, ~ое»; «дело ~а боится»), омонимического раздела нет; en-элемент «ok» не подтверждён ни muller, ни saym (saym: некӣ = благо, доброе дело, благодеяние, добро) → благодеяние = benefaction",
+  "old_en": "kindness; good; good deed; ok",
+  "new_en": "kindness; good; good deed; benefaction; good"
+ },
+ {
+  "line": 3710,
+  "verdict": "OK"
+ },
+ {
+  "line": 3713,
+  "verdict": "OK"
+ },
+ {
+  "line": 3732,
+  "verdict": "OK"
+ },
+ {
+  "line": 3848,
+  "verdict": "PATCH",
+  "tg": "партия",
+  "pivot": "партия",
+  "ru": [
+   "партия (муз.)"
+  ],
+  "en": [
+   "part (musical)"
+  ],
+  "reason": "muller: партия2 … 4 муз. part — устойчивое сочетание «муз. part»; saym: партия = «муз. партия»; текущее en «party» реализует партия1 party, т.е. не тот омоним",
+  "old_en": "party",
+  "new_en": "part (musical)"
+ },
+ {
+  "line": 3856,
+  "verdict": "OK"
+ },
+ {
+  "line": 3892,
+  "verdict": "OK"
+ },
+ {
+  "line": 3991,
+  "verdict": "OK"
+ },
+ {
+  "line": 4067,
+  "verdict": "OK"
+ },
+ {
+  "line": 4089,
+  "verdict": "OK"
+ },
+ {
+  "line": 4143,
+  "verdict": "OK"
+ },
+ {
+  "line": 4231,
+  "verdict": "OK"
+ },
+ {
+  "line": 4239,
+  "verdict": "OK"
+ },
+ {
+  "line": 4266,
+  "verdict": "OK"
+ },
+ {
+  "line": 4321,
+  "verdict": "OK"
+ },
+ {
+  "line": 4401,
+  "verdict": "OK"
+ },
+ {
+  "line": 4420,
+  "verdict": "OK"
+ },
+ {
+  "line": 4473,
+  "verdict": "OK"
+ },
+ {
+  "line": 4474,
+  "verdict": "OK"
+ },
+ {
+  "line": 4528,
+  "verdict": "OK"
+ },
+ {
+  "line": 4563,
+  "verdict": "OK"
+ },
+ {
+  "line": 4612,
+  "verdict": "OK"
+ },
+ {
+  "line": 4625,
+  "verdict": "OK"
+ },
+ {
+  "line": 4660,
+  "verdict": "OK"
+ },
+ {
+  "line": 4681,
+  "verdict": "OK"
+ },
+ {
+  "line": 4803,
+  "verdict": "OK"
+ },
+ {
+  "line": 4805,
+  "verdict": "OK"
+ },
+ {
+  "line": 4823,
+  "verdict": "OK"
+ },
+ {
+  "line": 4857,
+  "verdict": "OK"
+ },
+ {
+  "line": 4868,
+  "verdict": "OK"
+ },
+ {
+  "line": 4927,
+  "verdict": "OK"
+ },
+ {
+  "line": 4971,
+  "verdict": "OK"
+ },
+ {
+  "line": 4993,
+  "verdict": "OK"
+ },
+ {
+  "line": 5020,
+  "verdict": "OK"
+ },
+ {
+  "line": 5021,
+  "verdict": "OK"
+ }
+]

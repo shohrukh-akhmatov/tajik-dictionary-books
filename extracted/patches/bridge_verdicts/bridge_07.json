@@ -1,0 +1,219 @@
+[
+ {
+  "line": 14032,
+  "tg": "гирёндан",
+  "verdict": "OK"
+ },
+ {
+  "line": 14057,
+  "tg": "далолат",
+  "verdict": "OK"
+ },
+ {
+  "line": 14122,
+  "tg": "дунболадор",
+  "verdict": "OK"
+ },
+ {
+  "line": 14144,
+  "tg": "заранг",
+  "verdict": "OK"
+ },
+ {
+  "line": 14282,
+  "tg": "кунгура",
+  "verdict": "OK"
+ },
+ {
+  "line": 14289,
+  "tg": "кӯтал",
+  "verdict": "OK"
+ },
+ {
+  "line": 14334,
+  "tg": "малафа",
+  "verdict": "OK"
+ },
+ {
+  "line": 14390,
+  "tg": "мешӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 14400,
+  "tg": "модарона",
+  "verdict": "OK"
+ },
+ {
+  "line": 14424,
+  "tg": "мурғкабоб",
+  "verdict": "OK"
+ },
+ {
+  "line": 14502,
+  "tg": "нишемангоҳ",
+  "verdict": "PATCH",
+  "ru": "место, где сидят; место собраний, заседаний; уютное место; укромное место; балкон; беседка",
+  "en": "place where one sits; meeting place; cozy place; secluded place; balcony; summerhouse",
+  "reason": "muller: место (single entry, no homograph split - bodies are only the phrase fragments 'sore (tender) spot' / 'platitude'); saym: нишемангоҳ = место, где сидят; место собраний, заседаний; укромное место; балкон, беседка. en item 2 'mitting place' was a truncated non-word standing for 'meeting place' (ru 'заседаний') and en items 3-4 were shifted off the ru items; lists re-paralleled 6<->6."
+ },
+ {
+  "line": 14505,
+  "tg": "ниҳолзор",
+  "verdict": "PATCH",
+  "ru": "молодая роща; место, засаженное саженцами, молодыми деревцами; молодая поросль; заросли; питомник",
+  "en": "young grove; place planted with saplings and young trees; young growth; thickets; nursery",
+  "reason": "muller: место (single entry, no homograph split); saym: ниҳолзор = молодая роща; место, засаженное саженцами, молодыми деревцами; молодая поросль; заросли; рассадник, питомник. en items 3-6 were misaligned: 'young trees' stood for ru 'засаженное саженцами', 'thickets' for 'молодая поросль', 'nursery' for 'заросли'. Realigned; 'питомник' is attested by saym."
+ },
+ {
+  "line": 14564,
+  "tg": "офтоббаро",
+  "verdict": "OK"
+ },
+ {
+  "line": 14598,
+  "tg": "паҳлавонона",
+  "verdict": "OK"
+ },
+ {
+  "line": 14700,
+  "tg": "сайргоҳ",
+  "verdict": "OK"
+ },
+ {
+  "line": 14705,
+  "tg": "сангзор",
+  "verdict": "OK"
+ },
+ {
+  "line": 14865,
+  "tg": "тиллоӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 14887,
+  "tg": "турра",
+  "verdict": "OK"
+ },
+ {
+  "line": 14925,
+  "tg": "фақирона",
+  "verdict": "PATCH",
+  "ru": "бедно; по-нищенски; смирно; тихо; безобидно; бедный",
+  "en": "poorly; like a beggar; meekly; quietly; harmlessly; poor",
+  "reason": "muller: по (preposition entry, no homograph split); saym: фақирона = бедно, по-нищенски; смиренно, тихо, безобидно; бедный. en had 'harmlessly' in the ru 'тихо' slot and 'poor' in the ru 'безобидно' slot, so the adverbial senses were misplaced; items 3-5 corrected to meekly / quietly / harmlessly."
+ },
+ {
+  "line": 14941,
+  "tg": "фурудгоҳ",
+  "verdict": "OK"
+ },
+ {
+  "line": 14958,
+  "tg": "харобазор",
+  "verdict": "OK"
+ },
+ {
+  "line": 14971,
+  "tg": "хокрез",
+  "verdict": "OK"
+ },
+ {
+  "line": 15004,
+  "tg": "чинорӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 15082,
+  "tg": "ёнбош",
+  "verdict": "OK"
+ },
+ {
+  "line": 15161,
+  "tg": "ҳамарзиш",
+  "verdict": "OK"
+ },
+ {
+  "line": 15217,
+  "tg": "ҷогир",
+  "verdict": "OK"
+ },
+ {
+  "line": 15219,
+  "tg": "ҷомазеб",
+  "verdict": "OK"
+ },
+ {
+  "line": 15237,
+  "tg": "ӯҳдадор",
+  "verdict": "OK"
+ },
+ {
+  "line": 15454,
+  "tg": "гапфаҳм",
+  "verdict": "OK"
+ },
+ {
+  "line": 15811,
+  "tg": "музаккар",
+  "verdict": "OK"
+ },
+ {
+  "line": 15877,
+  "tg": "озмоишгоҳ",
+  "verdict": "PATCH",
+  "ru": "место проведения испытаний",
+  "en": "place of testing",
+  "reason": "muller: место (single entry, no homograph split); saym: озмоишгоҳ = место проведения испытаний; полигон. The English gloss 'laboratory' is unattested in both ru and saym - 'озмоишгоҳ' is a testing/proving ground, not a laboratory - so en is corrected to 'place of testing'."
+ },
+ {
+  "line": 16069,
+  "tg": "тамошогоҳ",
+  "verdict": "OK"
+ },
+ {
+  "line": 16180,
+  "tg": "чашмбанд",
+  "verdict": "OK"
+ },
+ {
+  "line": 16234,
+  "tg": "эҳдо",
+  "verdict": "PATCH",
+  "ru": "наставление на правильный путь; дарение; преподнесение",
+  "en": "guidance to the right path; gift; presentation",
+  "reason": "muller: на (preposition entry, no homograph split); saym: эҳдо = см. эъто 1 (дарение, преподнесение). ru item 1 'наставление на правильный путь' had no English counterpart while en item 1 'giving' merely duplicated 'gift'/'presentation' (ru дарение; преподнесение); item 1 corrected to 'guidance to the right path'."
+ },
+ {
+  "line": 16283,
+  "tg": "ҳаммартаба",
+  "verdict": "REVIEW",
+  "reason": "ru list is fragmented ('равный по сану; по чину; по должности') and en is both shorter (5 items) and shifted: 'title' glosses the ru fragment 'по чину', 'equal in value' sits in the 'по должности' slot and 'equal in knowledge' in the 'равный по достоинствам' slot; saym has 2 senses (равный по положению/сану/чину/должности; равный по достоинствам) but the printed ru items cannot be re-paired with confidence, so the intended alignment is not settled."
+ },
+ {
+  "line": 16284,
+  "tg": "ҳаммартабагӣ",
+  "verdict": "REVIEW",
+  "reason": "same defect as line 16283 in the noun: ru 'равенство по сану; по чину; по должности' is fragmented and en (5 items) is shifted - 'title' stands for the ru fragment 'по чину', 'equality in value' for 'по должности' and 'equality in knowledge' for 'равенство по достоинствам'; saym attests only 'равенство по положению/чину/сану/должности' and 'равенство по достоинствам', so the intended pairing is not settled."
+ },
+ {
+  "line": 16363,
+  "tg": "даридагӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 16393,
+  "tg": "миннат",
+  "verdict": "OK"
+ },
+ {
+  "line": 16471,
+  "tg": "шаҳриёна",
+  "verdict": "OK"
+ },
+ {
+  "line": 16523,
+  "tg": "матлаъ",
+  "verdict": "OK"
+ }
+]

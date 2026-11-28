@@ -35,3 +35,23 @@ extracted/backup/
 # Python
 __pycache__/
 *.pyc
+
+# Local virtualenv (pypdfium2 for the PDF extractor)
+.venv/
+
+# Deterministic-audit review queue (audit-derived, 32-row chunks)
+extracted/patches/review_chunks_v2/
+extracted/patches/review_queue_v2.json
+
+# QA/report scratch space
+extracted/patches/reports/
+extracted/patches/qa_*.json
+extracted/patches/bridge_*.json
+extracted/patches/examples_*.json
+extracted/patches/merged_verdicts.json
+.DS_Store
+
+# Regenerable work units and the large id-migration map
+extracted/patches/bridge_units/
+extracted/patches/qa_packs/
+extracted/migration/

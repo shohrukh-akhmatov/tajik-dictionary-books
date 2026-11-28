@@ -1,0 +1,220 @@
+[
+ {
+  "line": 153,
+  "tg": "дунё",
+  "verdict": "OK"
+ },
+ {
+  "line": 445,
+  "tg": "тарз",
+  "verdict": "OK"
+ },
+ {
+  "line": 470,
+  "tg": "шакл",
+  "verdict": "OK"
+ },
+ {
+  "line": 1844,
+  "tg": "ҳақиқатан",
+  "verdict": "OK"
+ },
+ {
+  "line": 3855,
+  "tg": "пахтагӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 4113,
+  "tg": "саросар",
+  "verdict": "PATCH",
+  "ru": "целиком; полностью; поголовно; с начала до конца; на ходу; мимоходом",
+  "en": "wholly; completely; without exception; from beginning to end; on the move; in passing",
+  "reason": "muller: до2 «1 before (перед)» (not до1 муз. do) — the \"until/before\" sense is right; but saym: саросар «1. целиком, полностью, поголовно; 2. с начала до конца, от края до края; 3. мимоходом, на ходу». ru items 5–6 are «на ходу; мимоходом», and en glossed them «from beginning to end; from end to end»; the adverbial \"in passing / on the move\" sense (saym 3) is missing, and \"one and all\" duplicates «поголовно»."
+ },
+ {
+  "line": 4179,
+  "tg": "симо",
+  "verdict": "OK"
+ },
+ {
+  "line": 4725,
+  "tg": "шамоил",
+  "verdict": "OK"
+ },
+ {
+  "line": 4745,
+  "tg": "шаттоҳ",
+  "verdict": "OK"
+ },
+ {
+  "line": 5988,
+  "tg": "минвол",
+  "verdict": "OK"
+ },
+ {
+  "line": 6131,
+  "tg": "садрнишин",
+  "verdict": "OK"
+ },
+ {
+  "line": 7306,
+  "tg": "манзар",
+  "verdict": "PATCH",
+  "ru": "место; мансарда; окошко мансарды; вид; облик; физиономия",
+  "en": "place; attic; attic window; look; appearance; physiognomy",
+  "reason": "muller: вид «aspect, look, appearance, air, view, prospect» and место (bodies are fragments «место sore (tender) spot», no split marker); saym: манзар «1. место, с которого открывается широкий горизонт; 2. мансарда; 3. окошко мансарды; 4. вид, облик, физиономия, лицо». ru item 1 «место» has no English gloss — en starts at «attic», so the list is shifted one position and \"place\" is missing."
+ },
+ {
+  "line": 7919,
+  "tg": "савоб",
+  "verdict": "OK"
+ },
+ {
+  "line": 8185,
+  "tg": "тасмагӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 12920,
+  "tg": "теғкашӣ",
+  "verdict": "REVIEW",
+  "reason": "en item «taking a battle» is not an English gloss, «setting out» conflicts with saym «2. пер. вступление в бой; нападение», and ru «выступление на бой» is itself doubtful; Muller gives only preposition fragments for из/на. Reconstruction not settled."
+ },
+ {
+  "line": 14299,
+  "tg": "лафз",
+  "verdict": "OK"
+ },
+ {
+  "line": 14545,
+  "tg": "оламгир",
+  "verdict": "OK"
+ },
+ {
+  "line": 14730,
+  "tg": "сахтрӯ",
+  "verdict": "OK"
+ },
+ {
+  "line": 14762,
+  "tg": "сиға",
+  "verdict": "PATCH",
+  "ru": "наклонение; форма для литья; форма; образ; вид; формула",
+  "en": "mood; mold for casting; form; image; kind; formula",
+  "reason": "muller: вид «… kind, sort, species (род, сорт)», образ «image; shape, form, figure»; saym: сиға «1. грам. наклонение; … 2. кн. форма; образ, вид; формула». ru item 1 «наклонение» is the grammatical mood, yet en puts «mold for casting» in that slot and never glosses \"mood\" at all."
+ },
+ {
+  "line": 14938,
+  "tg": "форидан",
+  "verdict": "PATCH",
+  "ru": "нравиться; быть по вкусу; приходиться по вкусу; идти на пользу; быть полезным; понравиться",
+  "en": "to please; to be to someone's liking; to suit someone's taste; to be of benefit; to be useful; to please",
+  "reason": "muller: pivots на/по carry only preposition fragments («по железной дороге to travel by train…»), no sense marker, so saym anchors the sense: форидан «1. нравиться, быть по вкусу, приходиться по вкусу; 2. идти на пользу, быть полезным». «нравиться» is intransitive (the thing is pleasing), so en «to like» inverts subject/object; «приходиться по вкусу» is not «to taste»."
+ },
+ {
+  "line": 15209,
+  "tg": "ҷаҳонгашта",
+  "verdict": "OK"
+ },
+ {
+  "line": 16658,
+  "tg": "кареҳманзар",
+  "verdict": "OK"
+ },
+ {
+  "line": 17056,
+  "tg": "обгардиш",
+  "verdict": "REVIEW",
+  "reason": "en item «of the stream» is a fragment, «sickliness» (saym 4. недомогание) has no ru counterpart, and ru «ручье» matches no saym sense (saym: 1. излучина; 2. место падения воды; 3. водоворот; 4. недомогание; 5. о коне). Cannot rebuild without guessing."
+ },
+ {
+  "line": 919,
+  "tg": "боло",
+  "verdict": "OK"
+ },
+ {
+  "line": 2005,
+  "tg": "эҳсон",
+  "verdict": "OK"
+ },
+ {
+  "line": 8958,
+  "tg": "бозу",
+  "verdict": "REVIEW",
+  "reason": "ru «рука (от плеча до локтя)» is the upper arm but en says «forearm», while saym itself gives both «рука (от локтя до плеча)» and «предплечье»; the branch-fork sense «нижняя часть ветвей дерева» (saym 2) is unglossed. Muller рука body is a fragment («рука steady hand…»), no marker. Sources conflict — needs an editor."
+ },
+ {
+  "line": 12356,
+  "tg": "пешгоҳ",
+  "verdict": "OK"
+ },
+ {
+  "line": 18,
+  "tg": "кор",
+  "verdict": "OK"
+ },
+ {
+  "line": 97,
+  "tg": "офтоб",
+  "verdict": "OK"
+ },
+ {
+  "line": 162,
+  "tg": "калима",
+  "verdict": "OK"
+ },
+ {
+  "line": 241,
+  "tg": "то",
+  "verdict": "OK"
+ },
+ {
+  "line": 299,
+  "tg": "калид",
+  "verdict": "OK"
+ },
+ {
+  "line": 314,
+  "tg": "нур",
+  "verdict": "OK"
+ },
+ {
+  "line": 371,
+  "tg": "ҷо",
+  "verdict": "OK"
+ },
+ {
+  "line": 377,
+  "tg": "забон",
+  "verdict": "OK"
+ },
+ {
+  "line": 435,
+  "tg": "равшанӣ",
+  "verdict": "PATCH",
+  "ru": "свет; ясность; освещение",
+  "en": "light; clarity; illumination",
+  "reason": "muller: свет here is the light sense («свет / тень to cast light / shadow»), not the world sense; saym: равшанӣ «1. свет, сияние, освещение; 2. понятность; ясность; чёткость». ru item 2 «ясность» is the \"clarity\" sense, so en's «brightness» is misplaced (it renders «сияние»)."
+ },
+ {
+  "line": 447,
+  "tg": "тасвир",
+  "verdict": "OK"
+ },
+ {
+  "line": 482,
+  "tg": "ҳарф",
+  "verdict": "OK"
+ },
+ {
+  "line": 534,
+  "tg": "гашт",
+  "verdict": "OK"
+ },
+ {
+  "line": 565,
+  "tg": "дутарафа",
+  "verdict": "OK"
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "line": 3370,
+  "tg": "маҳбус",
+  "verdict": "OK"
+ },
+ {
+  "line": 3534,
+  "tg": "муштарак",
+  "verdict": "OK"
+ },
+ {
+  "line": 4592,
+  "tg": "хирмангоҳ",
+  "verdict": "OK"
+ },
+ {
+  "line": 5597,
+  "tg": "созмон",
+  "verdict": "PATCH",
+  "ru": "строй; структура; организация; учреждение",
+  "en": "system; structure; organization; institution; establishment; organisation",
+  "reason": "muller: строй «1 system, order 2 воен. order» — the «строй» realised here is the system/order sense (saym: созмон «организация; строй, структура»), never строительство; en item 1 «construction» is the wrong sense and is replaced by «system», all other glosses kept in place."
+ },
+ {
+  "line": 6024,
+  "tg": "навқирав",
+  "verdict": "OK"
+ },
+ {
+  "line": 6047,
+  "tg": "ниёзмандӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 6232,
+  "tg": "туроб",
+  "verdict": "OK"
+ },
+ {
+  "line": 6819,
+  "tg": "даркашидан",
+  "verdict": "PATCH",
+  "ru": "выпивать; втягивать в себя (жидкость); натягивать; обтягивать; выпить; натянуть",
+  "en": "to drink; to draw in (liquid); to pull on; to cover; to drink up; to put on",
+  "reason": "muller: в (empty body — preposition pivot, no homograph split); saym: даркашидан «1. выпивать, втягивать в себя (жидкость); 2. натягивать, обтягивать; 3. вытягивать…». en was shifted one slot from item 2 («to sip» on «втягивать в себя (жидкость)», «to take in (liquid)» on «натягивать», «to fit close» on «выпить»), leaving «выпить; натянуть» unglossed; each ru item now carries its attested English, verb items keep the «to » prefix."
+ },
+ {
+  "line": 8657,
+  "tg": "ғофил",
+  "verdict": "PATCH",
+  "ru": "пребывающий в неведении; незнающий; несведущий; неискушённый; беспечный; беззаботный",
+  "en": "ignorant; unaware; uninformed; inexperienced; careless; carefree",
+  "reason": "muller: в (empty body — preposition pivot, no homograph split); saym: ғофил «1. несведущий, неосведомлённый о чём-л.; 2. беспечный, беззаботный; 3. невнимательный». en «incompetent» (некомпетентный) and «frivolous» (легкомысленный) are not senses of ғофил, and «careless» sat on «неискушённый»; realigned so item i of en glosses item i of ru, dropping only the two unattested items."
+ },
+ {
+  "line": 8837,
+  "tg": "ҷиҳат",
+  "verdict": "PATCH",
+  "ru": "сторона; направление; черта; свойство; отличительная особенность; основание",
+  "en": "side; direction; feature; property; distinctive feature; grounds",
+  "reason": "muller: сторона (empty body — no homograph split); saym: ҷиҳат «1. сторона, направление; 2. отношение, сторона вопроса; 3. основание, причина, повод; 4. свойство, черта, отличительная особенность». en was shifted from item 2 («part» on «направление», «direction» on «черта», «distinctive feature» on «основание»), leaving «основание» (grounds) unglossed; realigned item by item."
+ },
+ {
+  "line": 9205,
+  "tg": "нӯг",
+  "verdict": "OK"
+ },
+ {
+  "line": 9232,
+  "tg": "парешонаҳволӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 9435,
+  "tg": "чокарӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 9480,
+  "tg": "қабза",
+  "verdict": "OK"
+ },
+ {
+  "line": 10470,
+  "tg": "нозуктана",
+  "verdict": "OK"
+ },
+ {
+  "line": 10666,
+  "tg": "афтонидан",
+  "verdict": "OK"
+ },
+ {
+  "line": 10765,
+  "tg": "баҳористон",
+  "verdict": "REVIEW",
+  "reason": "muller: пора (empty body — no homograph split); saym: баҳористон «1. цветущий сад; 2. пер. цветущий край» gives no «весна / весенняя пора» sense, yet ru items 1–2 and en «spring; spring time» carry it, while en renders «цветущий сад» as «blossoming park». The excess sense lives in the ru source, so removing it is not an English-side homograph repair; needs an editor."
+ },
+ {
+  "line": 12340,
+  "tg": "паҳлӯ",
+  "verdict": "OK"
+ },
+ {
+  "line": 12684,
+  "tg": "сиёҳсар",
+  "verdict": "REVIEW",
+  "reason": "muller: с (preposition pivot, no homograph); ru and en are both cut mid-phrase by the «; » split («с чёрными; тёмными волосами» / «with black; dark hair»), so en items 3–4 are fragments with no sense of their own, although saym: сиёҳсар «1. черноголовый, с чёрными, тёмными волосами; 2. см. сиёҳбахт; 3. пер. женщина» shows the meaning is intact. Merging the fragment is an editorial repair, not a sense decision."
+ },
+ {
+  "line": 13268,
+  "tg": "шахдаст",
+  "verdict": "OK"
+ },
+ {
+  "line": 14039,
+  "tg": "гулбоғ",
+  "verdict": "OK"
+ },
+ {
+  "line": 14751,
+  "tg": "симдор",
+  "verdict": "OK"
+ },
+ {
+  "line": 16489,
+  "tg": "ҳамқадам",
+  "verdict": "OK"
+ },
+ {
+  "line": 16640,
+  "tg": "дубаста",
+  "verdict": "OK"
+ },
+ {
+  "line": 16709,
+  "tg": "тасвирнок",
+  "verdict": "OK"
+ },
+ {
+  "line": 16970,
+  "tg": "тағобача",
+  "verdict": "OK"
+ },
+ {
+  "line": 16991,
+  "tg": "чиниш",
+  "verdict": "OK"
+ },
+ {
+  "line": 17061,
+  "tg": "парешонаҳвол",
+  "verdict": "OK"
+ },
+ {
+  "line": 17137,
+  "tg": "бонизом",
+  "verdict": "OK"
+ },
+ {
+  "line": 17450,
+  "tg": "билқасд",
+  "verdict": "OK"
+ },
+ {
+  "line": 17719,
+  "tg": "муомил",
+  "verdict": "OK"
+ },
+ {
+  "line": 17873,
+  "tg": "сатват",
+  "verdict": "REVIEW",
+  "reason": "muller: сила body is a fragment («сила ~и tractive force») with no sense marker; saym: сатват «1. нападение, атака, штурм, приступ; 2. сила; могущество; 3. великолепие, пышность». ru has six items, en five, so «force; power» shifted onto «приступ; сила» and «приступ» alone has no gloss; whether «приступ» here is military onslaught or a fit is not settled by the books."
+ },
+ {
+  "line": 18129,
+  "tg": "ясоран",
+  "verdict": "OK"
+ }
+]

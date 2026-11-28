@@ -1,0 +1,97 @@
+[
+ {
+  "line": 4264,
+  "verdict": "OK",
+  "reason": "saym: 1. слой, пласт, прослойка; 2. слой (населения); сословие; 3. см. табақ 2. mru: слой layer; stratum; пласт layer, stratum; класс (социальный) class. en layer/stratum/social class/tier/floor covers the ru set with класс+сословие merged; pos n correct."
+ },
+ {
+  "line": 4268,
+  "verdict": "REVIEW",
+  "reason": "parallel mismatch: en items 2-3 (kind; type) both sit on ru 'род', 'gender' is Muller's grammatical sense of род with no ru counterpart here, and ru 'дом'/'династия' have no English item. saym: 1. родственники, близкие; семейство; 2. род, колено; династия; mru/men give no body for дом or династия, so no book-supported 6-item pair can be built."
+ },
+ {
+  "line": 4272,
+  "verdict": "OK",
+  "reason": "saym: 1. производство, изготовление, выработка; 2. порождение; произведение на свет; нарождение. mru: зарождение conception; origin; men: origination = начало, происхождение; порождение. ru рождение/произведение на свет/зарождение pairs 1:1 with en birth/production/origination; pos n correct."
+ },
+ {
+  "line": 4274,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "способ; образ действия; род; манера; фасон",
+  "en": "way, method; mode of action; kind; manner; style",
+  "reason": "ru has 5 items but en had 6 ('way' and 'method' were both listed separately for способ), so en items 2-5 sat one place off. mru: способ way, method; образ ~ действия procedure; behaviour; saym: образ действия, способ; род; манера; фасон. Merged way/method on item 1 so item i matches item i."
+ },
+ {
+  "line": 4314,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "лишь; только; в одиночку; соло",
+  "en": "merely; only; alone; solo",
+  "reason": "en items 3-4 were swapped: 'solo' sat on ru 'в одиночку' and 'alone' on ru 'соло'. mru: соло solo; men: merely = только; просто; saym: 3. одиноко, в одиночестве (~ нишастан). ru unchanged, the two English items restored to their proper places."
+ },
+ {
+  "line": 4322,
+  "verdict": "OK",
+  "reason": "saym: путь; образ действий, способ. mru: способ way, method; образ manner (~ действия procedure); men: manner = способ, метод; образ действий; way = путь. ru путь/образ/способ/метод/образ действия and en way/manner/mean/method/mode of action render the same five-item set ('mean' = means, способ); pos n correct."
+ },
+ {
+  "line": 4324,
+  "verdict": "REVIEW",
+  "reason": "ru 6 items vs en 4: 'warehouse' renders ru 'склад' (last item) but sits on 'структура', and 'склад' has no Tajik body support (saym: состав, структура; строение; конструкция; mru: состав composition; structure; построение construction). The store/warehouse sense belongs to Muller's separate склад entry, so no certain corrected pair."
+ },
+ {
+  "line": 4336,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "сдача на милость победителя; капитуляция; покорение; подчинение; вручение; передача",
+  "en": "surrender at discretion; capitulation; conquest; submission; delivery; transfer",
+  "reason": "en items 3-4 were swapped and 'conquest' was missing: 'submission' sat on ru 'покорение' and 'surrender' on ru 'подчинение'. men: surrender I v 1. сдавать(ся); to ~ at discretion сдаваться на милость победителя; mru: капитуляция capitulation; покорение conquest; подчинение submission; saym: 2. передача, вручение, сдача."
+ },
+ {
+  "line": 4381,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "складка; сгиб; складывание; приведение в порядок",
+  "en": "fold; bend; folding; putting in order",
+  "reason": "mru: складка fold, pleat; crease; сгиб bend; flexion; saym: [II] слой, складка; ~ кардан складывать, укладывать. en had 'folding' on ru 'сгиб' (Muller: bend) and both 'tidying up'/'putting in order' on the single ru item 4; realigned so the 4 ru items have 4 matching English items."
+ },
+ {
+  "line": 4386,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "побуждение; подстрекательство; стимул; приведение в движение",
+  "en": "inducement; incitement; stimulus; propulsion",
+  "reason": "en item 1 was 'incitement', which is Muller's gloss for подстрекательство, leaving ru 'побуждение' without English. mru: побуждение motive, inducement; подстрекательство incitement; стимул stimulus, incentive; saym: 1. побуждение; подстрекательство; провоцирование; 2. приведение в движение."
+ },
+ {
+  "line": 4425,
+  "verdict": "REVIEW",
+  "reason": "en item 5 'number of kilometres travelled' is a gloss fragment of mileage/пробег, not an English item for ru 'набег', so ru/en are not parallel (ru 6, en 6 but shifted). saym gives only 1. бег; 2. набег, налёт, нападение, with no body for ход/движение/пробег; mru: пробег run. No book-supported corrected pair."
+ },
+ {
+  "line": 4428,
+  "verdict": "REVIEW",
+  "reason": "counts 6 vs 5 and misaligned: en 'hellish' has no ru counterpart (men: hellish = адский) while saym's first sense 'выводящий из терпения' has no English item (mru has only невыносимый/нестерпимый unbearable, непосильный beyond one's strength). 'enervating/debilitating' sit on невыносимый/нестерпимый; coining 'exasperating' would go beyond the books."
+ },
+ {
+  "line": 4430,
+  "verdict": "REVIEW",
+  "reason": "same misaligned ru/en pair as тоқатгудоз, while saym gives only the cross-reference 'см. тоқатфарсо' (no body). en 'hellish' (men: hellish = адский) is unmatched, 'выводящий из терпения' has no English, and mru only supports невыносимый unbearable / непосильный beyond one's strength — no book-supported corrected pair."
+ },
+ {
+  "line": 4450,
+  "verdict": "OK",
+  "reason": "saym: 1. семя; семенное зерно, зерно для посева; 2. семенной (гандуми ~ семенная пшеница). mru: семенной seed, seminal; спелый ripe; men: ripe = спелый, зрелый. ru семенной/спелый/созревший/с созревшими семенами pairs 1:1 with en seed/ripe/ripened/with ripened seeds; pos adj correct."
+ },
+ {
+  "line": 4485,
+  "verdict": "OK",
+  "reason": "saym: умирать, скончаться; отходить в небытие, отходить в вечность. mru: умирать die; men: expire v 2. умирать, угасать; 3. кончаться. en 'to die; to expire' renders the ru cluster (умирать/умереть -> die; кончаться/отходить в вечность -> expire); every v sense carries the 'to ' prefix; pos v correct."
+ },
+ {
+  "line": 4617,
+  "verdict": "OK",
+  "reason": "saym: колючий, покрытый шипами; буттаи ~ колючий кустарник; ғешаи ~ колючая осока. mru: тернистый thorny; men: thorny a 1. колючий; 2. тернистый. ru колючий/тернистый/с шипами/иглистый and en thorny/with thorns/prickly/covered with needles are parallel; pos adj correct."
+ }
+]

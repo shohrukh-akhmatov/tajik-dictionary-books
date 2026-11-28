@@ -1,0 +1,86 @@
+[
+ {
+  "line": 6819,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6903,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7017,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7047,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7075,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7137,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7142,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7231,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7239,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7285,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "en has 3 items for 4 ru: 'присутствие' (ru 4) is left with no English gloss (mru: наличие = presence and присутствие = presence, already used for ru 3), and 'наличный состав (людей)' appears in no body (saym: 'эк. 1. наличие, наличность; 2. инвентаризация (денег, товаров)') while saym sense 2 'инвентаризация' is missing. Leaving it untouched was not correct."
+ },
+ {
+  "line": 7306,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7339,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7386,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7436,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7447,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "en has 3 items for 4 ru and is shifted: ru 2 'досмерти' is a garbled form of 'до смерти' (saym: 'до смерти; очень сильно, до потери сознания'), so en 2 'very much' sits on the 'to death' sense and en 3 'till one faints' on 'очень сильно', leaving ru 4 'до потери сознания' unglossed; the duplicate/typo was not fixed."
+ },
+ {
+  "line": 7455,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7463,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7526,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7564,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7913,
+  "qa_status": "APPROVED"
+ }
+]

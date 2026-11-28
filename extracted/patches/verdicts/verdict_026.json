@@ -1,0 +1,104 @@
+[
+ {
+  "line": 4636,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "некрасивый; неприятный на вид; непривлекательный внешне",
+  "en": "ugly; unpleasant in appearance; unappealing",
+  "reason": "mru: некрасивый ugly; men: homely = простой, обыденный; домашний, уютный (BrE sense), so 'homely' did not render ru item 1 'некрасивый'. saym (неприятный на вид; непривлекательный) and mru (неприятный unpleasant, disagreeable; непривлекательный unattractive, uninviting) back items 2-3."
+ },
+ {
+  "line": 4658,
+  "verdict": "OK",
+  "reason": "saym: обладающий хорошим, приятным голосом, сладкоголосый; mru: благозвучный harmonious; голосистый loud-voiced, vociferous; men: harmonious гармоничный. ru items 1-2 are saym verbatim, 3-4 are muller renderings of the same voice cluster; 4 ru vs 4 en, positionally parallel; pos adj correct."
+ },
+ {
+  "line": 4659,
+  "verdict": "OK",
+  "reason": "saym: с красивой, приятной внешностью; красивый, привлекательный; mru: красивый beautiful, pretty; благообразный handsome, fine-looking; men: beautiful красивый, прекрасный. 3 vs 3 positional pairs (with a beautiful appearance / beautiful / fine-looking); pos adj correct."
+ },
+ {
+  "line": 4715,
+  "verdict": "REVIEW",
+  "reason": "counts 5 ru vs 6 en. ru 'на ночь' is absent from saym (1. ночной; вечерний; 2. ночью, вечером), and the mru bodies for ночью/вечером are extraction noise (ден|ьги, вечерний fragments), as is men 'of the evening' (of a physician...). With no book rendering for 'на ночь' or for ночью/вечером, no parallel corrected pair can be built."
+ },
+ {
+  "line": 4733,
+  "verdict": "OK",
+  "reason": "saym: одноклассник, однокурсник; mru: товарищ comrade; mate, fellow; men: schoolmate школьный товарищ; fellow товарищ, собрат. ru 'соученик; товарищ по учёбе' and en 'fellow pupil; schoolmate' are the same classmate cluster, 2 vs 2; pos n correct."
+ },
+ {
+  "line": 4755,
+  "verdict": "REVIEW",
+  "reason": "counts 6 ru vs 4 en: свидетельствование, свидетельство and показание all collapse to muller's evidence/testimony (mru: свидетельство 1 (показание) evidence; показание юр. testimony evidence), and ru 'смерть за правое дело' is not in saym (saym: мученическая смерть за веру, идею). Several ru items share one en item, so no unambiguous 1-to-1 corrected pair exists."
+ },
+ {
+  "line": 4787,
+  "verdict": "OK",
+  "reason": "saym: см. шишагин (cross-reference, body not in chunk); mru: стеклянный glass; men: glass I n 1. стекло. ru 'стеклянный; из стекла' / en 'glass; made of glass' are 2 vs 2 and muller confirms стеклянный = glass; pos adj correct."
+ },
+ {
+  "line": 4811,
+  "verdict": "OK",
+  "reason": "saym: 1. счёт, подсчёт; 2. число; количество; численность; mru: исчисление calculation; calculus; men: calculation вычисление, калькуляция, расчёт. 4 vs 4 positional pairs (counting / calculation / calculus / number); mru has no body for счёт itself, but items 2-3 are muller's exact renderings and pos n is right."
+ },
+ {
+  "line": 4856,
+  "verdict": "REVIEW",
+  "reason": "counts are 6 vs 6, but en items 4-6 do not render ru 4-6: mru gives поодиночке one at a time and одноместный single-seater, while 'single-placed'/'single-berth' have no book source, and ru 'односпальный'/'по одному' have no mru article in the chunk. saym (1. одноместный; 2. выполняемый одним человеком; 3. муз. сольный) does not resolve it, so no complete book-supported pair."
+ },
+ {
+  "line": 4864,
+  "verdict": "OK",
+  "reason": "saym: см. ҷопонӣ (cross-reference); mru: японский Japanese; men: Japanese I a японский. ru 'японский; по-японски' / en 'Japanese; Japanese-style' are 2 vs 2; pos adj correct."
+ },
+ {
+  "line": 4881,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "бок; боковая сторона; фланг",
+  "en": "side; side face; flank",
+  "reason": "counts 3 ru vs 4 en. mru: бок side; flank (здания, животного, армии); фланг flank; men: side 1. сторона, бок. The 4th English item 'wing' had no ru gloss and no book support (muller renders фланг only as flank), so it was dropped to restore the parallel 3-vs-3 list."
+ },
+ {
+  "line": 4923,
+  "verdict": "OK",
+  "reason": "saym: 1. по-рабски, рабски, покорно, беспрекословно; 2. рабский, подобный рабу; покорный; mru: рабский slave, slavish; раболепный servile. 6 vs 6 positional list; 'like a serf' corresponds to по-холопски (холоп = serf) and every en word (slavish, slave, servile) is inside the muller cluster; pos adv (saym also gives an adjectival sense 2)."
+ },
+ {
+  "line": 4928,
+  "verdict": "OK",
+  "reason": "saym: раньше; до, перед; прежде; ~ аз перед чем-л.; mru: прежде 1 before; first; ~ чем before; перед1 1 before; in front of. The ru items (прежде; перед; до; раньше) are synonyms and en 'before; earlier' condenses the same cluster with no distinct sense lost (mru 'до' resolves to the до1 муз. do homograph, so 'before' is the right one); pos adv correct."
+ },
+ {
+  "line": 4932,
+  "verdict": "OK",
+  "reason": "saym: 1. род; племя; клан; 2. родственники, родня; 3. народность; mru: род family, generation, kin, tribe, clan; племя tribe; клан ист. clan; men: family род; tribe племя; клан. 5 vs 5 and the en list family/kin/tribe/clan/relatives covers the same kin-tribe cluster with no sense lost; pos n correct."
+ },
+ {
+  "line": 4969,
+  "verdict": "OK",
+  "reason": "saym: 1. часть; участок земли; 2. часть территории; 3. геогр. континент, материк; 4. лит. китъа; mru: участок 1 (земли) plot; отрезок piece, segment; men: share I 1. доля, часть; mainland 1. материк. 6 vs 6 positional pairs (share / plot / segment / continent / mainland / kyta); pos n correct."
+ },
+ {
+  "line": 5005,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "состав; персонал; астрономия; штат",
+  "en": "composition; personnel; astronomy; staff",
+  "reason": "counts 4 ru vs 6 en: en 'membership' and 'make-up' had no Russian counterpart (mru: состав 1 composition; structure 2 (коллектив людей) staff; персонал personnel, staff; men: staff 5. штат служащих). Re-paired positionally: состав-composition, персонал-personnel, астрономия-astronomy, штат-staff."
+ },
+ {
+  "line": 5043,
+  "verdict": "REVIEW",
+  "reason": "counts 4 ru vs 3 en. ru is saym verbatim (никогда; ни в коем случае, ни за что, никак), but mru only gives никогда never and никак by no means (its 'ни в коем случае' lookup returned the particle 'ни' article) and men's 'ever' body is the sense 'всегда'. en 'no way' and 'ever' are therefore unattested and no parallel 4-item English list can be built."
+ },
+ {
+  "line": 5113,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "течение; движение; струя; поток; ток",
+  "en": "flow; motion; stream; torrent; current",
+  "reason": "counts 6 ru vs 5 en; ru 'приток' is absent from saym (1. течение, движение; 2. струя, поток; 3. физ. ток; 4. ход, развитие) and has no muller entry. mru: поток stream, torrent; flow; струя stream, jet; ток эл. current - en 'flux' is unattested and 'current' belongs to ток, not поток, so the list was re-aligned and приток dropped."
+ }
+]

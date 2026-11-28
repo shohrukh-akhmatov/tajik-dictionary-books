@@ -1,0 +1,107 @@
+[
+ {
+  "line": 9226,
+  "verdict": "REVIEW",
+  "reason": "counts equal (6=6) but not parallel: ru 5-6 'наружность; вид' sit where en has 'image; model', and en 'trunk; body' render фигура/корпус. saym 3. статуя, скульптура; 5. идол have no ru item and no mru English (mru: стан1 (фигура) figure; фигура figure; корпус building; hull; frame; corps). No attested pair to rebuild."
+ },
+ {
+  "line": 9287,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "быстроходный; легкомысленный; несерьёзный",
+  "en": "high-speed; frivolous; irresponsible",
+  "reason": "saym: 1. см. сабукрав 1 (= быстроходный; быстрый, резвый, проворный); 2. пер. легкомысленный, несерьёзный — the book has no 'с лёгкой походкой' and no 'лёгкого поведения/prostitute' (adj cannot mean prostitute); ru was also mis-split at its comma. mru: быстроходный high-speed, fast; легкомысленный frivolous, flighty ... irresponsible."
+ },
+ {
+  "line": 9292,
+  "verdict": "OK",
+  "reason": "saym: 1. глава; председатель; 2. переднее место; почётное место; 3. ист. садр; 4-6 кн. грудь/начало/центр; mru: глава1 head; председатель chairman (собрания); men: chairman n председатель. ru covers senses 1-2 (перед/верх as loose synonyms), en parallel 6=6."
+ },
+ {
+  "line": 9353,
+  "verdict": "OK",
+  "reason": "saym: 1. доска; тёс; ... пиломатериалы; 2. деревянный щит; 3. лист; плитка; 4. нумеративное слово; mru: лист ... sheet; пластина plate; пиломатериалы saw-timber; men: wooden a деревянный. ru/en parallel 6=6."
+ },
+ {
+  "line": 9373,
+  "verdict": "REVIEW",
+  "reason": "en 'rudeness' (6) renders грубость (saym 4. резкость, грубость) and mru резкость = 'sharpness; abruptness' fills items 3 and 5, so saym 3. 'вспыльчивость; горячность; несдержанность, раздражительность' has no English item; no mru/men entry for горячность/раздражительность is quoted to attest a replacement."
+ },
+ {
+  "line": 9381,
+  "verdict": "OK",
+  "reason": "saym: 1. метод, способ, приём; 2. муз. ритм, такт; 4. пер. ход (дела, событий), направление; mru: метод method; способ way, method; ритм rhythm. ru/en parallel 6=6, senses 1-2 and ход all attested."
+ },
+ {
+  "line": 9428,
+  "verdict": "OK",
+  "reason": "saym: 1. узкоглазый, с узкими глазами; 2. пер. жадный, скупой, алчный; mru: жадный greedy, avaricious; ненасытный insatiable; алчный avid; men: greedy a 1. прожорливый, ненасытный; 2. жадный. Book senses covered 6=6; 'завистливый' is a loose synonym of алчный with no contradicting evidence."
+ },
+ {
+  "line": 9446,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "живот; чрево; брюхо; утроба; широкая, выпуклая часть сосуда",
+  "en": "belly; abdomen; paunch; womb; wide, convex part of a vessel",
+  "reason": "saym: 1. живот, чрево; утроба; 2. широкая, выпуклая часть сосуда — ru split sense 2 at its comma, giving 6 ru vs 5 en and the nonsense item 'wide'. Rejoined. mru: живот stomach; чрево maw; womb; брюхо belly; men: abdomen n живот; paunch n живот, брюшко."
+ },
+ {
+  "line": 9464,
+  "verdict": "REVIEW",
+  "reason": "ru 5 vs en 6, and ru 2-3 'верный; преданный одной идее' (en devoted; faithful; loyal) are unattested: saym 3 = 'пер. открытый, бесхитростный, прямой, честный'. mru 'верный' body quoted is a junk fragment ('~ гроб true till death'), and no mru/men English exists for открытый/бесхитростный/честный."
+ },
+ {
+  "line": 9483,
+  "verdict": "OK",
+  "reason": "saym: 1. крепость, форт; цитадель; ...; 2. пер. оплот, твердыня; mru: крепость воен. fortress; укрепление strengthening; fortification; город town, city; замок2 castle; men: fortification n ... укрепления; city n город. ru/en parallel 5=5."
+ },
+ {
+  "line": 9485,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "сахарный; приготовленный на сахаре; сладкий",
+  "en": "sugar; prepared on sugar; sweet",
+  "reason": "saym: қандӣ = см. қандин 'сахарный, сладкий; сдобный; кулчаи ~ сдобная булочка' — no 'продавец сахара'; pos is adj, so the noun sense 'sugar seller' is impossible, and mru 'продавец сахара' is only the generic 'продавец seller; salesman'. Unattested pair removed, 3=3 kept parallel."
+ },
+ {
+  "line": 9504,
+  "verdict": "REVIEW",
+  "reason": "ru 5 vs en 6; saym has only 1. одинаковый по величине (о стволе дерева); 2. одинакового роста (о человеке) — 'по телосложению/in build' and 'жена; супруга; сожительница (wife; spouse; cohabitant)' are unattested; mru супруга wife and сожительница roommate are unrelated entries, so no attested pair for the wife cluster."
+ },
+ {
+  "line": 9558,
+  "verdict": "OK",
+  "reason": "saym: 1. способ, метод, образ действия; 2. направление, курс; mru/men attest the rendering items (образ действия ~ modus operandi, манера manner, поведение behaviour, обычай custom, направление direction). ru/en parallel 6=6 with no contradiction."
+ },
+ {
+  "line": 9584,
+  "verdict": "OK",
+  "reason": "saym: см. хотирписанд = приятный; нравящийся; mru: приятный pleasant; men: pleasant a 1. приятный; милый. ru/en parallel 3=3; item 3 is a loose paraphrase of нравящийся."
+ },
+ {
+  "line": 9591,
+  "verdict": "REVIEW",
+  "reason": "ru 5 vs en 6; saym: 'см. якрӯя 3' = пер. открытый, бесхитростный, прямой, честный — so 'верный; преданный одной идее' (en devoted; faithful; loyal) is unattested, and mru 'верный' body is a junk fragment; no mru/men English for the book's sense 3 to build a patch."
+ },
+ {
+  "line": 9762,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "расписка; рукописный, написанный от руки; автограф",
+  "en": "receipt; handwritten; autograph",
+  "reason": "saym: 1. расписка (документ); 2. рукописный, написанный от руки — ru split sense 2 at its comma (4 ru vs 3 en). Rejoined. mru: расписка receipt; автограф autograph; men: autograph n автограф; оригинал рукописи."
+ },
+ {
+  "line": 9777,
+  "verdict": "OK",
+  "reason": "saym: 1. с разбитым сердцем; сильно опечаленный; 2. разочарованный; отчаявшийся; mru: грустный sad; печальный sad, mournful; men: sad a печальный; sorrowful a печальный, убитый горем. ru/en parallel 4=4; book sense 2 omitted consistently in both lists."
+ },
+ {
+  "line": 9905,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "угловой; находящийся в углу",
+  "en": "corner, angular; located in the corner",
+  "reason": "saym: угловой, находящийся в углу — the book has no 'угольный (coal)' sense (homograph slip; mru: угольный coal). mru: угловой corner; angular. en had 3 items for 2 ru senses because of that extra item; merged so ru/en stay parallel."
+ }
+]

@@ -1,0 +1,133 @@
+[
+ {
+  "line": 6221,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. блеск, сияние, сверкание; 2. проявление, выражение. ru 'свет' has no saym support, en has 3 items vs ru 2, and mru['свет'] is a garbled fragment ('свет / тень to cast light / shadow'); 'splendor' is unattested (mru: блеск lustre, brilliance) and saym sense 2 (проявление, выражение) is absent from both ru and en with no English evidence to re-pair it."
+ },
+ {
+  "line": 6239,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "место спуска; стоянка; привал",
+  "en": "place of descent; stop, stand; halt",
+  "reason": "saym 'см. фуромадгоҳ' -> фуромадгоҳ: 1. место спуска, выхода; место посадки; 2. стоянка, привал; mru: стоянка 'stand, stop; park(ing); moorage'; mru: привал halt. en 'stop; stand' are Muller's two glosses of the single ru 'стоянка', which made the pair 3 ru vs 4 en; joined as 'stop, stand' to give 3 = 3 in order, no sense added."
+ },
+ {
+  "line": 6240,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "досуг; покой; спокойствие",
+  "en": "leisure; rest; tranquility",
+  "reason": "saym 'см. фароғат 1' -> фароғат 1: 1. покой, спокойствие; 2. отдых, досуг - the book body has no 'конец'; mru: досуг leisure; mru: покой rest, peace; mru['конец'] is empty and piv.muller.конец is empty too. The unsupported 'конец; end' pair is dropped, leaving 3 ru = 3 en in order."
+ },
+ {
+  "line": 6271,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. дом и домашняя утварь; имущество, достояние; 2. семья, домочадцы. ru's 'племя; род' has no Farhangi support and en drops the book's sense 2; ru 5 vs en 3. mru gives only Russian-headword glosses (имущество property, достояние property, племя tribe) with no body for семья/домочадцы, so there is no book-supported parallel re-pair."
+ },
+ {
+  "line": 6286,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "с красивой внешностью; красивый; благообразный",
+  "en": "with a beautiful appearance; beautiful; handsome, fine-looking",
+  "reason": "en item 3 'gracious' does not render ru 'благообразный'. mru: благообразный handsome, fine-look ing; mru: красивый beautiful, pretty; men: beautiful a 1. красивый. Only the third English item is corrected; ru kept verbatim, 3 ru = 3 en in order."
+ },
+ {
+  "line": 6301,
+  "verdict": "OK",
+  "reason": "saym 'см. шабонгоҳ' -> шабонгоҳ: 1. ночь, ночная пора; вечерняя пора; 2. в ночное время; вечерней порой; 3. ночью; вечером; ru 5 = en 5 in order (ночь night, ночная пора night time, вечерняя пора evening time, в ночное время at night time, вечерней порой in the evening); men: night n 1. ночь. No wrong sense."
+ },
+ {
+  "line": 6318,
+  "verdict": "OK",
+  "reason": "saym 'см. шорсон' -> шорсон: 1. см. шаҳристон 1, 2; 2. замок или дворец с прилегающими землями, садами; mru: город town (общий), city (большой) - 'city; town' are two English synonyms of the single ru 'город', therefore not a shifted item; 'замок' takes the castle homonym (piv.muller: 'замок2 castle'). No wrong sense."
+ },
+ {
+  "line": 6323,
+  "verdict": "OK",
+  "reason": "saym: весёлый, остроумный; весёло-го нрава. ru 3 items all rendered (с весёлым нравом -> cheerful, весёлый -> merry, шаловливый -> playful); men: cheerful a 1. бодрый, веселый; playful a игривый, веселый, шутливый, шаловливый; mru: шаловливый playful. en's extra 'lively' is a synonym of the same sense, no shift."
+ },
+ {
+  "line": 6337,
+  "verdict": "REVIEW",
+  "reason": "counts 4 ru vs 3 en: 'ледышка' is unpaired and 'льдинка' has mru: 'льдинка piece of ice', not en's 'ice flake'. saym gives only the phrase 'мелкие кусочки льда, осколки льда, лёд, раздробленный на мелкие кусочки' (the last ru item is that comma-split phrase), and no mru/men entry supplies 'crushed ice', so no book-supported 1:1 re-pair."
+ },
+ {
+  "line": 6339,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. памятка, заметка, запись; 2. вещь, подаренная на память, сувенир; память. ru's 'памятник; монумент' (and en 'monument') are the Russian false friend, unsupported by the Tajik body; en 'relic' is unattested; saym sense 1 has no ru/en item and mru/men offer no English for 'памятка', so no book-supported re-pair is possible."
+ },
+ {
+  "line": 6340,
+  "verdict": "OK",
+  "reason": "saym: 1. сила, мощь; 2. отвага, смелость. ru 5 = en 5 in order; men: strength n 1. сила; mru: мощь power; might; mru: дерзновение daring. boldness/daring both render отвага/смелость as synonym overlap, no contradicted sense; pos n correct."
+ },
+ {
+  "line": 6342,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "война; нашествие; вторжение; борьба за веру; священная война",
+  "en": "war; invasion; intrusion; fight for faith; holy war",
+  "reason": "saym 'см. ғазавот' -> ғазавот: рел. газават, священная война за веру. ru 5 items vs en 4: 'вторжение' had no English item, so en items 3-4 sat one place off. mru: нашествие invasion; mru: вторжение intrusion (into); invasion (of); men: invasion n вторжение, нашествие. Inserting 'intrusion' restores 5 = 5 in order."
+ },
+ {
+  "line": 6346,
+  "verdict": "OK",
+  "reason": "saym: род, вид; категория, разряд. ru 4 = en 4 in order; mru: сорт sort, kind, quality; mru: род ...genus; blood, stock; mru: разряд category; men: category n категория; разряд; класс. sort/type/kind/category are overlapping synonyms of the book's 'род, вид; категория, разряд', no contradicted meaning; pos n correct."
+ },
+ {
+  "line": 6364,
+  "verdict": "OK",
+  "reason": "saym: подарок, дар, милость, приношение; ~ кардан дарить. ru 4 items collapse to en 3 because подарок = gift/present and дар = gift, and every English word is Muller's own gloss: mru: приношение offering, present, gift; подношение gift; tribute; дар gift; men: offering n подношение. Synonym condensation only, no wrong sense."
+ },
+ {
+  "line": 6399,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "пол; половая принадлежность; однородность",
+  "en": "sex; gender; homogeneity",
+  "reason": "ru 'родственность' is not the book's sense 1. saym: 1. однородность, принадлежность к определённому роду, виду, классу; 2. принадлежность к определённому полу; kak: homogeneity; men: sex n биол. пол, gender 2. шутл. пол. mru's 'пол' resolved to the пол1 floor homonym. 'родственность/kinship' replaced by the book's 'однородность/homogeneity'."
+ },
+ {
+  "line": 6407,
+  "verdict": "REVIEW",
+  "reason": "saym 'см. ҷирга' -> ҷирга: верховный меджлис (парламент); совет старейшин (в Афганистане). None of ru 'круг (людей); группа; охота с облавой' nor en 'circle; group; battue hunting' is in the book body (mru/men only gloss those Russian headwords), and no mru/men body gives English for меджлис/совет старейшин, so no book-supported re-pair."
+ },
+ {
+  "line": 6440,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "теперь; в настоящее время; только что",
+  "en": "now; at present; just",
+  "reason": "ru had the misspelling 'настойщее' and a 4th item 'едва' with no English. saym and osi both give exactly 'теперь, в настоящее время, ныне' - no 'едва' (mru: едва hardly belongs to another headword). Typo corrected and the unsupported 'едва' dropped, leaving 3 ru = 3 en in order: теперь now, в настоящее время at present, только что just."
+ },
+ {
+  "line": 6441,
+  "verdict": "OK",
+  "reason": "saym: большинство, большая часть; ~и вақт часто, чаще всего. ru 5 = en 5; mru: большинство majority; mru: большая часть 'the main part, a large part (the body); the majority (greater part)'; mru: преимущественно mainly, chiefly; men: majority n 1. большинство. Items 1-2 are synonym pairs of the one book sense, no shift."
+ },
+ {
+  "line": 6553,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "приносящий с собой добро; добродетельный",
+  "en": "bringing good; virtuous",
+  "reason": "saym: 1. приносящий с собой добро; 2. добродетельный - the body has neither 'счастье' nor a separate 'благо'; mru: благо welfare, good; mru: добродетельный virtuous; men: happiness n счастье only. 'счастье; bringing fortune/happiness' corrected to the book's 'добро; bringing good' and the un-booked 'благо' item dropped: 2 ru = 2 en in book order."
+ },
+ {
+  "line": 6640,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. честно; добросовестно; справедливо; 2. честный; добросовестный; справедливый. ru 'по совести' (en 'in conscience') is in neither sense and mru's 'по совести' body is a parse fragment ('по струнам to run one's bow over the strings'), while the book's sense-2 'справедливый' has no ru/en item; no mru/men body gives the adverbs, so no book-quoted 6-item re-pair."
+ },
+ {
+  "line": 6667,
+  "verdict": "REVIEW",
+  "reason": "ru 'правильный' and en 'correct' have no support: saym gives only 'аккуратный; пунктуальный; упорядоченный, систематизированный; по порядку, систематизированно, организованно', and mru's 'правильный' body is a parse fragment ('правильный прицел) adjust, zero'). The book's 'пунктуальный' is absent from the row, so it is undecidable which item was meant."
+ },
+ {
+  "line": 6669,
+  "verdict": "OK",
+  "reason": "saym: 1. внутренность, внутренняя часть чего-л.; 2. внутренний мир, внутреннее содержание; ба ~ внутренно; скрытно. ru 6 = en 6 in order; mru: нутро inside, interior; сокровенный secret; inmost; скрытый secret; men: inner a внутренний. inner/secret/hidden all render the book's senses; pos n kept as in the headword."
+ }
+]

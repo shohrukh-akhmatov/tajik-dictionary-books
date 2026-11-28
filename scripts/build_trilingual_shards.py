@@ -34,9 +34,7 @@ import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 
-CSV_PATH = r"D:\Projects\tajikdictionaryios\data\source\dictionary.csv"
-EXT_DIR = r"D:\Projects\booksofdictionary\extracted"
-SHARD_DIR = os.path.join(EXT_DIR, "shards")
+from config import EXT as EXT_DIR, IOS_CSV as CSV_PATH, SHARDS as SHARD_DIR
 os.makedirs(SHARD_DIR, exist_ok=True)
 
 SHARD_SIZE = 200
@@ -79,7 +77,9 @@ def main() -> int:
     far_phrases = json.load(open(os.path.join(EXT_DIR, "farhangi2006_phrases.json"), encoding="utf-8"))
     osimi = json.load(open(os.path.join(EXT_DIR, "osimi1985_tj_ru.json"), encoding="utf-8"))
     kaikki = json.load(open(os.path.join(EXT_DIR, "kaikki_tg_en.json"), encoding="utf-8"))
-    ministry = json.load(open(os.path.join(EXT_DIR, "ministry2022.json"), encoding="utf-8"))
+    ministry_path = os.path.join(EXT_DIR, "ministry2022.json")
+    ministry = (json.load(open(ministry_path, encoding="utf-8"))
+                if os.path.exists(ministry_path) else {})
     muller_ru_en = json.load(open(os.path.join(EXT_DIR, "muller2007_ru_en.json"), encoding="utf-8"))
     muller_en_ru = json.load(open(os.path.join(EXT_DIR, "muller2007_en_ru.json"), encoding="utf-8"))
 

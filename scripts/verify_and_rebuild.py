@@ -25,15 +25,9 @@ import sys
 from collections import Counter
 from datetime import datetime, timezone
 
-EXT = r"D:\Projects\booksofdictionary\extracted"
-BASELINE = os.path.join(EXT, "baseline", "entry_id_baseline.json")
+from config import (EXT, BASELINE_FILE as BASELINE, IOS, AND, IOS_CSV, AND_CSV,
+                    IOS_DB, AND_DB, BUILD_TOOL)
 
-IOS = r"D:\Projects\tajikdictionaryios"
-AND = r"D:\Projects\tajikdictionaryandroid"
-IOS_CSV = os.path.join(IOS, r"data\source\dictionary.csv")
-AND_CSV = os.path.join(AND, r"data\source\dictionary.csv")
-IOS_DB = os.path.join(IOS, r"TajikDictionary\Resources\dictionary.sqlite")
-AND_DB = os.path.join(AND, r"app\src\main\assets\dictionary.sqlite")
 
 
 def sha256(p: str) -> str:
@@ -58,13 +52,13 @@ def main() -> int:
     print("=" * 74)
     print("1. BUILD TOOL GATES")
     print("=" * 74)
-    rc, out, err = run([sys.executable, r"tools\build_dictionary.py", "--self-test"], IOS)
+    rc, out, err = run([sys.executable, BUILD_TOOL, "--self-test"], IOS)
     print(f"  --self-test exit={rc}: {(out.strip().splitlines() or [''])[-1]}")
     if rc != 0:
         failures.append("self-test failed")
     report["self_test"] = {"exit": rc, "output": out.strip()[-2000:]}
 
-    rc, out, err = run([sys.executable, r"tools\build_dictionary.py", "--check"], IOS)
+    rc, out, err = run([sys.executable, BUILD_TOOL, "--check"], IOS)
     warns = [ln for ln in err.splitlines() if ln.startswith("WARN")]
     try:
         summary = json.loads(out)
@@ -86,7 +80,7 @@ def main() -> int:
     print("\n" + "=" * 74)
     print("2. REBUILD SQLITE")
     print("=" * 74)
-    rc, out, err = run([sys.executable, r"tools\build_dictionary.py"], IOS)
+    rc, out, err = run([sys.executable, BUILD_TOOL], IOS)
     print(f"  build exit={rc}")
     for ln in (out or "").strip().splitlines()[:6]:
         print(f"    {ln}")

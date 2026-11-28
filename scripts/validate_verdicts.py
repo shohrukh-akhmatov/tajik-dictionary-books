@@ -22,10 +22,7 @@ from datetime import datetime, timezone
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
 
-EXT = r"D:\Projects\booksofdictionary\extracted"
-CHUNK_DIR = os.path.join(EXT, "patches", "review_chunks")
-VERDICT_DIR = os.path.join(EXT, "patches", "verdicts")
-MERGED = os.path.join(EXT, "patches", "merged_verdicts.json")
+from config import EXT, REVIEW_CHUNKS as CHUNK_DIR, VERDICTS as VERDICT_DIR, MERGED
 
 VALID_VERDICTS = {"OK", "PATCH", "REVIEW"}
 VALID_POS = {"n", "v", "adj", "adv", "pron", "num", "prep", "conj", "intj", "part", "phr"}
@@ -140,6 +137,14 @@ def validate(chunk_path: str, verdict_path: str) -> dict:
                 continue
             clean.update(payload)
             clean["reason"] = reason[:400]
+        else:
+            # Keep provenance for OK/REVIEW too: the audit report must be able to explain
+            # why a row was left alone or escalated, not only why it was patched.
+            why = str(item.get("reason", "")).strip()
+            if why:
+                clean["reason"] = why[:400]
+            if item.get("noise") is True or item.get("drop_candidate") is True:
+                clean["noise"] = True
         good[line] = clean
 
     report["duplicates"] = [ln for ln, c in seen.items() if c > 1]

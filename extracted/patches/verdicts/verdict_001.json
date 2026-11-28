@@ -1,0 +1,134 @@
+[
+ {
+  "line": 3708,
+  "verdict": "OK"
+ },
+ {
+  "line": 3819,
+  "verdict": "OK"
+ },
+ {
+  "line": 3889,
+  "verdict": "OK"
+ },
+ {
+  "line": 4196,
+  "verdict": "OK"
+ },
+ {
+  "line": 4221,
+  "verdict": "OK"
+ },
+ {
+  "line": 4464,
+  "verdict": "REVIEW",
+  "reason": "pos adv but ru glosses are finite verb phrases ('надеюсь; будем надеяться'); men: hopefully — adv с надеждой; no saym/mru evidence for 'умедворам'; pos vs gloss alignment unresolvable from the books."
+ },
+ {
+  "line": 4534,
+  "verdict": "OK"
+ },
+ {
+  "line": 4749,
+  "verdict": "OK"
+ },
+ {
+  "line": 4850,
+  "verdict": "OK"
+ },
+ {
+  "line": 4884,
+  "verdict": "OK"
+ },
+ {
+  "line": 5040,
+  "verdict": "OK"
+ },
+ {
+  "line": 5071,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: saym and mru empty; tg 'ҳм' is an interjection whose ru 'гм' / en 'ahem' equivalence is not corroborated by any embedded book field."
+ },
+ {
+  "line": 5287,
+  "verdict": "OK"
+ },
+ {
+  "line": 5293,
+  "verdict": "OK"
+ },
+ {
+  "line": 5331,
+  "verdict": "OK"
+ },
+ {
+  "line": 5341,
+  "verdict": "REVIEW",
+  "reason": "parallel sense mismatch: ru gives two items ('компьютерные игры; гейминг') but en only 'gaming'; no saym/mru evidence to decide whether 'computer games' belongs; unattested_english."
+ },
+ {
+  "line": 5348,
+  "verdict": "OK"
+ },
+ {
+  "line": 5361,
+  "verdict": "OK"
+ },
+ {
+  "line": 5368,
+  "verdict": "OK"
+ },
+ {
+  "line": 5373,
+  "verdict": "OK"
+ },
+ {
+  "line": 5387,
+  "verdict": "OK"
+ },
+ {
+  "line": 5395,
+  "verdict": "OK"
+ },
+ {
+  "line": 5407,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: saym only has ИМКОНИЯТ см. имкон = возможность; tg is a plural noun phrase ('функциональные возможности') while ru/en give singular abstract 'функциональность/functionality' — sense/grammar mismatch cannot be resolved without book evidence."
+ },
+ {
+  "line": 5451,
+  "verdict": "OK"
+ },
+ {
+  "line": 5486,
+  "verdict": "OK"
+ },
+ {
+  "line": 5497,
+  "verdict": "OK"
+ },
+ {
+  "line": 5501,
+  "verdict": "OK"
+ },
+ {
+  "line": 5514,
+  "verdict": "OK"
+ },
+ {
+  "line": 5526,
+  "verdict": "OK"
+ },
+ {
+  "line": 5543,
+  "verdict": "OK"
+ },
+ {
+  "line": 5552,
+  "verdict": "OK"
+ },
+ {
+  "line": 5564,
+  "verdict": "OK"
+ }
+]

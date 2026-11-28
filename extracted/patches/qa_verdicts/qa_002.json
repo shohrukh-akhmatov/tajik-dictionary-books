@@ -1,0 +1,88 @@
+[
+ {
+  "line": 3365,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3372,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3375,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3382,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3391,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3416,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3434,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3436,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3443,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3450,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3548,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3589,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3631,
+  "qa_status": "REJECTED",
+  "code": "unsupported_translation",
+  "reason": "new en item 'benefaction' appears in no embedded body: mru благодеяние = 'good deed' only (saym: благо, доброе дело, благодеяние); the cited muller body 'дело' exists nowhere in the pack, so the citation is unverifiable. Fixing 'ok' is right but the replacement gloss is not book-supported."
+ },
+ {
+  "line": 3735,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3819,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3848,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3889,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3962,
+  "qa_status": "REJECTED",
+  "code": "unsupported_translation",
+  "reason": "new en 'niche' appears in no embedded body: the pack has no mru/men body for 'ниша' (only свод/портик/перемычка), so the auditor's quoted 'mru: ниша niche, recess' does not exist in the pack. Realignment via attested 'vault'/'straight arch' is sound, but 'niche' is untraceable and the book-attested 'bulk head' for перемычка was dropped."
+ },
+ {
+  "line": 3989,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4113,
+  "qa_status": "REJECTED",
+  "code": "unsupported_translation",
+  "reason": "new en 'on the move' and 'in passing' appear in no embedded body (mru: мимоходом 'on one's way'; the 'на ходу' body is a non-gloss fragment), while the book-attested 'one and all' for поголовно was dropped; the cited muller 'до2' body is absent from the pack. Correcting the shift is right but the new glosses are not book-supported."
+ }
+]

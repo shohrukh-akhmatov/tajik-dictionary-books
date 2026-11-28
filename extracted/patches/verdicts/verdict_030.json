@@ -1,0 +1,107 @@
+[
+ {
+  "line": 6736,
+  "verdict": "OK"
+ },
+ {
+  "line": 6803,
+  "verdict": "REVIEW",
+  "reason": "counts differ 6 ru vs 4 en; saym is only '1. сказанный на ухо шёпотом; сказанный тайком; 2. шёпотом; тайком', so ru 'тайный; секретный' are beyond the body, and en item 2 'whispered in one's ear' sits opposite ru 2 'секретный' while en item 1 'secret' has no ru item at that slot; mru: тайный 'secret', секретный 'secret', шепотом 'in a whisper' give no order that restores 6 items."
+ },
+ {
+  "line": 6848,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "приводящий в ужас; ужасный; мертвенный",
+  "en": "terrible; awful; deathly",
+  "reason": "en items 3-4 'horrible; ghastly' had no ru counterpart (4 en vs 3 ru). Item-by-item book English: men: terrible '1. внушающий страх, ужас' = приводящий в ужас; mru: ужасный 'terrible; разг. awful'; mru: мертвенный 'deathly'. men: monstrous is 'чудовищный', not a gloss here, so it is dropped; ru unchanged."
+ },
+ {
+  "line": 6894,
+  "verdict": "REVIEW",
+  "reason": "counts differ 6 ru vs 5 en; saym: '1. зерновой (о с.-х. культурах); 2. разг. рассыпчатый (о хорошо приготовленном плове)' backs only the зернистый/рассыпчатый items (mru: зернистый 'granular'; рассыпчатый 'crumbly'), while 'с косточкой; косточковый (о фруктах); по крупинке' have no saym body; mru['по крупинке'] is a 'по струнам' stub and mru['с косточкой'] is empty, so ru 6 has no book English."
+ },
+ {
+  "line": 6932,
+  "verdict": "REVIEW",
+  "reason": "saym is only 'см. дутарафа' (no body) and counts differ 6 ru vs 5 en; mru covers ru 1 'двусторонний' ('two-sided, bilateral'), ru 3 'взаимный' ('mutual, reciprocal') and ru 4 'обоюдный' ('mutual'), but 'выходящий на две стороны (о дверях)', 'с обеих сторон' and 'по обе стороны' rest only on men stubs (facing 'облицовка'), so neither the glosses nor a 6/5 order can be verified."
+ },
+ {
+  "line": 7075,
+  "verdict": "OK"
+ },
+ {
+  "line": 7142,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "совместно; вместе; с",
+  "en": "jointly; together; with",
+  "reason": "en was 'together; with' for 3 ru items, so ru 1 'совместно' sat opposite 'together' and 'with' sat on ru 2 'вместе'. mru: совместно 'in common, jointly'; mru: вместе 'together'; 'with' belongs to ru 3 'с'. Added the book's own English 'jointly' for item 1 and shifted together; ru unchanged."
+ },
+ {
+  "line": 7176,
+  "verdict": "REVIEW",
+  "reason": "saym is only 'см. коло' (no body) and counts differ 6 ru vs 4 en; mru: имущество 'property' backs ru 2 only, while mru['вещи'] returns the 'на ~ in appearance' stub (from вид) and mru['материя'] a cloth/health stub, so 'материя; образцы товаров; выставляемые на видном месте; выставочные товары' have no book English and the ru/en orders cannot be aligned."
+ },
+ {
+  "line": 7231,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "с открытым лицом; симпатичный; милый; приятный; приветливый; общительный",
+  "en": "with an open face; nice; sweet; pleasant; affable; communicative",
+  "reason": "English items 2 and 4 were crossed: ru 2 'симпатичный' was rendered 'cute' (men: cute 'умный, сообразительный' - wrong sense) and ru 4 'приятный' rendered 'nice'. mru: симпатичный 'nice'; mru: приятный 'pleasant'; mru: приветливый 'affable, friendly' (ru 5 already 'affable'). ru unchanged."
+ },
+ {
+  "line": 7239,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "усталый; выбившийся из сил; разбитый; усталость; утомлённость",
+  "en": "tired; exhausted; broken; fatigue; weariness",
+  "reason": "counts differed 5 ru vs 4 en, leaving ru 5 'утомлённость' without English. mru: усталый 'tired, weary'; mru: разбитый 'broken'; mru: усталость 'fatigue, weariness' - supplied the missing fifth English 'weariness' (the book's second rendering) opposite ru 5; ru unchanged."
+ },
+ {
+  "line": 7240,
+  "verdict": "REVIEW",
+  "reason": "counts differ 4 ru vs 3 en; saym: 'праздношатание; бродяжничество; бездельничание' does not gloss 'привычка слоняться по улицам' or 'шалопайство', mru['шатание'] returns the wrong sense ('swaying, reeling; hesitation') and mru['привычка слоняться по улицам'] only the stub 'привычка habit', so en 'roaming; lounging; loaf' has no book support and the order cannot be verified."
+ },
+ {
+  "line": 7255,
+  "verdict": "OK"
+ },
+ {
+  "line": 7285,
+  "verdict": "OK"
+ },
+ {
+  "line": 7307,
+  "verdict": "OK"
+ },
+ {
+  "line": 7315,
+  "verdict": "OK"
+ },
+ {
+  "line": 7316,
+  "verdict": "OK"
+ },
+ {
+  "line": 7335,
+  "verdict": "OK"
+ },
+ {
+  "line": 7339,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "дело; работа; занятие; урок, уроки",
+  "en": "business; work; occupation; lesson",
+  "reason": "saym: '1. занятие, дело; работа; 2. урок, уроки' - ru 4 was the junk plural 'дела' (mru['дела'] gives only the phrase 'get to the root of the matter') while the book's sense 2 was missing. mru: занятие '1 occupation 2 (учебное) les son' supplies English 'lesson' for 'урок, уроки'; ru 1-3 unchanged."
+ },
+ {
+  "line": 7350,
+  "verdict": "OK"
+ },
+ {
+  "line": 7357,
+  "verdict": "OK"
+ }
+]

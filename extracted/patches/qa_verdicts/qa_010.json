@@ -1,0 +1,88 @@
+[
+ {
+  "line": 12628,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12629,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12655,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12656,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12657,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12674,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14026,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14502,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14505,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14762,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14925,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14938,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 15877,
+  "qa_status": "REJECTED",
+  "code": "drops_valid_sense",
+  "reason": "kaikki_en in the pack attests 'laboratory' for озмоишгоҳ, so the auditor's claim that 'laboratory' is unattested is false; the patch deletes that body-attested gloss and replaces it with the unattested calque 'place of testing', while saym/osimi 'место проведения испытаний; полигон' is fully covered by the existing ru and does not support the drop"
+ },
+ {
+  "line": 16234,
+  "qa_status": "REJECTED",
+  "code": "unsupported_translation",
+  "reason": "saym_2006 only gives 'см. эъто 1' (i.e. дарение/преподнесение) and no body attests the sense 'наставление на правильный путь'; muller's 'наставление (руководство, инструкция) directions, instructions' is a Russian headword lookup, not evidence for эҳдо. The new English gloss 'guidance to the right path' is an invented calque for an unattested sense instead of fixing it"
+ },
+ {
+  "line": 16293,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16353,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "English list is shifted from item 4 on: ru 'расценивание' is glossed 'interpretation' (should be evaluation/appraisal), 'трактовка' is glossed 'certification' (should be interpretation), 'аттестация' is glossed 'characteristic' (should be certification), and 'characteristic' has no ru counterpart at all; saym_2006 supports 'оценка; определение цены; квалификация, расценивание; трактовка' but not 'аттестация'. Leaving the row untouched left a sense-order/parallelism defect"
+ },
+ {
+  "line": 16358,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16387,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16391,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16626,
+  "qa_status": "APPROVED"
+ }
+]

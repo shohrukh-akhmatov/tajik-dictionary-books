@@ -1,0 +1,116 @@
+[
+ {
+  "line": 14209,
+  "verdict": "OK",
+  "reason": "ru 6 vs en 5 is a benign synonym merge: ru 3 'будущность' and ru 4 'будущее' both render en 3 'the future'; mru: будущность 'future', будущее 'the future'; saym: '1. встреча, приём ... 2. кн. будущность, будущее'; remaining items pair 1:1 (встреча/meeting, торжественная встреча/solemn meeting, планы на будущее/future plans, перспективы/prospect)."
+ },
+ {
+  "line": 14231,
+  "verdict": "OK",
+  "reason": "ru 4 vs en 3 is a benign merge: ru 3 'беседа' and ru 4 'разговор' both give en 3 'conversation'; mru: беседа 'conversation, talk, chat', разговор 'talk, conversation'; saym: '1. слово; речь'. Items 1-2 pair 1:1 (слово/word, речь/speech)."
+ },
+ {
+  "line": 14251,
+  "verdict": "REVIEW",
+  "reason": "counts are 6/6 but the pairing breaks at item 4: en 4 'crisis in trade' is the English of ru 5 'кризис в торговле', while ru 4 'отсутствие спроса на товары' has no English; en 5 'leftover' (men: leftover 'остаток; пережиток') sits opposite ru 6 'залежалый'. mru only has затишье 'calm', застой 'stagnation; deadlock; depression'; saym: '1. застой, спад; 2. залежалый; неходовой' gives no English for 'отсутствие спроса на товары' or 'кризис в торговле', so the pair cannot be rebuilt from book evidence."
+ },
+ {
+  "line": 14284,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "по-детски; детский",
+  "en": "in a childish way; childish",
+  "reason": "counts 2 ru vs 1 en: ru 2 'детский' had no English. saym: 'подетски, поребячьи, как ребёнок' (adverb body) cannot supply it, but mru: детский 'child's; children's; childish (ребяческий)' does, so item 2 is restored in parallel order without deleting the gloss."
+ },
+ {
+  "line": 14291,
+  "verdict": "OK",
+  "reason": "3 ru / 3 en pair 1:1: mru: горный 'mountain(ous)', горец 'mountain-dweller; mountaineer; Highlander'; men: mountain 'attr. горный', Highlander 'горец'. saym: 'горец, житель гор' is the noun sense the row keeps in third slot."
+ },
+ {
+  "line": 14364,
+  "verdict": "OK",
+  "reason": "6 en vs 5 ru is a book-attested split of one gloss: mru: стойкий 'firm, steady' itself gives the two English items; mru: непоколебимый 'unshakeable, steadfast', настойчивый 'persistent'; men: persistent '(стойкий)'. saym: 'стойкий; настойчивый; непоколебимый; одами ~ человек с сильной волей'."
+ },
+ {
+  "line": 14443,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "непрерывно; сплошь; следуя один за другим; постоянно; неуклонно",
+  "en": "continuously; entirely; following one after another; constantly; steadily",
+  "reason": "5 ru vs 4 en: en 2-4 were shifted one slot early, leaving ru 2 'сплошь' without English and ru 5 'неуклонно' unmatched. mru: сплошь 'entirely; everywhere' supplies en 2; mru: постоянно 'constantly, continually, always'; saym: '1. беспрерывно, непрерывно; бесперебойно; 2. постоянно; неуклонно'."
+ },
+ {
+  "line": 14461,
+  "verdict": "OK",
+  "reason": "4 ru / 4 en pair 1:1: mru: хранитель печати 'хранитель keeper, custodian', секретарь 'secretary'; men: secretary '1. секретарь'; saym: '1. с печатью; запечатанный; 2. ист. хранитель печати при дворе эмира', so the historical office gloss 'секретарь' is a book-consistent extension."
+ },
+ {
+  "line": 14479,
+  "verdict": "OK",
+  "reason": "3 ru / 3 en pair 1:1: men: mild '1. мягкий'; mru: деликатный 'delicate, ticklish; considerate, tactful', вежливый 'courteous, polite'. saym is only 'см. нармгуфтор' (cross-reference), so the row is checked through mru, which supports every item."
+ },
+ {
+  "line": 14486,
+  "verdict": "REVIEW",
+  "reason": "ru 3-6 ('перевозимый; подлежащий транспортировке; переносимый') have no saym body (saym: '1. пересказанный; рассказанный с чужих слов; 2. грам. повествовательный'), and en is shifted: en 3 'transported' sits opposite ru 3 'рассказанный с чужих слов'. mru: переносимый '(выносимый) bearable, endurable' also contradicts en 'carried'; counts 6 ru vs 5 en, and no book English exists for ru 3 or ru 4."
+ },
+ {
+  "line": 14495,
+  "verdict": "OK",
+  "reason": "4 ru / 4 en pair 1:1 and all book-backed: saym: '1. сила, мощь; могущество; 2. вооруженные силы (войска, армия)'; mru: мощь 'power; might', армия 'army'; men: strength '1. сила'."
+ },
+ {
+  "line": 14559,
+  "verdict": "OK",
+  "reason": "4 ru / 4 en in parallel order: mru: покой 'rest, peace', мир1 'peace (покой)'; men: peace '1. спокойствие, тишина ... 2. мир, покой', silence 'молчание, безмолвие, тишина' (book support for 'тишина/silence'); saym: 'спокойствие, покой, мир; сулҳу ~ мир и спокойствие'."
+ },
+ {
+  "line": 14576,
+  "verdict": "OK",
+  "reason": "5 ru / 5 en parallel: mru: обет 'vow, promise', обещание 'promise'; men: agreement '2. договор, соглашение', promise 'обещание'; saym: 'уговор; договор; контракт; пакт; соглашение ... ~ бастан давать обещание, давать слово', which backs слово/обещание/уговор/договор."
+ },
+ {
+  "line": 14621,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "прошлый год; в прошлом году; прошлогодний; старый; древний; прошлый",
+  "en": "last year; last year; last year's; old; ancient; last",
+  "reason": "6 ru vs 5 en and en is shifted from item 2: mru: прошлогодний 'last year's', старый 'old', древний 'ancient' belong to ru 3-5 but sit at en 2-4, leaving ru 6 'прошлый' with no English. saym: '1. прошлый год; 2. в прошлом году; 3. прошлогодний' keeps the two year senses separate, so 'last year' is needed at both en 1 and en 2."
+ },
+ {
+  "line": 14698,
+  "verdict": "REVIEW",
+  "reason": "saym has no body, only cross-references ('[I] разг., см. сайр 1', '[II] см. сел'), so the Tajik side is unverified. en is shifted after item 1: en 2 'pleasure trip' sits opposite ru 2 'прогулка' although mru: прогулка 'country walk (пешком)' and mru: поездка с увеселительной целью 'trip, excursion; tour'; ru 5 'праздничное гулянье' has no English (counts 5 vs 4) and no mru entry."
+ },
+ {
+  "line": 14720,
+  "verdict": "OK",
+  "reason": "3 ru / 3 en in parallel order: mru: одежда 'clothes', облачение '(сарулибос) robing, investing'; men: appearance '2. (внешний) вид'. saym is only 'см. сарулибос', so the row is checked through mru/men, which support each item."
+ },
+ {
+  "line": 14738,
+  "verdict": "OK",
+  "reason": "3 ru / 3 en parallel and book-backed: saym: '1. см. секунҷа; 2. с тремя ушками; с тремя ручками (о сосуде)' reproduces the ru list verbatim; mru: треугольник 'triangle'. The 'ушко/ручка' glosses are the book's own paired vessel-handle senses."
+ },
+ {
+  "line": 14805,
+  "verdict": "OK",
+  "reason": "3 ru / 3 en parallel: mru: могущество 'might, power', мощь 'power; might'; men: potency 'сила, могущество, эффективность'; saym: 'сила, мочь; выдержка; возможность'. Items pair 1:1 (сила/power, могущество/potency, мощь/might)."
+ },
+ {
+  "line": 14991,
+  "verdict": "OK",
+  "reason": "3 ru / 3 en parallel: mru: красивый 'beautiful, pretty', живописный 'picturesque', приятный 'pleasant'; men: beautiful '1. красивый', picturesque '1. живописный'. saym: 'красивый, приятной внешности (о ком-л.)' plus mru back the third item 'живописный'."
+ },
+ {
+  "line": 15003,
+  "verdict": "REVIEW",
+  "reason": "ru 'дёрн; место; обложенное дёрном' splits one phrase into two items (counts 3 ru vs 2 en: 'turf' / 'turfy place'), so 'место' alone reads as a bare gloss; but no book field can authorise the re-merge: saym is only 'см. чимтолзор' (no body) and mru: место is the unrelated stub 'sore (tender) spot'."
+ },
+ {
+  "line": 15066,
+  "verdict": "OK",
+  "reason": "2 ru / 2 en parallel: saym: '1. одноразовый, предназначенный для одноразового использования; иҷозатномаи ~ одноразовый пропуск; 2. по одному разу'; mru: разовый '(билет) single/one-time'. 'разовый' = 'one-time' and 'по одному разу' = 'once' are the book's two senses."
+ }
+]

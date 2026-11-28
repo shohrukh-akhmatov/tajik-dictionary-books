@@ -1,0 +1,86 @@
+[
+ {
+  "line": 5265,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: ru item1 «сила» is paired with en «resistance», but muller_ru_en has «сила ~и tractive force» / en «resistance n сопротивление; противодействие», i.e. resistance = сопротивление, not сила; the en list must read strength (muller: strength 1. сила), not resistance. Row left wrong."
+ },
+ {
+  "line": 5301,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5368,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5373,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5387,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5486,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5526,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5552,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5597,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5604,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5678,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5713,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5789,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5799,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5807,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5852,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5885,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5906,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6020,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: ru «удача; благосостояние» (en luck; welfare) appear in no body — saym/farhangi give only «1. кусок теста; 2. доля; часть; кусок; порция; 3. пища, еда, кушанье»; muller удача/благосостояние only render those Russian words, they do not attest them as senses of навола."
+ },
+ {
+  "line": 6031,
+  "qa_status": "APPROVED"
+ }
+]

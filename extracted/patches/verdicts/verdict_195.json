@@ -1,0 +1,138 @@
+[
+ {
+  "line": 16256,
+  "verdict": "OK"
+ },
+ {
+  "line": 16265,
+  "verdict": "REVIEW",
+  "reason": "saym: лейка, воронка (для наливания жидкостей) — 'бункер' unsupported; mru: бункер bunker, воронка funnel; crater (от снаряда), so en 'hopper' matches neither; 2 ru items vs 1 en."
+ },
+ {
+  "line": 16275,
+  "verdict": "OK"
+ },
+ {
+  "line": 16285,
+  "verdict": "OK"
+ },
+ {
+  "line": 16293,
+  "verdict": "OK"
+ },
+ {
+  "line": 16297,
+  "verdict": "REVIEW",
+  "reason": "saym: звукоподр. всхлипывание; ~ гиря кардан (гиристан) плакать всхлипывая; ru 'икать'/en 'to hiccup' (mru: икать hiccup) conflicts with the sob sense, and no mru/men evidence for a sob rendering."
+ },
+ {
+  "line": 16316,
+  "verdict": "OK"
+ },
+ {
+  "line": 16321,
+  "verdict": "OK"
+ },
+ {
+  "line": 16325,
+  "verdict": "OK"
+ },
+ {
+  "line": 16329,
+  "verdict": "OK"
+ },
+ {
+  "line": 16332,
+  "verdict": "OK"
+ },
+ {
+  "line": 16338,
+  "verdict": "OK"
+ },
+ {
+  "line": 16341,
+  "verdict": "OK"
+ },
+ {
+  "line": 16349,
+  "verdict": "OK"
+ },
+ {
+  "line": 16350,
+  "verdict": "REVIEW",
+  "reason": "pos adj but ru items 2-3 (грубиян, сквернослов) and en items 2-3 are nouns; saym only 'см. бадгап' gives no pos; no single pos is supported for all three glosses."
+ },
+ {
+  "line": 16353,
+  "verdict": "OK"
+ },
+ {
+  "line": 16358,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "авторитетный; уважаемый; почтенный",
+  "en": "authoritative; respected; reputable",
+  "reason": "mru: авторитетный authoritative; уважаемый respected; почтенный respectable, honourable; men: reputable a почтенный. Current en was shifted one position ('respected' belongs to уважаемый) and 'prestigious' has no mru/men support for any of the three ru items."
+ },
+ {
+  "line": 16359,
+  "verdict": "OK"
+ },
+ {
+  "line": 16369,
+  "verdict": "OK"
+ },
+ {
+  "line": 16375,
+  "verdict": "OK"
+ },
+ {
+  "line": 16376,
+  "verdict": "OK"
+ },
+ {
+  "line": 16378,
+  "verdict": "OK"
+ },
+ {
+  "line": 16379,
+  "verdict": "OK"
+ },
+ {
+  "line": 16380,
+  "verdict": "OK"
+ },
+ {
+  "line": 16384,
+  "verdict": "REVIEW",
+  "reason": "ru items 3-4 split one definition ('платок, одеваемый поверх кулута') at a semicolon; en has 2 items (hood; kuluta) vs 4 ru; saym: 1. капюшон; 2. см. кулӯта II; mru: капюшон cowl, hood."
+ },
+ {
+  "line": 16386,
+  "verdict": "OK"
+ },
+ {
+  "line": 16387,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "пограничник; правитель приграничной области",
+  "en": "border guard; ruler",
+  "reason": "saym: 1. пограничник; қӯшунҳои ~ пограничные войска; 2. кн. правитель приграничной области ('кн.' = книжное, not князь); kak: border guard; mru: правитель ruler. Primary modern sense пограничник / border guard was missing and 'князь' misread the label."
+ },
+ {
+  "line": 16388,
+  "verdict": "OK"
+ },
+ {
+  "line": 16391,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "безумно",
+  "en": "madly",
+  "reason": "pos adv; saym: см. маҷнунвор; mru: безумно madly; men: madly adv безумно. Item 2 'безумный/mad' is adjectival — the mru body shows безумный is the next headword, not a sense of the adverb."
+ },
+ {
+  "line": 16399,
+  "verdict": "OK"
+ }
+]

@@ -1,0 +1,180 @@
+[
+ {
+  "line": 5038,
+  "verdict": "OK"
+ },
+ {
+  "line": 5042,
+  "verdict": "OK"
+ },
+ {
+  "line": 5058,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "истина, правда; правота; справедливость; право; принадлежащее по праву",
+  "en": "truth; rightness; justice; right; belonging by right",
+  "reason": "muller: по (single Muller entry — the two bodies are prepositional fragments, no homograph split); saym: ҳақ = 1. истина, правда; правота; справедливость 2. право 3. сбор; пошлина 4. принадлежащее по праву. en 'share' has no ru anchor (ru carries право / принадлежащее по праву, not доля) and en items 2-5 sit one slot out of phase (правда≠rightness, правота≠justice, справедливость≠right); corrected lists are parallel and preserve all attested ru senses."
+ },
+ {
+  "line": 5060,
+  "verdict": "OK"
+ },
+ {
+  "line": 5076,
+  "verdict": "OK"
+ },
+ {
+  "line": 5118,
+  "verdict": "OK"
+ },
+ {
+  "line": 5194,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "место; местность; пора, время",
+  "en": "place; locality; time",
+  "reason": "muller: место (single Muller entry, no homograph split); saym: маҳал = 1. место 2. местность 3. время; момент; пора 4. пункт. en item 4 'season' is not a Tajik sense of маҳал (season is мавсим) and does not translate ru 'время'; 'пора' and 'время' are one sense in saym, so they are merged to keep ru/en parallel."
+ },
+ {
+  "line": 5375,
+  "verdict": "OK"
+ },
+ {
+  "line": 5388,
+  "verdict": "OK"
+ },
+ {
+  "line": 5761,
+  "verdict": "OK"
+ },
+ {
+  "line": 5790,
+  "verdict": "OK"
+ },
+ {
+  "line": 5828,
+  "verdict": "OK"
+ },
+ {
+  "line": 5846,
+  "verdict": "OK"
+ },
+ {
+  "line": 5858,
+  "verdict": "OK"
+ },
+ {
+  "line": 5867,
+  "verdict": "OK"
+ },
+ {
+  "line": 5914,
+  "verdict": "OK"
+ },
+ {
+  "line": 5917,
+  "verdict": "OK"
+ },
+ {
+  "line": 5972,
+  "verdict": "OK"
+ },
+ {
+  "line": 6011,
+  "verdict": "OK"
+ },
+ {
+  "line": 6041,
+  "verdict": "OK"
+ },
+ {
+  "line": 6063,
+  "verdict": "REVIEW",
+  "pos": "adv",
+  "reason": "muller: по (single entry, no homograph split); saym: олимона = 1. по-учёному 2. учёный; подобающий учёным. en 'scientist' reads ru 'учёный' as a noun (a person), but the row is pos adv and saym sense 2 is adjectival (learned/scholarly, befitting scholars); evidence does not settle a safe replacement English gloss, so flagging instead of patching."
+ },
+ {
+  "line": 6146,
+  "verdict": "OK"
+ },
+ {
+  "line": 6160,
+  "verdict": "OK"
+ },
+ {
+  "line": 6200,
+  "verdict": "OK"
+ },
+ {
+  "line": 6227,
+  "verdict": "OK"
+ },
+ {
+  "line": 6249,
+  "verdict": "OK"
+ },
+ {
+  "line": 6258,
+  "verdict": "OK"
+ },
+ {
+  "line": 6267,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "уединение; уединённое место; одиночество; уединённый (прил.); безлюдный (прил.)",
+  "en": "solitude; secluded place; seclusion; secluded (adj.); deserted (adj.)",
+  "reason": "muller: место (single Muller entry, no homograph split); saym: хилват = 1. глухое, уединённое место 2. уединение, затворничество; одиночество 3. безлюдный, пустынный. ru item 2 'уединённое место' = secluded place and item 3 'одиночество' = seclusion/solitude, but en has the two items transposed, so each gloss sits against the wrong Russian sense."
+ },
+ {
+  "line": 6273,
+  "verdict": "OK"
+ },
+ {
+  "line": 6293,
+  "verdict": "OK"
+ },
+ {
+  "line": 6294,
+  "verdict": "OK"
+ },
+ {
+  "line": 6296,
+  "verdict": "OK"
+ },
+ {
+  "line": 6303,
+  "verdict": "OK"
+ },
+ {
+  "line": 6376,
+  "verdict": "OK"
+ },
+ {
+  "line": 6379,
+  "verdict": "OK"
+ },
+ {
+  "line": 6401,
+  "verdict": "OK"
+ },
+ {
+  "line": 6455,
+  "verdict": "OK"
+ },
+ {
+  "line": 6481,
+  "verdict": "OK"
+ },
+ {
+  "line": 6506,
+  "verdict": "OK"
+ },
+ {
+  "line": 6532,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "пускание по ветру; растрачивание; разрушение",
+  "en": "casting to the wind; waste; destruction",
+  "reason": "muller: по (single Muller entry — prepositional fragments, no homograph split); saym: барбоддиҳӣ = 1. пускание по ветру, трата впустую; растрачивание; проматывание 2. разрушение, уничтожение. en 'going before the wind' renders идти по ветру (sailing before the wind), not пускание по ветру (squandering), so the shipped gloss loses the Tajik sense; 'casting to the wind' matches the ru idiom."
+ }
+]

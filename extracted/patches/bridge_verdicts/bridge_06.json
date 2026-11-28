@@ -1,0 +1,218 @@
+[
+ {
+  "line": 9595,
+  "tg": "ҳаққан",
+  "verdict": "OK"
+ },
+ {
+  "line": 9737,
+  "tg": "гиёҳӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 9809,
+  "tg": "зиёратгоҳ",
+  "verdict": "OK"
+ },
+ {
+  "line": 9810,
+  "tg": "зодгоҳ",
+  "verdict": "OK"
+ },
+ {
+  "line": 9930,
+  "tg": "мазмунан",
+  "verdict": "OK"
+ },
+ {
+  "line": 9957,
+  "tg": "маҳаллӣ",
+  "verdict": "REVIEW",
+  "reason": "saym gives the adjective 'местный' (вақти ~ местное время) and the noun 'уроженец здешних мест', but the row is pos adv with ru 'на месте; локально' / en 'locally'; muller: на (single entry, no homograph split) gives no support for an adverbial 'на месте' reading, so the intended sense is not settled."
+ },
+ {
+  "line": 10049,
+  "tg": "офтобфаро",
+  "verdict": "OK"
+ },
+ {
+  "line": 10346,
+  "tg": "ғарбан",
+  "verdict": "OK"
+ },
+ {
+  "line": 10352,
+  "tg": "қавл",
+  "verdict": "OK"
+ },
+ {
+  "line": 10480,
+  "tg": "офтобрас",
+  "verdict": "OK"
+ },
+ {
+  "line": 10481,
+  "tg": "офтобрӯ",
+  "verdict": "OK"
+ },
+ {
+  "line": 10489,
+  "tg": "равшангар",
+  "verdict": "OK"
+ },
+ {
+  "line": 10743,
+  "tg": "бархезонидан",
+  "verdict": "PATCH",
+  "ru": "поднимать; заставлять подняться; ставить на ноги; побуждать к действию; поднять",
+  "en": "to lift; to make get up; to set on his feet; to stir to action; to raise",
+  "reason": "muller: на (single entry, no homograph superscript); saym: бархезонидан = 1. поднимать; заставлять подняться; ставить на ноги; 2. пер. поднимать; побуждать; подстрекать — en 'to lift' carried only ru item 1 and dropped the causative and figurative senses attested by saym; restored them in parallel positions."
+ },
+ {
+  "line": 10984,
+  "tg": "гесу",
+  "verdict": "OK"
+ },
+ {
+  "line": 11091,
+  "tg": "дандонгузар",
+  "verdict": "PATCH",
+  "ru": "мягкий; по зубам; покладистый; слабовольный",
+  "en": "soft; mild; complaisant; weak-willed",
+  "reason": "muller: по (single entry, no homograph superscript); saym: дандонгузар = мягкий, по зубам; 2. пер. покладистый; мягкий; слабовольный — en 'gently' is an adverb, cannot gloss the adjective 'покладистый', and duplicated 'mild'; removed it so the four en items match the four ru items."
+ },
+ {
+  "line": 11093,
+  "tg": "дандонногузар",
+  "verdict": "PATCH",
+  "ru": "жёсткий; твёрдый; не по зубам; не поддающийся уговорам; упрямый; непокладистый",
+  "en": "hard; rigid; tough; not amenable to persuasion; stubborn; unmanageable",
+  "reason": "muller: по (single entry, no homograph superscript); saym: дандонногузар = жёсткий, твёрдый; не по зубам; не поддающийся уговорам, упрямый, непокладистый — en 'persuasive' reverses ru 'не поддающийся уговорам' (not amenable to persuasion); corrected that sense."
+ },
+ {
+  "line": 11164,
+  "tg": "девсурат",
+  "verdict": "OK"
+ },
+ {
+  "line": 11303,
+  "tg": "забонсӯхта",
+  "verdict": "OK"
+ },
+ {
+  "line": 11372,
+  "tg": "зурёт",
+  "verdict": "OK"
+ },
+ {
+  "line": 11739,
+  "tg": "мазадор",
+  "verdict": "OK"
+ },
+ {
+  "line": 11819,
+  "tg": "маъраз",
+  "verdict": "PATCH",
+  "ru": "выставка; место выставки; место или время встречи; приключения",
+  "en": "exhibition; place of exhibition; place or time of meeting; adventures",
+  "reason": "muller: место (single entry, no homograph split); saym: маъраз = место показа, выставочный ряд; выставка; место событий; поле битвы — en item 3 'of adventure' is a dangling fragment sitting where ru item 3 'место или время встречи' stands, and ru item 4 'приключения' had no en counterpart; realigned the list."
+ },
+ {
+  "line": 11839,
+  "tg": "маҳлака",
+  "verdict": "OK"
+ },
+ {
+  "line": 12540,
+  "tg": "сабукхез",
+  "verdict": "OK"
+ },
+ {
+  "line": 12663,
+  "tg": "силсиладор",
+  "verdict": "OK"
+ },
+ {
+  "line": 12667,
+  "tg": "симгун",
+  "verdict": "OK"
+ },
+ {
+  "line": 12692,
+  "tg": "соддарӯӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 12962,
+  "tg": "туғён",
+  "verdict": "OK"
+ },
+ {
+  "line": 13012,
+  "tg": "фарёдрас",
+  "verdict": "OK"
+ },
+ {
+  "line": 13013,
+  "tg": "фарёдрасӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 13070,
+  "tg": "фурӯғ",
+  "verdict": "OK"
+ },
+ {
+  "line": 13403,
+  "tg": "ёдакӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 13481,
+  "tg": "ғуссамарг",
+  "verdict": "OK"
+ },
+ {
+  "line": 13483,
+  "tg": "ғӯлак",
+  "verdict": "OK"
+ },
+ {
+  "line": 13672,
+  "tg": "ҷаҳоннамо",
+  "verdict": "OK"
+ },
+ {
+  "line": 13700,
+  "tg": "алҳақ",
+  "verdict": "OK"
+ },
+ {
+  "line": 13729,
+  "tg": "имдодӣ",
+  "verdict": "OK"
+ },
+ {
+  "line": 13795,
+  "tg": "ҳакимона",
+  "verdict": "OK"
+ },
+ {
+  "line": 13918,
+  "tg": "баҳодурона",
+  "verdict": "OK"
+ },
+ {
+  "line": 13948,
+  "tg": "бехпиёз",
+  "verdict": "OK"
+ },
+ {
+  "line": 14026,
+  "tg": "гардишгоҳ",
+  "verdict": "PATCH",
+  "ru": "место для прогулок; гулянья; поворот; изгиб",
+  "en": "place for walking; promenade; bend; curve",
+  "reason": "muller: место (single entry, no homograph split); saym: гардишгоҳ = 1. место прогулок или гуляний; парк; 2. поворот, изгиб, излучина — en item 2 'bend' was misplaced onto ru item 2 'гулянья' (bend renders ru item 3 'поворот'), leaving 'гулянья' with no gloss; inserted 'promenade' and shifted 'bend; curve' into place."
+ }
+]

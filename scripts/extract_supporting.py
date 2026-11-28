@@ -24,9 +24,7 @@ import sys
 from collections import defaultdict
 from datetime import datetime, timezone
 
-OUT_DIR = r"D:\Projects\booksofdictionary\extracted"
-BOOKS = r"D:\Projects\booksofdictionary\books"
-DATASETS = r"D:\Projects\booksofdictionary\datasets"
+from config import EXT as OUT_DIR, BOOKS, DATASETS, IOS_CSV, MINISTRY_TXT
 os.makedirs(OUT_DIR, exist_ok=True)
 
 TJL = "а-яёғӣқӯҳҷ"
@@ -95,9 +93,13 @@ def extract_osimi() -> dict:
 # Ministry 2022
 # ---------------------------------------------------------------------------
 def extract_ministry() -> dict:
-    p = os.path.join(BOOKS, "vozhahoi_seristemol.txt")
+    p = MINISTRY_TXT
     if not os.path.exists(p):
-        print("[ministry] source missing")
+        # A missing secondary source must not break downstream stages: write the empty
+        # shape and continue. The coverage report then records ministry_lines=0, so the
+        # loss is explicit in the stats rather than a crash or a silent zero.
+        print("[ministry] source missing -> empty ministry2022.json")
+        dump("ministry2022.json", {"lines": [], "triples": [], "index": {}})
         return {}
     lines = [ln.strip() for ln in open(p, encoding="utf-8", errors="ignore") if ln.strip()]
     triples: list[dict] = []
@@ -168,7 +170,7 @@ def main() -> int:
     kaikki = extract_kaikki()
 
     # coverage report against the CSV
-    csv_path = r"D:\Projects\tajikdictionaryios\data\source\dictionary.csv"
+    csv_path = IOS_CSV
     rows = list(csv.DictReader(open(csv_path, encoding="utf-8", newline="")))
     tg = {r["tg"].strip().lower() for r in rows}
     tg_norm = {norm_tg(r["tg"]) for r in rows}

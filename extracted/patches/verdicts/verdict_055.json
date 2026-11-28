@@ -1,0 +1,21 @@
+[
+ {"line": 658, "verdict": "OK"},
+ {"line": 661, "verdict": "OK"},
+ {"line": 665, "verdict": "OK"},
+ {"line": 668, "verdict": "OK"},
+ {"line": 675, "verdict": "OK"},
+ {"line": 677, "verdict": "OK"},
+ {"line": 680, "verdict": "OK"},
+ {"line": 683, "verdict": "REVIEW", "reason": "parallel sense mismatch: en 'strap' faces ru 'лента' (mru: лента 1 ribbon 2 тех. band; tape) and 'tape' faces 'тесьма' (mru: тесьма braid); ru 'завязка' (not in saym body) has no English item at all, so no book-supported parallel pair can be rebuilt."},
+ {"line": 687, "verdict": "OK"},
+ {"line": 689, "verdict": "PATCH", "pos": "n", "ru": "холм; пригорок; бугор; возвышенность; вершина", "en": "hill; hillock; mound; height; top", "reason": "mru: пригорок hillock, knoll; бугор hill, mound — en items 2-3 invert these ('mound' paired with пригорок, 'hillock' with бугор); reordered so item i matches item i (saym: холм; возвышенность, бугор; верх, вершина = hill, mound, height, top)."},
+ {"line": 691, "verdict": "OK"},
+ {"line": 692, "verdict": "REVIEW", "reason": "parallel sense mismatch: en 'to wind up' pairs with ru 'закручивать' (mru: закручивать twist; turn tight) and 'to turn' with 'заводить (часы)'; ru has 6 senses vs 5 en ('светить'/'сиять' share 'to shine'), so the inversion cannot be turned into a parallel pair without inventing a sense."},
+ {"line": 694, "verdict": "OK"},
+ {"line": 697, "verdict": "OK"},
+ {"line": 702, "verdict": "OK"},
+ {"line": 704, "verdict": "OK"},
+ {"line": 705, "verdict": "OK"},
+ {"line": 706, "verdict": "OK"},
+ {"line": 707, "verdict": "OK"}
+]

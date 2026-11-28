@@ -1,0 +1,186 @@
+[
+ {
+  "line": 8570,
+  "verdict": "OK"
+ },
+ {
+  "line": 8611,
+  "verdict": "OK"
+ },
+ {
+  "line": 8631,
+  "verdict": "OK"
+ },
+ {
+  "line": 8695,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "аналогичный; подобный; сравнимый; сравниваемый; основанный на аналогии",
+  "en": "analogous; similar; comparable; compared; based on analogy",
+  "reason": "muller: pivot «на» is a preposition taken from the multiword gloss, its bodies are idiom fragments and carry no sense marker (no Russian homograph here); saym: ҚИЁСӢ 3. «основанный на аналогии (о выводе, заключении)» — not «на догадке»; en «conjectural» therefore renders the wrong sense."
+ },
+ {
+  "line": 8702,
+  "verdict": "REVIEW",
+  "reason": "ru glosses are fragments of a definition («архитектурное; ювелирное или иное украшение; имеющее вид полушария…»), en «architectural» is not a sense at all, and saym: ҚУББА 1. купол, свод; 3. шарик; набалдашник — the row needs editorial repair, not a homograph decision; muller: «вид» is a prepositional fragment, not a homograph."
+ },
+ {
+  "line": 8729,
+  "verdict": "OK"
+ },
+ {
+  "line": 8739,
+  "verdict": "OK"
+ },
+ {
+  "line": 8749,
+  "verdict": "OK"
+ },
+ {
+  "line": 8750,
+  "verdict": "OK"
+ },
+ {
+  "line": 8751,
+  "verdict": "OK"
+ },
+ {
+  "line": 8774,
+  "verdict": "OK"
+ },
+ {
+  "line": 8820,
+  "verdict": "OK"
+ },
+ {
+  "line": 8840,
+  "verdict": "OK"
+ },
+ {
+  "line": 8951,
+  "verdict": "OK"
+ },
+ {
+  "line": 8986,
+  "verdict": "OK",
+  "reason": "muller: «слово» has no homograph split (both bodies are «обратный»/«наоборот» idioms); saym: гап = слово; речь; беседа, разговор — en «word; speech; conversation; talk» matches."
+ },
+ {
+  "line": 9042,
+  "verdict": "OK"
+ },
+ {
+  "line": 9062,
+  "verdict": "OK"
+ },
+ {
+  "line": 9114,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "молотый; размолотый; рубленый; толчёный; усталый; утомлённый; выбившийся из сил",
+  "en": "ground; milled; chopped; pounded; tired; exhausted; worn out",
+  "reason": "muller: pivots «из»/«с» were pulled from the phrases «выбившийся из сил» / «с выбитым узором»; their bodies are preposition idioms with no sense marker; saym: КӮФТА 1. молотый, размолотый, рублёный, толчёный; 2. пер. разбитый, усталый, утомлённый — the en sense «inlaid; with embossed pattern» is not attested and the primary sense «ground» was dropped."
+ },
+ {
+  "line": 9131,
+  "verdict": "OK",
+  "reason": "muller: «место» — idioms («больное место», «общее место»), no homograph split; saym: макон = место, местопребывание, стоянка, жилище — en «place; location; stand; home; hearth» matches."
+ },
+ {
+  "line": 9207,
+  "verdict": "OK"
+ },
+ {
+  "line": 9222,
+  "verdict": "OK"
+ },
+ {
+  "line": 9225,
+  "verdict": "OK"
+ },
+ {
+  "line": 9238,
+  "verdict": "OK"
+ },
+ {
+  "line": 9248,
+  "verdict": "REVIEW",
+  "reason": "saym: ПИРОНА 1. подобно старику, по-стариковски; 2. старческий; 3. пер. мудро, зрело; en «senile» (= дряхлый/слабоумный) and «old man» (a noun, not adverbial) are not attested — pos adv cannot take «old man»; no pivoting homograph (muller «по»)."
+ },
+ {
+  "line": 9259,
+  "verdict": "REVIEW",
+  "reason": "saym: ПӮШОКВОРӢ = пошивочный материал, ткани; одежда; ru item 1 «идущий на шитьё одежды» (material for sewing) has no en counterpart, en «clothes» covers only «одежда» — list lengths 2 vs 1, needs editorial decision; muller «на» is a preposition, no homograph."
+ },
+ {
+  "line": 9278,
+  "verdict": "OK",
+  "reason": "homograph check: muller «свет» body 1 = свет1 (свет/тень, освещение), body 2 = свет2 «на свет» (world); saym: рӯшноӣ = свет, освещение, просвет — the light sense is required, en «light; illumination; clearance; lighted» is correct, no «world» leak."
+ },
+ {
+  "line": 9293,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "потомок пророка Мухаммеда; благородный по происхождению",
+  "en": "descendant of the Prophet Muhammad; noble in origin",
+  "reason": "saym: САЙИД 1. рел. потомок пророка Мухаммада; 2. пер. благородный по происхождению; the single en item «noble in origin» was placed against ru item 1, so the primary religious sense was lost (misplaced); muller: «по» is a preposition from the gloss, not a homograph."
+ },
+ {
+  "line": 9369,
+  "verdict": "OK"
+ },
+ {
+  "line": 9401,
+  "verdict": "OK"
+ },
+ {
+  "line": 9420,
+  "verdict": "OK"
+ },
+ {
+  "line": 9425,
+  "verdict": "OK",
+  "reason": "homograph check: pivot «свет»; saym: чароғ 1. лампа, светильник; 2. освещение, свет; 3. пер. светоч, светило — the light/lamp sense (свет1), not свет2 «world»; en «light; lamp; illumination; lighting; torch; heavenly body» correct."
+ },
+ {
+  "line": 9454,
+  "verdict": "OK"
+ },
+ {
+  "line": 9458,
+  "verdict": "OK"
+ },
+ {
+  "line": 9488,
+  "verdict": "OK"
+ },
+ {
+  "line": 9502,
+  "verdict": "OK"
+ },
+ {
+  "line": 9519,
+  "verdict": "OK"
+ },
+ {
+  "line": 9543,
+  "verdict": "OK",
+  "reason": "homograph check: pivot «свет»; saym: маҳтоб = лунный свет, свет луны; луна — свет1 (light), no свет2 «world» leak; en «moonlight; moon» correct."
+ },
+ {
+  "line": 9557,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "процесс; ход; течение",
+  "en": "process; course; flow",
+  "reason": "muller: pivot «ход» bodies are idiom fragments («обратный ход» etc.) with no sense marker; saym: РАВАНД = процесс; ход; течение — ru has three items but en only «process», breaking item-i parallelism (rule 3); en completed with course/flow."
+ },
+ {
+  "line": 9583,
+  "verdict": "OK"
+ },
+ {
+  "line": 9585,
+  "verdict": "OK"
+ }
+]

@@ -1,0 +1,84 @@
+[
+ {
+  "line": 4146,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4175,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4196,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4246,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4274,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4314,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4336,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4381,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4386,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4534,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4636,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4864,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4881,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4884,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5005,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5058,
+  "qa_status": "REJECTED",
+  "code": "wrong_sense_marker",
+  "reason": "wave2 patch cites 'muller: по', but the pack's muller_ru_en has no 'по' entry (only истина/правота/справедливость/право); the only 'право' body present is право2 (нар. really, truly), i.e. the wrong homograph, so the claimed single-entry basis is untraceable. Also en 'rightness' has no body support for правота."
+ },
+ {
+  "line": 5113,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5129,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5142,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5194,
+  "qa_status": "APPROVED"
+ }
+]

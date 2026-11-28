@@ -1,0 +1,84 @@
+[
+ {
+  "line": 9557,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10080,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10120,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10166,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10247,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10249,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10743,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10899,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10902,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10904,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10905,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10922,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10934,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10950,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10993,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 11023,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 11091,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 11093,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 11819,
+  "qa_status": "REJECTED",
+  "code": "unsupported_translation",
+  "reason": "New en items 'place or time of meeting' and 'adventures' gloss ru items 3-4, but no embedded body attests those senses for маъраз: saym/osimi give only '1. место показа, выставочный ряд; выставка; 2. место событий; 3. пер. поле битвы', and muller has only 'выставка exhibition' (its 'место выставки'/'место или время встречи'/'of adventure' snippets are junk matches). The patch bolsters an unsupported sense instead of removing it."
+ },
+ {
+  "line": 11961,
+  "qa_status": "APPROVED"
+ }
+]

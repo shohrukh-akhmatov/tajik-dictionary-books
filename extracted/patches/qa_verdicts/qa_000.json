@@ -1,0 +1,84 @@
+[
+ {
+  "line": 325,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 376,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 402,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "item 4 'итог' is paired with en 'finish', which no body attests: mru gives итог 'sum; total; перен. result' and окончание 'termination; end', so the en list is still cross-paired (окончание should carry finish/termination, итог should carry result/conclusion); leaving the row untouched kept a sense_order defect instead of patching it."
+ },
+ {
+  "line": 435,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 437,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 480,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 689,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 763,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 786,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 807,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 864,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 891,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 975,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1293,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1365,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1382,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1393,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1474,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1696,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1713,
+  "qa_status": "APPROVED"
+ }
+]

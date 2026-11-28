@@ -1,0 +1,106 @@
+[
+ {
+  "line": 3740,
+  "verdict": "OK",
+  "reason": "saym: 1. обычай; порядок; традиция; 2. обряд; церемония; 3. постановление; устав; правила; mru: обычай custom; манера manner; обряд rite; способ 'way, method'; менять образ → образ 'manner; ~ действия behaviour'; en custom; manner; rule; ritual; mode; method tracks the 6 ru items 1:1; pos n correct."
+ },
+ {
+  "line": 3813,
+  "verdict": "OK",
+  "reason": "saym: подходящий момент, удобный случай; mru: подходящий suitable, партия1 party, партия2 '3 (в игре) game'; men: opportunity 'удобный случай'; en right moment; opportunity; party (in a game) matches ru 1:1 and the game sense is mru's партия2 game; pos n correct."
+ },
+ {
+  "line": 3831,
+  "verdict": "OK",
+  "reason": "saym: пернатый; mru: крылатый winged; mru: пернатый feathered; 'с крыльями' is the same winged sense as en 'with wings'; ru and en are 3:3 in the same order; pos adj correct."
+ },
+ {
+  "line": 3857,
+  "verdict": "OK",
+  "reason": "saym: шерстяной, из шерсти (матои ~ шерстяная ткань); mru: шерстяной woollen; mru: пушистый fluffy; men: wool 'n 1. шерсть; 2. шерстяная пряжа или ткань'; en woollen; wool; furry tracks ru 3:3; pos adj correct."
+ },
+ {
+  "line": 3903,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. устойчивый, стойкий; прочный; 2. долговечный (no 'having legs'); ru items 1-2 'имеющий ноги; с ногами' have no saym support (mru['имеющий ноги'] is an OCR stub), while the book's primary устойчивый/долговечный senses are missing from ru, so there is no unambiguous book-backed full pair; en 'having legs; with legs' is unattested."
+ },
+ {
+  "line": 3934,
+  "verdict": "OK",
+  "reason": "saym: сила, могущество, мощь; mru: мощь 'power; might'; mru: крепость '(сила) strength'; en power; might; strength matches the 3 ru items in order; pos n correct."
+ },
+ {
+  "line": 3937,
+  "verdict": "OK",
+  "reason": "saym: 1. переполненный, наполненный до краёв; 2. доверху; полным-полно; mru: доверху 'to the top'; mru: полным-полно full; mru: полностью 'fully, in full'; men: brimful 'a полный до краев'; en overfilled; brimful; up to the top; to the brim; full; chock-a-block stays inside the brimful/full cluster in ru order; pos adv correct."
+ },
+ {
+  "line": 3960,
+  "verdict": "OK",
+  "reason": "saym: 1. ход, течение; 2. метод, способ; образ действия; mru: ход 'course, march (событий)'; mru: способ 'way, method'; mru: манера manner; men: manner '1. способ, метод; образ действий'; men: mode '1. метод, способ; 2. обычай, образ действий'; en move; course; modus operandi; mode; method; manner runs parallel to the 6 ru items; pos n correct."
+ },
+ {
+  "line": 3962,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "свод; арка над входом; портик; сводчатая ниша в стене; пролёт (моста); перемычка",
+  "en": "vault; arch above the entrance; portico; niche; opening (of bridge); straight arch",
+  "reason": "saym: 1. свод, купол, арка над входом; 2. пролёт (моста); 3. стр. перемычка; 4. архит. люнет; mru: свод1 'арх. domed ceiling, vault'; mru: портик portico; mru: ниша 'niche, recess'; mru: перемычка 'стр. straight arch; bulk head'. Row had 5 en for 6 ru: свод on 'arch above the entrance', перемычка duplicated as 'straight arch'+'bulkhead'; en realigned 1:1, ru untouched."
+ },
+ {
+  "line": 3967,
+  "verdict": "OK",
+  "reason": "saym: радиовещание; mru: радиовещание broadcasting; mru: трансляция broadcast; men: broadcasting 'n радиовещание, трансляция; радиопередача'; men: translation 'n 1. перевод и пр.; 2. трансляция'; en broadcasting; translation; broadcast renders the 3 radio senses in ru order and 'translation' is attested for трансляция by men; pos n correct."
+ },
+ {
+  "line": 3989,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "по-товарищески; по-дружески; товарищеский; дружеский",
+  "en": "in a friendly way; in friendly fashion; comradely; friendly",
+  "reason": "saym: 1. потоварищески, подружески; 2. товарищеский, дружеский; mru: по-товарищески 'as a friend / comrade; in a friendly way / manner'; mru: по-дружески 'in friendly fashion'; mru: товарищеский 'comradly; (дружеский) friendly'; mru: дружеский friendly. en had 'as a friend' on по-дружески and 'comradely' on дружеский, which mru does not support; English realigned, ru untouched."
+ },
+ {
+  "line": 4005,
+  "verdict": "OK",
+  "reason": "saym: пески; песчаная местность (соҳили ~ песчаный берег); mru: песчаный sandy; mru: почва soil; mru: пустыня desert; men: sandy 'a песчаный'; en sandy place; sandy soil; desert; sand matches the 4 ru items in order; pos n correct."
+ },
+ {
+  "line": 4051,
+  "verdict": "REVIEW",
+  "reason": "saym: наземный, находящийся на поверхности земли (no 'надземный'); mru: наземный ground; mru: надземный 'overground; elevated'. ru item 3 'надземный' has no saym support and en item 3 'ground-based' contradicts mru's надземный, while en 'surface' is unattested in men/mru; a corrected pair would have to drop a saym-absent gloss, so no unambiguous fix."
+ },
+ {
+  "line": 4124,
+  "verdict": "REVIEW",
+  "reason": "counts differ (6 ru vs 5 en): saym: 1. в хорошем настроении; весёлый; 2. охмелевший, захмелевший; подвыпивший (5 glosses, no 'нетрезвый'); mru: нетрезвый 'not sober, drunk'; men: cheerful 'a 1. бодрый, веселый'. en 'funny' mistranslates весёлый (men gives cheerful) and no en item exists for 'нетрезвый', so no unambiguous full corrected pair."
+ },
+ {
+  "line": 4146,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "поле; степь; пустыня",
+  "en": "field; steppe; desert",
+  "reason": "saym: 1. поле; 2. степь, пустыня; ~ҳои дур дальние степи; mru: степь steppe; mru: пустыня desert; kak: desert, plain. The row's ru had 4 items ('земля' has no saym support) against 3 en items, so 'земля' sat unpaired and 'steppe' was shifted onto it; ru reduced to the book's two senses, en already in that order."
+ },
+ {
+  "line": 4175,
+  "verdict": "OK",
+  "reason": "saym: 1. цепь; ряд; серия; 2. династия; 3. украшение; 4. кн. круг, кружок, группа; mru: ряд 'row, range; series'; mru: серия series; mru: династия dynasty; men: series 'n 1. ряд; серия'; men: lineage 'n 1. происхождение, родословная'; en chain; row; series; lineage; dynasty matches ru 5:5; pos n correct."
+ },
+ {
+  "line": 4219,
+  "verdict": "REVIEW",
+  "reason": "counts differ (5 ru vs 3 en): saym: 1. зонт, зонтик; 2. тент; навес; козырёк; mru: зонт 'umbrella; parasol (от солнца)'; mru: тент awning; mru: навес 'awning, shed'. ru items 'верх арбы' and 'укрывающий от солнца' have no saym support and no mru English; a 3:3 fix would have to drop saym-listed навес/козырёк too, so no unambiguous corrected pair."
+ },
+ {
+  "line": 4222,
+  "verdict": "REVIEW",
+  "reason": "counts differ (5 ru vs 4 en): saym: самостоятельный, полновластный; суверенный; mru: самостоятельный independent; mru: полновластный sovereign; mru: суверенный sovereign. ru items 4-5 (полновластный/суверенный) both render as one English 'sovereign', so item 4 has no distinct English counterpart; merging or duplicating 'sovereign' is a judgement call, not book-decided."
+ },
+ {
+  "line": 4246,
+  "verdict": "OK",
+  "reason": "saym: 1. вид; 2. очертания; силуэт (~и кӯҳҳо очертания гор); mru: вид 'aspect, look, appearance'; mru: силуэт silhouette; mru: поза 'pose, attitude, posture'; en pose; view; silhouette fits the 3 ru items (view for вид, silhouette for силуэт); pos n correct."
+ }
+]

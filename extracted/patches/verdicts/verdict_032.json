@@ -1,0 +1,111 @@
+[
+ {
+  "line": 8051,
+  "verdict": "REVIEW",
+  "reason": "counts differ 5 ru vs 4 en; mru: попросту 'simply' backs ru 2 only, so en 1 'simply' sits opposite ru 1 'по простоте душевной', whose mru entry is a 'по струнам' stub; saym: '1. по простоте душевной; простосердечно; наивно; чудаковато; 2.простосердечный, наивный' gives no English for ru 1."
+ },
+ {
+  "line": 8055,
+  "verdict": "OK"
+ },
+ {
+  "line": 8137,
+  "verdict": "OK"
+ },
+ {
+  "line": 8148,
+  "verdict": "OK"
+ },
+ {
+  "line": 8160,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "лицо; образ; наружность; внешность; миловидность; красота",
+  "en": "face; image; appearance; look; loveliness; beauty",
+  "reason": "saym: '1. лицо, облик, внешность, наружность; 2. миловидность, красота' — ru[5] 'вид' has no body for талъат, while the book's 'красота' was unrendered although en[6] 'beauty' needs it; mru: образ 'image', наружность 'appearance'. Replaced 'вид' with 'красота' so ru[6] pairs with 'beauty'."
+ },
+ {
+  "line": 8163,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "целостность",
+  "en": "integrity",
+  "reason": "saym: 'целостность, целость, цельность; ~и арзӣ территориальная целостность' (osi identical) — 'конец; окончание' are in no body for тамомият; mru: целостность 'integrity'; men: integrity 'нетронутость, неприкосновенность; целостность'. Dropped the two unsupported senses."
+ },
+ {
+  "line": 8189,
+  "verdict": "REVIEW",
+  "reason": "saym: 'сделанный из досок, дощатый, деревянный, тесовый' — 'листовой; имеющий вид листа; пластины' are in no body, and mru: листовой 'leaf' does not yield en 'sheet'; counts 6 ru vs 5 en, so no attested parallel pair can be built."
+ },
+ {
+  "line": 8190,
+  "verdict": "OK"
+ },
+ {
+  "line": 8259,
+  "verdict": "OK"
+ },
+ {
+  "line": 8264,
+  "verdict": "REVIEW",
+  "reason": "counts 4 ru vs 5 en; saym: '1. зародыш; 2. уст. род; происхождение' has no 'семья' for ru 3, en 'family' sits opposite ru 'происхождение' while 'kin'/'clan' both render 'род'; mru gives no English for 'происхождение', so no attested 4-item pair."
+ },
+ {
+  "line": 8414,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "семейство; семья; дом; двор (одна семья); династия; род",
+  "en": "family; family; house, home; household (one family); dynasty; clan",
+  "reason": "mru: семейство 'family'; семья 'family' — en[2] 'house' sat opposite ru[2] 'семья' and en[3] 'home' opposite 'дом'; men: family 'семья, семейство; род', clan 'клан, род'. Re-paired family→семья, house/home→дом; counts now 6 = 6."
+ },
+ {
+  "line": 8418,
+  "verdict": "OK"
+ },
+ {
+  "line": 8517,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "на правах компаньона; совместно; на паях; по-товарищески; по-дружески; совместный",
+  "en": "as a partner; together; jointly owned; as a comrade; in a friendly manner; co-owned",
+  "reason": "mru: по-товарищески 'as a friend / comrade; in a friendly way / manner'; по-дружески 'in friendly fashion' — en[4] 'co-owned' sat opposite ru[4] 'по-товарищески'; mru: совместно 'in common, jointly'. 'jointly owned' stays for ru[3] 'на паях' and 'co-owned' now closes ru[6] 'совместный'."
+ },
+ {
+  "line": 8518,
+  "verdict": "OK"
+ },
+ {
+  "line": 8540,
+  "verdict": "OK"
+ },
+ {
+  "line": 8613,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "упрямый; настаивающий на своём",
+  "en": "stubborn; insisting on one's own",
+  "reason": "saym: 'упрямый; настаивающий на своём' (osi identical) — 'одним рейсом; из конца в конец' have no body for this headword; men: stubborn 'упрямый, неподатливый', mru: упрямый 'obstinate'. Dropped the two unsupported travel senses so ru 2 = en 2."
+ },
+ {
+  "line": 8618,
+  "verdict": "REVIEW",
+  "reason": "counts 6 ru vs 6 en but en[1] 'homomorphic' and en[2] 'identical in form' both render ru[1] 'одинаковый по форме', leaving ru[6] 'однородно' with no English; mru: однородный 'homogeneous, uniform' gives no adverb; saym: '1. одинаковой формы; единообразный; 2. одинаково, единообразно'."
+ },
+ {
+  "line": 8638,
+  "verdict": "REVIEW",
+  "reason": "counts 6 ru vs 5 en; mru: нечеловеческий 'superhuman' conflicts with men: inhuman 'нечеловеческий; бесчеловечный'; en[2] 'brutal' sits opposite ru[2] 'нечеловечный' while ru[3] 'бесчеловечный' has no English (men: brutal 'грубый, жестокий'), so no attested parallel repair."
+ },
+ {
+  "line": 8664,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "приёмщик; преемник; администратор; секретарь в приёмной",
+  "en": "acceptance inspector; successor; administrator; receptionist",
+  "reason": "mru: преемник 'successor'; администратор 'administrator, manager'; секретарь 'secretary' — en[2] 'service desk employee' sat opposite ru[2] 'преемник' and ru[3] 'администратор' took 'successor'; re-paired successor→преемник, administrator→администратор (counts 4 = 4)."
+ },
+ {
+  "line": 8709,
+  "verdict": "OK"
+ }
+]

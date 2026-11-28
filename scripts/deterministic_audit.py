@@ -41,9 +41,7 @@ from datetime import datetime, timezone
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
 
-EXT = r"D:\Projects\booksofdictionary\extracted"
-PATCH = os.path.join(EXT, "patches")
-CSV_PATH = r"D:\Projects\tajikdictionaryios\data\source\dictionary.csv"
+from config import EXT, PATCHES as PATCH, IOS_CSV as CSV_PATH
 
 TJL = "а-яёғӣқӯҳҷ"
 VALID_POS = {"n", "v", "adj", "adv", "pron", "num", "prep", "conj", "intj", "part", "phr"}
