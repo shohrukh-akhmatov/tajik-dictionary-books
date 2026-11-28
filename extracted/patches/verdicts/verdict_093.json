@@ -1,0 +1,142 @@
+[
+  {
+    "line": 3661,
+    "verdict": "OK",
+    "reason": "saym: 1. заместитель 2. уполномоченный представитель, наместник; mru заместитель vice; deputy, регент regent, наместник viceregent; men deputy заместитель, regent регент. ru 'регент' matches mru's 'viceregent' for наместник and the pair is 2:2 in order; pos n."
+  },
+  {
+    "line": 3664,
+    "verdict": "REVIEW",
+    "reason": "saym: 1. ничтожный; низкий, подлый; бесчестный; презренный; 2. негодяй; подлец. ru item 1 'потерявший человеческий облик' has no saym body and no mru entry; en order (mean; low; sneaky; dishonorable; ignoble; base) does not align 1:1 with the ru order, so no book-supported re-pairing can be stated without guessing."
+  },
+  {
+    "line": 3665,
+    "verdict": "PATCH",
+    "pos": "adj",
+    "ru": "невезучий; обездоленный; несчастный",
+    "en": "luckless; destitute; unfortunate",
+    "reason": "saym: 1. невезучий; обездоленный, несчастный — the current ru 'не достигший желаемого' has no saym body and no mru entry (the mru lookup fell through to 'не'); mru: невезучий luckless; обездоленный destitute; несчастный unfortunate; current ru 3 / en 2 also broke sense order."
+  },
+  {
+    "line": 3666,
+    "verdict": "PATCH",
+    "pos": "n",
+    "ru": "неудача; несчастье; горькая доля",
+    "en": "setback; misfortune; unhappy lot",
+    "reason": "saym: невезение, неудача; несчастье; горькая доля — there is no 'бедствие' or 'препятствие' sense (current ru 5 vs en 4); mru: несчаст|ье misfortune; горькая ~ ... unhappy lot; men: setback 2. неудача — book-attested 3:3 pair."
+  },
+  {
+    "line": 3667,
+    "verdict": "REVIEW",
+    "reason": "saym: 1. стенать; рыдать; плакать; 2. ныть, хныкать; 3. жаловаться — no 'петь грустные/заунывные песни' sense. 'петь грустные; заунывные песни' is one phrase split by ';', and 'to moan' has no mru body (mru стенать empty, men moan empty), so the en list cannot be rebuilt from the books."
+  },
+  {
+    "line": 3669,
+    "verdict": "OK",
+    "reason": "saym: 1. безрассудный, неразумный; нелепый, абсурдный; неподобающий; ru 6 / en 6 pair in order (mru безрассудный reckless; неразумный unreasonable; неподходящий unsuitable, inappropriate; абсурдный incongruous); pos adj."
+  },
+  {
+    "line": 3670,
+    "verdict": "OK",
+    "reason": "saym: 1. неприемлемый; неодобряемый; 2. неприятный, несимпатичный, непривлекательный; ru/en 5:5 in order (mru неприемлемый unacceptable; неприятный unpleasant; непривлекательный unattractive; отталкивающий repellent, repulsive; men unsympathetic несимпатичный); pos adj."
+  },
+  {
+    "line": 3672,
+    "verdict": "OK",
+    "reason": "saym: известный, знаменитый; прославленный; mru славный glorious, famous; знаменитый famous, celebrated; известный well-known; знатный notable, distinguished. ru 4 near-synonyms / en 3 (знаменитый and известный both 'famous'), no wrong sense; pos adj."
+  },
+  {
+    "line": 3673,
+    "verdict": "OK",
+    "reason": "saym: неласковость, нелюбезность, недружелюбность; mru нелюбезность ungraciousness, coldness, discourtesy; неприязненность hostility, dislike; en 'unfriendliness; hostility' covers the three ru items; pos n."
+  },
+  {
+    "line": 3674,
+    "verdict": "OK",
+    "reason": "saym: 1. кандидатура; 2. кандидатский; the ru 'помолвка' rests on the book's номзад entry (наречённый; помолвленный; ~ кардан помолвить, обручить); mru помолвка engagement; кандидатура candidature; en adds candidacy as a synonym of candidature; pos n."
+  },
+  {
+    "line": 3675,
+    "verdict": "OK",
+    "reason": "saym: называть, звать, именовать; mru называть call; звать call; именовать name; men entitle называть, давать название; en 3 items cover the ru set and назвать/позвать are the perfective aspect partners; every en sense has 'to '; pos v."
+  },
+  {
+    "line": 3678,
+    "verdict": "PATCH",
+    "pos": "adj",
+    "ru": "известный; знаменитый; именной",
+    "en": "well-known; famous; nominal",
+    "reason": "saym: 1. см. номдор — известный, знаменитый; 2. грам. именной; mru: известный well-known; знаменитый famous; именной nominal. The current en 'distinguished; eminent; personal' (6 items vs ru 4) has no mru/men body, and 'personal' is not a sense of номӣ."
+  },
+  {
+    "line": 3679,
+    "verdict": "OK",
+    "reason": "saym: см. нонвоӣ 2 — пекарня; mru пекарня bakery; булочная bakery; men bakery пекарня, булочная; two ru synonyms render the one English noun; pos n."
+  },
+  {
+    "line": 3680,
+    "verdict": "OK",
+    "reason": "saym: см. нонво(й) — пекарь; mru пекарь baker; men baker пекарь, булочник; pos n."
+  },
+  {
+    "line": 3683,
+    "verdict": "OK",
+    "reason": "saym: невыразительный, неясный, туманный; неразборчивый, нечёткий; ru/en 5:5 in order (mru неясный vague; тусклый dim; смутный vague, dim; men indistinct неотчётливый); pos adj."
+  },
+  {
+    "line": 3686,
+    "verdict": "OK",
+    "reason": "saym: см. норизоӣ — недовольство; несогласие; mru недовольство discontent; несогласие disagreement; en 3 with dissatisfaction as a synonym of discontent (men dissatisfaction недовольство); pos n."
+  },
+  {
+    "line": 3697,
+    "verdict": "OK",
+    "reason": "saym: 1. невесёлый, нерадостный; недовольный; 2. противный, неприятный; 3. больной, нездоровый; ru/en 6:6 in order (mru недовольный discontented, dissatisfied; неприятный unpleasant; нежелательный undesirable; men joyless безрадостный); pos adj."
+  },
+  {
+    "line": 3701,
+    "verdict": "PATCH",
+    "pos": "n",
+    "ru": "недостойность; бестактность; неблагородство",
+    "en": "unworthiness; tactlessness; meanness",
+    "reason": "saym: недостойность; неблаговидность, неприличность; предосудительность; mru: неблагородство meanness; бестактность tactlessness, indelicacy; men: ignorance = невежество, незнание, so en 'ignorance' is not the English of ru 'неблагородство'."
+  },
+  {
+    "line": 3704,
+    "verdict": "REVIEW",
+    "reason": "saym: неровный, негладкий, шероховатый; неровный, ухабистый; рӯзгори ~ тяжёлая жизнь. ru 'неравномерный' and 'суровый' have no saym body; mru неравномерный = uneven, irregular (not 'inhomogeneous'), men inhomogeneous empty, and en 'rugged' cannot be tied to ru 'суровый' — the pairing is unprovable."
+  },
+  {
+    "line": 3705,
+    "verdict": "REVIEW",
+    "reason": "saym: неоднородный; разнородный; чужеродный, инородный; недоброкачественный, некачественный; неродовитый, неблагородного происхождения. ru 'низкого; плохого качества' is one phrase split by ';', leaving 'низкого' dangling and en 'of humble birth' without a ru counterpart; mru чужеродный empty."
+  },
+  {
+    "line": 3716,
+    "verdict": "PATCH",
+    "pos": "n",
+    "ru": "полив; орошение; водоснабжение",
+    "en": "watering; irrigation; water supply",
+    "reason": "saym: 1.полив; орошение; 2.водоснабжение — no 'закал/закалка' sense; mru: полив watering, sprinkling; орошение irrigation; водоснабжение watersupply; men: water supply водоснабжение. The en 'temper; hardening (of metal)' has no book body for this headword."
+  },
+  {
+    "line": 3719,
+    "verdict": "OK",
+    "reason": "saym: авторитет, влияние, уважение; честь; достоинство; ru/en 6:6 in order (mru авторитет authority; влияние influence; уважение respect; men prestige престиж, reputation репутация), and saym's phrase 'иметь хорошую репутацию' attests репутация; pos n."
+  },
+  {
+    "line": 3726,
+    "verdict": "REVIEW",
+    "reason": "no_evidence: saym/osi have no entry for the phrase 'овоз додан' (the saym body is the noun овоз: голос; звук; эхо; шум; ...); ru has голосовать; проголосовать; аукаться (mru аукаться halloo to each other) but en only 'to vote', and no book body supports a voting sense for this phrase."
+  },
+  {
+    "line": 3731,
+    "verdict": "OK",
+    "reason": "saym: человеколюбие, отзывчивость; ru/en 4:4 in order (mru человеколюбие philanthropy; отзывчивость responsiveness, sympathy; гуманность humanness, humanity; men caring заботливый); pos n."
+  },
+  {
+    "line": 3733,
+    "verdict": "OK",
+    "reason": "saym: убийца; mru убийца murderer; assassin (наемный); разбойник robber, bandit; men killer убийца; robber грабитель, разбойник. ru 2 / en 3, with killer and murderer both rendering убийца; pos n."
+  }
+]

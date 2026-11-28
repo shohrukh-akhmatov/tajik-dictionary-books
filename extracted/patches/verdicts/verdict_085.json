@@ -1,0 +1,122 @@
+[
+ {
+  "line": 2779,
+  "verdict": "OK"
+ },
+ {
+  "line": 2781,
+  "verdict": "REVIEW",
+  "reason": "evidence missing: saym only cross-ref 'см. дилсард' (no body in chunk); mru has only равнодушный/холодный, so ru 'охладевший; разочаровавшийся' and en 'disappointed' are unattested"
+ },
+ {
+  "line": 2788,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "доктор (учёная степень); врач",
+  "en": "doctor (academic degree); doctor, physician",
+  "reason": "mru: врач doctor, physician (терапевт); kak: doctor, physician — ru selects 2 senses (saym: доктор (учёная степень) + врач) but en covers only the academic-degree sense"
+ },
+ {
+  "line": 2791,
+  "verdict": "OK"
+ },
+ {
+  "line": 2802,
+  "verdict": "OK"
+ },
+ {
+  "line": 2803,
+  "verdict": "OK"
+ },
+ {
+  "line": 2805,
+  "verdict": "OK"
+ },
+ {
+  "line": 2806,
+  "verdict": "REVIEW",
+  "reason": "saym body (truncated at 500 chars) lists only 'лекарство, медикаменты'; ru 'специя' unsupported and en omits spice (mru: специя spice); spice belongs to дорувор (saym: пряность, приправа) — cannot prove either correction"
+ },
+ {
+  "line": 2807,
+  "verdict": "OK"
+ },
+ {
+  "line": 2814,
+  "verdict": "OK"
+ },
+ {
+  "line": 2822,
+  "verdict": "OK"
+ },
+ {
+  "line": 2823,
+  "verdict": "OK"
+ },
+ {
+  "line": 2831,
+  "verdict": "OK"
+ },
+ {
+  "line": 2841,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "воронка (мельничная); ковш; большой барабан",
+  "en": "mill hopper; scoop; big drum",
+  "reason": "mru: ковш scoop; ladle (для воды) — en 'bucket' for ковш is unattested; saym: [I] воронка (мельничная); osi: кн., муз. большой барабан"
+ },
+ {
+  "line": 2848,
+  "verdict": "REVIEW",
+  "reason": "pos=n but ru mixes noun and adjective senses (saym [I] рваный/лохмотья; [II] уст., кн. свирепый, злой; большой, огромный); 'верхняя одежда дервишей' absent from both saym and osi bodies"
+ },
+ {
+  "line": 2854,
+  "verdict": "OK"
+ },
+ {
+  "line": 2858,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "устный; изустный; устно; словесно; языковой",
+  "en": "oral; orally; verbally; linguistic",
+  "reason": "saym: 1. языковой; ҳодисаи ~ языковое явление; 2. устный, словесный; 3. устно; kak: linguistic — en covers only устный/устно/словесно and omits the языковой sense"
+ },
+ {
+  "line": 2863,
+  "verdict": "OK"
+ },
+ {
+  "line": 2867,
+  "verdict": "OK"
+ },
+ {
+  "line": 2883,
+  "verdict": "OK"
+ },
+ {
+  "line": 2894,
+  "verdict": "REVIEW",
+  "reason": "evidence missing: saym only cross-ref 'см. заҳрдор' (no body in chunk); en has 5 items for 4 ru: acrid unattested, and mru gives язвительный caustic, biting not sarcastic"
+ },
+ {
+  "line": 2904,
+  "verdict": "OK"
+ },
+ {
+  "line": 2905,
+  "verdict": "OK"
+ },
+ {
+  "line": 2907,
+  "verdict": "OK"
+ },
+ {
+  "line": 2909,
+  "verdict": "OK"
+ },
+ {
+  "line": 2910,
+  "verdict": "OK"
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "line": 1720,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1721,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: ru has 4 items (толчок; встряска; встряхивание; стимул) but en has 5 (push; jolt; shake; impulse; boost), so the flat lists are not parallel and ru item 4 is double-glossed (impulse, boost); 'boost' appears in no embedded body and mru стимул = 'stimulus, incentive', not 'impulse' (men impulse = толчок; эл. импульс)."
+ },
+ {
+  "line": 1725,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1729,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1731,
+  "qa_status": "REJECTED",
+  "code": "unsupported_translation",
+  "reason": "new en item 'trough' appears in no embedded body: the pack's muller_en_ru has only basin ('таз, чашка, миска') and washbasin ('(умывальный) таз'), and muller_ru_en embeds no корыто entry, so the quoted 'men: trough n 1. корыто, кормушка' is not in the pack. The re-pairing intent is right (old 'washbasin' did not render корыто) but the replacement gloss is untraceable to any pack body."
+ },
+ {
+  "line": 1755,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1761,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1774,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1790,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1809,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1814,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1855,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1884,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1897,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1898,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1904,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1913,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1921,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1926,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1928,
+  "qa_status": "APPROVED"
+ }
+]

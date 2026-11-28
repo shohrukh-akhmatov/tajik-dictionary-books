@@ -1,0 +1,122 @@
+[
+ {
+  "line": 2259,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "соглашение; договор; пакт; контракт",
+  "en": "agreement; treaty; pact; contract",
+  "reason": "saym: соглашение, договор, пакт; контракт (no 'завет'), so ru 'завет'/'covenant' unsupported. mru: соглашение agreement; договор 1 agreement 2 юр. contract 3 пол. treaty; пакт pact. en re-ordered to match ru; covenant dropped."
+ },
+ {
+  "line": 2260,
+  "verdict": "OK"
+ },
+ {
+  "line": 2269,
+  "verdict": "OK"
+ },
+ {
+  "line": 2271,
+  "verdict": "OK"
+ },
+ {
+  "line": 2272,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "ненависть; неприязнь",
+  "en": "hatred; hostility",
+  "reason": "saym: ненависть; неприязнь only (no 'пессимизм'). mru: ненависть hatred; неприязнь hostility. men: hatred ненависть. So 'пессимизм/pessimism' unsupported and 'dislike' contradicted by mru hostility."
+ },
+ {
+  "line": 2279,
+  "verdict": "OK"
+ },
+ {
+  "line": 2281,
+  "verdict": "OK"
+ },
+ {
+  "line": 2284,
+  "verdict": "OK"
+ },
+ {
+  "line": 2291,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "кстати; уместно",
+  "en": "by the way; appropriately",
+  "reason": "saym: ... в срок, кстати; mru: кстати to the point; by the way (между прочим); уместно appropriately, aptly, in place; men: incidentally кстати. 'besides; in fact' have no book support; ru 2 items vs en 4 broke parallelism."
+ },
+ {
+  "line": 2292,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "рассудительный; содержательный; воспитанный; степенный",
+  "en": "sensible; substantial; well-bred; sedate",
+  "reason": "mru: рассудительный sober-minded; reasonable; содержательный solid, rich; воспитанный well-bred. 'educated' misrenders воспитанный (mru: well-bred); saym: 1. рассудительный; ...; 3. воспитанный; деликатный."
+ },
+ {
+  "line": 2295,
+  "verdict": "OK"
+ },
+ {
+  "line": 2313,
+  "verdict": "REVIEW",
+  "reason": "Order/attestation unresolved: mru ярко brightly is item 4 of ru but 'brightly' sits at en item 3 ('отчётливо'); 'ослепительно/dazzlingly' has no saym body and no mru key; saym gives чётко; ясно; отчётливо (+ 'яркий отблеск' example). No clean corrected pair."
+ },
+ {
+  "line": 2316,
+  "verdict": "OK"
+ },
+ {
+  "line": 2318,
+  "verdict": "OK"
+ },
+ {
+  "line": 2319,
+  "verdict": "OK"
+ },
+ {
+  "line": 2321,
+  "verdict": "REVIEW",
+  "reason": "en 'knit' is a verb (men: knit вязать), misaligned with ru 'пучок'; ru 'форма; структура' and en 'shape; structure; composition' lack saym body support, and mru has no entry for форма/структура/пачка. Corrected pair not determinable from books."
+ },
+ {
+  "line": 2330,
+  "verdict": "REVIEW",
+  "reason": "mru: остаток remainder, the rest; сальдо balance; излишек excess, surplus. en 'rest' duplicates ru item 1 (остаток) and leaves ru 'сальдо' without 'balance'; 'сальдо' is absent from saym body (остаток; мат. остаток). Pairing not resolvable."
+ },
+ {
+  "line": 2331,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "бакалейщик; лавочник",
+  "en": "grocer; shopkeeper",
+  "reason": "saym: бакалейщик; mru: бакалейщик grocer; лавочник shop-keeper; men: shopkeeper лавочник. 'greengrocer' dropped — men greengrocer = зеленщик (no such ru item, not бакалейщик)."
+ },
+ {
+  "line": 2334,
+  "verdict": "OK"
+ },
+ {
+  "line": 2340,
+  "verdict": "OK"
+ },
+ {
+  "line": 2344,
+  "verdict": "OK"
+ },
+ {
+  "line": 2345,
+  "verdict": "OK"
+ },
+ {
+  "line": 2351,
+  "verdict": "REVIEW",
+  "reason": "pos adv but saym gives adjectival 'бесследно пропавший, пропавший без вести' (+ ~ шудан); ru 'напрасный; ненужный; неизвестный' has no saym support; en 'being posted missing' has no mru/men attestation. Row/pos mismatch not resolvable."
+ },
+ {
+  "line": 2352,
+  "verdict": "OK"
+ }
+]

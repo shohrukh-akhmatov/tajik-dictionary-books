@@ -157,6 +157,35 @@ def main() -> int:
                 continue
             approved[line] = rec
 
+    # Lint invariant: (tg, pos) must stay unique. A pos-changing PATCH can collapse two
+    # headwords into a duplicate, which build_dictionary.py rejects. Drop those here,
+    # deterministically, instead of discovering them after the CSV is written.
+    try:
+        import csv as _csv
+        from config import IOS_CSV as _CSV
+        for p in glob.glob(os.path.join(args.packs, "qa_*.json")):
+            pass
+        rows = list(_csv.DictReader(open(_CSV, encoding="utf-8", newline="")))
+        ident = []
+        for i, row in enumerate(rows, 2):
+            rec = approved.get(i)
+            ident.append((row["tg"], (rec or {}).get("pos", row["pos"])))
+        dup = {k for k, n in Counter(ident).items() if n > 1}
+        dropped = []
+        for i, row in enumerate(rows, 2):
+            rec = approved.get(i)
+            if rec and (row["tg"], rec.get("pos", row["pos"])) in dup:
+                dropped.append({"line": i, "tg": row["tg"], "source": "post_qa",
+                                "code": "duplicate_pos",
+                                "reason": "PATCH would create a duplicate (tg,pos)"})
+                del approved[i]
+        if dropped:
+            rejected.extend(dropped)
+            counts["dropped:duplicate_pos"] = len(dropped)
+            print(f"[warn] dropped {len(dropped)} PATCH(es) that break (tg,pos) uniqueness")
+    except FileNotFoundError:
+        pass
+
     out = {"verdicts": {str(k): v for k, v in sorted(approved.items())}}
     with open(args.out, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=0)

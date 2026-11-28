@@ -1,0 +1,117 @@
+[
+ {
+  "line": 3736,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. чистый, чистоплотный, опрятный, аккуратный; 2. красивый; 5. кн. благородный — only 'благородный' is supported; 'прямодушный'/'щедрый' occur in no saym/osi sense while saym's primary senses (чистый, опрятный, красивый) are missing from ru; mru/men carry no English for them, so no attested corrected pair can be built."
+ },
+ {
+  "line": 3739,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "обижать; огорчать; притеснить; мучить; терзать; причинять страдания",
+  "en": "to offend; to grieve; to oppress; to torment; to torture; to afflict",
+  "reason": "pos: tg озурдан is an infinitive and saym gives a verb body ('1. обижать, огорчать; 2. мучить, причинять страдания'), so pos n is wrong and, per the pos v rule, every en sense needs 'to ' (mru: обижать offend; mru: огорчать distress, pain, grieve; mru: терзать (мучить) torment). Only pos and the to-forms changed."
+ },
+ {
+  "line": 3745,
+  "verdict": "OK"
+ },
+ {
+  "line": 3746,
+  "verdict": "OK"
+ },
+ {
+  "line": 3747,
+  "verdict": "REVIEW",
+  "reason": "saym body for олиҷаноб is '1. превосходный, отменный, великолепный; прекрасный; 2. превосходно, прекрасно' — no господин/высочество/превосходительство; en 6 vs ru 6 but shifted: господин took two en ('gentleman; sir'), so ru 2 'высочество' sits over 'sir'; mru attests only господин/высочество/превосходительство and no book English exists for уважаемый/почитаемый."
+ },
+ {
+  "line": 3752,
+  "verdict": "OK"
+ },
+ {
+  "line": 3753,
+  "verdict": "OK"
+ },
+ {
+  "line": 3758,
+  "verdict": "PATCH",
+  "ru": "готовый; подготовленный; занятый (чем-л.)",
+  "en": "ready; prepared; busy with something",
+  "reason": "saym: 1. готовый, подготовленный; 2. занятый чем-л. — ru 3 'начеку' is not a sense of омода in saym or osi (mru: начеку on the alert), while en 3 'busy with something' does render saym sense 2; typo 'подготовленнный' -> 'подготовленный'."
+ },
+ {
+  "line": 3761,
+  "verdict": "REVIEW",
+  "reason": "ru 6 items vs en 2: saym '1. изучать, учить, выучивать; 2. учить, обучать кого-л.; 3. исследовать; 4. дрессировать, приручать' — en 'to learn; to study' drops 'to teach' (mru: учить 1 (кого-либо) teach, 2 (изучать) learn; study) and leaves разучить/приучать/приучить unpaired with no book English, so no parallel pair can be built."
+ },
+ {
+  "line": 3770,
+  "verdict": "OK"
+ },
+ {
+  "line": 3779,
+  "verdict": "OK"
+ },
+ {
+  "line": 3785,
+  "verdict": "OK"
+ },
+ {
+  "line": 3787,
+  "verdict": "OK"
+ },
+ {
+  "line": 3788,
+  "verdict": "OK"
+ },
+ {
+  "line": 3790,
+  "verdict": "PATCH",
+  "ru": "примирительный; примиритель",
+  "en": "conciliatory; conciliator",
+  "reason": "saym: 1. примиряющий, умиротворяющий; 2. примиритель, умиротворитель; mru: примирительный conciliatory; mru: примиритель conciliator. ru 'мировой (суд)' / en 'magistrate's court' rests on the mru match мировой 'world' (the world homograph, not мировой суд) and 'reconciler' is unattested in mru/men."
+ },
+ {
+  "line": 3791,
+  "verdict": "REVIEW",
+  "reason": "saym: '~ кардан волновать, беспокоить, тревожить' — the natural sense is to worry/agitate, while ru 'смущать; сбивать с толку; запутывать' and en 'to confuse; to puzzle' render the unrelated смущать/запутывать (mru: смущать confuse, embarrass; mru: запутывать tangle); mru/men in this chunk have no entry for волновать/беспокоить, so no corrected pair can be quoted."
+ },
+ {
+  "line": 3796,
+  "verdict": "OK"
+ },
+ {
+  "line": 3803,
+  "verdict": "OK"
+ },
+ {
+  "line": 3808,
+  "verdict": "OK"
+ },
+ {
+  "line": 3809,
+  "verdict": "PATCH",
+  "ru": "связывание; соединение; скрепление (действие)",
+  "en": "binding; connection; fastening (action)",
+  "reason": "saym: связывание, соединение, скрепление (действие) — the 4th sense 'сочинение' is absent from saym and osi; mru: связывание tying / binding together; mru: соединение 1 (действие) junction; mru: скрепление fastening. en 'coordination' has no book support, so the pair is reduced to the three attested senses."
+ },
+ {
+  "line": 3811,
+  "verdict": "OK"
+ },
+ {
+  "line": 3816,
+  "verdict": "REVIEW",
+  "reason": "saym: тигр; барс; соли ~ год Тигра — the primary sense тигр is missing from ru ('барс; леопард') and 'леопард' has no saym support (only men: panther 1. пантера, леопард; барс); mru: барс snow leopard; mru: леопард leopard, but no book English for тигр is supplied, so the pair cannot be completed."
+ },
+ {
+  "line": 3822,
+  "verdict": "REVIEW",
+  "reason": "ru 'читать' is a homograph leak (mru: почитать 3 read a while vs 1 honour; revere): saym has '1. поклоняться; почитать; обожать; 2. восхвалять, прославлять'; ru 5 items vs en 2 ('to worship; to respect'), and no mru/men English exists for обожать/восхвалять, so no attested parallel pair can be built."
+ },
+ {
+  "line": 3832,
+  "verdict": "OK"
+ }
+]

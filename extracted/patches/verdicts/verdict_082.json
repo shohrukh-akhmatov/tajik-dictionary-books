@@ -1,0 +1,152 @@
+[
+ {
+  "line": 2427,
+  "verdict": "OK",
+  "reason": "saym: '1. робко; несмело; нерешительно; 2. робкий; несмелый; нерешительный' covers ru items 1,2,5,6 verbatim; боязливый/трусливый are synonym extensions of несмелый (S3 is a word-overlap heuristic). mru: робкий timid, shy; боязливый timorous; men: timid робкий, indecisive нерешительный. 6 ru items pair 1:1 with 6 en items (timid/indecisive/fearful/cowardly/timidly/indecisively)."
+ },
+ {
+  "line": 2435,
+  "verdict": "OK",
+  "reason": "saym: 'см. ҳаётшиносӣ' (cross-reference headword, meaning exists); mru: биология biology; men absent but kak botany. Modern loanword, pos n, ru/en single aligned pair."
+ },
+ {
+  "line": 2437,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "постель; ложе; матрац",
+  "en": "bed; couch; mattress",
+  "reason": "mru: постель bed; ложе couch, bed; матрац mattress; men: mattress n матрац, тюфяк; saym: '1. постель; ложе; ~и пахолин соломенный тюфяк'. Old en 'bed; mattress' gave 2 glosses for 3 ru senses and paired mattress with ложе, leaving матрац untranslated."
+ },
+ {
+  "line": 2438,
+  "verdict": "OK",
+  "reason": "saym: 'пустыня; ~и бедолу дарахт голая пустыня'; mru: пустыня desert; глушь wilderness, thicket; men: wilderness '1. пустыня; дикая местность'. ru 2 items and en 2 items align (глушь is a synonym extension of пустыня)."
+ },
+ {
+  "line": 2445,
+  "verdict": "OK",
+  "reason": "saym: '1. благоразумный, рассудительный; вдумчивый; 2. благоразумно, рассудительно; вдумчиво'; mru: благоразумный prudent, reasonable; рассудительный sober-minded, reasonable; вдумчивый thoughtful; men: reasonable благоразумный. All 6 ru items have a 1:1 en gloss; S2 flags here are the engine's union-based weak signal (no en item repeats mru's wording verbatim)."
+ },
+ {
+  "line": 2446,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "обоснованный; убедительный; обоснованно; убедительно",
+  "en": "grounded; convincing; reasonably; convincingly",
+  "reason": "saym: '1. обоснованный, убедительный; 2. обоснованно; убедительно; далелҳои ~ убедительные доводы' — no 'основательный'; mru: убедительный convincing; men: thorough = основательный, тщательный. ru had 4 senses, en 5, and en 'thorough' (men's gloss of основательный) had no saym-supported ru sense left."
+ },
+ {
+  "line": 2454,
+  "verdict": "REVIEW",
+  "reason": "saym: '1. высокопарный (о фразах); 2. пышный, роскошный, шикарный, помпезный; 3. пышно, роскошно, напыщенно; высокопарно'. ru leads with 'шумный' (mru noisy) and 'трескучий' (mru very hard; bombastic), neither in the body, while en 'high-flown' (men: высокопарный, напыщенный) sits opposite шумный and 'высокопарный' itself is missing from ru — order/sense set is mutually inconsistent and I cannot tell which side to correct."
+ },
+ {
+  "line": 2460,
+  "verdict": "OK",
+  "reason": "saym: 'см. бозигар'; mru: игрок player; gambler (в азартные игры); men: player игрок, gambler игрок, картежник. The single ru sense has two Muller glosses and en lists exactly those two; no wrong meaning."
+ },
+ {
+  "line": 2465,
+  "verdict": "OK",
+  "reason": "saym: 'богатство'; mru: благосостояние well-being, prosperity; men: wealth богатство, prosperity благосостояние. 2 ru / 2 en align (wealth=богатство, prosperity=благосостояние); благосостояние is a supported synonym extension."
+ },
+ {
+  "line": 2466,
+  "verdict": "REVIEW",
+  "reason": "ru has 4 senses (честный; добросовестный; справедливый; совестливый) but en only 2 (honest; conscientious). saym: 'честный; добросовестный; справедливый'; mru: добросовестный conscientious, совестливый conscious; men: conscientious совестливый, добросовестный. No embedded mru/men entry gives the English of справедливый, so no book-supported full pair can be stated."
+ },
+ {
+  "line": 2467,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "дисциплинированный; аккуратный; пунктуальный",
+  "en": "disciplined; neat; punctual",
+  "reason": "saym: 'дисциплинированный; аккуратный; пунктуальный' — no 'точный'. mru: дисциплинированный disciplined; аккуратный punctual, regular (точный); neat, tidy; men: punctual пунктуальный, точный. ru had 4 senses for 3 en glosses, with 'точный' untranslated; dropping it restores 3:3."
+ },
+ {
+  "line": 2469,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "талантливый; даровитый; способный",
+  "en": "talented; gifted; capable",
+  "reason": "saym: 'талантливый; способный; одарённый'; mru: талантливый talented, gifted; даровитый gifted; способный able, clever, capable of; men: capable способный, одаренный. en had a 4th gloss 'bright' with no Russian sense to attach to (ru 3 / en 4)."
+ },
+ {
+  "line": 2475,
+  "verdict": "OK",
+  "reason": "saym: '1. см. болиш(т); 2. изголовье; дар сари ~и касе нишастан...'; mru: изголовье head of bed; подушка pillow; kak: pillow, carpet. 'bedhead' renders mru's 'head of bed', 'pillow' renders подушка reached via the book's 'см. болиш(т)'; 2:2 aligned."
+ },
+ {
+  "line": 2476,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "подушка",
+  "en": "pillow",
+  "reason": "saym gives only 'подушка' for болишт; 'изголовье' is the gloss of the separate headword болин (saym: болин '2. изголовье'). mru: подушка pillow; cushion (диванная). So ru 'изголовье' and en 'bedhead' had no source for this headword."
+ },
+ {
+  "line": 2477,
+  "verdict": "OK",
+  "reason": "saym: 'восхождение, подъём; ~ ва поёнфароӣ подъём и спуск'; mru: восхождение ascent; поднятие raising; вознесение Ascension (Day); men: ascent восхождение, подъем. 4 ru / 4 en align in order; поднятие and вознесение are registered Russian synonyms of the book's восхождение/подъём."
+ },
+ {
+  "line": 2479,
+  "verdict": "REVIEW",
+  "reason": "saym: 'мансарда; надстройка над домом; мезонин'; mru: мансарда attic, garret; чердак garret, attic; 'верхний этаж' has only mru верхний upper (no этаж sense). ru adds терем and лофт with no evidence at all, en has 4 glosses for 6 ru senses ('mansard' and 'loft' have no mru support), so the intended sense set is unclear."
+ },
+ {
+  "line": 2484,
+  "verdict": "OK",
+  "reason": "saym: '1. искусный, талантливый; умелый; 2. искусно, талантливо, умело'; mru: искусный skilful; ловкий adroit, smart; умелый skilful; men: able способный, умелый. 6 ru / 6 en align; ловкий and способный are synonym extensions and en smart/capable follow mru."
+ },
+ {
+  "line": 2487,
+  "verdict": "OK",
+  "reason": "saym: '1. госпожа; сударыня; дама; 2. хозяйка (в доме); 3. кн. любимая жена; возлюбленная'; mru: хозяйка proprietress, hostess, landlady; госпожа lady; дама lady; men: mistress '1. хозяйка (дома)'. 4 ru / 4 en align (mistress=хозяйка, lady=госпожа, madam=дама/сударыня, matron=матрона)."
+ },
+ {
+  "line": 2489,
+  "verdict": "OK",
+  "reason": "saym: 'см. баодоб' (cross-reference); mru: вежливый courteous, polite; благовоспитанный well brought-up; тактичный tactful; men: polite 'вежливый, благовоспитанный', decent 'приличный'. 4 ru / 4 en align."
+ },
+ {
+  "line": 2490,
+  "verdict": "OK",
+  "reason": "saym: '1. получение товара; груза; 2. отгрузка, погрузка'; mru: погрузка loading; отгрузка dispatch; men: shipment '1. погрузка'. 'скачивание; загрузка (в IT)' are deliberate modern IT senses (kept per policy) and en 'download' covers that synonym pair; no wrong meaning."
+ },
+ {
+  "line": 2491,
+  "verdict": "OK",
+  "reason": "book-stem verb of боргирӣ; ru 'скачивать; загружать' = to download, mru: загружать load; en 'to download' is a single modern IT gloss carrying the required 'to ' marker; pos v correct."
+ },
+ {
+  "line": 2496,
+  "verdict": "REVIEW",
+  "reason": "saym: 'дорожная сумка; вещевой мешок; заплечный мешок'; ru1 'сумка для вещей' is not the book's 'дорожная сумка', and en has 4 glosses for 3 ru senses: 'road bag' has no support (mru: сумка bag; pouch; handbag; men: road = дорога), 'backpack' duplicates рюкзак/заплечный мешок. Unclear which side to correct."
+ },
+ {
+  "line": 2499,
+  "verdict": "REVIEW",
+  "reason": "saym: '1. представительный, импозантный, солидный; 2. представительно, импозантно, внушительно'. 4 of 6 ru senses (стремительный, бурный, ярый, запальчивый) have no Tajik-side support; mru only attests the Russian words (swift, stormy), and en ardent/passionate are unattested. Cannot tell whether those senses were added deliberately."
+ },
+ {
+  "line": 2501,
+  "verdict": "REVIEW",
+  "reason": "saym: 'см. босавлат' — only a cross-reference, body at 2499 gives представительный, импозантный, солидный (+ внушительно), which covers ru items 1-3 (men: respectable представительный; mru: солидный). твёрдый, непреклонный, строгий have no evidence anywhere in the chunk, so the 6-sense set cannot be verified."
+ },
+ {
+  "line": 2504,
+  "verdict": "OK",
+  "reason": "saym: '1. изобретательный, находчивый; 2. распорядительный, хозяйственный; 3. предусмотрительный, дальновидный; мудрый'; mru: изобретательный inventive, resourceful; находчивый witty, sharp, ingenious; хозяйственный economic; men: resourceful находчивый, изобретательный. 6 ru / 6 en align; дипломатичный is a synonym extension."
+ },
+ {
+  "line": 2507,
+  "verdict": "OK",
+  "reason": "saym: 'выдержка; сдержанность; невозмутимость; солидность'; mru: выдержка1 self control, firmness; невозмутимость coolness; хладнокровие composure, presence of mind; men: restraint сдержанность, самообладание; coolness хладнокровие. en's 4 glosses (restraint/firmness/coolness/solidity) cover the 5 ru senses because coolness serves both невозмутимость and хладнокровие."
+ },
+ {
+  "line": 2508,
+  "verdict": "OK",
+  "reason": "saym: 'см. набототшиносӣ' (cross-reference); mru: ботаника botany; men: botany ботаника; kak: botany. Modern loanword, pos n, single aligned pair."
+ }
+]

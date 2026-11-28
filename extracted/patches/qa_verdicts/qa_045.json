@@ -1,0 +1,90 @@
+[
+ {
+  "line": 1948,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1951,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2034,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2051,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2055,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2063,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2083,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2097,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2103,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2123,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2130,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2132,
+  "qa_status": "REJECTED",
+  "code": "drops_valid_sense",
+  "reason": "The patch deletes a book-verbatim sense: saym_2006 and osimi_1985 both give exactly '1. хулиган; 2. сброд, подонки', so 'сброд' is the attested sense 2, and muller_ru_en in the pack also has 'сброд rabble, riff-raff'. The stated ground ('сброд/подонки has no mru English') is contradicted by the pack's own evidence. Removing the non-English 'human whatnot' is right, but the ru/en pair for сброд must stay (ru 5 items, en '...; rabble, riff-raff'); the drop is over-editing, so reject."
+ },
+ {
+  "line": 2142,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2147,
+  "qa_status": "AMENDED",
+  "code": "unsupported_translation",
+  "ru": "ненависть; неприязнь; вражда; враждебность; злоба",
+  "en": "hate; dislike; antagonism; hostility; malice",
+  "reason": "The item-4 fix is right (mru враждебность hostility, animosity; muller_en_ru antagonism 2. 'антагонизм, вражда' supports antagonism for вражда), but the patch merely shifted the original defect to item 5: mru gives злоба malice, and 'anger' is the gloss of no ru item in any embedded body (враждебность is hostility, animosity; ненависть hatred; неприязнь hostility). Item 5 is replaced with the attested mru gloss 'malice', keeping 5 ru = 5 en parallel."
+ },
+ {
+  "line": 2169,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2172,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2190,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2208,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2211,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK is not defensible. en has 4 items (juniper; fir-tree; archa; cedar) against 3 ru items (арча; древовидный можжевельник; кедр), so nothing pairs from item 2 on: ru2 'древовидный можжевельник' sits opposite 'fir-tree', ru3 'кедр' opposite 'archa', and 'cedar' is left with no ru slot. 'archa' is a transliteration, not an English gloss. The stray 'fir-tree' is the saym sense ёлка ('можжевельник; арча; ёлка; ~и солинавӣ новогодняя ёлка') that the ru list is missing, while ru 'кедр' appears in no Tajik body (saym/osimi give only можжевельник/арча/ёлка); mru 'кедр cedar' is a Russian headword gloss, not evidence that арча means кедр. The row needs realigning on both sides, not OK."
+ },
+ {
+  "line": 2235,
+  "qa_status": "APPROVED"
+ }
+]

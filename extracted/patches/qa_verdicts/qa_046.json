@@ -1,0 +1,90 @@
+[
+ {
+  "line": 2248,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: saym_2006/osimi_1985 give only 'давить, выжимать', so ru 'выдавливать' and 'сжимать' appear in no Tajik body; the en list is also shifted — mru выжимать = 'squeeze out; wring out', so 'to wring' belongs to ru 1 but sits on ru 3 'сжимать' (mru: press; squeeze; clench), while 'to press' sits on ru 2 'выдавливать' (mru: squeeze out; push out)."
+ },
+ {
+  "line": 2259,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2272,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2291,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2292,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2331,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2358,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2360,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2361,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: saym_2006/osimi_1985 give 'безвольный; слабохарактерный; нерешительный', but the row ships 4 ru items against 2 en ('weak-willed; indecisive'), so ru 3 'слабовольный' and ru 4 'нерешительный' have no English and 'indecisive' (mru нерешительный: irresolute, undecided) sits on ru 2 'бесхарактерный' (mru: weak); 'бесхарактерный'/'слабовольный' also have no body support, saym having слабохарактерный."
+ },
+ {
+  "line": 2389,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: saym_2006/osimi_1985 give only '1. внешний, наружный; 2. чужой, посторонний', so ru 'чужеземный' is in no Tajik body; the en list is cross-paired — mru чужеземный = foreign, so 'foreign' should be ru 3 but sits on ru 2 'чужой' (mru: somebody else's; strange), which is left without its own English, while 'peregrine' (men: уст. чужеземный) duplicates ru 3."
+ },
+ {
+  "line": 2396,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2408,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: saym_2006/osimi_1985 give 'непонятливый, несообразительный; недалёкий, бестолковый', but ru 1 'непонимающий' and ru 3 'тупица' (a noun in an adj row) appear in no Tajik body, and en 'uncomprehending'/'dimwit' are in no body either (mru тупица = blockhead, dunce); only ru 2 'бестолковый'/en 'stupid' is book-attested."
+ },
+ {
+  "line": 2422,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2437,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2446,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2467,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2469,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2476,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2526,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2527,
+  "qa_status": "APPROVED"
+ }
+]

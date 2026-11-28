@@ -1,0 +1,100 @@
+[
+ {
+  "line": 2547,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2567,
+  "qa_status": "AMENDED",
+  "code": "drops_valid_sense",
+  "ru": "неуравновешенный; нервозный; мнительный; обуреваемый сомнениями; маниакальный; навязчивый",
+  "en": "unbalanced; nervous, irritable; mistrustful; doubting; maniacal; obsessive",
+  "reason": "The realignment is right (mru нервозный nervous, highly strung, (раздражительный) irritable; мнительный mistrustful; навязчивый importune; obsessive), but the patch drops ru 'маниакальный' on a false claim: the embedded muller body reads 'маниакальный мед. maniacal'. Restored it, and kept mru's 'irritable' for нервозный instead of discarding it, so all six ru items keep an attested English partner (6=6)."
+ },
+ {
+  "line": 2569,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2610,
+  "qa_status": "AMENDED",
+  "code": "drops_valid_sense",
+  "ru": "послушный; покорный; сговорчивый; податливый",
+  "en": "obedient; submissive; compliant; pliable",
+  "reason": "Supplying the missing English is right (mru послушный obedient; покорный obedient, submissive; сговорчивый compliant), but the patch drops ru 'податливый' claiming it has 'no book English' — the pack's muller_ru_en gives 'податливый pliable, pliant'. Restored it with the book-attested 'pliable'; nothing attested is dropped and the 4:4 pairing is fixed by the patch's own alignment."
+ },
+ {
+  "line": 2631,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2652,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2669,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2672,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2682,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2710,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2745,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2788,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2841,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2858,
+  "qa_status": "AMENDED",
+  "code": "sense_order_broken",
+  "ru": "устный, изустный; устно; словесно; языковой",
+  "en": "oral; orally; verbally; linguistic",
+  "reason": "Adding 'linguistic' for языковой is right (mru языковой лингв. linguistic; kaikki linguistic), but the patch still leaves 5 ru items against 4 en. Merging the book synonyms устный/изустный (mru: oral; oral, transmitted orally) restores item parallelism: устно orally (mru), словесно verbally (men oral = устный, словесный), языковой linguistic. Every gloss is attested and no ru sense is lost."
+ },
+ {
+  "line": 2936,
+  "qa_status": "AMENDED",
+  "code": "sense_order_broken",
+  "ru": "гнёт, угнетение; иго; насилие",
+  "en": "oppression; yoke; violence",
+  "reason": "The иго/yoke and насилие/violence swaps are right, but ru 2 'угнетение' is still paired with 'tyranny' (mru угнетение oppression; men tyranny = тирания, деспотизм — no tie to this row) and 'tyranny' appears in no body. Merging the book synonyms гнёт/угнетение (men oppression = притеснение, угнетение, гнет) gives 3=3: oppression; yoke; violence."
+ },
+ {
+  "line": 2946,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK is not defensible: ru has 6 items but en only 5, and the en side is shifted from item 2. mru gives притязание 'claim, pretension', not 'lawsuit' (en 'lawsuit' sits on it), иск 'suit, claim' (men lawsuit = иск is at en 2), домогательство 'solicitation' (en 'demand' sits on it), while обвинение 'accusation, charge' is left with no English at all; 'harassment' (men: беспокойство) is no rendering of иск."
+ },
+ {
+  "line": 2984,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3014,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3019,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3035,
+  "qa_status": "APPROVED"
+ }
+]

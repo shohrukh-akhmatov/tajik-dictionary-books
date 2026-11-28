@@ -1,0 +1,134 @@
+[
+ {
+  "line": 2161,
+  "verdict": "OK",
+  "reason": "saym: 'тождественность, полное сходство, идентичность'; mru: тождественность identity, sameness; подобие likeness, similarity; сходство likeness, resemblance; all en items come from Muller glosses of the three ru items; pos n."
+ },
+ {
+  "line": 2162,
+  "verdict": "REVIEW",
+  "reason": "ru 'глазной; зрительный' appear in no saym sense (saym: '1. настоящий, подлинный; 2. родной (о брате, сестре); 3. тождественный, идентичный; 4. филос. объективный'), and en 'of own family' is not in the men body handed for it (that text is the 'care' entry); saym's родной/объективный have no mru body, so no book-sourced pair can be written."
+ },
+ {
+  "line": 2163,
+  "verdict": "REVIEW",
+  "reason": "mru bodies exist only for хитрец (a sly / cunning one), пройдоха (crafty person, fox), шпион (spy); ru 'разведчик' has no English counterpart and no mru body, en's 6th item 'crafty' is orphaned, and saym backs only хитрец/ловкач/плут/мошенник/вор, not шпион/разведчик/похититель — the parallel pair cannot be rebuilt."
+ },
+ {
+  "line": 2165,
+  "verdict": "OK",
+  "reason": "saym: 'см. аккос II' (cross-reference); mru: лай barking; en 'barking' 1/1; pos n."
+ },
+ {
+  "line": 2169,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "баю-бай; колыбельная песня",
+  "en": "bye-bye; lullaby",
+  "reason": "saym: '1. баюбай; ~ гуфтан баюкать, убаюкивать; 2.колыбельная песня' and osi identical — exactly two senses; ru 'сон' / en 'sleep' has no Farhangi or Osimi support, so the unsupported third sense is dropped."
+ },
+ {
+  "line": 2172,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "плот",
+  "en": "raft",
+  "reason": "saym: 'плот; ~и саноҷӣ плот из надутых воздухом кожаных мешков' and osi identical — the only sense is 'плот' (mru: плот raft); ru 'опора; подпора' / en 'support' occur in no book body for амад, so the row is reduced to the attested sense."
+ },
+ {
+  "line": 2177,
+  "verdict": "OK",
+  "reason": "saym: '(мн. от мулк, милк I) ист. ... 2. амлок (крупное землевладение, частновладельческие земли, поместья, имения; имущество; собственность); ~у амвол имущество, домашняя утварь'; mru: имение estate; имущество/собственность property; men: real estate/immovable possession = недвижимый — ru/en are one synonym set, no wrong sense; pos n."
+ },
+ {
+  "line": 2178,
+  "verdict": "OK",
+  "reason": "saym: 'безопасность; мир, спокойствие; сулҳу ~ мир и безопасность'; mru: безопасность safety; men: security 1. безопасность, 4. обеспечение, гарантия; умиротворение pacification; en 3 covers the 4 ru items (гарантия is men's security sense 4), no unpaired distinct sense; pos n."
+ },
+ {
+  "line": 2190,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "приобретать; собирать; накапливать; приобрести; собрать; накопить",
+  "en": "to obtain; to collect; to accumulate",
+  "reason": "saym: 'накапливать; собирать; овладеть; ... таҷриба ~ приобретать опыт'; mru: приобретать 1 acquire; накапливать accumulate; собрать 1 gather, collect — ru 'накапливать/накопить' had no English (en gave only 'to obtain; to collect'); 'to accumulate' is the Muller gloss."
+ },
+ {
+  "line": 2193,
+  "verdict": "OK",
+  "reason": "saym: '2. точно; чётко; ясно; ... ~ фаҳмидан точно узнать'; mru: конкретно specifically; men: precisely adv 1. точно; 2/2 parallel adverbs; pos adv."
+ },
+ {
+  "line": 2197,
+  "verdict": "OK",
+  "reason": "saym: '1. съезд, собрание, заседание; ~ кардан заседать; 2. общество, ассоциация'; men: gathering 2. собрание, сборище; convention 1. собрание, съезд; mru: конгресс congress; 3 ru / 3 en, no wrong sense; pos n."
+ },
+ {
+  "line": 2205,
+  "verdict": "OK",
+  "reason": "saym: 'заявление, прошение, ходатайство (письменное)'; mru: прошение application, petition; ходатайство application; intercession; петиция petition; men: solicitation = настойчивая просьба, ходатайство; 4 ru / 4 en parallel; pos n."
+ },
+ {
+  "line": 2207,
+  "verdict": "OK",
+  "reason": "saym: 'арбакеш, возчик; кучер'; mru: извозчик carrier, cabman; men: carter n возчик; ломовой извозчик — the single English item covers both Russian synonyms; pos n."
+ },
+ {
+  "line": 2208,
+  "verdict": "OK",
+  "reason": "saym 'анат., см. сутунмӯҳра' (cross-reference); mru: позвоночник spine, backbone; men: spine 1. спинной хребет, позвоночник; backbone 1. спинной хребет, позвоночник; 2/2 parallel; pos n."
+ },
+ {
+  "line": 2209,
+  "verdict": "OK",
+  "reason": "saym 'см. ҳунарпеша' (cross-reference); mru: артист actor, singer, performer; men: artist 2. артист; actor = актер; 2 ru / 2 en parallel; pos n."
+ },
+ {
+  "line": 2211,
+  "verdict": "OK",
+  "reason": "saym: 'можжевельник; арча; ёлка; ~и солинавӣ новогодняя ёлка'; men: juniper = можжевельник, cedar = кедр; mru: кедр cedar — juniper/archa/fir-tree/cedar render the conifer set арча + древовидный можжевельник + кедр, no wrong sense; pos n."
+ },
+ {
+  "line": 2218,
+  "verdict": "OK",
+  "reason": "saym: 'благородного происхождения, родовитый; аристократ'; mru: аристократ aristocrat; чистокровный thoroughbred; men: thoroughbred a 1. чистокровный, породистый — 'highbred; noble' both render благородного происхождения/родовитый (4 en for 3 ru synonyms); pos n."
+ },
+ {
+  "line": 2226,
+  "verdict": "OK",
+  "reason": "saym 'см. нуҷум (илми нуҷум)' (cross-reference); mru: астрономия astronomy; men: astronomy n астрономия; 1/1; pos n."
+ },
+ {
+  "line": 2234,
+  "verdict": "REVIEW",
+  "reason": "en 4 items for 6 ru: 'wounded' sits over разрушенный while израненный/искалеченный have no English; mru: избитый well-worn, hackneyed (not 'beaten'), израненный covered with wounds, искалеченный crippled, mutilated, maimed; ru 'избитый' is in no saym body (saym: '1. повреждённый, сломанный; разрушенный; 2. израненный; искалеченный; 3. измученный'), so no book pair can be rebuilt."
+ },
+ {
+  "line": 2235,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "приоритет; преимущество",
+  "en": "priority; advantage",
+  "reason": "mru: приоритет priority; преимущество advantage; saym: 'преимущество; превосходство; преобладание; ~ доштан превосходить, преобладать, превалировать' — the primary saym sense преимущество had no English (en 'priority' rendered only ru 'приоритет')."
+ },
+ {
+  "line": 2237,
+  "verdict": "OK",
+  "reason": "saym: '1. увеличивать; умножать; прибавлять; ... 2. увеличиваться, умножаться, прибавляться, возрастать'; mru: увеличивать increase; прибавлять add, increase; men: to add 1. прибавлять; to grow 2. увеличиваться; 5 ru / 5 en all 'to '-prefixed; pos v."
+ },
+ {
+  "line": 2245,
+  "verdict": "REVIEW",
+  "reason": "saym: '1. межд. увы!, жаль!; ... 2. сожаление, жалость, досада; раскаяние'; en item 4 'disappointment' sits over ru 'увы' (an interjection), and 'увы'/'досада' have no mru body (mru: сожаление regret; pity (жалость); жалость pity; эх eh); neither mru nor men attests 'disappointment'/'vexation', so the pair cannot be rebuilt."
+ },
+ {
+  "line": 2248,
+  "verdict": "OK",
+  "reason": "saym: 'давить, выжимать'; mru: выжимать squeeze out; wring out (белье); выдавливать squeeze out; push out; сжимать press; squeeze; clench — to squeeze/to press/to wring are all Muller glosses of the three ru verbs; pos v, all 'to '-prefixed."
+ },
+ {
+  "line": 2249,
+  "verdict": "OK",
+  "reason": "saym: '(мн. от хулқ) 1. характер, нрав, поведение; ~и нек хорошее поведение, добрый характер; 2. нравственность, мораль; илми ~ учение о нравственности'; mru: нравственность virtuousness, morality; мораль morals; men: morality 1. мораль, этика; nature 2. натура; 6 ru / 6 en; pos n."
+ }
+]

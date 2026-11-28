@@ -1,0 +1,150 @@
+[
+ {
+  "line": 2509,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. аккуратность; 2. порядок, организованность; 3. регулярность; систематичность — ru adds 'правильность' and misspells 'упорядочениость', and saym's 'систематичность' is missing; en 'accuracy' also does not match mru аккуратность (punctuality, regularity; neatness, tidiness). A corrected pair would rewrite both lists and the book form of the misspelled item is not in saym."
+ },
+ {
+  "line": 2513,
+  "verdict": "OK",
+  "reason": "saym: 1. относящийся к внутренней части чего-л.; 2. мысленный; внутренний; mru сокровенный secret, inmost; скрытый secret; men secret = тайный, скрытый. 3 = 3 in order."
+ },
+ {
+  "line": 2515,
+  "verdict": "OK",
+  "reason": "saym: рассудительный, разумный; толковый; понятливый; mru рассудительный sober-minded, reasonable; разумный reasonable; сознательный conscious; men reasonable/sensible are the same sense cluster. 3 = 3 in order."
+ },
+ {
+  "line": 2522,
+  "verdict": "REVIEW",
+  "reason": "en is scrambled against ru: 'strongly' sits on ru 'спешный', 'fast' on 'сильно', 'emergency' on 'срочный'. ru 'сильно' is adverbial while pos is adj, and 'спешный/экстренный' have no mru entry (mru gives only торопливый hasty; поспешный prompt, hurried; срочный urgent). saym adds adverbial senses (3. торопливо, поспешно; 4. срочно). No book-grounded 6 = 6 pair."
+ },
+ {
+  "line": 2526,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "остаток; пережиток; реликт; осадок",
+  "en": "remainder; remnant; relic; residue",
+  "reason": "en had 3 items for 4 ru: 'relic' sat on ru 'пережиток' and ru 'осадок' had no English. mru: остаток remainder, the rest; пережиток remnant, survival; реликт relic; men: residue n 1. остаток; 2. хим. осадок. Item i now matches item i (4 = 4); ru unchanged."
+ },
+ {
+  "line": 2527,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "сильный; могучий; здоровый; питательный (о пище)",
+  "en": "strong; mighty, powerful; healthy; nourishing (food)",
+  "reason": "en had 5 items for 4 ru, shifted from item 3: 'powerful' fell on ru 'здоровый' although mru gives могучий mighty, powerful, and 'healthy' fell on ru 'питательный (о пище)' (mru: питательный nutritious). Bundled the two attested glosses of могучий so items pair 4 = 4."
+ },
+ {
+  "line": 2530,
+  "verdict": "OK",
+  "reason": "saym: 1. величавый, величественный; 2. великолепный, роскошный, блистательный; mru величавый stately, majestic; величественный majestic; великолепный splendid, magnificent; men stately = величавый, величественный. ru synonyms фешенебельный/элитный extend the same two senses; 6 = 6 in order."
+ },
+ {
+  "line": 2537,
+  "verdict": "OK",
+  "reason": "saym: 1. трусливый, малодушный; робкий; mru робкий timid, shy; боязливый timorous; трусливый cowardly; men timid = робкий. en items 1-3 pair with ru 1-3 in order; ru 4 'малодушный' is a synonym of saym's 'трусливый' with no separate Muller item."
+ },
+ {
+  "line": 2540,
+  "verdict": "REVIEW",
+  "reason": "pos n, yet ru 2-3 ('фиолетовый; лиловый') are adjectives and saym gives only 'фиолетовый; лиловый (о цвете)'; en 'lilac' is men's сирень, not mru's лиловый (purple, violet). ru 'фиалка' (mru фиалка violet) has no saym body. Dropping either the flower or the colour senses is a judgement call, so no unambiguous corrected pair."
+ },
+ {
+  "line": 2543,
+  "verdict": "REVIEW",
+  "reason": "ru 4 vs en 3. saym: 1. режущий; 2. острый; 3. выигрышный; 4. закройщик; 5. мат. секущая — ru 'резак/резец' are not saym senses (men: cutter n 1. закройщик), ru item 1 'острый' is an adjective under pos n, and 'выигрышный' has no English. No unambiguous corrected pair."
+ },
+ {
+  "line": 2546,
+  "verdict": "OK",
+  "reason": "saym: довод, доказательство, документ; мотив, мотивировка; mru довод reason, argument; доказательство proof; аргумент argument; men argument = довод, аргумент; proof = доказательство. 3 = 3 in order."
+ },
+ {
+  "line": 2547,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "башня; форт; укрепление; угол; знак зодиака; созвездие",
+  "en": "tower; fort; fortification; corner; sign of the zodiac; constellation",
+  "reason": "en had 5 items for 6 ru and was shifted from item 3: 'corner' sat on ru 'укрепление'. mru: башня tower; форт fort; укрепление strengthening; fortification; saym: 2. башня, форт; 4. астр. созвездие; знак зодиака. Inserted mru's 'fortification' so item i matches item i (6 = 6); ru unchanged."
+ },
+ {
+  "line": 2553,
+  "verdict": "OK",
+  "reason": "saym: целовать; mru целовать kiss; поцеловать kiss; men: kiss = поцелуй. ru items are the aspect pair of one sense, both rendered 'to kiss', so the single English item is correct and the verb form has the required 'to '."
+ },
+ {
+  "line": 2562,
+  "verdict": "OK",
+  "reason": "saym: союз но, однако, а; впрочем; тем не менее; зато; mru но but; однако however, (and) yet; впрочем however, but. en follows ru 1-5 in order (однако = however/yet); 'зато' is a synonym of но/однако carried by the same English items."
+ },
+ {
+  "line": 2567,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "неуравновешенный; нервозный; мнительный; обуреваемый сомнениями; навязчивый",
+  "en": "unbalanced; nervous; mistrustful; doubting; obsessive",
+  "reason": "en items 3-5 were shifted: 'irritable' sat on ru 'мнительный', but mru gives мнительный overanxious about one's health; mistrustful and нервозный nervous, highly strung, (раздражительный) irritable (men: irritable = раздражительный). 'маниакальный' has no mru/men English and no saym body (saym: 1. мнительный; 2. сомневающийся), so it is dropped and 5 = 5 now pair."
+ },
+ {
+  "line": 2569,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "завет; завещание; заповедь",
+  "en": "testament, behest; will; commandment, precept",
+  "reason": "en had 5 items for 3 ru and was shifted: 'will' (mru: завещание will) sat on ru 'заповедь'. mru: завет рел. testament; завещание will; заповедь commandment; men: precept = наставление, правило; заповедь; behest = приказание, повеление; завет. Bundled the attested doubles so 3 = 3."
+ },
+ {
+  "line": 2574,
+  "verdict": "OK",
+  "reason": "saym: см. ватандӯстӣ (cross-reference only); mru: патриотизм patriotism; men: patriotism n патриотизм. 1 = 1, no defect."
+ },
+ {
+  "line": 2578,
+  "verdict": "OK",
+  "reason": "saym: см. ваҳишгарӣ (cross-reference, no body); mru дикость wildness; absurdity; зверство brutality; жестокость cruelty; men brutality = жестокость, зверство; cruelty = жестокость. 3 = 3 in order; 'savagery' is a normal English rendering of дикость."
+ },
+ {
+  "line": 2586,
+  "verdict": "OK",
+  "reason": "saym: очевидность, явность; чёткость; выразительность; mru ясность clarity; выразительность expressiveness; men evidence I n 1. очевидность; clarity 2. ясность. 5 = 5 in order ('definition' is English's own sense of чёткость/distinctness)."
+ },
+ {
+  "line": 2590,
+  "verdict": "OK",
+  "reason": "saym: 1. ввоз, импорт; 2. поступления; доходы; mru доход returns, income; ввоз import; men importation 1. ввоз, импорт. en items 1-5 follow ru 1-5 (en 'arrival' renders mru поступление 'entering, joining'; 'input' mirrors ru 'ввод')."
+ },
+ {
+  "line": 2592,
+  "verdict": "OK",
+  "reason": "saym: встречать; встречаться; бо якдигар ~ встречаться; видеться друг с другом; mru сходиться meet. ru items are infinitive/aspect variants of the two saym senses, so en 'to meet; to see' (видеться) is right and both carry 'to '."
+ },
+ {
+  "line": 2596,
+  "verdict": "REVIEW",
+  "reason": "en 'present' sits on ru 'действительный' but it is mru's second sense of a different ru word (настоящий 1 real 2 (о времени) present), while mru gives подлинный genuine, authentic and фактический actual, real. ru 'действительный' is left without a book English; no unambiguous re-pair."
+ },
+ {
+  "line": 2597,
+  "verdict": "REVIEW",
+  "reason": "ru 2 items vs en 5: 'compulsory' (mru: обязательный compulsory) duplicates ru 1, and 'worthy/deserving' render saym sense 2 'достойный чего-л., заслуживающий' which ru omits (mru: настоятельный insistent, urgent). Adding saym's sense to ru or dropping the en items are both defensible, so no unambiguous corrected pair."
+ },
+ {
+  "line": 2606,
+  "verdict": "OK",
+  "reason": "saym: см. гарданбанд 3 (cross-reference); mru: галстук tie; kak: necktie, tie. 1 = 1, no defect."
+ },
+ {
+  "line": 2607,
+  "verdict": "OK",
+  "reason": "saym: [I] кн. согнутый, сгорбленный; mru кривой curved, crooked. ru 'кривой' = bent/crooked and ru 'согнутый' is covered by saym's pairing 'согнутый, сгорбленный' (en stooped = сгорбленный for the same sense). 2 = 2, no actionable defect."
+ },
+ {
+  "line": 2610,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "послушный; покорный; сговорчивый",
+  "en": "obedient; submissive; compliant",
+  "reason": "en had 1 item for 4 ru: ru 'покорный' and 'сговорчивый' had no English, and mru gives послушный obedient; покорный obedient, submissive; сговорчивый compliant (men: obedient = послушный, покорный); saym: послушный, сговорчивый. 'податливый' has no book English, so 3 = 3 now pair."
+ }
+]

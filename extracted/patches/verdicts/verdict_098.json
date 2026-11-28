@@ -1,0 +1,144 @@
+[
+ {
+  "line": 4128,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "поверхность; плоскость; площадь; уровень",
+  "en": "surface; plane; area; level",
+  "reason": "saym: 1. поверхность; плоскость; 2. площадь; 3. уровень; 4. мат. поверхность, плоскость — no «качество»; mru: поверхность surface, плоскость plane, площадь мат. area, no «качество» entry → en «caliber (quality)» has no book support."
+ },
+ {
+  "line": 4130,
+  "verdict": "OK",
+  "reason": "saym: 1. белок; 2. пудра matches ru; mru: белок 1 (яйца) the white 2 protein/albumen, пудра powder, протеин protein — ru/en parallel 3:3."
+ },
+ {
+  "line": 4134,
+  "verdict": "REVIEW",
+  "reason": "ru has 3 senses (судно; корабль; лодка) but en only 2 (ship; boat); saym: 1. судно; корабль; 2. летательный аппарат, корабль — no «лодка»; mru['корабль'] body is a verb example only → no way to build a proven parallel pair."
+ },
+ {
+  "line": 4139,
+  "verdict": "OK",
+  "reason": "saym: жестокость, безжалостность, бессердечие; mru жестокость cruelty; перен. severity, суровость severity; men cruelty = жестокость; безжалостность."
+ },
+ {
+  "line": 4140,
+  "verdict": "OK",
+  "reason": "saym: щедрый; великодушный; mru щедрый/великодушный generous, благодетельный beneficent; men magnanimous = великодушный — 3:3 parallel."
+ },
+ {
+  "line": 4156,
+  "verdict": "OK",
+  "reason": "saym: широко употребительный; ходовой; mru ходкий marketable, ходовой current, popular; men marketable = ходкий (о товаре) — en synonyms (saleable/marketable) cover the same sense."
+ },
+ {
+  "line": 4157,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "капризный; разборчивый; прихотливый",
+  "en": "capricious; fastidious; fanciful",
+  "reason": "mru: прихотливый capricious, fanciful, intricate; капризный capricious, whimsical; разборчивый fastidious — en «uncertain» has no book basis (saym: см. серноз)."
+ },
+ {
+  "line": 4159,
+  "verdict": "OK",
+  "reason": "saym: церемонный; преувеличенно любезный; жеманный, чопорный; mru жеманный mincing, заботливый careful/thoughtful, любезный kind; men caring = заботливый, внимательный — parallel 6:6."
+ },
+ {
+  "line": 4160,
+  "verdict": "OK",
+  "reason": "saym: 1. пользующийся большим спросом, ходовой; 2. требовательный, строгий; mru ходкий marketable, требовательный exacting; men marketable = ходкий (о товаре)."
+ },
+ {
+  "line": 4166,
+  "verdict": "OK",
+  "reason": "saym: очень ревностный; очень усердный, энергичный; mru энергичный energetic, интенсивный intensive; men intensive = интенсивный, напряжённый — sense count 4:4."
+ },
+ {
+  "line": 4167,
+  "verdict": "OK",
+  "reason": "saym: 1. живой, подвижный; деятельный, энергичный; 2. полный движения, оживлённый, многолюдный; mru подвижный active/lively, деятельный active, инициативный initiative; men mobile = подвижной, active = деятельный."
+ },
+ {
+  "line": 4168,
+  "verdict": "OK",
+  "reason": "saym: 1. живость, подвижность; деятельность; 2. многолюдность; mru живость liveliness, подвижность mobility, деятельность activity — en 6 items cover the same noun cluster."
+ },
+ {
+  "line": 4169,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. урожайный, высокоурожайный, дающий обильный урожай; 2. плодородный — no «производительный»/«продуктивный»; mru has no entry for either, and en «intensive» for «продуктивный» is unsupported (men intensive = интенсивный, напряжённый)."
+ },
+ {
+  "line": 4178,
+  "verdict": "OK",
+  "reason": "saym: зоол. лещь; mru лещ bream — single sense 1:1 (book spelling «лещь» is a typo in the body, ru «лещ» correct)."
+ },
+ {
+  "line": 4181,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "грудь; грудная клетка; бюст",
+  "en": "breast; chest; bust",
+  "reason": "mru: грудь breast (женская); chest (грудная клетка); bosom (бюст); грудная клетка chest, thorax; бюст bust; men: chest 3. грудная клетка — so item2 «грудная клетка» is chest, not breast."
+ },
+ {
+  "line": 4183,
+  "verdict": "OK",
+  "reason": "saym: см. муродиф; mru синоним synonym; men synonym = синоним — 1:1."
+ },
+ {
+  "line": 4184,
+  "verdict": "OK",
+  "reason": "saym: см. наҳв; mru синтаксис syntax; men syntax = синтаксис — 1:1."
+ },
+ {
+  "line": 4192,
+  "verdict": "OK",
+  "reason": "saym: [I] 1. ноль; 2. ничто; mru ноль nil, nought; men zero = нуль, ничто and numeral n 1. цифра — ru «цифра»/en «numeral» pair is attested by men, ru/en stay parallel 2:2."
+ },
+ {
+  "line": 4194,
+  "verdict": "OK",
+  "reason": "saym: несчастливый, несчастный, злосчастный; mru несчастный unfortunate, злополучный ill-fated; men ill-fated = несчастливый; злополучный; злосчастный — ru 4 synonyms of the same sense, en 3 cover them."
+ },
+ {
+  "line": 4206,
+  "verdict": "REVIEW",
+  "reason": "saym: см. судан; mru: тереть rub; grate, растирать rub; massage, натирать rub — no book evidence for «толочь»/«стереть», and ru 6 vs en 4; en «to pound»/«to grind» cannot be confirmed against mru (men['to pound'] body is unrelated)."
+ },
+ {
+  "line": 4209,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "здоровый; здравый; невредимый; благополучный",
+  "en": "healthy; sound; unharmed; prosperous",
+  "reason": "saym: здоровый, здравый, невредимый; благополучный — no «правильный»; mru: здравый sensible, невредимый unharmed, благополучный successful; en «regular (about metre c)» is a truncated gloss with no book support."
+ },
+ {
+  "line": 4214,
+  "verdict": "OK",
+  "reason": "saym: см. соҷ I; mru скворец starling — 1:1."
+ },
+ {
+  "line": 4216,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. чистота, ясность, прозрачность; 2. перегонный куб; сепаратор; 3. дуршлаг — «фильтр; профильтрованный; очищенный» is unsupported (mru has no «фильтр»), and adjectival participle senses under pos n are unresolvable from the books."
+ },
+ {
+  "line": 4218,
+  "verdict": "OK",
+  "reason": "saym: 1. строительство, сооружение, стройка (действие); 2. грам. конструкция; mru строительство construction, сооружение/стройка building, construction; men construction = строительство, стройка — ru synonyms cover the en pair."
+ },
+ {
+  "line": 4220,
+  "verdict": "OK",
+  "reason": "saym: 1. область, сфера; отрасль; 2. площадь, пространство; mru сфера sphere, отрасль branch; men arena = арена, поприще, area = площадь — en synonyms span the ru cluster 6:6."
+ },
+ {
+  "line": 4234,
+  "verdict": "OK",
+  "reason": "saym: 1. злой умысел; 2. покушение; mru покушение attempt, заговор plot/conspiracy; men conspiracy = заговор — 3:3 parallel."
+ }
+]

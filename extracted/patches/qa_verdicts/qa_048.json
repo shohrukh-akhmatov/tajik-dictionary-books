@@ -1,0 +1,22 @@
+[
+ {
+  "line": 3036,
+  "qa_status": "APPROVED",
+  "reason": "saym_2006/osimi '1. лысый; плешивый; ~ шудан лысеть; 2. безрогий, комолый' supports every retained ru item (лысый, плешивый, безрогий, комолый); muller_ru_en bald->лысый/плешивый, плешивый balding, безрогий hornless supports the 3 en items. The dropped 'паршивый; больной паршой' sense appears in no body (pack muller only shows the Russian headwords паршивый/больной, not a Tajik sense), and the resulting ru 3 / en 3 list is parallel (лысый=bald, плешивый=balding, безрогий/комолый=hornless)."
+ },
+ {
+  "line": 3054,
+  "qa_status": "APPROVED",
+  "reason": "pos fix adj->n is correct and attested: saym_2006/osimi give only nouns ('1. детский камзол; 2. жилет; ~и беостин безрукавка, жилет; 3. кокетка (в швейных изделиях)'), and the pipeline treats pos as a patchable field, so the change is effective even though ru/en are unchanged (nothing added, nothing dropped, still parallel 3/3)."
+ },
+ {
+  "line": 3123,
+  "qa_status": "APPROVED",
+  "reason": "All 7 ru items are attested by saym_2006 ('1. совершенный, безупречный, безукоризненный; 2. полный, абсолютный; целый; исчерпывающий; ...'), and the new en items are Muller-attested (безупречный irreproachable, превосходный splendid/excellent, исчерпывающий exhaustive, совершенный perfect/absolute); 'whole' is a pre-existing en item now correctly paired with the restored 'целый'. Item i ru matches item i en throughout the 7/7 list."
+ },
+ {
+  "line": 3144,
+  "qa_status": "APPROVED",
+  "reason": "The defect was a 4 ru vs 6 en count/order mismatch; the patch leaves the book-supported ru list untouched (saym '1. выработка, производство; 2. обработка, обрабатывание') and trims only redundant second renderings of the same ru senses (manufacture+production for выработка, treatment+processing for обработка), keeping one book-supported en gloss per ru item (muller: выработка manufacture; обработка treatment; заработок earnings). No gloss is invented and the result is parallel 4/4 (работа=work done, выработка=manufacture, обработка=treatment, заработок=earnings), matching the pipeline's accepted en-redundancy realignments."
+ }
+]

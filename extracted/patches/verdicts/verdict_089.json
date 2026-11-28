@@ -1,0 +1,78 @@
+[
+ {"line": 3263, "verdict": "OK"},
+ {"line": 3268, "verdict": "OK"},
+ {
+  "line": 3271,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "протягивание; долгота; протяжность (звука); прилив",
+  "en": "extension; longitude; drawl (of a sound); tide",
+  "reason": "saym: мад I 1. растягивание, удлинение, долгота, протяжность (звука); 2. притягивание; II прилив (морской) — no 'предел/limit'; en was offset by one: mru долгота longitude, протяжность slowness, drawl, прилив high tide, предел limit; men extension = вытягивание, протяжение."
+ },
+ {"line": 3272, "verdict": "OK"},
+ {"line": 3273, "verdict": "OK"},
+ {"line": 3275, "verdict": "OK"},
+ {
+  "line": 3281,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "труп; мертвец; покойник; останки",
+  "en": "corpse; dead man; deceased; remains",
+  "reason": "mru: мертвец dead man, corpse; труп corpse; покойник the deceased; останки remains, relics — en 'deadman' is a merged two-word form and ru[4] 'останки' had no English gloss; saym: покойник; мертвец; труп."
+ },
+ {"line": 3282, "verdict": "OK"},
+ {"line": 3288, "verdict": "OK"},
+ {
+  "line": 3292,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "прелесть; изящество; красота",
+  "en": "charm; grace; beauty",
+  "reason": "saym: 1. обаяние, очарование; привлекательность; 2. изящество, прелесть; красота — no 'смуглость'; ru[5] 'приятная' is a dangling adjective with no noun (en 'attractive swarthiness'); mru: прелесть charm, изящество grace, красота beauty."
+ },
+ {"line": 3306, "verdict": "OK"},
+ {"line": 3308, "verdict": "OK"},
+ {
+  "line": 3317,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "степень; градация; сан; чин; пост; раз",
+  "en": "degree; gradation; dignity; rank; post; time",
+  "reason": "en merged 'gradation dignity' (missing separator), leaving 5 English items for 6 Russian senses; mru: сан dignity, чин rank, пост 2 post; position, раз1 сущ. time; men: gradation n градация, degree n степень."
+ },
+ {"line": 3320, "verdict": "OK"},
+ {
+  "line": 3326,
+  "verdict": "REVIEW",
+  "reason": "saym/osi: 1. притча, басня; 2. поговорка; пословица; изречение — 'пример/образец' (en example/sample) is not in the primary body; en 'aphorism' sits opposite 'пословица' although mru gives пословица proverb and aphorism = изречение. Re-pairing/pruning is ambiguous."
+ },
+ {"line": 3328, "verdict": "OK"},
+ {"line": 3329, "verdict": "OK"},
+ {
+  "line": 3330,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. шутовской; 2. насмешливый; издевательский — 'комичный/смешной/смехотворный' unsupported by the primary body; mru gives насмешливый sarcastic (not 'derisive'), and saym's 'шутовской' has no attested mru/men English."
+ },
+ {"line": 3335, "verdict": "OK"},
+ {"line": 3336, "verdict": "OK"},
+ {"line": 3338, "verdict": "OK"},
+ {
+  "line": 3340,
+  "verdict": "REVIEW",
+  "reason": "pos adj but final ru 'смысл' (en sense; meaning) is a noun; saym 2. понятие; представление (men: concept/notion = понятие, представление), so the noun sense is mis-glossed and the entry mixes adj + n — correction changes pos coverage, needs editorial decision."
+ },
+ {
+  "line": 3342,
+  "verdict": "REVIEW",
+  "reason": "pos adv but ru[6] 'тайный'/en[4] 'secret' are adjectives; saym: тайно, скрытно; конспиративно; men['on the quiet'] body is a mismatched entry (on a person быть обузой) and 'конспиративно' has no attested mru/men English."
+ },
+ {"line": 3357, "verdict": "OK"},
+ {
+  "line": 3359,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "известный; знаменитый; славный; признанный",
+  "en": "well-known; famous; glorious; recognized",
+  "reason": "mru: славный 1 glorious, famous (2 разг. nice), признанный acknowledged, recognized; men: well-known a известный; mru знаменитый famous — en 'nice' picks the colloquial sense of славный and ru[4] 'признанный' had no gloss."
+ }
+]

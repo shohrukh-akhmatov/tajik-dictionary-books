@@ -1,0 +1,142 @@
+[
+ {
+  "line": 2095,
+  "verdict": "REVIEW",
+  "reason": "saym: '1. глава, руководитель; начальник; управляющий' — ru 'прораб'/'надсмотрщик' absent from saym; ru[2] 'руководитель' is paired with en 'supervisor' while mru gives руководитель = leader and men supervisor = надсмотрщик; en for начальник/управляющий not evidenced, no safe rebuild"
+ },
+ {
+  "line": 2096,
+  "verdict": "OK",
+  "reason": "saym: '~ кардан путешествовать'; mru: путешествовать travel; ездить travel(путешествовать)/go — single en 'to travel' covers both ru glosses verbatim"
+ },
+ {
+  "line": 2097,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "утром; поутру",
+  "en": "in the morning",
+  "reason": "saym: '2. на рассвете; на заре; утром'; mru: утром morning; поутру in the morning. 'утренний завтрак'/'morning meal' (breakfast) is absent from saym and osi — saym has no 'завтрак' at all"
+ },
+ {
+  "line": 2103,
+  "verdict": "OK",
+  "reason": "saym: '1. проверка; ревизия; досмотр; 2. расследование, обследование, исследование'; mru: проверка verification/examination, ревизия inspection, контроль control; men: investigation = расследование/исследование — ru/en lists are parallel"
+ },
+ {
+  "line": 2105,
+  "verdict": "REVIEW",
+  "reason": "saym body supplied is the adjective 'тоза' (clean/fresh), no verbal senses for тоза кардан; mru: чистить clean, вычищать clean, but убирать = remove/take away; en 'to refine','to purge' have no saym/mru support; 5 ru vs 4 en"
+ },
+ {
+  "line": 2107,
+  "verdict": "OK",
+  "reason": "saym: '1. сжатый, конденсированный'; mru: сжатый 1 compressed 2 (об изложении) concise; краткий = brief, concise — ru/en parallel and book-supported"
+ },
+ {
+  "line": 2110,
+  "verdict": "REVIEW",
+  "reason": "saym: 'союз 1. что, потому что, поскольку; 2. что; ~..., ~... как..., так и...' — primary sense 'что/потому что' missing from ru; 'будь то' absent from saym; en 2 items vs ru 3; mru['как ... так и'] body is unrelated noise"
+ },
+ {
+  "line": 2111,
+  "verdict": "OK",
+  "reason": "saym: '~ шудан бо касе знакомиться с кем-л.'; mru: знакомиться/познакомиться meet, make the acquaintance of; acquaintanceship sense matches en 'to meet; to get acquainted' (perfective doubling is normal)"
+ },
+ {
+  "line": 2113,
+  "verdict": "REVIEW",
+  "reason": "saym: '1. число, количество; 2. номер, выпуск; 3. грам. имя числительное'; ru 'тираж' absent from saym (mru тираж = circulation); ru[2] 'число' is paired with en 'issue' (=выпуск); no mru body for число/номер to rebuild en"
+ },
+ {
+  "line": 2115,
+  "verdict": "OK",
+  "reason": "saym: 'лит. эссе'; mru: эссе лит. essay, сочинение work/composition; men: essay 1. лит. очерк, эссе — ru/en parallel"
+ },
+ {
+  "line": 2116,
+  "verdict": "OK",
+  "reason": "saym: '2. чепуха, бессмыслица; абсурд, вздор'; mru: абсурд absurdity, вздор nonsense, чепуха nonsense; men: rubbish 2. вздор, oh, ~! чепуха — en senses all book-backed, ru are synonyms"
+ },
+ {
+  "line": 2117,
+  "verdict": "OK",
+  "reason": "saym: 'шум, гам, гвалт'; mru: шум noise, tumult, clamour, uproar; гам din, hubbub; men: hubbub 1. шум, гам, 2. сумятица — ru/en layers are the same noise/hubbub field"
+ },
+ {
+  "line": 2118,
+  "verdict": "OK",
+  "reason": "saym: '1. катиться, перекатываться..., скатываться'; mru: катиться roll; откатываться roll away/back — en 'to roll; to roll down; to roll away' matches the aspect variants (покатиться/прокатиться)"
+ },
+ {
+  "line": 2123,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "тихо; молча",
+  "en": "quietly; silently",
+  "reason": "saym: '[II] разг. 1. тихо, спокойно; 2. молча, молчаливо' — glosses are adverbs, so pos must be adv not n; mru: тихо quietly, молча silently; 'смирно' (mru: ~! attention!) is absent from saym"
+ },
+ {
+  "line": 2126,
+  "verdict": "OK",
+  "reason": "saym: '1. глупый, бестолковый, тупой; 2. глупец, дурак'; mru: глупый stupid, глупец/дурак fool; kak: 'dumb, stupid','idiot','fool' corroborate the idiot/moron layer"
+ },
+ {
+  "line": 2130,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "облако; туча; шёлковая материя",
+  "en": "cloud; silk cloth",
+  "reason": "saym: '[I] облако; туча; [II] текст. абр (шёлковая ... ткань с узором)'; mru: облако cloud, туча cloud; men: silk n шелк/шелковый. 'губка (для мытья)'/'bath sponge' has no support in saym or osi"
+ },
+ {
+  "line": 2132,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "бродяга; хулиган; невежа; грубиян; головорез",
+  "en": "vagrant; hooligan; boor; rude fellow; thug",
+  "reason": "saym: '1. хулиган; 2. сброд, подонки'; mru: хулиган hooligan, невежа boor; men: boor = 'грубый, невоспитанный человек' (грубиян). en 'human whatnot' is not an English word and has no Muller headword; сброд/подонки has no mru English"
+ },
+ {
+  "line": 2133,
+  "verdict": "OK",
+  "reason": "saym: 'первоначальный; прежний; нисбат ба ~ ... с прежним (предыдущим)'; mru: первоначальный original, прежний previous/former, предыдущий preceding; en initial/original/former/previous covers the same set"
+ },
+ {
+  "line": 2134,
+  "verdict": "OK",
+  "reason": "saym: 'вопервых, прежде всего, первоначально'; mru: во-первых in the first place, first; сначала at first; en 'first of all' renders во-первых/прежде всего"
+ },
+ {
+  "line": 2142,
+  "verdict": "OK",
+  "reason": "saym: 'литература; ~и бадеӣ художественная литература'; mru: литература literature, словесность literature; men: literature литература — both ru glosses map to one English"
+ },
+ {
+  "line": 2145,
+  "verdict": "REVIEW",
+  "reason": "saym/osi: 'литератор, писатель; литературовед' — no adjective senses, but ru adds 'образованный; эрудированный' (mru лишь образованный = (well)educated, no эрудированный); mru литератор = man of letters vs en 'litterateur'; cannot rebuild reliably"
+ },
+ {
+  "line": 2147,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "ненависть; неприязнь; вражда; враждебность; злоба",
+  "en": "hate; dislike; antagonism; hostility; anger",
+  "reason": "saym: 'неприязнь; вражда, враждебность; ненависть'; mru: ненависть hatred, неприязнь/вражда hostility; men: antagonism 2. антагонизм, вражда. Item4 враждебность = hostility (was 'anger'); 'feud' duplicated item3 вражда, so anger belongs to злоба"
+ },
+ {
+  "line": 2157,
+  "verdict": "OK",
+  "reason": "saym: 'пытка, истязание'; mru: мучение 1 torture, пытка torture; men: torture пытка, torment 1. мучение, мука — ru/en pairs are equivalent"
+ },
+ {
+  "line": 2159,
+  "verdict": "OK",
+  "reason": "saym: 'виновность'; mru: виновность guilt, culpability; провинность разг. fault; offence — en expands each ru item with its mru synonyms in order"
+ },
+ {
+  "line": 2160,
+  "verdict": "OK",
+  "reason": "saym: '[I] веранда, терраса, навес'; mru: навес awning/shed, веранда verandah, терраса terrace/veranda/амер. porch; men: balcony/terrace — extended gallery/porch synonym set"
+ }
+]
