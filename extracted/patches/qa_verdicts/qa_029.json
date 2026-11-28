@@ -1,0 +1,23 @@
+[
+ {"line": 15751, "qa_status": "APPROVED"},
+ {"line": 15764, "qa_status": "APPROVED"},
+ {"line": 15779, "qa_status": "APPROVED"},
+ {"line": 15866, "qa_status": "APPROVED"},
+ {"line": 15873, "qa_status": "APPROVED"},
+ {"line": 15938, "qa_status": "APPROVED"},
+ {"line": 15953, "qa_status": "APPROVED"},
+ {"line": 15975, "qa_status": "APPROVED"},
+ {"line": 15987, "qa_status": "APPROVED"},
+ {"line": 15998, "qa_status": "APPROVED"},
+ {"line": 16040, "qa_status": "APPROVED"},
+ {"line": 16086, "qa_status": "APPROVED"},
+ {"line": 16108, "qa_status": "APPROVED"},
+ {"line": 16116, "qa_status": "APPROVED"},
+ {"line": 16183, "qa_status": "APPROVED"},
+ {"line": 16188, "qa_status": "APPROVED"},
+ {"line": 16272, "qa_status": "APPROVED"},
+ {"line": 16287, "qa_status": "REJECTED", "code": "missed_defect",
+  "reason": "OK was not defensible: the row ships 6 ru items against 5 en items, so the flat lists are not parallel and the en side is shifted from item 3 on. 'по чину' (item 3) is paired with 'title', which is no rendering of чин (rank/grade) and appears in no pack body: the embedded muller_en_ru body for these keys is only 'equal I a 1. равный, одинаковый; однообразный; on ~ terms на равныхначалах...' and muller_ru_en gives only 'равный equal'. 'по должности' (item 4, post/office) is paired with 'equal in value' while 'равный по достоинствам' (item 5) is paired with 'equal in knowledge' and 'равный по степени знаний' (item 6) is left with no English slot at all. The auditor's 'synonym redundancy' reading does not repair the 1:1 order; the lists need realigning so each ru item matches its en counterpart."},
+ {"line": 16288, "qa_status": "APPROVED"},
+ {"line": 16292, "qa_status": "APPROVED"}
+]

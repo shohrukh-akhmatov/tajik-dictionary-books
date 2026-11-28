@@ -1,0 +1,116 @@
+[
+ {
+  "line": 965,
+  "verdict": "OK",
+  "reason": "saym: тамом '~ кардан кончать, оканчивать; завершать' covers ru (закончить is the perfective partner of кончать); mru: заканчивать finish, оканчивать finish, завершать complete cover en, and 'end' is the same кончать sense; pos v with every en item 'to '-prefixed. Imperfective/perfective pairs block a strict 1:1 order but nothing contradicts the book."
+ },
+ {
+  "line": 966,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "выговор; порицание; замечание; предупреждение; наказание",
+  "en": "reprimand; censure; rebuke; warning; punishment",
+  "reason": "saym: '1. предупреждение, предостережение; 2. упрёк, выговор; взыскание; порицание; наказание'; mru: выговор '1 reprimand', порицание 'blame, censure'; men: punishment '1. наказание'. The old en put 'punishment' (наказание, ru slot 5) at slot 4 and 'censure' (порицание, ru slot 2) at slot 5; en reordered only, so item i now pairs with ru item i."
+ },
+ {
+  "line": 967,
+  "verdict": "OK",
+  "reason": "saym: танзим '1. организация (действие); приведение в порядок, налаживание, упорядочение; регулирование; 2. систематизация' backs ru; mru: упорядочение 'regulating; putting in order', регулирование 'regulation, adjustment', настройка 'tuning'. en is a synonym cluster of the same single sense (regulation/ordering/adjustment/setup), so slot order is not sense-bearing here; pos n; no item contradicts the books."
+ },
+ {
+  "line": 970,
+  "verdict": "OK",
+  "reason": "saym: '1. случайный; неожиданный; 2. случайный; ненадёжный' backs ru случайный/неожиданный; mru: случайный accidental, chance, casual, неожиданный unexpected, нечаянный 'accidental; unexpected'; men: random 'сделанный наугад, случайный'. en accidental/random/unexpected/chance are all attested expansions of the same cluster; pos adj."
+ },
+ {
+  "line": 971,
+  "verdict": "OK",
+  "reason": "saym: тахмин 'предположение, приблизительное определение, прикидывание; ~ кардан ... предполагать' backs ru предположение/прикидка; mru: предположение supposition, hypothesis, догадка guess, оценка 'evaluation; estimation'; men: approximation 'приближение; приблизительная ... сумма', estimate 'оценка'. Every ru and en item maps inside the one book sense, so the 4-vs-5 synonym lists cannot be made item-parallel; nothing is contradicted."
+ },
+ {
+  "line": 972,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "инициатива; начинание",
+  "en": "initiative; undertaking",
+  "reason": "saym: ташаббус 'инициатива; начинание; ~ нишон додан проявить инициативу; ~ро ба даст гирифтан взять инициативу в свои руки' — the Farhangi body has only these two senses (osi1985 identical). 'старание; рвение; усердие' (effort/zeal/diligence) are a different semantic field with no book support, so the matching en 'zeal; diligence' goes too; mru: инициатива initiative, начинание undertaking."
+ },
+ {
+  "line": 973,
+  "verdict": "OK",
+  "reason": "saym: таҷрибавӣ '1. практический; 2. опытный; испытательный, экспериментальный' backs ru практический/опытный/экспериментальный; mru: экспериментальный experimental, опытный '1 experienced 2 experimental', практический practical, эмпирический 'empiric(al)' — so en experimental/practical/empirical all have Muller support; ru эмпирический is a synonymic extension of опытный; pos adj; no contradiction to patch."
+ },
+ {
+  "line": 981,
+  "verdict": "OK",
+  "reason": "saym: фиребгарӣ 'обман, плутовство; мошенничество' backs ru 1-3; mru: обман 'fraud, deception', плутовство trickery, мошенничество 'swindle, fraud, (в игре) cheating'; men: deception 'обман, жульничество; ложь; хитрость'. en deception/fraud/cheating/trickery/swindle are all book-attested; ru афера/хитрость are synonymic extensions of мошенничество/обман, not provable defects; pos n."
+ },
+ {
+  "line": 983,
+  "verdict": "OK",
+  "reason": "saym: хасис '1. скупой, жадный, скаредный' backs ru скупой/жадный; mru: скупой 'stingy; mean', жадный greedy, прижимистый 'tight / close-fisted'; men: stingy 'скаредный, скупой'. en stingy/greedy/miserly/mean are attested expansions (ru 3 vs en 4 is synonym expansion, not a split sense); pos adj."
+ },
+ {
+  "line": 984,
+  "verdict": "OK",
+  "reason": "saym: хор I '1. колючий кустарник; 2. шип, колючка' and the separate homograph body 'муз. хор (певцов); ~и мардона мужской хор' back ru 1-4 and 'хор (муз.)'; mru: колючка 'prickle, thorn', шип thorn, игла 'needle; spine, thorn, quill'; men: prickle 'шип, колючка', thorn 'шип, колючка'. en thorn/prickle/spine/choir all book-backed; pos n."
+ },
+ {
+  "line": 986,
+  "verdict": "OK",
+  "reason": "saym: хоҷагӣ 'хозяйство; ~и деҳқонӣ крестьянское хозяйство; ~и халқ народное хозяйство' backs ru хозяйство; mru: хозяйство 'economy; домашнее ~ housekeeping; крестьянское ~ farm'. en economy/household/farm are expansions of that one Russian word; ru экономика (mru: экономика economics) is a modern extension backed by kak 'a sector or type of economy'; pos n."
+ },
+ {
+  "line": 987,
+  "verdict": "OK",
+  "reason": "5 ru / 5 en in parallel: детство childhood (mru), малолетство infancy (mru), малость smallness, малый размер small size, незначительность insignificance (men: insignificance 'незначительность'); saym: хурдӣ '1. малость, незначительность; 2. детство; малолетство; 3. разг. младший'. pos n; nothing contradicted."
+ },
+ {
+  "line": 990,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "шов; разрез; прорезь; трещина; рубец",
+  "en": "seam; cut; slit; crack; scar",
+  "reason": "saym: чок '1. шов, рубец; 2. разрыв, разрез, надрез; ... ~ кардан разрезать'; mru: разрез 'cut', прорезь 'cut, opening', трещина 'crack; cleft', рубец 'scar, weal', шов (=seam). 'stitch' renders neither разрез (ru slot 2) nor прорезь (ru slot 3), so en slot 2 corrected to Muller's 'cut'; the other four en items are already mru-backed."
+ },
+ {
+  "line": 992,
+  "verdict": "OK",
+  "reason": "saym: шармандагӣ '1. пристыженность, сконфуженность; 2. позор, срам' backs ru 1-2 and 4; mru: позор disgrace, срам shame, стыд 'shame, disgrace'; men: embarrassment '2. замешательство'. en shame/disgrace/embarrassment are synonym expansions of the 4-ru cluster (counts differ by construction); pos n; nothing contradicted."
+ },
+ {
+  "line": 995,
+  "verdict": "OK",
+  "reason": "saym: шоҳроҳ '1. большая дорога, магистраль, тракт; автострада' backs ru 1-4; mru: тракт 'high road, route', автострада 'motorway, highway'; men: main road 'магистраль', highway '1. автострада; шоссе' (covers ru шоссе). en is a 6-item road-word set over that one cluster; freeway/roadway are unattested but only synonymic extensions, no book contradiction; pos n."
+ },
+ {
+  "line": 998,
+  "verdict": "OK",
+  "reason": "saym: эҳтиёткор '1. осторожный, осмотрительный, предусмотрительный; 2. бережливый, запасливый, расчётливый' backs ru 1-2 and 4; mru: осторожный 'cautious, careful', предусмотрительный prudent, благоразумный 'prudent, reasonable'; en careful/cautious/prudent/thrifty all render that cluster; ru опасливый/благоразумный are harmless extensions; pos adj."
+ },
+ {
+  "line": 1000,
+  "verdict": "OK",
+  "reason": "saym: ярадор 'раненый; ~ кардан ранить; ~ шудан получить ранение' backs ru раненый/раненный; mru: раненый 'I прил. wounded; II сущ. wounded man', израненный 'covered with wounds'. en wounded/injured render the same adjective sense (инjured is a synonym expansion, ru 3 vs en 2); pos adj; nothing contradicted."
+ },
+ {
+  "line": 1001,
+  "verdict": "OK",
+  "reason": "saym: яхбаста '1. замёрзший, покрытый льдом; оледенелый; обледенелый; 2. леденистый' backs ru 1-3; mru: обледенелый 'ice-covered', ледяной 'icy'; men: frozen '1. замерзший; замороженный', icy '1. ледяной'. en frozen/icy/ice-covered are attested expansions of the cluster (ru 4 vs en 3, synonym order not sense-bearing); pos adj."
+ },
+ {
+  "line": 1002,
+  "verdict": "OK",
+  "reason": "chunk ev=muller-only because the ~phrase was not indexed, but Farhangi's ЁД body has '~ гирифтан а) выучить, изучить, усвоить', which backs ru учить/выучить; mru: учить '2 (изучать) learn; study', выучить '1. learn', запоминать remember; men: learn 'учить что-либо', memorize '1. запоминать, заучивать наизусть'. pos v, both en items 'to '-prefixed; en to learn/to memorize match."
+ },
+ {
+  "line": 1004,
+  "verdict": "REVIEW",
+  "reason": "ru 'катать' and 'провалить' have no saym support: ғалтондан '1. ронять; сваливать, опрокидывать; ... сбивать с ног; 2. сломать; развалить; рушить; пер. обмануть, перехитрить'. mru backs катать 'drive, roll' (so en to roll is fine) but nothing in the book matches 'провалить', and en (4 items) has no slot for it; cannot prove whether these are editorial extensions, so no book-backed pair to patch."
+ },
+ {
+  "line": 1005,
+  "verdict": "OK",
+  "reason": "saym: ғамангез 'вызывающий грусть, печаль, тоску; горестный, печальный, прискорбный; нигоҳи ~ тоскливый взгляд' backs ru 1-3; mru: печальный 'sad, mournful', грустный sad, тоскливый 'lonely; melancholy'; men: sad '1. печальный', sorrowful '1. печальный; скорбный'. en sad/sorrowful/mournful are attested; мрачный/безрадостный → dismal/bleak are synonymic extensions inside one cluster; pos adj."
+ }
+]

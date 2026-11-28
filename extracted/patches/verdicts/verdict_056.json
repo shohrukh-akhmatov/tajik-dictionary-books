@@ -1,0 +1,117 @@
+[
+ {
+  "line": 709,
+  "verdict": "PATCH",
+  "pos": "pron",
+  "ru": "свой; сам; родственник (сущ.); родня (сущ.)",
+  "en": "one's own; oneself; relative (noun); kin (noun)",
+  "reason": "saym: 1. свой; собственный; 2. сам; 3. родственник; родной; родня — no 'себя'. en carries 4 items for 5 ru (one's own/oneself/relative/kin); dropped the unsupported 'себя' (mru['себя'] body is misparsed: 'себя to include, comprise') so ru and en stay parallel."
+ },
+ {
+  "line": 710,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "служба; должность; деятельность; услуга, одолжение; заслуга",
+  "en": "service; position; activity; favour; merit",
+  "reason": "saym: 1. служба; работа; 2. услуга, одолжение (one sense); 3. заслуга; mru: должность post, position; деятельность activity. With ru 6 vs en 5, 'одолжение' was paired to 'merit'; merging saym's single sense 2 (услуга, одолжение) makes favour carry both and realigns заслуга with merit."
+ },
+ {
+  "line": 713,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "красивый; миловидный; симпатичный",
+  "en": "beautiful; pretty; nice",
+  "reason": "mru: красивый beautiful, pretty; миловидный pretty; симпатичный nice. saym: красивый, с красивым лицом; приятный. en had 4 items for 3 ru senses and 'handsome'/'good-looking' are not given by mru or men for these senses; 'nice' is mru's English for симпатичный."
+ },
+ {
+  "line": 714,
+  "verdict": "REVIEW",
+  "reason": "ru 5 vs en 4. saym: пища, еда, продукты, продовольствие (no провизия); mru has entries only for продовольствие (food; provisions), еда (food; meal), пища (food), so 'foodstuffs'/'groceries' cannot be paired with продукты/провизия from the books and the item to trim is not provable."
+ },
+ {
+  "line": 715,
+  "verdict": "REVIEW",
+  "reason": "ru 5 vs en 4. saym: [I] пыль; [II] 1. лапа; кисть руки; 2. когти; 3. крюк, крючок — no горсть and no musical чанг; mru: лапа paw (not 'clutch'), no entry for горсть/чанг, and 'harp' has no evidence; no book-supported rebuild of the pair."
+ },
+ {
+  "line": 719,
+  "verdict": "OK",
+  "reason": "6=6 and every en sense is 'to …'. saym: 1. срывать, рвать, снимать, собирать; 2. выбирать, отбирать; 3. полигр. набирать; 4. складывать, раскладывать, расставлять; mru: срывать 1 (цветок) pick, расставлять place, arrange; en set (pick/gather/collect/arrange/select/typeset) covers the same senses."
+ },
+ {
+  "line": 723,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "цыплёнок; птенец",
+  "en": "chick; nestling",
+  "reason": "men: chicken n 1. цыпленок, птенец — 'chicken' duplicates ru 'цыплёнок' (already rendered 'chick'); mru: птенец nestling, fledgeling; saym: чӯҷа = см. ҷӯҷа. en carried 3 items for 2 ru senses, so the duplicate was dropped."
+ },
+ {
+  "line": 724,
+  "verdict": "REVIEW",
+  "reason": "ru 6 vs en 5. saym: стыд, стыдливость; стеснение, смущение — no срам and no позор; mru has no позор entry while mru стыд = shame, disgrace, scandal (which covers 'срам'), so it cannot be proven which of срам/позор is the extra gloss."
+ },
+ {
+  "line": 729,
+  "verdict": "REVIEW",
+  "reason": "ru 4 = en 4 but ru 'суета' is absent from saym (1. поспешность, торопливость; спешка; 2. физ. ускорение) and has no English counterpart: mru поспешность = hurry, haste (not 'rush') and 'hastiness' duplicates поспешность, so the pairing cannot be repaired from the books."
+ },
+ {
+  "line": 730,
+  "verdict": "OK",
+  "reason": "3=3. saym: 1. мытьё; умывание, купание; омовение; 2. стирка; ~ кардан мыть; стирать; mru: мойка washing, sink; стирка (белья) washing; men: wash. 'мойка' is corroborated by mru, so the farhangi-divergence flag is noise."
+ },
+ {
+  "line": 734,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "чувство; ощущение; эмоция; настроение",
+  "en": "feeling; sensation; emotion; mood",
+  "reason": "mru: ощущение (радости, боли) feeling, sensation; эмоция emotion; настроение mood. saym: чувство, ощущение. 'sentiment' is not mru's English for настроение, so item 4 is corrected to 'mood'."
+ },
+ {
+  "line": 736,
+  "verdict": "OK",
+  "reason": "6=6 and every ru sense is covered by the en list: mru одинокий lonely, solitary, single (холостой); отдельный separate, individual; men alone a один, solitary 1. одинокий, уединенный; 2. один; отдельный. Synonym permutation only, no uncovered sense."
+ },
+ {
+  "line": 738,
+  "verdict": "OK",
+  "reason": "5=5. saym: гнев, ярость; злоба; mru: гнев wrath; ярость rage, fury; возмущение (негодование) indignation; men rage 1. ярость, гнев; wrath n гнев, ярость. All five en items (anger/rage/wrath/indignation/fury) are attested anger words."
+ },
+ {
+  "line": 740,
+  "verdict": "OK",
+  "reason": "5=5. saym: необычный, особенный, выходящий за рамки обычного; диковинный; mru: необычный unusual, uncommon; необыкновенный extraordinary, remarkable; особенный special, particular; en unusual/extraordinary/uncommon/special/peculiar parallel."
+ },
+ {
+  "line": 741,
+  "verdict": "REVIEW",
+  "reason": "ru 7 vs en 6. saym: 1. странный, удивительный; необычный; 2. интересный, занимательный, увлекательный; 3. забавный, курьёзный — no сумасбродный, no оригинальный, no чудной; en has no 7th item and mru has no entry for сумасбродный, so the trim side is unprovable."
+ },
+ {
+  "line": 742,
+  "verdict": "OK",
+  "reason": "4=4 and all en senses are 'to …'. saym: 1. падать, валиться; упасть, скатиться, свалиться; mru: катиться roll; men: to roll. det's 'no overlap with muller[упасть]' comes from a bad lookup (mru упасть = fail); the row itself is sound."
+ },
+ {
+  "line": 744,
+  "verdict": "OK",
+  "reason": "5=5. saym: 1. толстый, плотный; 2. густой; жирный; 3. полигр. жирный; mru: толстый 1 thick 2 (о человеке) fat, stout; плотный dense; густой thick, dense; en thick/dense/stout/fat/plump cover the same senses."
+ },
+ {
+  "line": 746,
+  "verdict": "REVIEW",
+  "reason": "ru 4 vs en 3. saym: древний, старинный; старый — no прежний; mru: древний ancient; старинный ancient, antique, old fashioned; старый old, and no mru support for 'former'. The extra ru gloss and the extra en gloss cannot be resolved from the books."
+ },
+ {
+  "line": 751,
+  "verdict": "OK",
+  "reason": "3=3, exact parallel: saym: закон; ~ асосӣ основной закон; mru: закон law; законоположение юр. statute; канон canon. 'канон' is corroborated by mru even though the truncated farhangi body omits it."
+ },
+ {
+  "line": 753,
+  "verdict": "OK",
+  "reason": "3=3. saym: мест. тот, тот самый; ~ вақт тогда; mru: тот самый/тот же the same, one and the same; такой же ~ (как) the same (as). 'that very' for тот самый and 'that same' for такой же are acceptable English for the selected senses."
+ }
+]

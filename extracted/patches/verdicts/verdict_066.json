@@ -1,0 +1,134 @@
+[
+ {
+  "line": 1326,
+  "verdict": "OK",
+  "reason": "mru: местный 'local'; туземный 'native, indigenous'; локальный 'local'; saym: 1. местный; 2. уроженец здешних мест. en 'local; native' renders the ru set (локальный collapses onto 'local'); no wrong sense."
+ },
+ {
+  "line": 1327,
+  "verdict": "OK",
+  "reason": "saym: 1. ограниченный, замкнутый; 2. ограниченный; незначительный, небольшой; mru: ограниченный 'limited'; незначительный 'insignificant'; небольшой 'small'; men: finite a 1. ограниченный, имеющий предел. The five en items pair in order; 'замкнутый'/'enclosed' and 'конечный'/'finite' are the same limited cluster."
+ },
+ {
+  "line": 1334,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. аллегорический; переносный; метафорический; 2. мнимый, ненастоящий, ложный — 'иносказательный', 'фигуральный', 'мирской' are outside the body; mru has English only for аллегорический 'allegorical', метафорический 'metaphorical, figurative', переносный 'figurative' (men: figurative a 'фигуральный'). en 'mundane; worldly; everyday' sit on ru 4-6; competing repairs, no provable 1:1."
+ },
+ {
+  "line": 1336,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. гвоздь; 2. кн. опорный столб палатки; 3. ист., кн. шаблон, форма (для монет) — no 'вешалка'; mru: гвоздь 'nail'; колышек 'peg; (для палатки) tent peg'; вешалка '(hall)stand, hat-stand; hanger (для платья)'. en 'nail; peg' covers only ru 1-2, so ru 'вешалка' has no English; mru's вешалка entry is the Russian word, not proof that мех means вешалка."
+ },
+ {
+  "line": 1337,
+  "verdict": "OK",
+  "reason": "saym: 1. архитектурный; 2. архитектура; зодчество; mru: строительный 'building'; архитектурный 'architectural'; архитектура 'architecture'. en building; architectural; building art; architecture pairs 1:1 with ru; no wrong sense."
+ },
+ {
+  "line": 1340,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "помещение для приёма гостей; гостиная; гостиница; отель; холл; салон",
+  "en": "reception room; drawing-room; hotel; hotel; lounge; parlour",
+  "reason": "mru: гостиная 'drawing-room'; гостиница 'hotel; inn (небольшая)'; отель 'hotel'. en item 2 'hotel' was glossing ru 'гостиная' while 'living room' sat on 'отель'; en rebuilt so item i pairs with ru i: drawing-room (гостиная), hotel (гостиница), hotel (отель), lounge (холл), parlour (салон)."
+ },
+ {
+  "line": 1341,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "труд; затруднение; трудность; тягость; беспокойство; работа",
+  "en": "labour; difficulty; difficulty; burden; concern; work",
+  "reason": "mru: затруднение 'difficulty'; трудность '~ется в… the difficulty lies (consists) in…'; men: labour n 1. труд; работа; усилие; difficulty n трудность, затруднение. en 'burden'/'concern'/'labor' were shifted one place onto трудность/тягость/беспокойство; en rebuilt 1:1 (burden = тягость, concern = беспокойство, work = работа)."
+ },
+ {
+  "line": 1343,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "ласково; нежно; милосердно; дружелюбно; дружественно",
+  "en": "affectionately; gently; mercifully; friendly; warmly",
+  "reason": "pos adv, but ru item 6 'добрый' and en 'kind' are adjectives; saym: 1. ласково, нежно; 2. душевно, дружелюбно, благосклонно (adverb glosses only); mru: ласково 'kindly, tenderly'; men: gently adv 'мягко, нежно'; warmly adv 'сердечно, доброжелательно'. The adjective pair is dropped, leaving five adverb pairs."
+ },
+ {
+  "line": 1348,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "количество; число; размер; величина",
+  "en": "quantity; number; size; value",
+  "reason": "saym: 1. количество; число; 2. размер, величина (no 'доза'); mru: количество 'quantity'; размер 'size'; величина 'absolute value'; men: quantity n 1. количество; величина; размер. en 'dose' sat on 'величина' (which mru renders 'value') and 'доза' has no book support, so en is re-paired as величина -> value."
+ },
+ {
+  "line": 1352,
+  "verdict": "OK",
+  "reason": "saym: 1. препятствие, помеха; 2. заграждение, преграда; mru: заграждение 'barrage; obstacle'; барьер 'barrier'; затор 'obstruction, (traffic) jam'. en obstruction; barrier; jam; obstacle renders all four selected senses; 'помеха' is a synonym of 'препятствие' already carried by 'obstacle'."
+ },
+ {
+  "line": 1353,
+  "verdict": "OK",
+  "reason": "saym: 1. откладывать, переносить; 2. задерживать, удерживать; мононда шудан 'отменяться'; mru: задерживать 'detain; delay'; откладывать 'put off, delay'; переносить 'carry, transfer ... postpone'; men: postpone v 'откладывать'. All en items are 'to ...' and pair 1:1 with ru."
+ },
+ {
+  "line": 1356,
+  "verdict": "REVIEW",
+  "reason": "saym: искусный, умелый, квалифицированный; тирандози ~ 'меткий стрелок'; mru: искусный 'skilful'; ловкий 'adroit; smart'; талантливый 'talented'; men: skilled a 'квалифицированный, искусный'. en item 6 'well-crafted' does not render ru 'меткий' (меткий стрелок = marksman) and no book gives an English equivalent of 'меткий', so no book-attested repair."
+ },
+ {
+  "line": 1357,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "искусно; мастерски; талантливо; ловко; умело; метко",
+  "en": "skilfully; expertly; finely; dexterously; skilfully; accurately",
+  "reason": "pos adv, but en items 3 'talented' and 6 'skilled' are adjectives; mru: искусно 'skilfully'; умело 'skilfully'; талантливо 'finely (прекрасно)'. en 'accurately' was paired with 'умело' instead of 'метко', so en is rebuilt 1:1 with book renderings (skilfully, expertly, finely, dexterously, skilfully, accurately)."
+ },
+ {
+  "line": 1358,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "определять; определить; устанавливать; уточнять",
+  "en": "to determine; to define; to establish; to specify",
+  "reason": "mru: устанавливать '1 (налаживать) establish 2 тех. mount'; определять 'define, determine'; men: specify v '... устанавливать; уточнять'. en 'to identify' was glossing ru 'устанавливать'; ru 'указывать' has no en and no book support (phr: муайян ~ определять), so it is dropped and en rebuilt 1:1."
+ },
+ {
+  "line": 1360,
+  "verdict": "OK",
+  "reason": "saym: воздействующий, влияющий; чораи ~ 'действующее средство'; mru: действенный 'effective, active'; эффективный 'effective'. en effective; efficient; influencing; acting pairs 1:1; 'efficient' is a usual English rendering of эффективный and 'acting' of оказывающий действие."
+ },
+ {
+  "line": 1361,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "душистый; ароматный; пахучий; благовонный; благоухающий; надушенный",
+  "en": "sweet-scented; fragrant; odorous; aromatic; fragrant; perfumed",
+  "reason": "saym: благоухающий, благовонный, благоуханный; душистый; ~ кардан 'надушить, побрызгать духами'; mru: душистый 'fragrant; sweet-scented'; пахучий 'fragrant, odorous'; men: fragrant a 'ароматный, благоухающий'. en 'perfumed' sat on 'благоухающий'; re-paired fragrant -> благоухающий, perfumed -> надушенный."
+ },
+ {
+  "line": 1363,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "спор; диспут; дебаты; полемика; дискуссия",
+  "en": "dispute; debate; debate; controversy; discussion",
+  "reason": "mru: диспут 'debate'; дебаты 'debate'; men: controversy n 'спор, дискуссия, полемика'; discussion n 'обсуждение, дискуссия'. en 'controversy' was glossing ru 'дебаты' and 'discussion' ru 'полемика'; en rebuilt 1:1 (дебаты -> debate, полемика -> controversy, дискуссия -> discussion)."
+ },
+ {
+  "line": 1366,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "награда; вознаграждение; премия; приз",
+  "en": "award; reward; bonus; prize",
+  "reason": "mru: награда 'reward; decoration; prize'; вознаграждение 'reward, recompense'; премия 'bonus; prize, reward'; men: premium n 2. награда; bonus n 1. премия. en had 6 items for 4 ru senses: 'premium'/'bonus' both rendered 'премия' and 'bounty' duplicated 'награда'; en rebuilt 1:1 (award, reward, bonus, prize)."
+ },
+ {
+  "line": 1367,
+  "verdict": "OK",
+  "reason": "saym: 1. землевладелец; помещик; 2. богач; mru: землевладелец landowner; помещик landowner; богач '1 rich man'; men: wealthy a 'богатый; состоятельный'. en landowner; rich; wealthy collapses the two landowner and the two rich/wealthy ru items; no wrong sense."
+ },
+ {
+  "line": 1369,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. размышление, соображение; мнение; 2. обдумывание; рассуждение; 3. рассудительность, осторожность — no 'взгляд' and no 'умозаключение'; mru: взгляд 'to shoot (cast, dart) a glance'; men: opinion n 'мнение'; consideration n 'рассмотрение…'. en 'sight' does not render 'взгляд', but with two ru items outside the body there is no book-attested 1:1 repair."
+ },
+ {
+  "line": 1370,
+  "verdict": "OK",
+  "reason": "saym: скупой, жадный, скаредный; mru: скупой 'stingy; mean'; жадный 'greedy, avaricious'; скаредный 'stingy'; men: stingy a 'скаредный, скупой'. en mean; greedy; stingy; miser pairs 1:4; 'скряга' duplicates 'скупец' already rendered 'miser'."
+ }
+]

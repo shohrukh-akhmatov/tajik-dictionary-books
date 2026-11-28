@@ -1,0 +1,62 @@
+[
+{
+"line": 16300,
+"qa_status": "APPROVED"
+},
+{
+"line": 16349,
+"qa_status": "APPROVED"
+},
+{
+"line": 16369,
+"qa_status": "REJECTED",
+"code": "missed_defect",
+"reason": "Row keeps three ru senses no body contains: saym/osimi for дохунда give only '1. разг. деревенщина; 2. обл. ухажёр'. 'бедняк; батрак; простолюдин' appear in no body, and the attested sense 'ухажёр' is missing from the row (no suitor gloss in en), so OK was not defensible."
+},
+{
+"line": 16375,
+"qa_status": "APPROVED"
+},
+{
+"line": 16394,
+"qa_status": "APPROVED"
+},
+{
+"line": 16413,
+"qa_status": "APPROVED"
+},
+{
+"line": 16959,
+"qa_status": "APPROVED"
+},
+{
+"line": 17063,
+"qa_status": "APPROVED"
+},
+{
+"line": 17228,
+"qa_status": "APPROVED"
+},
+{
+"line": 18251,
+"qa_status": "REJECTED",
+"code": "missed_defect",
+"reason": "ru/en order is transposed (sense_order_broken): ru1 покосившийся pairs with en1 'dilapidated' while 'tilted' sits at en2 (ru2 полуразвалившийся = dilapidated); ru3 опрокинутый vs en3 'collapsed' (ru4 рухнувший = collapsed). The auditor's own OK reason documents the crossed pairing; aligned en must be 'tilted; dilapidated; overturned; collapsed'."
+},
+{
+"line": 18268,
+"qa_status": "APPROVED"
+},
+{
+"line": 18278,
+"qa_status": "APPROVED"
+},
+{
+"line": 18397,
+"qa_status": "APPROVED"
+},
+{
+"line": 18427,
+"qa_status": "APPROVED"
+}
+]

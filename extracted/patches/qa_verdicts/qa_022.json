@@ -1,0 +1,88 @@
+[
+ {
+  "line": 2,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 15,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 31,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 41,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK was not defensible: ru has 6 items but en has 5, so the flat lists are not parallel and the en side is shifted from item 4 on. Body: muller_ru_en gives соображать '1 (понимать) understand 2 (раздумывать) consider', догадываться 'guess', and saym/osimi give sense 2 'узнавать, выяснять, осведомляться' (i.e. find out). Yet ru4 'соображать' ships against en4 'to find out' and ru5 'узнавать' against en5 'to guess', while 'догадываться' (mru guess) is left with no English gloss at all. The lists need realigning/trimming, not OK."
+ },
+ {
+  "line": 52,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 54,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 73,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 89,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 90,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 92,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK was not defensible: ru has 5 items but en has 4 and the en list is shifted from item 2/3 on. muller_ru_en gives скончаться 'die, pass away' (ru3) and гаснуть 'go out, die out' (ru4), yet en2 'to pass away' sits on ru2 'умереть' (mru: сесть см. умирать, i.e. die) and en3 'to die out' sits on ru3 'скончаться' — a dying sense the body renders only as die/pass away. ru5 'угасать' (mru: die away) is left with no English gloss. The two clusters were never separated into parallel items."
+ },
+ {
+  "line": 93,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 98,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 103,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 108,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK was not defensible: ru has 6 items but en has only 4 and the en list is one slot too early from item 3. muller_ru_en: присылать 'send' (ru3), пересылать 'send' (ru4), высылать '1 send 2 exile' (ru6), направлять '2 (посылать) send' (ru5), and saym/osimi give only 'посылать, отправлять'. So en3 'to forward' (пересылать/направлять) is cross-paired with ru3 'присылать' and en4 'to send out' (высылать) with ru4 'пересылать', while 'направлять' and 'высылать' have no English gloss; the 'to forward' entry embedded in the pack is adv/adjective fragment noise and does not attest the verb gloss either."
+ },
+ {
+  "line": 109,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 118,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 119,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 125,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 132,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 140,
+  "qa_status": "APPROVED"
+ }
+]

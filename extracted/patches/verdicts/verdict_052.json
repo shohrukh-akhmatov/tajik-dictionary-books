@@ -1,0 +1,23 @@
+[
+{"line": 490, "verdict": "OK"},
+{"line": 492, "verdict": "OK"},
+{"line": 494, "verdict": "REVIEW", "reason": "no_evidence: saym and osi give only 'см. афтодан' (cross-reference, no body); mru['упасть'] = 'fail' (not 'to fall/to drop') and mru['попадаться'] = 'be caught; get', which does not render en 'to occur'; the 4-item pair cannot be verified from the chunk evidence."},
+{"line": 495, "verdict": "OK"},
+{"line": 497, "verdict": "PATCH", "pos": "n", "ru": "ум; разум; рассудок", "en": "intelligence; mind; reason", "reason": "mru: ум mind, intellect, intelligence; разум mind, intelligence; рассудок reason; men: intelligence 1. ум, рассудок, интеллект. en 'sense' has no book gloss for разум and mru's 'reason' (рассудок) was missing, so en items 2-3 must be mind, reason."},
+{"line": 498, "verdict": "PATCH", "pos": "adj", "ru": "удивительный; чудесный; странный; поразительный; интересный", "en": "amazing; wonderful; strange; astonishing; interesting", "reason": "saym: 1. удивительный, поразительный; странный; интересный (no 'оригинальный'); men: interesting a интересный; mru: поразительный astounding. ru item 5 'оригинальный' (mru: original) contradicts en 'interesting', which renders saym's 'интересный'."},
+{"line": 500, "verdict": "PATCH", "pos": "adj", "ru": "сердитый; гневный; вспыльчивый; раздражённый", "en": "angry; wrathful; short-tempered; irritated", "reason": "sense order shifted: mru сердитый angry, cross; гневный wrathful; вспыльчивый hot-tempered; men: wrathful гневный, short-tempered вспыльчивый, angry 1. разгневанный, сердитый, раздраженный. en items 2-4 must therefore be wrathful, short-tempered, irritated."},
+{"line": 507, "verdict": "OK"},
+{"line": 510, "verdict": "OK"},
+{"line": 511, "verdict": "REVIEW", "reason": "not_resolvable: mru бессмысленный absurd; бестолковый stupid/confused; глупый foolish, silly, stupid; men: senseless глупый, бессмысленный. en items 2-5 are shifted, and ru 4 'пустой' plus ru 5 adverb 'бессмысленно' have no book-attested en in the chunk ('empty', 'senselessly' in no book), so no book-supported corrected pair can be stated."},
+{"line": 515, "verdict": "PATCH", "pos": "n", "ru": "беспорядок; непорядок; неаккуратность; неразбериха; безалаберность", "en": "disorder; mess; untidiness; confusion; muddle", "reason": "en items 3-4 crossed: men: confusion n смущение, замешательство; неразбериха (so 'confusion' = ru 4 неразбериха); mru: неаккуратность inexactness, unpunctuality, and saym 2. неряшливость; неаккуратность = 'untidiness'; mru: неразбериха muddle."},
+{"line": 517, "verdict": "OK"},
+{"line": 520, "verdict": "REVIEW", "reason": "divergence: saym glosses бод only as 'ветер, вихрь'; ru senses 2-6 (дыхание, веяние, чванливость, хвастливость, опухоль) are not in the Tajik body, and ru has 6 items vs 5 en ('веяние' unpaired), so the mru pairs breath/arrogance/boastfulness/swelling are off by one and cannot be realigned without a book gloss for 'веяние'."},
+{"line": 521, "verdict": "REVIEW", "reason": "unverifiable order: 6 ru vs 6 en but shifted — mru: затея undertaking, venture (not 'play'); mru: забава amusement, sport; men: joke 1. шутка; mru: танец dance, пляска dance. A corrected item-wise pair needs a distinct en for 'пляска' that no chunk book supplies, so no book-supported PATCH is possible."},
+{"line": 522, "verdict": "OK"},
+{"line": 525, "verdict": "OK"},
+{"line": 529, "verdict": "OK"},
+{"line": 530, "verdict": "OK"},
+{"line": 533, "verdict": "OK"},
+{"line": 538, "verdict": "OK"},
+{"line": 539, "verdict": "OK"}
+]

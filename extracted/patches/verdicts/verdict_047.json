@@ -1,0 +1,107 @@
+[
+ {
+  "line": 160,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "дополнение; добавление; прибавление; прибавка; приложение",
+  "en": "supplement; addition; augmentation; rise; attachment",
+  "reason": "saym: илова — «дополнение; добавление, прибавление; прибавка; приложение» (дополнение missing from row, and приписка is not in the body at all). mru: добавление addition; supplement; прибавление addition, augmentation; прибавка 1 addition 2 rise; men: supplement — добавление, дополнение; приложение. Dropped unsupported приписка/postscript; 5:5 parallel."
+ },
+ {
+  "line": 161,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "грязный; загрязнённый; нечистый; нечестный; поганый",
+  "en": "dirty; soiled; unclean; dishonest; foul",
+  "reason": "saym: ифлос II — «1. грязный, загрязнённый, нечистый; ~ кардан пачкать, загрязнять; 2. пер. нечистый на руку; нечестный». mru: грязный dirty; нечестный dishonest; поганый foul, unclean. Row mispaired: 'unclean' stood against нечестный and 'dishonest' against поганый; restored 1:1 order."
+ },
+ {
+  "line": 163,
+  "verdict": "OK",
+  "reason": "saym: каме — «несколько, немного; в некоторой степени»; mru: немного a little, слегка somewhat/slightly, несколько нар. somewhat; en items 1:1 with ru (a little; slightly; somewhat; a bit)."
+ },
+ {
+  "line": 170,
+  "verdict": "PATCH",
+  "pos": "conj",
+  "ru": "что; чтобы; который; кто; как",
+  "en": "that; in order that; which; who; as",
+  "reason": "saym: ки — «1. союз что; чтоб, чтобы; который, чей; когда». men: as — adv, cj, pron 1. как; so as renders как. The en word set is right but misordered: 'which' stood against чтобы, 'who' against который, 'in order that' against кто; order restored 1:1 (that; in order that; which; who; as)."
+ },
+ {
+  "line": 182,
+  "verdict": "OK",
+  "reason": "saym: мор — «змея; ~и ало гадюка»; mru: змея snake, serpent; гадюка adder, viper; змей 1 serpent. ru/en 3:3, 1:1 (snake; viper; serpent)."
+ },
+ {
+  "line": 184,
+  "verdict": "OK",
+  "reason": "saym: на — «частица нет; не; ни»; ru/en 2:2 (нет no; не not — men: not). ok."
+ },
+ {
+  "line": 186,
+  "verdict": "REVIEW",
+  "reason": "ru 6 items vs en 4 (near; close; nearby; next to); mru covers only близлежащий neighbouring/nearby, ближний close, near, neighbouring, близко near (by), close (to) — no evidence for недалеко or рядом (det S2 also flags muller['недалеко']), so a 1:1 corrected pair cannot be built from the books."
+ },
+ {
+  "line": 191,
+  "verdict": "REVIEW",
+  "reason": "en has 3 items (to come; to arrive; to approach) for 6 ru items; mru evidences only приходить come (to), arrive; приезжать arrive; прибывать arrive — nothing for прийти, подойти, подъезжать (aspect pair + no Muller entry), so parallel mapping cannot be repaired from the books."
+ },
+ {
+  "line": 196,
+  "verdict": "REVIEW",
+  "reason": "saym: пай I only «анат. сухожилие» (жила, жилка, след not in the visible body; extraction truncated), so ru items 2-4 are unverified and the en mispairing (item 3 'trail' against жилка, mru: жилка vein; fibre) cannot be corrected with book evidence. Needs the full entry."
+ },
+ {
+  "line": 200,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "бросать; кидать; выбрасывать; швырять; покидать; выбросить",
+  "en": "to throw; to toss; to discard; to fling; to abandon; to throw out",
+  "reason": "saym: партофтан — «1. бросать, кидать, выбрасывать; швырять, отбрасывать, метать» — no стелить anywhere; mru: кидать throw; выбрасывать throw out, throw away; швырять throw, fling; no стелить entry (det S2). Dropped the unsupported pair стелить / 'to throw out' that broke 1:1 order (7 ru vs 7 en but item 6 was стелить); now 6:6."
+ },
+ {
+  "line": 201,
+  "verdict": "REVIEW",
+  "reason": "saym: печ I — «1. изгиб; 2. завиток; 3. конвульсия, спазм; 4. тех. резьба, нарезка»; mru: изгиб bend, виток coil, turn, завиток lock; tendril. No mru/men evidence for катушка or спираль, and the row mispairs (спираль→'curl', катушка→'spiral'), so no book-supported corrected pair can be stated."
+ },
+ {
+  "line": 202,
+  "verdict": "OK",
+  "reason": "saym: печондан — «1. крутить, повёртывать; 2. завёртывать, обёртывать; 3. вить, свивать; 4. обвивать, обматывать, закручивать, наматывать»; mru: обматывать wind round; заворачивать wrap up, turn; en 6:6 with ru and all senses prefixed 'to '."
+ },
+ {
+  "line": 204,
+  "verdict": "REVIEW",
+  "reason": "ru has 6 items (incl. the adjective предварительный from saym sense 1) but en only 4 (beforehand; in advance; ahead of time; preliminary); mru evidences заранее beforehand, предварительно beforehand/preliminarily and предварительный preliminary only — no English for вперёд, авансом, заблаговременно, so the 1:1 order cannot be restored from the books."
+ },
+ {
+  "line": 209,
+  "verdict": "OK",
+  "reason": "saym: пурра — «1. полный, целый; 2. весь, целиком, полностью; в полной мере»; mru: полностью fully, in full; целиком wholly, entirely, completely; вполне quite, perfectly; en 5:5 and 1:1 (fully; completely; entirely; full; whole)."
+ },
+ {
+  "line": 212,
+  "verdict": "OK",
+  "reason": "saym: расм I «рисунок, изображение; картина»; II «1. обычай; 2. правило, привычка»; mru: рисунок drawing, картина picture, изображение picture/image; saym sense 2 обычай plus men tradition — обычай, старый обычай support custom/tradition; 5:5 parallel."
+ },
+ {
+  "line": 217,
+  "verdict": "OK",
+  "reason": "saym: садо — «1. звук, голос; 2. эхо; 3. гром, грохот; шум; крик»; mru: звук sound, голос voice (tone (тон)), шум noise; men: tone — тон; en 5:5, 1:1 (sound; voice; noise; cry; tone)."
+ },
+ {
+  "line": 218,
+  "verdict": "OK",
+  "reason": "saym: сарф I «расход, трата, издержка»; mru: трата expenditure; waste; издержки 1 expenses 2 юр. costs; men: expense — расход; en 4:4 (expense; expenditure; spending; costs) matches the expense senses; domain_mismatch flag is noise."
+ },
+ {
+  "line": 219,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "путешествие; поездка; поход; турне",
+  "en": "travel; trip; campaign; tour",
+  "reason": "saym: сафар I — «путешествие, поездка; поход; ~и хидматӣ служебная командировка; ~и ҳунарӣ гастроли» (no рейс). mru: поездка trip, excursion; tour; поход campaign; mru рейс entry carries only the idiom 'maiden voyage'. Dropped det-flagged рейс and its mispaired en 'hike' (item 4); 4:4, tour = турне."
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "line": 359,
+  "verdict": "OK"
+ },
+ {
+  "line": 361,
+  "verdict": "OK"
+ },
+ {
+  "line": 368,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "сахар; конфета; рафинад",
+  "en": "sugar; candy; lump sugar",
+  "reason": "mru: рафинад lump sugar; mru: конфета sweet; амер. candy; saym: ~и сафед сахаррафинад. en 'sweets' duplicated конфета (item 2) and left рафинад without its English sense."
+ },
+ {
+  "line": 369,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "цель; мишень; задача",
+  "en": "goal; target; task",
+  "reason": "men: goal n 1. цель; 2. задача; mru: мишень target; mru: задача problem; task. Old en had three synonyms for цель (goal/aim/objective) and no English for задача."
+ },
+ {
+  "line": 372,
+  "verdict": "OK"
+ },
+ {
+  "line": 384,
+  "verdict": "OK"
+ },
+ {
+  "line": 388,
+  "verdict": "OK"
+ },
+ {
+  "line": 395,
+  "verdict": "OK"
+ },
+ {
+  "line": 396,
+  "verdict": "OK"
+ },
+ {
+  "line": 401,
+  "verdict": "OK"
+ },
+ {
+  "line": 407,
+  "verdict": "OK"
+ },
+ {
+  "line": 408,
+  "verdict": "REVIEW",
+  "reason": "saym for боз has only [I] сокол and [II] опять, снова, ещё — no adj 'открытый/ясный' sense; homograph reading unprovable from book (mru: открытый open; ясный clear, but tg sense unverified)."
+ },
+ {
+  "line": 409,
+  "verdict": "OK"
+ },
+ {
+  "line": 415,
+  "verdict": "OK"
+ },
+ {
+  "line": 416,
+  "verdict": "OK"
+ },
+ {
+  "line": 421,
+  "verdict": "OK"
+ },
+ {
+  "line": 422,
+  "verdict": "OK"
+ },
+ {
+  "line": 423,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "участие; присутствие; явка",
+  "en": "participation; presence; attendance",
+  "reason": "mru: присутствие presence; mru: явка appearance, attendance; men: participation n участие; соучастие. Old en gave 'attendance' for присутствие, mis-parallel to ru item 2."
+ },
+ {
+  "line": 424,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. кровать, койка; 2. топчан; 3. уст. трон — no 'тахта' sense; mru: тахта ottoman (different word), so ru item 2 and its English are unverifiable."
+ },
+ {
+  "line": 425,
+  "verdict": "OK"
+ },
+ {
+  "line": 430,
+  "verdict": "OK"
+ },
+ {
+  "line": 432,
+  "verdict": "OK"
+ }
+]

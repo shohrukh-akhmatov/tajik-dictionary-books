@@ -1,0 +1,88 @@
+[
+ {
+  "line": 149,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK is not defensible: ru has 5 items (видеть; увидеть; смотреть; испытать; изведать) but en only 3 (to see; to look at; to experience), so the flat lists are not parallel (rule 3). The pair 'испытать; изведать' is also in no Tajik body: saym_2006/osimi_1985 give '1. видеть; смотреть; рассматривать; осматривать ... 2. считать, находить ... 3. встречаться, видеться; 4. в сл. глаг.', with no 'experience' sense (muller's 'to experience = испытывать' is only a ru->en lookup, not evidence for дидан)."
+ },
+ {
+  "line": 151,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 160,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 161,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 170,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 182,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 200,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 218,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 219,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 220,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 221,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 227,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 228,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 245,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK is not defensible: ru has 3 items (подарок; дар; гостинец) but en only 2 (gift; present), so the lists are not parallel and the third ru slot is left unglossed (rule 3). 'гостинец' is additionally in no Tajik body — saym_2006/osimi_1985 give exactly 'подарок, дар, подношение', and muller's 'гостинец разг. present' is only a ru->en headword lookup, not evidence that тӯҳфа means гостинец; the attested saym sense подношение is missing from the row."
+ },
+ {
+  "line": 249,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 264,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 274,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 291,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 295,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK is not defensible: ru has 3 items (умный; разумный; рассудительный) but en has 4 (clever; intelligent; smart; sensible) — the extra 'smart' has no ru slot, so item i no longer matches item i (rule 3) and 'sensible' is left unpaired. mru gives умный 'clever, intelligent', разумный 'reasonable', рассудительный 'sober-minded; reasonable', and 'smart' appears in no body (men clever = умный, сообразительный renders 'clever', not 'smart')."
+ },
+ {
+  "line": 306,
+  "qa_status": "APPROVED"
+ }
+]

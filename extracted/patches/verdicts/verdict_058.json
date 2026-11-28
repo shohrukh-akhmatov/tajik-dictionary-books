@@ -1,0 +1,105 @@
+[
+ {
+  "line": 820,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "сумма (денег); денежные средства; средства; деньги; фонд",
+  "en": "amount (of money); cash resources; funds; money; fund",
+  "reason": "mru: 'фонд fund', 'деньги money', 'сумма sum'; saym: '1. сумма денег, денежная сумма; денежные средства'. ru selects 5 glosses but en listed only 4, so the 'фонд' sense had no English; added 'fund' after 'money' to restore 1:1 order."
+ },
+ {
+  "line": 822,
+  "verdict": "OK"
+ },
+ {
+  "line": 827,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "быть вынужденным; приходиться",
+  "en": "to be forced to; to have to",
+  "reason": "saym: '~ шудан быть принуждённым, оказаться вынужденным' -> to be forced to; mru: 'приходиться ... prove necessary; им пришлось уехать they had to go away' -> to have to. en order was inverted against ru (ru[1] приходиться paired with 'to have to')."
+ },
+ {
+  "line": 830,
+  "verdict": "OK"
+ },
+ {
+  "line": 835,
+  "verdict": "OK"
+ },
+ {
+  "line": 837,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "связь; отношение; касательство; взаимодействие",
+  "en": "relation; relationship; connection; interaction",
+  "reason": "mru: 'касательство connection (with)', 'взаимодействие interaction'; men: 'relationship n 1. родство; 2. отношение, взаимоотношение; связь'. ru[1] отношение / ru[2] касательство were cross-mapped (concern, relationship swapped) and 'concern'/'liaison' have no book support; re-paired in ru order."
+ },
+ {
+  "line": 838,
+  "verdict": "OK"
+ },
+ {
+  "line": 839,
+  "verdict": "OK"
+ },
+ {
+  "line": 841,
+  "verdict": "OK"
+ },
+ {
+  "line": 842,
+  "verdict": "OK"
+ },
+ {
+  "line": 844,
+  "verdict": "REVIEW",
+  "reason": "homograph: saym gives only '[I] бот. чеснок' and '[II] глазурь, эмаль; обливка' - no 'секрет/тайна'; 'тайна' is attested only by phrase 'сир ~ надодан сохранить тайну' and kak 'secret', and no book gives 'лак'. Cannot prove which glosses are wrong."
+ },
+ {
+  "line": 846,
+  "verdict": "OK"
+ },
+ {
+  "line": 848,
+  "verdict": "OK"
+ },
+ {
+  "line": 851,
+  "verdict": "OK"
+ },
+ {
+  "line": 853,
+  "verdict": "REVIEW",
+  "reason": "saym: '1. опора, упор; 2. прислонение, облакачивание; 3. подушка, изголовье; 4. ... поддержку' - no 'зависимость'; en has 9 items vs ru 8 and 'jamb' (косяк) matches no ru sense and no mru body; fix direction ambiguous."
+ },
+ {
+  "line": 854,
+  "verdict": "OK"
+ },
+ {
+  "line": 855,
+  "verdict": "OK"
+ },
+ {
+  "line": 856,
+  "verdict": "OK"
+ },
+ {
+  "line": 858,
+  "verdict": "OK"
+ },
+ {
+  "line": 863,
+  "verdict": "OK"
+ },
+ {
+  "line": 868,
+  "verdict": "OK"
+ },
+ {
+  "line": 870,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: saym body is only 'см. хокистариранг' - no definition for the headword; mru: 'серый grey', 'пепельный ashy, ashen', 'дымчатый smoke-coloured' while en gives 4 items ('grey; gray' spelling pair + 'ash-grey; smoky'). Cannot verify against the primary."
+ }
+]

@@ -1,0 +1,22 @@
+[
+{"line": 1006, "verdict": "OK"},
+{"line": 1007, "verdict": "OK"},
+{"line": 1009, "verdict": "REVIEW", "reason": "evidence_mismatch: saym body supplied is the noun қарор (1. решение/постановление; 2. покой), no body for the verb phrase қарор додан; mru: решать decide; solve (задачу), решить см. решать — en 'to resolve' (for ru 'постановить') has no Muller support; ru 3 vs en 2."},
+{"line": 1011, "verdict": "OK"},
+{"line": 1012, "verdict": "REVIEW", "reason": "ru_divergence: saym gives only 'рассказ, новелла' — ru 'история' and 'повесть' are not in the book body (mru история 1 history 2 (повествование) story); ru has 3 items vs en 2 (story, tale), so the pair cannot be aligned from the evidence."},
+{"line": 1013, "verdict": "OK"},
+{"line": 1016, "verdict": "OK"},
+{"line": 1020, "verdict": "OK"},
+{"line": 1022, "verdict": "OK"},
+{"line": 1027, "verdict": "PATCH", "pos": "n", "ru": "горе; печаль; мучение; боль; досада", "en": "grief; sorrow; torment; pain; vexation", "reason": "sense order: mru: печаль grief, sorrow; мучение 1 torture; боль pain; saym: горе, печаль, страдание, боль. en items 3–4 stood as 'pain; torment', inverted against ru 'мучение; боль' — 'torment' is the мучение gloss and 'pain' the боль gloss; same word set, reordered only."},
+{"line": 1033, "verdict": "OK"},
+{"line": 1036, "verdict": "REVIEW", "reason": "garbled_evidence: mru bodies for 'точный' (fragment '~ минуты punctual to the minute') and 'правильный' (fragment 'прицел) adjust, zero') are truncated, so ru 'правильный' and 'достоверный' cannot be checked; saym supports only точный, чёткий, ясный and en 'definite' has no book support (men: precise = точный, чёткий)."},
+{"line": 1040, "verdict": "OK"},
+{"line": 1043, "verdict": "OK"},
+{"line": 1046, "verdict": "OK"},
+{"line": 1049, "verdict": "PATCH", "pos": "adj", "ru": "основательный; обоснованный; веский; уважительный", "en": "well-founded; well-grounded; weighty; valid", "reason": "sense order: mru: основательный solid; well-grounded (обоснованный); веский weighty; уважительный valid; respectful. en 'valid' was glossing ru 'веский' (= weighty) and 'sound' has no Muller support; en items 3–4 corrected to weighty/valid, ru untouched."},
+{"line": 1051, "verdict": "PATCH", "pos": "n", "ru": "окрестности; окрестность; окраины; периферия; стороны", "en": "surroundings; vicinity; outskirts; periphery; sides", "reason": "sense order: mru: окрестность neighbourhood; периферия periphery. en item 4 'neighborhood' was glossing ru 'периферия' (mru: periphery); en item 2 'vicinity' already covers окрестность, so item 4 is corrected to Muller's 'periphery'."},
+{"line": 1053, "verdict": "OK"},
+{"line": 1054, "verdict": "PATCH", "pos": "adj", "ru": "отличный; высший; превосходный; высочайший; наилучший", "en": "excellent; superior; splendid; highest; the best", "reason": "sense order: mru: отличный (превосходный) excellent; превосходный splendid, excellent; высочайший highest; saym: наилучший = самый лучший. en 'highest' sat on ru 'превосходный' and 'the best' on 'высочайший'; items 3–5 restored to Muller order."},
+{"line": 1055, "verdict": "OK"}
+]

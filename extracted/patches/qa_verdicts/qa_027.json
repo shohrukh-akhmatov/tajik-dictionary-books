@@ -1,0 +1,86 @@
+[
+ {
+  "line": 3380,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3381,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3447,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4485,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6142,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6441,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6630,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6633,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6634,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6708,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7307,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7357,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9777,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 10938,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 11026,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 11039,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12507,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13150,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14382,
+  "qa_status": "REJECTED",
+  "code": "unsupported_translation",
+  "reason": "the pack embeds no book body for this row (saym_2006/osimi_1985/kaikki_en empty, muller_ru_en and muller_en_ru empty, evidence_strength 'none'), so the new English gloss 'deprived of' appears in no pack body and cannot be traced to a book; the change also deletes 'lacking', a valid rendering of лишённый, with no pack justification. The auditor's own reason admits the bodies come from sources ('Farhangi 2006 / Muller') that are not embedded in the pack"
+ },
+ {
+  "line": 14389,
+  "qa_status": "REJECTED",
+  "code": "unsupported_translation",
+  "reason": "the pack embeds no book body for this row (all bodies empty, evidence_strength 'none'); neither the new English gloss 'to intend' nor the pos change n -> v is attested by any pack body, and the auditor's reason itself says the bodies ('Farhangi 2006 / Muller') are not embedded in the pack. The result also pairs ru 'намерен' (a predicative adjective form) with the English infinitive 'to intend', so the reclassification is internally inconsistent on the pack's evidence"
+ }
+]

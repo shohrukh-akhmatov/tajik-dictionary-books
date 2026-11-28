@@ -1,0 +1,86 @@
+[
+ {
+  "line": 709,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 710,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 713,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 723,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 730,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 734,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 738,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 757,
+  "qa_status": "AMENDED",
+  "code": "sense_order_broken",
+  "ru": "волнение; возбуждение; тревога; смятение",
+  "en": "agitation, emotion; excitement; anxiety; confusion",
+  "reason": "The 1-2 swap is right (muller_ru_en: волнение 1 (душевное) agitation, emotion; возбуждение excitement), but item 4 ru 'смятение' is paired with 'emotion', while the same embedded body gives смятение confusion, dismay; 'emotion' is a rendering of волнение. Kept both attested renderings of волнение in item 1 and put the attested 'confusion' at item 4 so ru and en stay 4=4 and item-for-item parallel."
+ },
+ {
+  "line": 771,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 778,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 780,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 798,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 810,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1402,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2027,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2714,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2764,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2888,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3103,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3111,
+  "qa_status": "APPROVED"
+ }
+]

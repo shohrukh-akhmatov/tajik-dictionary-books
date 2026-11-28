@@ -1,0 +1,114 @@
+[
+ {
+  "line": 1371,
+  "verdict": "REVIEW",
+  "reason": "count/mapping defect: ru 6 vs en 5; saym body only '1. лицемер, двуличный человек; 2. интриган', yet ru tail 'сеятель раздора; сеющий раздор; вражду' has no book body ('вражду' is a bare accusative fragment) and en 3 'double-dealing' does not render ru 3 'двурушник'; mru gives no двурушник body, so no supported 6-item pair can be stated."
+ },
+ {
+  "line": 1372,
+  "verdict": "OK"
+ },
+ {
+  "line": 1373,
+  "verdict": "OK"
+ },
+ {
+  "line": 1375,
+  "verdict": "REVIEW",
+  "reason": "ru 6 'плавность' does not mean en 6 'slowness' (saym sense 2: размеренность, плавность, неторопливость); chunk mru has bodies only for порядок/система/последовательность, none for плавность or аккуратность, so the intended English glosses for ru items 4 and 6 cannot be quoted."
+ },
+ {
+  "line": 1377,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "воспитывающий; воспитатель; наставник; педагог",
+  "en": "educative; educator; mentor; teacher",
+  "reason": "saym/osi body: 1. воспитывающий; 2. воспитатель; наставник; педагог; 3. спорт. тренер — there is no 'заступник/покровитель' sense, and the row had ru 6 vs en 5 with those two items unpaired. mru: воспитатель educator; наставник mentor; педагог teacher."
+ },
+ {
+  "line": 1381,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "соревнование; состязание; турнир; матч (по расписанию)",
+  "en": "competition; contest; tournament; fixture (sport)",
+  "reason": "row had ru 4 vs en 3 and ru item 2 'состязание' had no English counterpart. mru: состязание contest, competition; men: competition n ... 2. состязание. ru 3 'турнир' = mru турнир tournament; 'fixture (sport)' correctly renders ru 4 'матч (по расписанию)'."
+ },
+ {
+  "line": 1386,
+  "verdict": "REVIEW",
+  "reason": "count: ru 5 vs en 4, ru 5 'безраздельный' unpaired. saym groups it inside sense 1 ('абсолютный; совершенный, безраздельный; неограниченный'), so en 3 'absolute' already covers it, and the chunk supplies no mru/men body for безраздельный — the 5th English gloss cannot be quoted from the evidence."
+ },
+ {
+  "line": 1387,
+  "verdict": "OK"
+ },
+ {
+  "line": 1388,
+  "verdict": "OK"
+ },
+ {
+  "line": 1395,
+  "verdict": "OK"
+ },
+ {
+  "line": 1399,
+  "verdict": "REVIEW",
+  "reason": "count: ru 6 vs en 4; ru 5 'мудрено' and ru 6 'нелегко' are predicative renderings of saym sense 3 (трудно, сложно) with no English counterpart; mru glosses мудрено as ingeniously, subtly (not a sense of мушкил) and gives no body for нелегко, so a corrected pair cannot be built."
+ },
+ {
+  "line": 1404,
+  "verdict": "REVIEW",
+  "reason": "two defects: ru 6 'обычно' has no saym body (saym: 1. установленный, утверждённый, назначенный; определённый; 2. несомненный, неизбежный; 3. без сомнения, несомненно), and ru 5 'назначенный' does not correspond to en 5 'stated' (no mru body for назначенный). No provable corrected pair."
+ },
+ {
+  "line": 1405,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "установленный; определённый; обычный; простой",
+  "en": "established; determined; ordinary; simple",
+  "reason": "saym body has exactly two senses: 1. установленный, определённый; 2. обычный, простой — no 'положенный' sense; row had ru 5 vs en 4 with 'положенный' unpaired. mru: установленный established; обычный usual; men: ordinary a обычный, заурядный, простой."
+ },
+ {
+  "line": 1406,
+  "verdict": "OK"
+ },
+ {
+  "line": 1408,
+  "verdict": "OK"
+ },
+ {
+  "line": 1412,
+  "verdict": "REVIEW",
+  "reason": "count: ru 4 vs en 2. mru: охрана 1 (действие) guarding 2 (стража) guard; охранение safeguarding; защита defence; protection; men: security n ... 3. охрана, охранение, защита. The four Russian near-synonyms collapse into two English glosses (оборона = защита = defence), so no 4-item parallel pair can be stated without inventing a gloss."
+ },
+ {
+  "line": 1413,
+  "verdict": "OK"
+ },
+ {
+  "line": 1414,
+  "verdict": "REVIEW",
+  "reason": "count: ru 5 vs en 4; ru 5 'отвлечённый' unpaired. saym groups it with ru 4 ('3. абстрактный, отвлечённый'), so en 'abstract' renders both, and the chunk has no mru/men body for отвлечённый — a 5th distinct English gloss cannot be quoted from the evidence."
+ },
+ {
+  "line": 1418,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "уважаемый; почтенный; почитаемый; глубокоуважаемый",
+  "en": "respected; venerable; revered; dear",
+  "reason": "count: ru 4 vs en 3, ru 4 'глубокоуважаемый' had no English counterpart. mru: глубокоуважаемый dear; уважаемый respected, dear (в письме); saym body: уважаемый, почтенный; почитаемый; ~ доштан касеро уважать, почитать."
+ },
+ {
+  "line": 1421,
+  "verdict": "REVIEW",
+  "reason": "sense order transposed: en 4 'short switch' renders ru 5 'прутик' while en 5 'small twig' renders ru 4 'веточка', and en 3 'twig' cannot render ru 3 'отросток' (mru: отросток shoot, sprout; appendix). Chunk mru for 'побег' is the homograph побег1 (escape, flight), so no clean 5-item pair can be stated."
+ },
+ {
+  "line": 1422,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "написанное; запись; надпись; письмо; сочинение",
+  "en": "written; record; inscription; letter; writing",
+  "reason": "count: ru 5 vs en 4, ru 4 'письмо' had no English counterpart. mru: письмо letter; note, word; writing; запись (записанное) entry, record; надпись inscription; men: writing 2. (литературное) произведение = saym sense 3 сочинение, произведение; kak: letter, text."
+ }
+]

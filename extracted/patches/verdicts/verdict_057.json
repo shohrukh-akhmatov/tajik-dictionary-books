@@ -1,0 +1,22 @@
+[
+ {"line": 754, "verdict": "OK"},
+ {"line": 757, "verdict": "PATCH", "pos": "n", "ru": "волнение; возбуждение; тревога; смятение", "en": "agitation; excitement; anxiety; emotion", "reason": "sense order: mru: волнение 1 (душевное) agitation, emotion; возбуждение excitement; тревога alarm; anxiety (беспокойство). en item1 'excitement' renders ru item2 'возбуждение', so items 1-2 were swapped; saym: возбуждение, волнение; ба ~ омадан приходить в волнение, взволноваться."},
+ {"line": 758, "verdict": "REVIEW", "reason": "pos: saym labels ҳеҷ 'мест.' (pronoun) while the row says 'part'; en 'never; no; none' render saym's ~ вақт никогда, ~ кас никто, никакой, none of which appear in ru 'ни; вовсе не; нисколько; ничуть' (mru: ни neither, not; нисколько/ничуть not at all). The two lists come from different senses, so no book-supported parallel pair can be stated."},
+ {"line": 766, "verdict": "OK"},
+ {"line": 768, "verdict": "REVIEW", "reason": "parallel mismatch: ru has 6 items but en 5; ru 'расправа; репрессия' are not in the saym body (наказание; кара, возмездие; взыскание) and mru gives only наказание punishment; penalty (взыскание), кара punishment, возмездие vengeance; retribution, so the en 'reprisal; repression' pair and the missing counterpart cannot be resolved from the books."},
+ {"line": 769, "verdict": "OK"},
+ {"line": 770, "verdict": "OK"},
+ {"line": 771, "verdict": "OK"},
+ {"line": 772, "verdict": "OK"},
+ {"line": 774, "verdict": "OK"},
+ {"line": 778, "verdict": "PATCH", "pos": "v", "ru": "двигать; шевелить; качать; махать; трясти", "en": "to move; to stir; to rock; to wave; to shake", "reason": "mru: двигать move, stir; шевелить move, stir; качать 1 rock; swing; shake; ~ головой shake one's head. en put 'to shake' at item2 (ru шевелить) and 'to rock' at item5 (ru трясти), so the senses were shifted: шевелить = to stir, качать = to rock, трясти = to shake (saym: качать, шатать; колыхать, трясти)."},
+ {"line": 780, "verdict": "OK"},
+ {"line": 788, "verdict": "OK"},
+ {"line": 791, "verdict": "OK"},
+ {"line": 798, "verdict": "OK"},
+ {"line": 805, "verdict": "OK"},
+ {"line": 808, "verdict": "REVIEW", "reason": "no_evidence: saym gives only 'см. имкон' with no body and mru has no возможность headword. mru: перспектива 1 perspective; вариант version; variant (текста), so en item2 'opportunity' and item3 'perspective' are misaligned with ru items 2-3, and 'опция/потенциал' are unattested for имконият — no book-supported full pair available."},
+ {"line": 810, "verdict": "PATCH", "pos": "n", "ru": "выбор; отбор; избрание", "en": "choice; selection; election", "reason": "saym: 1. выбор; подбор; отбор; 2. избирание; mru: выбор choice; selection (отбор); избрание election. ru 'вариант' and en 'option' are unsupported (mru: вариант version; variant (текста)), and en had 4 items against 3 ru items, so the pair is cut to the book-attested senses."},
+ {"line": 816, "verdict": "OK"},
+ {"line": 818, "verdict": "REVIEW", "reason": "mru: служащий employee; сотрудник 1 collaborator 2 (служащий) employee; агент agent, yet en pairs 'officer' with ru 'служащий' and 'official' with ru 'агент'; saym attests only работник, сотрудник (no агент/оперативник), so neither a correct pair nor a book-supported fix can be stated."}
+]

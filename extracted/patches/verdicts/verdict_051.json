@@ -1,0 +1,112 @@
+[
+ {
+  "line": 434,
+  "verdict": "OK",
+  "reason": "saym: '1. чистый; 2. честный, порядочный; 3. рафинированный; очищенный; ... совсем'; mru/men cover опрятный (tidy, neat) and непорочный (chaste, immaculate); en set matches the selected ru senses (clean/pure/neat/cleanly/completely)."
+ },
+ {
+  "line": 436,
+  "verdict": "OK",
+  "reason": "saym: 'список; опись; реестр; перечень'; mru список list, register, roll; перечень list; реестр register; kak: list, catalog (supports ru 'каталог'); en list/register/catalog/inventory/roster all traceable to the selected senses."
+ },
+ {
+  "line": 438,
+  "verdict": "OK",
+  "reason": "saym: '1. владелец; хозяин; обладатель'; mru хозяин master, host, owner; обладатель possessor, owner; men owner = владелец, holder = владелец, держатель; en owner/host/master/holder/possessor are all book-attested (extra ru 'носитель' is an added synonym but en still covers the three primary saym senses)."
+ },
+ {
+  "line": 440,
+  "verdict": "REVIEW",
+  "reason": "ru 4 vs en 6 and the senses do not line up: saym has only 'скорость, быстрота; темп' (no 'поспешность', mru has no поспешность entry); osi body is a different homograph ('внешний вид, внешность; форма'), so the row cannot be settled from the embedded evidence."
+ },
+ {
+  "line": 444,
+  "verdict": "OK",
+  "reason": "saym: '1. требование, запрос, спрос; 2. просьба; 3. заявка; 4. спрос (на товары)'; mru просьба request, запрос inquiry, спрос demand; men requirement = требование; kak also lists claim (ru 'претензия'); en demand/request/requirement/inquiry/claim cover the selected ru senses."
+ },
+ {
+  "line": 448,
+  "verdict": "OK",
+  "reason": "saym: 'беспокойство, волнение, тревога, хлопоты'; mru беспокойство anxiety, uneasiness (хлопоты) trouble; тревога anxiety; забота care, trouble; en worry/anxiety/concern/trouble/uneasiness are the English of exactly those senses."
+ },
+ {
+  "line": 449,
+  "verdict": "OK",
+  "reason": "saym: 'организация, образование, формирование, основание, создание'; mru организация organisation, создание creation, образование1 formation; en organization/creation/foundation/formation/setup correspond 1:1 to the ru list (ru 'устройство' is a synonym expansion, not a new sense)."
+ },
+ {
+  "line": 450,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "определение; похвала; описание; характеристика",
+  "en": "definition; praise; description; characterization",
+  "reason": "saym: '1. описание, характеристика; определение; дефиниция; ... 2. хвала, похвала, восхваление' — 'объяснение' is absent from the body; mru: определение definition, похвала praise, описание description. Dropped unsupported ru 'объяснение'/en 'explanation' so the 5 ru items stay 1:1 with en."
+ },
+ {
+  "line": 453,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "приказ; указ; команда",
+  "en": "order; decree; command",
+  "reason": "saym: '1. приказ, приказание, команда; 2. указ' — 'распоряжение' and 'постановление' are not in the body (mru 'распоряжение' is a fragment with no usable English); mru: приказ order, command; указ decree, edict. Dropped the two unsupported ru items (and en directive/ordinance) so ru 3 aligns 1:1 with en 3."
+ },
+ {
+  "line": 454,
+  "verdict": "REVIEW",
+  "reason": "saym is only a cross-reference ('см. танҳо 2, 4') with no body; mru 'только' body is a fragment shot through with unrelated text, so the 'just'/'merely' alignment of ru 'лишь; просто' cannot be verified from the book evidence."
+ },
+ {
+  "line": 455,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "понятный; ясный; доходчивый; понятно; ясно",
+  "en": "understandable; clear; intelligible; clearly; understandably",
+  "reason": "saym: '1. понятный, ясный; доходчивый, доступный; 2. ясно, понятно, доходчиво' — 'внятный' is not in the Farhangi body, and mru has no 'внятный' entry (mru понятный/доходчивый intelligible); dropping it restores 5 ru ↔ 5 en (understandable via men, clear via mru)."
+ },
+ {
+  "line": 457,
+  "verdict": "REVIEW",
+  "reason": "ru 7 vs en 6 and aspect pairs (слезать/слезть, спускаться/спуститься) share the same English; saym lists only 'спускаться; сходить; снижаться' (no слезать/слезть/высаживаться) while mru слезать = come down, get off, alight; no book-based 1:1 ordering can be proven."
+ },
+ {
+  "line": 463,
+  "verdict": "OK",
+  "reason": "saym: 'гневный, разгневанный, рассерженный; сердитый; разозлённый'; mru сердитый angry, cross; гневный wrathful; разгневанный incensed, infuriated; men angry = разгневанный, сердитый; en angry/furious/enraged/wrathful/fierce correspond to the selected ru senses (яростный supported by the saym phrase '~ шудан приходить в ярость')."
+ },
+ {
+  "line": 464,
+  "verdict": "REVIEW",
+  "reason": "book-stem: the saym body is the adjective хомӯш ('1. молчаливый ... 3. потухший'), not the verb compound; en has 9 items for 7 ru; 'to disable' for 'отключать' is unattested (mru отключать cut off, disconnect), and the quell/suppress/stifle items rest on kak only."
+ },
+ {
+  "line": 472,
+  "verdict": "OK",
+  "reason": "saym: '1. городской житель, горожанин; 2. городской'; mru городской townsman..., муниципальный municipal; men municipal = муниципальный/городской; kak: urban, municipal; en urban / city (attr.) / municipal all cover the selected ru senses."
+ },
+ {
+  "line": 473,
+  "verdict": "REVIEW",
+  "reason": "ru 5 vs en 4; saym: '1. гребень, гребешок, расчёска; 2. анат. лопатка; заплечье' — 'плечо' as a separate sense is not in the body (only 'заплечье'), while kak gives 'shoulder'; whether to drop 'плечо' or merge scapula/shoulder blade cannot be decided from the evidence."
+ },
+ {
+  "line": 476,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "озорной; шаловливый; игривый; весёлый; шутливый; шалун",
+  "en": "mischievous; playful; playful; lively; joking; rascal",
+  "reason": "en order was rotated: mru озорной mischievous, naughty; шаловливый playful; игривый playful; men playful = игривый, веселый, шутливый, шаловливый; saym '2. живой, игривый, шаловливый, озорной'. Reordered en to follow the ru items (озорной first)."
+ },
+ {
+  "line": 481,
+  "verdict": "OK",
+  "reason": "saym: 'двор; дом (с двором или с приусадебным участком); ~и берун передний двор'; mru двор courtyard, yard, court; men courtyard = внутренний двор; homestead = усадьба; en courtyard/yard/homestead/house match the selected ru senses."
+ },
+ {
+  "line": 489,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "телега; арба; повозка",
+  "en": "cart; wagon; carriage",
+  "reason": "saym: 'арба, телега, повозка' — 'фургон' is absent, and mru has no 'фургон' entry (mru телега cart, waggon; повозка vehicle, carriage; арба bullock cart). Dropped unsupported ru 'фургон' so ru 3 items align 1:1 with en cart/wagon/carriage."
+ }
+]

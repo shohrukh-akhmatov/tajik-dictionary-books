@@ -1,0 +1,103 @@
+[
+ {
+  "line": 220,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "простой; несложный; незатейливый; безыскусный; примитивный; простодушный",
+  "en": "simple; easy; uncomplicated; unpretentious; primitive; naive",
+  "reason": "en items 5-6 swapped against ru: mru: примитивный primitive, so 'primitive' must face ru 'примитивный'; saym 2. простодушный, доверчивый, наивный, so 'naive' faces 'простодушный'. saym 1. простой, несложный; незатейливый, безыскусный."
+ },
+ {
+  "line": 221,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "строить; создавать; сооружать; делать; изготовлять; производить",
+  "en": "to build; to create; to erect; to make; to manufacture; to produce",
+  "reason": "en order rotated: mru: создавать create; mru: сооружать erect; men: to create = создавать, творить. So en 2-3 must be create/erect and 'to make' belongs to ru 4 'делать' (saym body: 1. строить, создавать; сооружать; 2. производить, изготавливать)."
+ },
+ {
+  "line": 227,
+  "verdict": "OK"
+ },
+ {
+  "line": 228,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "готовый; приготовленный; наготове",
+  "en": "ready; prepared; in readiness",
+  "reason": "en item 3 'finished' does not render ru 'наготове': mru: наготове ready, in readiness; saym attests готовый, приготовленный (finished = готовый 'сделанный', not наготове). Restored muller's 'in readiness'."
+ },
+ {
+  "line": 229,
+  "verdict": "REVIEW",
+  "reason": "counts 6 vs 5: ru 'вполне' and 'дотла' are not in the saym body (полностью, целиком, совер-шенно, абсолютно) and mru/men give quite, fully, wholly, entirely (mru: совершенно quite, absolutely; men: completely = ... вполне), not 'totally'/'perfectly'; en 4-5 sit on 'вполне'/'абсолютно' with no 1:1 book pair."
+ },
+ {
+  "line": 230,
+  "verdict": "OK"
+ },
+ {
+  "line": 231,
+  "verdict": "OK"
+ },
+ {
+  "line": 243,
+  "verdict": "OK"
+ },
+ {
+  "line": 246,
+  "verdict": "OK"
+ },
+ {
+  "line": 249,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "польза; выгода; прибыль; прок",
+  "en": "benefit; advantage; profit; use",
+  "reason": "en has 5 items for 4 ru senses and 'gain' has no book counterpart. mru: выгода profit; advantage; mru: прок use, benefit; men: benefit = милость; выгода; польза; прибыль. Corrected order: польза benefit, выгода advantage, прибыль profit, прок use."
+ },
+ {
+  "line": 250,
+  "verdict": "OK"
+ },
+ {
+  "line": 256,
+  "verdict": "REVIEW",
+  "reason": "en rotated: mru: испорченный 1 spoiled, yet en 'spoiled' faces ru 'разрушенный' and 'broken' faces 'испорченный'; men: devastated = опустошённый, разорённый; saym 1. разрушенный, разорённый; опустошённый; запустелый; 2. худой, тощий, чахлый has no 'испорченный'/'сломанный', so items 1-3 cannot be re-paired from the books."
+ },
+ {
+  "line": 257,
+  "verdict": "REVIEW",
+  "reason": "en shifted from item 2: mru: письмо letter; note, word; writing and mru: почерк handwriting, yet 'letter' faces ru 'черта' and 'handwriting' faces 'письмо'; saym has only 1. черта, линия; 2. почерк, and ru 'штрих'/'графа' have no saym body (mru: штрих stroke, touch), so no 1:1 pair."
+ },
+ {
+  "line": 260,
+  "verdict": "OK"
+ },
+ {
+  "line": 264,
+  "verdict": "OK"
+ },
+ {
+  "line": 265,
+  "verdict": "OK"
+ },
+ {
+  "line": 267,
+  "verdict": "REVIEW",
+  "reason": "saym is only the cross-reference 'см. хушҳол' (no body); ru 4 items vs en 5 — 'glad' and 'happy' both render радостный/весёлый (men: glad a 1. счастливый; 2. довольный; 3. радостный, веселый; mru: радостный joyful, довольный satisfied; pleased), so the 1:1 order cannot be verified."
+ },
+ {
+  "line": 270,
+  "verdict": "OK"
+ },
+ {
+  "line": 272,
+  "verdict": "REVIEW",
+  "reason": "en 2-3 misassigned: mru: усаживать seat; садить plant, so 'to plant' cannot face ru 'усаживать'; saym 1. сажать, усаживать; 2. сажать растения; 3. ставить, устанавливать; вставлять; 5. посадить (в тюрьму) has no 'пришивать', so en 'to sew on' is unattested."
+ },
+ {
+  "line": 274,
+  "verdict": "OK"
+ }
+]

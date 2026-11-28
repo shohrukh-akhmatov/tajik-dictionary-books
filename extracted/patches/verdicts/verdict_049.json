@@ -1,0 +1,111 @@
+[
+ {
+  "line": 275,
+  "verdict": "OK",
+  "reason": "saym: 1. шалость, шаловливость, озорство; 2. резвость, игривость, живость; ~ кардан шалить, озорничать; шутить; mru: шалость prank; озорство mischief — the ru set (шутка/шалость/озорство/розыгрыш/игривость) tracks the book's шалить-шутить sense and en runs prank/mischief/playfulness in the same order, so no item is mispaired (mru's 'розыгрыш draw (приза)' is the lottery homograph, not a prank sense, but the row's own ru↔en pair is consistent)."
+ },
+ {
+  "line": 280,
+  "verdict": "OK",
+  "reason": "saym: [I] частица да, так, хорошо, ладно; mru: да1 1 yes 2 ... really?, indeed? — pos 'part' matches the book's own label 'частица', ru 'да' is the verbatim book gloss and en yes (+colloquial yeah) renders it."
+ },
+ {
+  "line": 282,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. союз и; 2. союз хотя, хоть; 3. наречие ещё; боз ~ (body truncated here) — the также/тоже and adverbial senses cannot be verified from the truncated body, while mru gives также also; too and тоже also, too; en has 6 items against 5 ru items (extra 'even' = даже, which no book field pairs with ҳам), so a parallel item-to-item pair cannot be settled."
+ },
+ {
+  "line": 291,
+  "verdict": "OK",
+  "reason": "saym: юг, южная сторона; ~и шарқ юговосток; mru: юг south — one ru item, one en item, pos n correct; kak 'south' corroborates."
+ },
+ {
+  "line": 295,
+  "verdict": "OK",
+  "reason": "saym: умный, разумный; ~ шудан поумнеть; mru: умный clever, intelligent; разумный reasonable; рассудительный sober-minded; reasonable; men: clever a умный, сообразительный; intelligent 1. умный, разумный — the four en items (clever/intelligent/smart/sensible) are synonym realisations of the ru set (smart = men 'сообразительный', sensible = mru 'reasonable'), pos adj correct."
+ },
+ {
+  "line": 305,
+  "verdict": "OK",
+  "reason": "saym: одежда; платье; костюм; ~и гарм тёплая одежда; mru: одежда clothes; костюм costume, suit — the ru and en garment sets run in parallel, and наряд/attire are transparent synonyms of одежда/платье; the chunk's mru 'платье' snippet is corrupt ('straighten out; pull down'), so no concrete book-supported correction of the dress/clothing order can be stated."
+ },
+ {
+  "line": 306,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "центр; середина",
+  "en": "center; middle",
+  "reason": "saym: 1. центр; середина; ~и доира центр круга; 2. центр (административный); 3. главное место расположения — the book body attests only центр and середина, no 'узел'; mru: узел 1 knot 2 (сверток) bundle, so en 'hub' has no book support either. ru центр/середина pair 1:1 with mru центр centre, середина middle."
+ },
+ {
+  "line": 308,
+  "verdict": "OK",
+  "reason": "saym: сведения; данные; информация; ~и расмӣ официальные сведения (данные); mru: информация information; данные data, facts; men: information 1. информация, сообщения, сведения; 2. знания; data 1. данные — the four ru items are all book-attested and en information/data/knowledge render them ('образование' = mru образование2 education; the chunk only shows образование1 formation), pos n correct."
+ },
+ {
+  "line": 311,
+  "verdict": "OK",
+  "reason": "saym: 1. любовь; ~ бастан полюбить; mru: любовь love; привязанность attachment; симпатия sympathy, liking; men: affection 1. привязанность; sympathy = сочувствие — 3 ru items pair 1:1 with love/affection/sympathy in the same order; pos n."
+ },
+ {
+  "line": 312,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "результат; итог; следствие",
+  "en": "result; outcome; consequence",
+  "reason": "saym: 1. результат, следствие; вывод, итог; 2. заключение; ~и акс обратный результат; mru: результат result, outcome; итог sum; total; перен. result; следствие 1 consequence — no book field contains 'отдача': saym ends at итог/умозаключение and mru has no отдача entry, so ru item 4 and its en 'payoff' are unsupported."
+ },
+ {
+  "line": 313,
+  "verdict": "REVIEW",
+  "reason": "ru has 6 items against 3 en: only the aspect pairs показать/показывать and указать/указывать can collapse, leaving 'выказывать' (mru: выказывать display) and 'предъявить' with no English item; saym: ~ додан а) показывать, указывать; б) проявлять — and there is no mru entry for предъявлять, so no book-supported parallel pair can be rebuilt."
+ },
+ {
+  "line": 321,
+  "verdict": "OK",
+  "reason": "saym: 1. объявление; оповещение; обнародование; провозглашение; 2. анонс; реклама; афиша; mru: объявление 1 announcement; advertisement 2 (действие) declaration; анонс announcement, notice; реклама advertisement; men: notification 1. извещение — all six ru items are book-attested and each has an en rendering; pos n."
+ },
+ {
+  "line": 330,
+  "verdict": "OK",
+  "reason": "saym: (мн. от узв) 1. члены (об органах тела); ~и бадан части тела; 2. члены организации; mru: член 1 member 2 грам. article; men: member 1. член; часть тела, конечность — the 'organs (of the body)' en item is the book's own 'члены (об органах тела)', ru↔en pair 1:1, pos n (osi field is a different headword, ignored)."
+ },
+ {
+  "line": 339,
+  "verdict": "OK",
+  "reason": "saym: 1. пользование, использование; употребление; ~ бурдан (кардан) пользоваться, использовать; mru: использование use, utilisation; пользование use; применение application; use; men: utilization n использование, утилизация — en use/usage/utilization render the three ru items; pos n."
+ },
+ {
+  "line": 343,
+  "verdict": "OK",
+  "reason": "saym: 1. работающий; 2. рабочий; ~и мавсимӣ сезонный рабочий; mru: работник worker; специалист specialist; men: specialist n специалист; worker — ru рабочий/специалист/работник and en worker/specialist/workman/laborer cover the book's 'working man' sense set; pos n."
+ },
+ {
+  "line": 344,
+  "verdict": "OK",
+  "reason": "saym: 1. завод; фабрика; предприятие, производство; ~и муштарак совместное предприятие; mru: предприятие undertaking, enterprise; завод factory, works, plant, mill; фабрика factory; men: factory 1. завод, фабрика — en enterprise/factory/plant pair with the first three ru items and workshop renders мастерская; pos n."
+ },
+ {
+  "line": 347,
+  "verdict": "REVIEW",
+  "reason": "saym body truncates inside the lip idioms ('~ газидан ... кусать губы'), so край/берег/грань are unverifiable; mru: берег shore, water-side (not 'bank'), грань border, verge; side, facet (not 'rim'), while en has 5 items (lip/edge/bank/rim/brink) against 4 ru items, so no book-supported parallel pair can be stated."
+ },
+ {
+  "line": 352,
+  "verdict": "OK",
+  "reason": "saym: товарищ; друг; ~ шудан стать товарищем, подружиться; mru: товарищ comrade; mate, fellow; спутник 1 companion, fellow-traveller; men: comrade n товарищ — 4 ru items pair 1:1 with comrade/friend/companion/chum in order; pos n."
+ },
+ {
+  "line": 355,
+  "verdict": "OK",
+  "reason": "saym: рождение; рӯзи ~ день рождения; ~ кардан рожать; mru: роды delivery, child-birth — birth renders ru 'рождение' and childbirth renders ru 'роды' (the ~ кардан рожать sense), two ru items against two en items; pos n."
+ },
+ {
+  "line": 356,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "порядок; распорядок; расположение; система",
+  "en": "order; routine; arrangement; system",
+  "reason": "saym: [I] 1. порядок; система; упорядоченность; 2. последовательность (в расположении); 4. распорядок; расписание — the entry has no 'расстановка' and no 'процедура'; mru: распорядок order; regulations; расположение disposition, situation, distribution; order — dropping the two unattested items also removes the shift that paired en 'system' with 'расстановка' instead of 'система'."
+ }
+]
