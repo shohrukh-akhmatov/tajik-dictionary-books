@@ -1,0 +1,138 @@
+[
+ {
+  "line": 7184,
+  "verdict": "OK"
+ },
+ {
+  "line": 7194,
+  "verdict": "OK"
+ },
+ {
+  "line": 7195,
+  "verdict": "OK"
+ },
+ {
+  "line": 7200,
+  "verdict": "OK"
+ },
+ {
+  "line": 7219,
+  "verdict": "OK"
+ },
+ {
+  "line": 7234,
+  "verdict": "OK"
+ },
+ {
+  "line": 7248,
+  "verdict": "OK"
+ },
+ {
+  "line": 7262,
+  "verdict": "OK"
+ },
+ {
+  "line": 7284,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "волнующийся (о воде); волнистый; волнообразный; переливающийся; с отливом; с оттенком",
+  "en": "choppy; wavy; undulating; iridescent; with a tint; with a tinge",
+  "reason": "mru: волнистый wavy; волнообразный undulating; men: choppy неспокойный (о море); iridescent переливчатый — en items 2-3 misaligned: ru item2 волнистый cannot be 'agitated (water)', ru item3 волнообразный should be undulating, not wavy"
+ },
+ {
+  "line": 7380,
+  "verdict": "OK"
+ },
+ {
+  "line": 7399,
+  "verdict": "OK"
+ },
+ {
+  "line": 7428,
+  "verdict": "OK"
+ },
+ {
+  "line": 7484,
+  "verdict": "REVIEW",
+  "reason": "mru gives исполнимый feasible but en item2 is 'enforceable'; ru item6 'дарованный'/en 'bestowed' absent from saym and mru — evidence conflict, no book-supported reorder"
+ },
+ {
+  "line": 7498,
+  "verdict": "OK"
+ },
+ {
+  "line": 7500,
+  "verdict": "OK"
+ },
+ {
+  "line": 7546,
+  "verdict": "OK"
+ },
+ {
+  "line": 7555,
+  "verdict": "OK"
+ },
+ {
+  "line": 7609,
+  "verdict": "OK"
+ },
+ {
+  "line": 7612,
+  "verdict": "OK"
+ },
+ {
+  "line": 7622,
+  "verdict": "OK"
+ },
+ {
+  "line": 7712,
+  "verdict": "REVIEW",
+  "reason": "ru 4 items vs en 2; 'сушёного на солнце' is not in saym (1. солнечный, озаряемый, освещаемый солнцем; 2. офтоби — сорт изюма) and has no English counterpart; cannot patch without inventing a sense"
+ },
+ {
+  "line": 7745,
+  "verdict": "OK"
+ },
+ {
+  "line": 7748,
+  "verdict": "OK"
+ },
+ {
+  "line": 7756,
+  "verdict": "OK"
+ },
+ {
+  "line": 7798,
+  "verdict": "OK"
+ },
+ {
+  "line": 7823,
+  "verdict": "OK"
+ },
+ {
+  "line": 7835,
+  "verdict": "OK"
+ },
+ {
+  "line": 7836,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. ходьба, походка; 2. разг. матица, потолочная балка — primary sense (ходьба/походка) missing from ru; ru item3 'поди' unsupported by saym/osi/mru; ru3 vs en2"
+ },
+ {
+  "line": 7860,
+  "verdict": "OK"
+ },
+ {
+  "line": 7879,
+  "verdict": "OK"
+ },
+ {
+  "line": 7949,
+  "verdict": "REVIEW",
+  "reason": "saym/osi give only 2 senses: 1. каменистая местность; 2. нагромождение, куча камней — ru item4 'дроблёный камень' (crushed stone) has no support in saym/osi/mru; cannot drop or re-derive from books"
+ },
+ {
+  "line": 8041,
+  "verdict": "OK"
+ }
+]

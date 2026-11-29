@@ -1,0 +1,142 @@
+[
+{
+"line": 6116,
+"verdict": "OK",
+"reason": "saym: подъём, оживление; расцвет; развитие; ru items 1-3 match the body and 'распространение' is a legitimate extension of ~ гирифтан/ёфтан; en parallel 4/4 and mru-consistent (mru: развитие development; расцвет bloom, перен. heyday; оживление animation)."
+},
+{
+"line": 6117,
+"verdict": "OK",
+"reason": "saym: см. ризоятманд, whose body (line 6118) is the same entry, so a bare cross-reference; the added ru senses довольный/благодарный are mru-attested near-synonyms (mru: довольный satisfied; pleased; благодарный grateful; thankful) and en is 4/4 parallel (men: concordant a 1. согласный; satisfied a удовлетворенный)."
+},
+{
+"line": 6118,
+"verdict": "OK",
+"reason": "saym: согласный; удовлетворённый; довольный/благодарный are near-synonym extensions attested on the Russian side (mru: довольный satisfied; pleased; благодарный grateful; thankful) and the en list maps 1:1 (men: concordant a согласный; satisfied a удовлетворенный)."
+},
+{
+"line": 6119,
+"verdict": "PATCH",
+"pos": "n",
+"ru": "мнение; суждение; взгляд",
+"en": "opinion; judgment; view",
+"reason": "saym: [I] мнение, суждение, взгляд; ~ кардан высказаться; [II] см. роҷа — body contains no 'воля; намерение; желание'. mru: суждение judgement; opinion (мнение); men: opinion n мнение. Trimming to the three book senses keeps ru/en parallel 3/3."
+},
+{
+"line": 6120,
+"verdict": "REVIEW",
+"reason": "saym: 1. походный, маршевый; 2. идущий, едущий; 3. путешественник, участник похода; путник — no прохожий/проезжий; en item 2 'wayfarer' duplicates 'traveller' for путник (mru: путник traveller, way-farer), leaving проезжий unmapped; pos n vs the book's adjectival senses (походный/маршевый) unresolved."
+},
+{
+"line": 6121,
+"verdict": "OK",
+"reason": "saym: см. равшан (body not in chunk); mru: светлый light, bright; clear (ясный); ясный clear, bright; прозрачный transparent — ru/en 6/6 parallel, and clean/lit/burning are the standard renderings of чистый/зажженный/горящий; det flags only reflect the cross-reference."
+},
+{
+"line": 6130,
+"verdict": "REVIEW",
+"reason": "saym: 1. кн. намерение, цель; 2. близость, расположение на близком расстоянии друг против друга — ru 'отношение; связь' and 'предположение' are not in the body; mru/men attest only the Russian words (mru: предположение supposition), and sense 2 (близость) has no mru entry, so no fully-sourced corrected pair."
+},
+{
+"line": 6132,
+"verdict": "OK",
+"reason": "saym: 1. здравый, здоровый; невредимый; … 3. простодушный; мягкосердечный, добрый; миролюбивый — ru/en 6/6 parallel; mru: невредимый unharmed, safe; безопасный safe; men: weighty/kind items align, so the added 'безопасный' is a supported extension of невредимый."
+},
+{
+"line": 6136,
+"verdict": "PATCH",
+"pos": "adj",
+"ru": "тяжёлый; увесистый; тяжеловесный; град камней; обстрел камнями",
+"en": "heavy; weighty; ponderous; hail of stones; stoning, bombarding with stones",
+"reason": "saym: 1. тяжёлый, увесистый; тяжеловесный; 2. см. сангборон; mru: увесистый weighty; тяжеловесный heavyweight; град камней hail; men: heavy a тяжелый. Row was ru 5 vs en 6 ('stoning' and 'bombarding with stones' both render обстрел камнями); merged to restore 5/5 parallelism."
+},
+{
+"line": 6137,
+"verdict": "REVIEW",
+"reason": "saym: с тяжёлым грузом, тяжело нагруженный — contradicts the row's 'тяжёлый; увесистый; тяжеловесный', which repeats the сангбор entry (line 6136); no mru/men entry for 'тяжело нагруженный'/'with a heavy load', so no book-supported Russian/English pair can be written."
+},
+{
+"line": 6138,
+"verdict": "REVIEW",
+"reason": "saym: см. санъаткор (body not in chunk); ru 5 items vs en 6 — en 'master' has no Russian counterpart and mru only supports художник artist;painter, специалист specialist, искусный skilful; ru 'мастерской' is a doubtful gloss, so the book-licensed registration cannot be checked."
+},
+{
+"line": 6139,
+"verdict": "OK",
+"reason": "saym: см. санъаткорӣ (cross-reference); mru: искусство 1 art 2 (умение) skill; мастерство skill; men: craftsmanship n мастерство — ru/en 2/2 parallel."
+},
+{
+"line": 6148,
+"verdict": "OK",
+"reason": "saym: [I] 1. см. сармашқ; 2. основное направление, генеральная линия; [II] красная строка; mru: пропись samples of writing; пример example; первое first course — ru/en 6/6 parallel; senses 1-2 restate the сармашқ reference, harmless."
+},
+{
+"line": 6149,
+"verdict": "PATCH",
+"pos": "n",
+"ru": "глава; вождь племени, клана, рода",
+"en": "head; chief of a tribe, clan",
+"reason": "mru: глава1 head (о человеке); вождь leader; men: chief I n 1. глава, руководитель; clan n клан, род. Old ru split one sense into fake items ('вождь племени; клана; рода' = 5 items vs 4 en); commas keep the pair 2/2 parallel."
+},
+{
+"line": 6150,
+"verdict": "REVIEW",
+"reason": "saym: 1. мужчина, у которого умирают жёны; 2. женщина, у которой умирают мужья; 3. ребёнок, у которого умирают родители; 4. ребёнок… — ru drops the defining clauses and adds unattested 'палач; убийца'; en is 4 items vs ru 5 and lacks senses 3-4 (men only has 'man whose wives die'/'woman whose husbands die'), so no fully-sourced pair."
+},
+{
+"line": 6159,
+"verdict": "REVIEW",
+"reason": "saym: 1. имеющий долю, пай, вклад; 2. пайщик; акционер — ru 'товарищ' (comrade) and 'участник' are not in the body; mru: пайщик shareholder; men: shareholder n акционер; пайщик, and the book gives no English for the 'имеющий долю' sense, so the parallel pair cannot be sourced."
+},
+{
+"line": 6171,
+"verdict": "PATCH",
+"pos": "n",
+"ru": "соглашатель; оппортунист; уживчивый; согласный",
+"en": "conciliator; opportunist; easy to get on with; concordant",
+"reason": "saym: см. созишкор; mru: соглашатель conciliator; оппортунист opportunist; уживчивый easy to get on with; men: concordant a 1. согласный. Row was ru 4 vs en 3 — уживчивый had no English; mru wording supplied."
+},
+{
+"line": 6176,
+"verdict": "OK",
+"reason": "saym: 1. великодушный; благородный; щедрый — ru/en 4/4 parallel; mru: великодушный generous; благородный noble; щедрый generous; men: magnanimous a великодушный; generous a 1. благородный, великодушный; 2. щедрый — the added 'добрый' is a harmless near-synonym extension."
+},
+{
+"line": 6177,
+"verdict": "OK",
+"reason": "saym: 1. богатый, состоятельный, богач; 2. щедрый, великодушный — ru/en 3/3 parallel; mru: щедрый generous; open-handed; милостивый gracious, kind; men: gracious a добрый, милостивый, снисходительный — en matches the selected Russian senses."
+},
+{
+"line": 6178,
+"verdict": "OK",
+"reason": "saym: см. соҳибиқбол (cross-reference, no body in chunk); mru: счастливый happy; fortunate, lucky (удачный); удачный successful; men: successful a 1. удачный — ru/en 3/3 parallel, no unattested English."
+},
+{
+"line": 6179,
+"verdict": "REVIEW",
+"reason": "saym: см. соҳибэҳсон (body not in chunk); ru 6 items vs en 5 — 'благотворитель; благодетель' are both rendered 'benefactor' (mru: благодетель benefactor; men: benefactor n 1. жертвователь; 2. благодетель); a merge is possible but the book body is only a cross-reference, so it cannot be licensed."
+},
+{
+"line": 6182,
+"verdict": "OK",
+"reason": "saym: 1. покой, спокойствие, неподвижность; 2. пребывание, проживание; mru: покой rest, peace; тишина calm, quiet; silence; неподвижность immobility; men: residence n 1. проживание; immobility a неподвижность — ru/en 5/5 parallel."
+},
+{
+"line": 6184,
+"verdict": "PATCH",
+"pos": "adj",
+"ru": "ускоренный; быстрый; скоростной",
+"en": "accelerated; fast; high-speed",
+"reason": "saym: ускоренный, быстрый; скоростной — no 'поспешный'; mru: скоростной high-speed; men: high-speed I a быстроходный, скоростной. Row was ru 4 vs en 5, en splitting 'speed' (noun) and 'high-speed' over one ru item; high-speed is the book form."
+},
+{
+"line": 6185,
+"verdict": "OK",
+"reason": "saym: [I] кн. восхождение, восход, подъём, поднятие; [II] мн. от саъд (which licenses счастье); mru: восхождение ascent (of); восход rise, sunrise; поднятие raising; men: happiness n счастье — ru/en 5/5 parallel (climb/lifting are synonyms of ascent/raising)."
+},
+{
+"line": 6186,
+"verdict": "OK",
+"reason": "saym: 1. см. суханвар; 2. комментатор, обозреватель — ru/en 4/4 parallel; mru: комментатор commentator; поэт poet; men: commentator n (радио)комментатор; writer n писатель; only the book's 'обозреватель' is unused, which is not a defect."
+}
+]

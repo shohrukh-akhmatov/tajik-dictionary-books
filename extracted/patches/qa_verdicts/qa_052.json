@@ -1,0 +1,84 @@
+[
+ {
+  "line": 2024,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2041,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2045,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: item2 pairs ru 'прислуга' with en 'attendant', but muller_ru_en glosses прислуга as 'servant' (and слуга as '(man)servant'), so 'прислуга' cannot carry 'attendant'; item3 then pairs 'служитель' with 'valet', a gloss appearing in no body (valet = камердинер, not хизматгор, and muller_en_ru is empty for this row). Only 'servant' is book-attested for this word; the untouched row is cross-paired and carries an invented gloss."
+ },
+ {
+  "line": 2052,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2185,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2194,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2218,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2231,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2254,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2264,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2275,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2307,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2338,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2346,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2356,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2415,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2424,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2428,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2455,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2492,
+  "qa_status": "APPROVED"
+ }
+]

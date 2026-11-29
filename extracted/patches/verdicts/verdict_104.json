@@ -1,0 +1,162 @@
+[
+ {
+  "line": 4664,
+  "verdict": "OK",
+  "reason": "saym: 1. см. хушзот (породистый/чистокровный), 2. доброкачественный, добротный; mru: породистый thoroughbred; pedigree, чистокровный thoroughbred; en 5 items parallel to the 5 ru items (of good quality/good = доброкачественный, добротный); pos adj correct."
+ },
+ {
+  "line": 4666,
+  "verdict": "OK",
+  "reason": "saym: приём пищи; принятие пищи, еда; mru: еда food; meal (завтрак, обед, ужин), трапеза meal - en eating/meal/dining renders the same single sense set; pos n correct."
+ },
+ {
+  "line": 4669,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: saym and osi only give '1. см. ҷӯр II' (cross-reference target absent from the chunk) and '2. кн. мелодичные звуки', which the row's ru 'жаворонок' does not render; mru: жаворонок (sky)lark verifies only the ru->en step, so tg->ru cannot be confirmed or refuted."
+ },
+ {
+  "line": 4670,
+  "verdict": "OK",
+  "reason": "saym: см. қатра (= капля); mru: капля drop - 1:1, pos n correct."
+ },
+ {
+  "line": 4673,
+  "verdict": "OK",
+  "reason": "saym: 1. прочность, крепость (вещей); 2. упругость, эластичность; mru: прочность durability; solidity, firmness; strength, упругость resilience, elasticity; en 5:5 item-for-item (flexibility = гибкость); pos n correct."
+ },
+ {
+  "line": 4677,
+  "verdict": "OK",
+  "reason": "saym: см. часпак I; mru: липкий sticky, клейкий sticky; men: sticky = липкий, клейкий, adhesive = липкий, клейкий - en 'sticky; adhesive' covers all four ru participles of the one sense; pos adj correct."
+ },
+ {
+  "line": 4679,
+  "verdict": "OK",
+  "reason": "saym: 1. пробовать, отведывать; 2. испытывать; изведывать, вкушать; mru: пробовать test, try; отведывать try, taste; испытывать feel, experience; every en sense is 'to '-prefixed and pos v correct."
+ },
+ {
+  "line": 4685,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: saym/osi give only 'единица измерения, мера, мерка'; ru adds 'датчик; измерительный прибор' with no book support and mru's датчик gloss is 'primary/sensing element, data unit, pick-up' (not 'gauge'), so 4 ru items vs 2 en items cannot be tied to the books and no book-supported fix exists."
+ },
+ {
+  "line": 4690,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "грязь; загрязнение; гной; копоть",
+  "en": "dirt; pollution; pus; soot",
+  "reason": "mru: копоть soot (a soot/film word, not 'grime'); mru: загрязнение (о воде и т. п.) pollution, гной pus; saym: 1. грязь, загрязнение; 2. гной. en item 4 rendered ru 'копоть' as 'grime'; corrected to the book gloss 'soot'."
+ },
+ {
+  "line": 4694,
+  "verdict": "OK",
+  "reason": "saym: см. чодар; mru: завеса curtain, полог canopy, curtain, покрывало shawl, veil - en curtain/covering/large square cloth renders the same sense set (полог and покрывало collapse into 'covering'); pos n correct."
+ },
+ {
+  "line": 4695,
+  "verdict": "OK",
+  "reason": "saym: см. чобук; mru: ловкий adroit; smart, проворный agile, (быстрый) quick, быстрый quick; rapid, fast, подвижный (о человеке) active, lively - one synonym cluster: the five en adjectives cover the same five ru adjectives; pos adj correct."
+ },
+ {
+  "line": 4696,
+  "verdict": "OK",
+  "reason": "saym: см. чобукона; mru: быстро fast, quickly, rapidly; men: quickly adv быстро - en quickly/adroitly/smartly renders быстро/проворно-ловко/расторопно of the same adverbial cluster; pos adv correct."
+ },
+ {
+  "line": 4706,
+  "verdict": "OK",
+  "reason": "saym: 1. быстрый, проворный, подвижный; 2. бойкий; ловкий; mru: быстрый quick; rapid, fast, проворный agile, (быстрый) quick, подвижный (о человеке) active, lively; men: dexterous ловкий, проворный - en 6:6 parallel (perky = бойкий, dexterous = ловкий, dodgy = изворотливый); pos adj correct."
+ },
+ {
+  "line": 4710,
+  "verdict": "OK",
+  "reason": "saym: 1. опускаться, оседать; оползать; обваливаться; разваливаться; mru: оседать settle, обваливаться fall; the six en verbs render the same falling-away cluster, all 'to '-prefixed; pos v correct."
+ },
+ {
+  "line": 4713,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "призрак; тень; подобие; сходство; фантом",
+  "en": "ghost; shadow; likeness; resemblance; phantom",
+  "reason": "mru: подобие likeness, similarity; сходство likeness, resemblance; saym: [I] подобие, сходство. en had 6 glosses for 5 ru items: 'phantom' sat on ru 'сходство' while ru 'фантом' was unmatched and 'wraith/spook' had no Russian counterpart; en realigned item-for-item with the book glosses."
+ },
+ {
+  "line": 4718,
+  "verdict": "OK",
+  "reason": "saym: см. шавқовар; mru: увлекательный fascinating, захватывающий keen; (о книге и т. п.) gripping, exciting, thrilling, интересный interesting - en 6:6 parallel (entertaining = занимательный); pos adj correct."
+ },
+ {
+  "line": 4719,
+  "verdict": "OK",
+  "reason": "saym: 1. старец; благочестивый старец; 2. шейх (глава племени); 3. шейх (глава духовного ордена); 4. шейх (почётный титул); mru: шейх sheikh, богослов theologian, старец old man, elder - ru and en are item-for-item 6:6; pos n correct."
+ },
+ {
+  "line": 4723,
+  "verdict": "OK",
+  "reason": "saym: штаны; шаровары; mru: штаны trousers, шаровары wide trousers, брюки trousers; амер. pants, slacks; men: trousers n pl брюки; штаны - 3:3 parallel; pos n correct."
+ },
+ {
+  "line": 4728,
+  "verdict": "OK",
+  "reason": "saym: суббота; рӯзи ~ а) суббота; б) в субботу; mru: суббота Saturday; men: sabbath 1. суббота (у евреев) - en Saturday/Sabbath render ru суббота/шаббат, and ru 'день отдыха' paraphrases the same Saturday sense, so no sense is unpaired; pos n correct."
+ },
+ {
+  "line": 4732,
+  "verdict": "OK",
+  "reason": "saym: 1. шербет; сироп; ~и лимӯ лимонный сироп; mru: шербет sherbet, сироп syrup; men: syrup n 1. сироп - en sherbet/sorbet/a sweet drink/syrup covers the same sweet-drink sense set (sorbet doubles sherbet); pos n correct."
+ },
+ {
+  "line": 4734,
+  "verdict": "OK",
+  "reason": "saym: товарищество; соучастие; mru: товарищество (объединение) company, сотрудничество collaboration, соучастие participation; men: partnership n участие; товарищество, сотрудничество, компания - the four en nouns cover the same four ru items (comradeship = товарищество, complicity = соучастие); pos n correct."
+ },
+ {
+  "line": 4736,
+  "verdict": "OK",
+  "reason": "saym: стыдливый, застенчивый; скромный; mru: стыдливый diffident, modest, застенчивый shy; bashful, скромный modest; men: diffident = робкий, застенчивый, скромный - the five en items cover the four ru items (shy/bashful both render застенчивый); pos adj correct."
+ },
+ {
+  "line": 4742,
+  "verdict": "OK",
+  "reason": "saym: водопад; mru: водопад waterfall, перекат sandbank; men: rapids pl n порог реки, стремнина - en waterfall/rapids/sandbar is item-for-item with водопад/речной порог/перекат; pos n correct."
+ },
+ {
+  "line": 4744,
+  "verdict": "OK",
+  "reason": "saym: объяснение, разъяснение, толкование, комментирование; mru: объяснение explanation, разъяснение elucidation; explanation, толкование interpretation; commentary - en 5:5 parallel (clarification = пояснение); pos n correct."
+ },
+ {
+  "line": 4746,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "заря; зарево заката; зарево; аврора",
+  "en": "dawn; glow of the sunset; glow; aurora",
+  "reason": "mru: зарево glow; saym: заря, сумерки, зарево заката. ru has 4 items (заря; зарево заката; зарево; аврора) but en only 3, so ru 'зарево' had no English counterpart and 'aurora' was shifted onto it; added the book gloss 'glow' at item 3."
+ },
+ {
+  "line": 4752,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "колотушка ночного сторожа; трещотка; сорока",
+  "en": "night watchman's clapper; rattle; magpie",
+  "reason": "mru: трещотка rattle; chatterbox, сорока magpie; saym: 1. см. шақилдоқ; 2. разг. сорока. ru has 3 items but en had 4: the extra 'rattle toy' has no Russian counterpart (mru glosses трещотка only as rattle) and pushed 'magpie' off ru item 3."
+ },
+ {
+  "line": 4753,
+  "verdict": "OK",
+  "reason": "saym: 1. чувственный; плотский; 2. сладострастный, похотливый; mru: чувственный sensual, страстный passionate, похотливый lewd, lustful - en 4:4 parallel (sexy = сексуальный); pos adj correct."
+ },
+ {
+  "line": 4754,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "мёд; нектар",
+  "en": "honey; nectar",
+  "reason": "mru: нектар nectar; men: honey n 1. мед. ru has two items ('мёд; нектар') but en only 'honey', leaving 'нектар' with no English counterpart; added the book gloss 'nectar' so the lists stay parallel."
+ },
+ {
+  "line": 4760,
+  "verdict": "OK",
+  "reason": "saym: несокрушимый, непобедимый; прочный; устойчивый; mru: несокрушимый indestructible; invincible (непобедимый), непобедимый invincible, устойчивый steady; stable; men: invincible/unconquerable = непобедимый - en covers all five ru items (lasting/durable both render прочный); pos adj correct."
+ }
+]

@@ -1,0 +1,136 @@
+[
+ {
+  "line": 3353,
+  "verdict": "OK"
+ },
+ {
+  "line": 3385,
+  "verdict": "OK"
+ },
+ {
+  "line": 3413,
+  "verdict": "OK"
+ },
+ {
+  "line": 3492,
+  "verdict": "OK"
+ },
+ {
+  "line": 3524,
+  "verdict": "OK"
+ },
+ {
+  "line": 3539,
+  "verdict": "OK"
+ },
+ {
+  "line": 3542,
+  "verdict": "REVIEW",
+  "reason": "mru['противный'] is 'disgusting; objectionable (неприятный)' — a different homograph from the противный 'contrary' sense selected; en is shifted (contrary sits at position 3 where ru has противостоящий) and ru items 3–6 have no mru body, so no corrected parallel pair can be book-proved."
+ },
+ {
+  "line": 3573,
+  "verdict": "REVIEW",
+  "reason": "saym sense 2 'начинающий' is a person, but en item 2 'beginning' means начало (men: 'beginning n начало; источник'); mru only gives 'новичок novice' and 'малоопытный inexperienced, of little experience', and en has 6 items vs ru 3 — the corrected form (beginner) appears in no book."
+ },
+ {
+  "line": 3617,
+  "verdict": "OK"
+ },
+ {
+  "line": 3655,
+  "verdict": "OK"
+ },
+ {
+  "line": 3699,
+  "verdict": "OK"
+ },
+ {
+  "line": 3759,
+  "verdict": "OK"
+ },
+ {
+  "line": 3781,
+  "verdict": "OK"
+ },
+ {
+  "line": 3818,
+  "verdict": "OK"
+ },
+ {
+  "line": 3836,
+  "verdict": "OK"
+ },
+ {
+  "line": 3855,
+  "verdict": "OK"
+ },
+ {
+  "line": 3860,
+  "verdict": "OK"
+ },
+ {
+  "line": 3885,
+  "verdict": "OK"
+ },
+ {
+  "line": 3887,
+  "verdict": "OK"
+ },
+ {
+  "line": 3899,
+  "verdict": "OK"
+ },
+ {
+  "line": 3921,
+  "verdict": "OK"
+ },
+ {
+  "line": 3931,
+  "verdict": "OK"
+ },
+ {
+  "line": 3950,
+  "verdict": "OK"
+ },
+ {
+  "line": 3991,
+  "verdict": "OK"
+ },
+ {
+  "line": 3995,
+  "verdict": "OK"
+ },
+ {
+  "line": 4049,
+  "verdict": "OK"
+ },
+ {
+  "line": 4058,
+  "verdict": "OK"
+ },
+ {
+  "line": 4059,
+  "verdict": "OK"
+ },
+ {
+  "line": 4061,
+  "verdict": "OK"
+ },
+ {
+  "line": 4072,
+  "verdict": "OK"
+ },
+ {
+  "line": 4087,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "бор",
+  "en": "coniferous forest; pine wood",
+  "reason": "saym: 'сосновый бор; сосняк'; mru: 'бор 1 steel drill 2 boron 3 pine wood' — the selected sense of бор is the pine forest (mru sense 3), so 'boron'/'steel drill' (senses 1–2, homograph) are wrong English glosses for санавбарзор."
+ },
+ {
+  "line": 4101,
+  "verdict": "OK"
+ }
+]

@@ -1,0 +1,94 @@
+[
+ {
+  "line": 784,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: the en list is rotated against ru. muller_ru_en gives получаться (выходить) 'come out', so 'to turn out' is the gloss of ru1 'получиться' and belongs at item 1, while en2 'to be achieved' sits on ru2 'получаться' and en3 'to turn out' sits on ru3 'достигаться' (mru: достигаться = to be achieved/attained). The pack also embeds no Tajik body at all (saym_2006 and osimi_1985 are empty; evidence is muller-only), and 'to be obtained'/'to be achieved' are not attested anywhere in the pack (the muller_en_ru snippets shown are other headwords)."
+ },
+ {
+  "line": 930,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 939,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: 5 ru vs 5 en are cross-paired at item 4. ru4 'распоряжение' means disposal/instruction (saym sense 2: 'ведение, распоряжение'), not 'freedom of action' (saym sense 1 'свобода действий'); 'freedom of action' is a gloss of the headword but has no ru slot, and ru4 'распоряжение' is left with no English partner. Lists need realignment (e.g. ru ...; распоряжение; власть / en ...; disposal; authority), not OK."
+ },
+ {
+  "line": 974,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 976,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1041,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1200,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1212,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1251,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1252,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1283,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: en items 2-3 are swapped. muller_ru_en gives темница 'dungeon' and тюрьма 'prison', so 'dungeon' belongs to ru2 'темница' but sits on ru3 'зиндон', while ru2 is paired with 'jail' (a prison synonym, muller's gloss for тюрьма, not for темница); ru3 'зиндон' is the saym sense '1. зиндан, темница' and takes no 'jail'."
+ },
+ {
+  "line": 1333,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1347,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1434,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: ru 'чародей' / en 'sorcerer' appear in no Tajik body. saym_2006 and osimi_1985 give exactly '1. хитрец, плут, обманщик; 2. трюкач, фокусник'; kaikki is empty. The pack's muller_ru_en 'чародей magician' only proves the Russian word exists, not that найрангбоз means чародей, so item 4 is an unattested sense expansion (the book's sense 2 is фокусник/conjurer)."
+ },
+ {
+  "line": 1435,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: ru 'обольщение' / en 'seduction' and ru 'чародейство' / en 'sorcery' appear in no Tajik body. saym_2006 and osimi_1985 give exactly '1. плутовство, хитрость, обман; 2. фокусничество, трюкачество'; the embedded muller bodies only attest the Russian words (обольщение seduction, чародейство magic, sorcery), not that найрангбозӣ means them. The row ships unattested senses beyond the book's two senses."
+ },
+ {
+  "line": 1469,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: item 4 cross-pairs an adjective with an adverb. ru4 'секретный' is paired with en4 'secretly', which is the gloss of ru5 'тайно' (mru: тайно secretly, in secret) and appears to have displaced the adjective 'secret'; ru4 'секретный' is left with no English partner, and en6 'covertly' merely duplicates 'secretly' with no ru slot."
+ },
+ {
+  "line": 1525,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1535,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1541,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1548,
+  "qa_status": "APPROVED"
+ }
+]

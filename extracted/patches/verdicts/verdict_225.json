@@ -1,0 +1,160 @@
+[
+ {
+  "line": 8044,
+  "verdict": "OK"
+ },
+ {
+  "line": 8065,
+  "verdict": "OK",
+  "reason": "men: hearing n 1. слух; audition n 2. слух, чувство слуха — ru/en senses parallel"
+ },
+ {
+  "line": 8071,
+  "verdict": "OK",
+  "reason": "mru: бокал glass, goblet; кубок cup; saym: кубок, бокал (для вина)"
+ },
+ {
+  "line": 8077,
+  "verdict": "OK",
+  "reason": "mru: святой holy; saint; ясновидящий clairvoyant; men: holy a священный, святой"
+ },
+ {
+  "line": 8128,
+  "verdict": "OK",
+  "reason": "mru: сословный class; muller stratum = пласт/слой; relational adj glosses acceptable"
+ },
+ {
+  "line": 8134,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "смирение; покорность; учтивость; вежливость",
+  "en": "humility; submissiveness; courtesy; politeness",
+  "reason": "mru: смирение humility, meekness; покорность submissiveness (to), obedience (to); учтивость civility, courtesy — 'humbleness' does not render покорность; saym 1. смирение, покорность; 2. вежливость, учтивость"
+ },
+ {
+  "line": 8175,
+  "verdict": "OK"
+ },
+ {
+  "line": 8200,
+  "verdict": "OK"
+ },
+ {
+  "line": 8236,
+  "verdict": "REVIEW",
+  "reason": "saym sense 1 'лезвие, остриё' (primary) is missing from ru; ru 4 vs en 3 items, and no mru evidence for лезвие/луч"
+ },
+ {
+  "line": 8268,
+  "verdict": "OK"
+ },
+ {
+  "line": 8298,
+  "verdict": "OK"
+ },
+ {
+  "line": 8302,
+  "verdict": "OK"
+ },
+ {
+  "line": 8320,
+  "verdict": "OK",
+  "reason": "mru: отводок бот. layer — primary gloss correct; offset/cutting are botanical synonyms"
+ },
+ {
+  "line": 8360,
+  "verdict": "OK",
+  "reason": "mru: бедствие disaster, calamity; трагедия tragedy; saym 5 senses incl. драма"
+ },
+ {
+  "line": 8380,
+  "verdict": "OK"
+ },
+ {
+  "line": 8394,
+  "verdict": "OK",
+  "reason": "mru: услужливый obliging; служащий employee; men: obliging a обязательный, услужливый; saym 1. услужливый, обязательный; 2. служащий"
+ },
+ {
+  "line": 8446,
+  "verdict": "OK",
+  "reason": "mru: нарядный smart; щеголеватый foppish; saym: нарядный, красиво одетый; щеголеватый"
+ },
+ {
+  "line": 8485,
+  "verdict": "OK"
+ },
+ {
+  "line": 8535,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "плавающий; плавучий; дрейфующий",
+  "en": "swimming; floating; drifting",
+  "reason": "mru: плавучий floating; men: floating a плавающий, плавучий — ru has 3 items but en 4, and 'buoyant' is not given by mru for плавучий; saym 1. плавающий; 2. плавучий; 3. дрейфующий"
+ },
+ {
+  "line": 8537,
+  "verdict": "OK"
+ },
+ {
+  "line": 8555,
+  "verdict": "OK"
+ },
+ {
+  "line": 8572,
+  "verdict": "OK"
+ },
+ {
+  "line": 8609,
+  "verdict": "OK",
+  "reason": "mru: одиночество solitude — loneliness is a valid English synonym; no contrary evidence"
+ },
+ {
+  "line": 8637,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "энергичность; усердие; рвение; старательность",
+  "en": "energy; zeal; ardour; diligence",
+  "reason": "mru: усердие zeal; рвение fervour, ardour; старательность application; assiduity; (усердие) diligence — ru has 4 items but en 3, so рвение was dropped and order shifted"
+ },
+ {
+  "line": 8646,
+  "verdict": "REVIEW",
+  "reason": "saym: горестность, прискорбность contradicts ru 'вызывание печали; грусти; тоски'; no mru evidence for either side, en unverifiable"
+ },
+ {
+  "line": 8672,
+  "verdict": "OK"
+ },
+ {
+  "line": 8704,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "клубника",
+  "en": "strawberry",
+  "reason": "mru: клубника strawberry; men: strawberry n земляника; клубника — plural 'strawberries' is not a headword gloss"
+ },
+ {
+  "line": 8712,
+  "verdict": "REVIEW",
+  "reason": "en 'lead' is a noun/verb, not an adjective; men 'lead' body is the verb (вести беспутную жизнь); mru 'свинцовый lead(en)' is too unclear to patch adj form"
+ },
+ {
+  "line": 8854,
+  "verdict": "OK"
+ },
+ {
+  "line": 8856,
+  "verdict": "OK"
+ },
+ {
+  "line": 8875,
+  "verdict": "REVIEW",
+  "reason": "en 'shame; disgrace; infamous act; indecent fact' has no saym support (only 1. изъян, недостаток, порок, дефект; 2. вина; проступок); mru 'вина' body corrupted with wine senses"
+ },
+ {
+  "line": 8905,
+  "verdict": "OK",
+  "reason": "saym 1. разжигать; возбуждать; провоцировать; 2. подстрекать; men: provoke 1. вызывать, возбуждать; incite 1. возбуждать; подстрекать"
+ }
+]

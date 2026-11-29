@@ -1,0 +1,22 @@
+[
+{"line": 4317, "verdict": "OK"},
+{"line": 4319, "verdict": "OK"},
+{"line": 4323, "verdict": "REVIEW", "reason": "ru 5 items vs en 4: men: resignation = отказ от должности, отставка, which does not gloss 'оставление/покидание'; 'отречение' has no en counterpart although mru: отречение renunciation; saym omits 'расставание' — no clean book-supported pair available."},
+{"line": 4325, "verdict": "PATCH", "pos": "adj", "ru": "составной; структурный; относящийся к составу", "en": "compound; structural; related to composition", "reason": "mru: составной compound, component; структурный structural; men: structural a структурный. ru has 3 items and en 4: the trailing noun 'structure' has no Russian counterpart (an adj row cannot gloss a noun), so en trimmed to the three attested items."},
+{"line": 4326, "verdict": "OK"},
+{"line": 4328, "verdict": "PATCH", "pos": "v", "ru": "сочиться; капать; течь; зазнаваться; забываться; переходить границы", "en": "to ooze; to drip; to flow; to be presumptuous; to forget oneself; to be out of line", "reason": "mru: сочиться exude, ooze; капать drip; течь flow; saym: 1. просачиваться, протекать; капать, течь; 2. зазнаваться, забываться. 'to oozing' is not an English verb form — corrected to the muller form 'to ooze'."},
+{"line": 4329, "verdict": "REVIEW", "reason": "pos adj, but en item3 'coward' is a noun while ru item4 'трусливый' is adjectival; saym 2. трус shows a noun sense with no ru gloss; mru: пугливый/боязливый timorous, not 'fearful'; 'intimidated' unattested — no book-supported fix."},
+{"line": 4330, "verdict": "OK"},
+{"line": 4331, "verdict": "REVIEW", "reason": "saym only 'см. тарроҳӣ' (no body); en 5 items vs ru 6; en item5 'portrait writing' is unattested (men: portrait n портрет; изображение; описание); ru also splits 'составление плана; схемы' across two items."},
+{"line": 4332, "verdict": "OK"},
+{"line": 4333, "verdict": "REVIEW", "reason": "en 6 items vs ru 5; 'title' is no sense of тасарруф in men/mru (title = заглавие, титул); ru 'поглощение' is absent from saym and has no en counterpart; no clean book-attested 1:1 correction."},
+{"line": 4339, "verdict": "PATCH", "pos": "n", "ru": "совпадение; внезапная, случайная встреча; случай; случайность; эпизод", "en": "coincidence; sudden, random meeting; chance; accident; episode", "reason": "saym: 1. внезапная, случайная встреча; 2. случай, случайность; 3. совпадение. The row split book item 1 into two ';' items ('внезапная'; 'случайная встреча'), leaving a bare adjective; merged back on both sides so ru/en stay 5↔5 parallel."},
+{"line": 4340, "verdict": "OK"},
+{"line": 4342, "verdict": "OK"},
+{"line": 4344, "verdict": "OK"},
+{"line": 4345, "verdict": "OK"},
+{"line": 4346, "verdict": "REVIEW", "reason": "en 6 items vs ru 5; 'expansion' (расширение) is not 'подробное изложение' and has no ru counterpart; men: interpretation n 1. толкование covers ru item4; no book evidence to decide between dropping 'expansion' or reading it as a mistyped 'exposition'."},
+{"line": 4348, "verdict": "OK"},
+{"line": 4349, "verdict": "OK"},
+{"line": 4350, "verdict": "PATCH", "pos": "n", "ru": "псевдоним; литературный псевдоним; прозвище; эпитет; кличка", "en": "pseudonym; literary pseudonym; nickname; epithet; alias", "reason": "mru: псевдоним pseudonym; прозвище nickname; эпитет epithet; men: pseudonym n псевдоним. en item4 'alias' glosses ru item5 'кличка', not 'эпитет', while mru attests epithet for ru item4 — en reordered so item i stays parallel."}
+]

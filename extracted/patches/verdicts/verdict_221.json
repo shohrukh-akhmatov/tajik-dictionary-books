@@ -1,0 +1,172 @@
+[
+ {
+  "line": 4114,
+  "verdict": "OK",
+  "reason": "saym: '1. спешка, торопливость; поспешность; суетливость; 2. растерянность, замешательство'; 5/5 parallel (растерянность→confusion per mru 'растерянность confusion', замешательство→perplexity, спешка→haste, торопливость→hurry, суетливость→fussiness); pos n."
+ },
+ {
+  "line": 4367,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "влияющий; воздействующий; действенный; впечатляющий; эффектный; выразительный",
+  "en": "influencing; effecting; effective; impressive; spectacular; expressive",
+  "reason": "mru: действенный 'effective, active'; mru: эффектный 'effective, striking'; mru: выразительный 'expressive'; men: impressive 'производящий глубокое впечатление'; men: spectacular 'эффектный'. Row put 'impressive' on действенный and unsupported 'meaningful' on эффектный; English corrected to the mru/men glosses of the selected Russian senses."
+ },
+ {
+  "line": 4412,
+  "verdict": "REVIEW",
+  "reason": "count mismatch: 4 ru (разорванный; изорванный; растерзанный; измочаленный) vs 5 en ('frayed' extra). muller-only row: mru gives изорванный 'ragged', растерзанный 'tousled, tattered', nothing for разорванный or измочаленный, so no book-supported 4↔5 pair can be written."
+ },
+ {
+  "line": 4444,
+  "verdict": "OK",
+  "reason": "saym: 'зоол. журавль'; mru: журавль 'crane'; 1/1 parallel, pos n."
+ },
+ {
+  "line": 4448,
+  "verdict": "OK",
+  "reason": "ru 'стрелок' backed by saym; mru: стрелок 'shot; marksman'; men: rifleman n 'воен. стрелок'; en synonyms of the single ru sense."
+ },
+ {
+  "line": 4466,
+  "verdict": "OK",
+  "reason": "saym: 'весь; все, всё общество, весь народ'; mru: все 'all; everybody'; 3/3 parallel (все→everyone, всё общество→all the society, весь народ→all the people); pos adj (весь), nothing contradicted."
+ },
+ {
+  "line": 4482,
+  "verdict": "OK",
+  "reason": "saym: 'фонтан; ~ задан бить фонтаном'; kak: fountain; mru: фонтан 'fountain'; pos n."
+ },
+ {
+  "line": 4490,
+  "verdict": "OK",
+  "reason": "saym: 'бот. клён; ~и сафед явор'; men: maple n 'клен'; 1/1 parallel, pos n."
+ },
+ {
+  "line": 4495,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "обильный; изобильный; богатый; щедрый; обильно; в изобилии",
+  "en": "plentiful; abundant; rich; generous; plentifully; lavishly",
+  "reason": "mru: щедрый 'generous; open-handed'; mru: обильный 'abundant, plentiful'; mru: изобильный 'abundant'; saym: '1. обильный, многочисленный; изобильный, богатый; щедрый; ... 2. обильно, в изобилии'. Row gave щедрый the adverb 'plentifully' and обильно 'a lot of'; 'generous' (mru) was missing while ru lists щедрый."
+ },
+ {
+  "line": 4510,
+  "verdict": "REVIEW",
+  "reason": "mru: глагольный 'verbal', отглагольный 'грам. verbal' — both ru items collapse to the same English gloss, yet en offers 3 items including the noun 'verb' for an adj row; the embedded bodies do not determine a 2↔2 or 2↔3 pairing, so no book-supported repair is provable."
+ },
+ {
+  "line": 4517,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "отзыв; обратная связь",
+  "en": "review; feedback",
+  "reason": "mru: отзыв 'opinion; recommendation; review (рецензия); дать хороший отзыв speak well of'; men: feedback n '1. рад. обратная связь'. en 'feedback' covered only ru item 2 (обратная связь) and left отзыв without any English gloss; 'review' is Muller's own gloss for отзыв."
+ },
+ {
+  "line": 4557,
+  "verdict": "OK",
+  "reason": "saym: '~ кардан (додан) избавлять, освобождать; спасать'; mru: освобождать 'free, liberate, set free'; men: rid v 'освобождать, избавлять'; pos v with both en senses 'to '-prefixed; 2/2 parallel."
+ },
+ {
+  "line": 4564,
+  "verdict": "OK",
+  "reason": "saym: 'дыня; ~и пешпазак скороспелая дыня'; mru: дыня 'melon'; men: melon n 'дыня'; pos n."
+ },
+ {
+  "line": 4643,
+  "verdict": "OK",
+  "reason": "saym: '1. петух; ... бойцовый петух'; kak: 'rooster, cock'; men: rooster n '1. петух'; en 'cock; rooster' are two English names of the single ru sense петух; pos n."
+ },
+ {
+  "line": 4668,
+  "verdict": "OK",
+  "reason": "saym: '1. колос; 2. кисть, гроздь; ~и ангур кисть винограда'; mru: колос 'ear', гроздь 'bunch, cluster'; men/ mru 'кисть винограда' = bunch of grapes; 3/3 parallel (ear; cluster; bunch)."
+ },
+ {
+  "line": 4671,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "обод; обруч; западня; ловушка для птиц; силок; ограда; решётка",
+  "en": "rim; hoop; trap; bird trap; snare; fence; lattice",
+  "reason": "saym: '1. обод, обруч; оправа; 2. западня, ловушка для птиц, силок; 3. ограда; 4. решётка, решётчатый забор'; mru: обод 'rim', обруч 'hoop, ring', западня 'trap'; men: snare I n 'силок, западня, ловушка'; men: fence I n 'забор, изгородь, ограда'. Old pair wrongly gave силок→fence and ограда→lattice, and had no ru item for the решётка sense that en 'lattice' renders."
+ },
+ {
+  "line": 4708,
+  "verdict": "OK",
+  "reason": "mru: как-то '1 somehow'; men: somehow adv 'как-нибудь, как-то, почему-то'; 2/2 parallel (как-то→somehow, каким-то образом→somehow); pos adv."
+ },
+ {
+  "line": 4751,
+  "verdict": "OK",
+  "reason": "saym: 'звукоподр. хруст, треск'; mru: хруст 'crunch; crackle'; 2/2 parallel (хруст→crunch, треск→crackle); men: crunch n 'хруст; скрип; треск' corroborates."
+ },
+ {
+  "line": 4756,
+  "verdict": "OK",
+  "reason": "men: campus n 'кампус, территория университета, колледжа или школы (двор, городок и т. п.)'; ru 'университетский городок; кампус' is one campus sense in two Russian renderings; mru snippet for 'университетский городок' is truncated but not contradictory."
+ },
+ {
+  "line": 4789,
+  "verdict": "OK",
+  "reason": "men: hat n '1. шляпа; шапка'; mru body for шляпа is a garbled snippet but confirms the headword; ru 'шляпа' / en 'hat' are the same single sense; pos n."
+ },
+ {
+  "line": 4802,
+  "verdict": "OK",
+  "reason": "saym: 'шахматы'; kak: 'chess, checkmate'; mru: шахматы 'chess'; pos n, 1/1 parallel."
+ },
+ {
+  "line": 4812,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "начинание; начало",
+  "en": "undertaking; beginning",
+  "reason": "mru: начинание 'undertaking'; men: beginning n 'начало'; saym: 'начало, начинание'. Row's 'beginning; start' gave two English synonyms of начало and no gloss for начинание (item 1 of ru), breaking the 1↔1, 2↔2 order."
+ },
+ {
+  "line": 4857,
+  "verdict": "OK",
+  "reason": "saym: '2. на один бок; косо; криво'; mru: набок 'on one side, awry', криво 'crookedly; awry', косо 'slantwise, obliquely, aslant, askew'; 6/6 parallel to ru; pos adv (book also records the adjectival sense)."
+ },
+ {
+  "line": 4971,
+  "verdict": "REVIEW",
+  "reason": "mru: облик 'appearance', внешность 'exterior; appearance (человека)', наружность 'appearance' — three ru near-synonyms share one English gloss, so en item 6 'shape' has no book support and the ru↔en pairing for items 4-6 (внешность/наружность/лицо/физиномия) cannot be fixed from the embedded bodies."
+ },
+ {
+  "line": 4979,
+  "verdict": "OK",
+  "reason": "saym: '1. убийца; 2. убивающий; смертельный; заҳри ~ смертельный яд'; mru: убийца 'murderer; assassin', убийственный 'killing, devastating', смертельный 'mortal; deadly; fatal'; men: slayer n 'убийца'. 3 ru senses covered; en 'slayer' is an extra synonym of item 1, not a new sense."
+ },
+ {
+  "line": 4989,
+  "verdict": "OK",
+  "reason": "saym: 'полюс; ~и шимолӣ северный полюс'; kak: 'pole'; mru: полюс 'pole'. men's 'Pole' hit is the ethnonym (поляк), a different lexeme, so it neither supports nor contradicts; pos n."
+ },
+ {
+  "line": 4994,
+  "verdict": "OK",
+  "reason": "saym: '1. заинтересованность, интерес, склонность к чему-л.; 2. самодеятельность'; mru: интерес, самодеятельность; en expands saym's 'интерес, склонность' into interest/ inclination/ passion and renders самодеятельность as 'amateur performances'; pos n."
+ },
+ {
+  "line": 5006,
+  "verdict": "OK",
+  "reason": "mru: жюри 'jury'; en 'jury (of a contest)' matches the 'ҳайати доварон' = contest jury sense; 1/1 parallel, pos n, parens balanced."
+ },
+ {
+  "line": 5012,
+  "verdict": "OK",
+  "reason": "saym: 'гибельный, губительный, пагубный; смертельный; сокрушительный; зарбаи ~ сокрушительный удар'; mru: губительный 'baneful, pernicious', пагубный 'baneful, pernicious', смертельный 'mortal; deadly; fatal'; men: disastrous 'бедственный, гибельный', destructive 'разрушительный, гибельный'. 4/4 parallel."
+ },
+ {
+  "line": 5014,
+  "verdict": "OK",
+  "reason": "saym: '1. всё, всё в совокупности; 2. всего'; mru: все 'all; everybody', всего; en 'everything; everything in the aggregate; in all' mirrors items 1-3 and 'altogether' duplicates 'in all'; pos pron."
+ },
+ {
+  "line": 5033,
+  "verdict": "REVIEW",
+  "reason": "pos n but en item 2 'in solidarity with someone' is a prepositional phrase, not a noun; men body under that key is a garbled snippet ('in a person's eyes снискать расположение...'), not this phrase, and mru only gives 'единомышленник adherent, confederate; sympathiser (сочувствующий)', so no book-supported noun pair is provable."
+ }
+]

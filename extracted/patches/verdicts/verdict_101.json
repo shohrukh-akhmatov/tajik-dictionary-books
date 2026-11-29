@@ -1,0 +1,128 @@
+[
+ {
+  "line": 4351,
+  "verdict": "OK",
+  "reason": "saym: приблизительно, предположительно, примерно, ориентировочно; ~ гуфтан сказать наугад; mru: приблизительно approximately; ориентировочно approximately — primary senses match ru, en approximately/roughly covers them."
+ },
+ {
+  "line": 4359,
+  "verdict": "OK",
+  "reason": "saym: наказание (с целью воспитания); mru: наказание punishment; penalty (взыскание); взыскание penalty — ru/en parallel 2=2."
+ },
+ {
+  "line": 4360,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "подтверждение; утверждение; подчёркивание; напоминание; предупреждение",
+  "en": "confirmation; statement; underline; reminder; warning",
+  "reason": "saym: 1. подтверждение; подчёркивание; акцентирование внимания; 2. напоминание, предупреждение; 3. настойчивость, настояние — no 'ударение' sense; mru: ударение accent, stress (that is зарба, not таъкид). Dropped the unsupported sense and its 'stress' gloss."
+ },
+ {
+  "line": 4362,
+  "verdict": "REVIEW",
+  "reason": "evidence_missing: saym body is only 'см. таъмингар' (no glosses); ru 3 vs en 5 (supporter/provider/earner unaligned) and no mru entry for 'кормилец' — cannot verify the mapping."
+ },
+ {
+  "line": 4363,
+  "verdict": "OK",
+  "reason": "saym: обеспечение, снабжение; довольствие; ...ба ~и худ гирифтан взять на своё иждивение; mru: снабжение supply; довольствие allowance — 5=5 parallel."
+ },
+ {
+  "line": 4364,
+  "verdict": "OK",
+  "reason": "saym: ~ кардан отремонтировать здание; mru: ремонтировать repair; чинить1 mend, repair; починить repair; mend — verb senses match, en verbs prefixed 'to '."
+ },
+ {
+  "line": 4368,
+  "verdict": "OK",
+  "reason": "saym: см. таъсирбахшӣ; mru: воздействие influence; действенность effectiveness; эффективность efficacy — ru/en meanings coherent (impact=influence), secondary evidence only."
+ },
+ {
+  "line": 4369,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "основание; создание; учреждение",
+  "en": "foundation; creation; establishment",
+  "reason": "saym: основание, учреждение, создание; образование; формирование — no 'утверждение' sense (that is тасдиқ); mru: создание creation; учреждение institution; establishment. Dropped the unsupported gloss and its 'affirmance'."
+ },
+ {
+  "line": 4370,
+  "verdict": "OK",
+  "reason": "saym: безотлагательный, незамедлительный, неотложный, срочный, первоочередной; mru: неотложный urgent; первоочередной first and foremost, immediate — meanings match (mru lookup of the 4-word phrase returned garbage)."
+ },
+ {
+  "line": 4371,
+  "verdict": "OK",
+  "reason": "saym: неизменяемый, устойчивый, неуклонный; mru: неизменяемый invariable; unalterable; непреложный immutable; men: immutable = неизменный — 3=3 parallel."
+ },
+ {
+  "line": 4376,
+  "verdict": "OK",
+  "reason": "saym: приблизительно, примерно; около, почти; mru: около 2 (приблизительно) about; men: approximately = приблизительно — approximate coverage, 4=4."
+ },
+ {
+  "line": 4377,
+  "verdict": "OK",
+  "reason": "saym: приблизительный; ориентировочный; mru: приблизительный approximate; примерный 2 (приблизительный) approximate — en approximate; rough (mru приблизительно approximately, roughly) covers."
+ },
+ {
+  "line": 4379,
+  "verdict": "OK",
+  "reason": "saym: деление, разделение, раздел, распределение; mru: раздел section; деление мат. division; men: partition = раздел — meanings covered, 6=6."
+ },
+ {
+  "line": 4384,
+  "verdict": "OK",
+  "reason": "saym: фундамент, основание, база; mru: фундамент foundation; база base; basis; подножие foot; pedestal — 4=4 senses all attested (basis/base order only)."
+ },
+ {
+  "line": 4385,
+  "verdict": "REVIEW",
+  "reason": "parallel order: en starts 'decomposition' (= ru 2 'разложение') while ru 1 is 'анализ' (mru analysis); ru 'изыскание; исследование' absent from saym (saym: 1. анализ, разложение; 2. разбор); no clean book-supported 5/5 reorder."
+ },
+ {
+  "line": 4387,
+  "verdict": "OK",
+  "reason": "saym: 1. обучение, учение, учёба; ~ кардан учиться; mru: занятие 1 occupation; men: education = образование — 5=5 parallel."
+ },
+ {
+  "line": 4391,
+  "verdict": "REVIEW",
+  "reason": "pos/parallel: en 'velocity' is a noun (скорость), not an adjective sense of тезгард (pos=adj); ru 5 vs en 4; mru: скоростной high-speed; быстроходный high-speed, fast — no clean book-supported 1:1 pair."
+ },
+ {
+  "line": 4392,
+  "verdict": "OK",
+  "reason": "saym: 1. ускорять, убыстрять, форсировать; mru: ускорять speed up, accelerate; форсировать 1 (ускорять) speed up; торопить hurry, hasten — ru/en match, all en senses prefixed 'to '."
+ },
+ {
+  "line": 4409,
+  "verdict": "OK",
+  "reason": "saym: огонь, стрельба; перестрелка; mru: стрельба shooting; пальба firing; обстрел fire; shelling — meanings correct (fire covers обстрел/огонь), counts 5 vs 4 noted."
+ },
+ {
+  "line": 4415,
+  "verdict": "OK",
+  "reason": "saym: 1. зависимый; подчинённый; 3. грам. подчинённый; mru: зависимый dependent; подвластный subject (to); подведомственный under the jurisdiction — under control is a loose but faithful gloss."
+ },
+ {
+  "line": 4423,
+  "verdict": "OK",
+  "reason": "saym: 1. зал; большой зал, салон; mru: холл hall — en 'big hall' renders ru 'большой зал' verbatim; consistent."
+ },
+ {
+  "line": 4424,
+  "verdict": "OK",
+  "reason": "saym: 1. разгром; уничтожение; разрушение; 2. разгромленный; уничтоженный; разрушенный; mru: разгром rout; уничтожение destruction — 6=6, book itself mixes noun and participle senses."
+ },
+ {
+  "line": 4443,
+  "verdict": "OK",
+  "reason": "saym: см. сайёҳ; mru: турист tourist; men: tourist n турист — ru/en identical to the primary dictionary evidence."
+ },
+ {
+  "line": 4446,
+  "verdict": "REVIEW",
+  "reason": "en 'dispirited' is not supported by any gloss (mru: недовольный discontented, dissatisfied; saym: хмурый, угрюмый; сердитый); ru 5 vs en 4, so senses 3-4 misalign — cannot fix without inventing a book sense."
+ }
+]

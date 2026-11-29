@@ -1,0 +1,66 @@
+[
+ {
+  "line": 8485,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8535,
+  "qa_status": "AMENDED",
+  "code": "drops_valid_sense",
+  "ru": "плавающий; плавучий; дрейфующий",
+  "en": "swimming; floating, buoyant; drifting",
+  "reason": "The defect (3 ru vs 4 en) is real, but the patch drops 'buoyant', which the pack's own muller_en_ru body attests for плавучий ('buoyant a 1. плавучий; способный держаться на поверхности'), just as it attests 'floating a плавающий, плавучий'. Losing an attested gloss is over-editing, so buoyant is restored as a second gloss of item 2; ru/en stay parallel 3:3 and match saym 1. плавающий; 2. плавучий; 3. дрейфующий."
+ },
+ {
+  "line": 8537,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8555,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8572,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8609,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8637,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8672,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8704,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8854,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8856,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8905,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16341,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 18445,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 18471,
+  "qa_status": "APPROVED"
+ }
+]

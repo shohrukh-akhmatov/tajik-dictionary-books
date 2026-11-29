@@ -1,0 +1,129 @@
+[
+ {
+  "line": 18445,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "синева (кн.); голубизна (кн.)",
+  "en": "blue (literary); blueness (literary)",
+  "reason": "saym: АХЗАРӣ — «синева; голубизна» (зелень belongs to АХЗАР, not АХЗАРӣ); osi same; mru: синева blue colour; the blue. First sense corrected from 'зелень/greenness' to синева/blue."
+ },
+ {
+  "line": 18461,
+  "verdict": "OK"
+ },
+ {
+  "line": 18467,
+  "verdict": "REVIEW",
+  "reason": "saym: нишонӣ — «1.адрес; 2.опознавательный знак, указатель»; row adds ru 'примета' (mru примета = sign, token) and has 4 en items for 3 ru. No book-supported ordering fix provable."
+ },
+ {
+  "line": 18471,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "руководство; справочник; путеводитель; наставник",
+  "en": "guide; reference book; guidebook; mentor",
+  "reason": "saym: роҳнамо 3. путеводитель; китобчаи ~ справочник; mru: справочник reference book, handbook; путеводитель guidebook. Row paired справочник with guidebook and путеводитель with unsupported 'manual'."
+ },
+ {
+  "line": 18472,
+  "verdict": "REVIEW",
+  "reason": "saym: рухсатӣ — «отпуск» only (no каникулы); mru каникулы body is garbled text, so the added ru sense 'каникулы' cannot be checked or replaced from book evidence."
+ },
+ {
+  "line": 18474,
+  "verdict": "OK"
+ },
+ {
+  "line": 18479,
+  "verdict": "REVIEW",
+  "reason": "saym/osi: ҷуворӣ — «бот. джугара, сорго» (no кукуруза); row adds кукуруза/corn/maize. mru maps сорго→sorghum and кукуруза→maize, so the maize sense is unattested in both books; no clean 1:1 book-supported replacement for джугара."
+ },
+ {
+  "line": 16,
+  "verdict": "OK"
+ },
+ {
+  "line": 28,
+  "verdict": "OK"
+ },
+ {
+  "line": 38,
+  "verdict": "OK"
+ },
+ {
+  "line": 114,
+  "verdict": "OK"
+ },
+ {
+  "line": 181,
+  "verdict": "OK"
+ },
+ {
+  "line": 190,
+  "verdict": "OK"
+ },
+ {
+  "line": 192,
+  "verdict": "OK"
+ },
+ {
+  "line": 193,
+  "verdict": "OK"
+ },
+ {
+  "line": 237,
+  "verdict": "OK"
+ },
+ {
+  "line": 258,
+  "verdict": "OK"
+ },
+ {
+  "line": 273,
+  "verdict": "OK"
+ },
+ {
+  "line": 278,
+  "verdict": "OK"
+ },
+ {
+  "line": 289,
+  "verdict": "OK"
+ },
+ {
+  "line": 370,
+  "verdict": "OK"
+ },
+ {
+  "line": 400,
+  "verdict": "OK"
+ },
+ {
+  "line": 446,
+  "verdict": "OK"
+ },
+ {
+  "line": 516,
+  "verdict": "OK"
+ },
+ {
+  "line": 615,
+  "verdict": "OK"
+ },
+ {
+  "line": 645,
+  "verdict": "OK"
+ },
+ {
+  "line": 782,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "корона; диадема; венец; офицер",
+  "en": "crown; diadem; wreath; officer",
+  "reason": "saym: афсар [I] корона, венец; диадема; [II] офицер; mru: венец crown, wreath; корона crown; диадема diadem. Row paired 'officer' with ru 'венец' (3 en for 4 ru); added wreath for венец."
+ },
+ {
+  "line": 784,
+  "verdict": "OK"
+ }
+]

@@ -1,0 +1,139 @@
+[
+ {
+  "line": 5979,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "затруднительный, трудный; тяжёлый; обременительный; беспокойный; доставляющий страдания",
+  "en": "difficult; heavy; onerous; restless; painful",
+  "reason": "saym: 1. затруднительный, трудный, тяжёлый, обременительный; 2. мучительный; mru: затруднительный difficult, обременительный onerous, беспокойный restless; men: heavy a тяжелый. Current en is shifted by one (heavy stood for ru#2 трудный), so ru/en are regrouped to follow saym's sense grouping and the Muller glosses (5↔5)."
+ },
+ {
+  "line": 5982,
+  "verdict": "REVIEW",
+  "reason": "saym/osi: знающий; ведающий — 'образованный' has no Farhangi body support, and ru 3 vs en 2 leaves no positional match for 'ведающий' (mru only translates образованный as (well)educated). No book-supported English for ведающий to build an exact pair."
+ },
+ {
+  "line": 5991,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "прабабушка; очень старая женщина; бабушка; бабка; повитуха",
+  "en": "great-grandmother; very old woman; grandmother; old woman; midwife",
+  "reason": "saym: 1. бабушка; прабабушка; 2. повитуха; mru: бабка old woman, grandmother; повивальная бабка midwife; men: midwife n акушерка; повивальная бабка. en had 4 items for 6 ru, so 'midwife' was paired with 'бабка' while повивальная бабка/повитуха had no English; бабка = old woman, grandmother (mru)."
+ },
+ {
+  "line": 5992,
+  "verdict": "OK"
+ },
+ {
+  "line": 6004,
+  "verdict": "REVIEW",
+  "reason": "saym/osi: объединённо, сплочённо, единодушно, вместе, совместно — 'согласно' unsupported; mru: согласно according to, which is not en 'consonantly'; ru 5 vs en 4 with 'соединившись' unglossed. Ambiguous whether to drop 'согласно' or add an English item."
+ },
+ {
+  "line": 6008,
+  "verdict": "REVIEW",
+  "reason": "ru 6 / en 6 but shifted: en 'advanced', 'going ahead' sit at 3-4 while ru 'передовой', 'идущий впереди' are 5-6; en 'superior; preferred' have no ru counterpart; saym sense 2 'первостепенный, первоочередной' is absent from ru. No minimal book-supported pair provable."
+ },
+ {
+  "line": 6012,
+  "verdict": "REVIEW",
+  "reason": "en 5 items for ru 6: 'doubtless' stands opposite ru#3 'верный' while ru#4 'несомненный' has no gloss; saym lacks 'несомненный' and the mru верный body is truncated. Ordering cannot be fixed from book evidence."
+ },
+ {
+  "line": 6013,
+  "verdict": "OK"
+ },
+ {
+  "line": 6021,
+  "verdict": "REVIEW",
+  "reason": "saym/osi only 'см. наврас 1' (no body); the mru hit under 'только что созревший' is unrelated body text, not a headword, so en 'just ripened' is unattested; ru 4 vs en 3 with 'поспевший' unglossed."
+ },
+ {
+  "line": 6027,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "поэтический; упорядоченный",
+  "en": "poetic; ordered",
+  "reason": "saym: 1. поэтический; 2. упорядоченный — no 'поэт' sense; mru: поэтический poetic(al); mru: поэт poet is the separate Russian noun entry. The noun gloss 'поэт/poet' is unsupported in this adj row (now 2↔2)."
+ },
+ {
+  "line": 6030,
+  "verdict": "OK"
+ },
+ {
+  "line": 6032,
+  "verdict": "OK"
+ },
+ {
+  "line": 6034,
+  "verdict": "OK"
+ },
+ {
+  "line": 6035,
+  "verdict": "OK"
+ },
+ {
+  "line": 6037,
+  "verdict": "OK"
+ },
+ {
+  "line": 6038,
+  "verdict": "OK"
+ },
+ {
+  "line": 6039,
+  "verdict": "OK"
+ },
+ {
+  "line": 6040,
+  "verdict": "OK"
+ },
+ {
+  "line": 6044,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "имеющий камень",
+  "en": "having stone",
+  "reason": "saym: имеющий камень (о ювелирных изделиях) — single sense; the mru text filed under 'имеющий камень' is unrelated body text from 'иметь', and mru: глазок 1 eye is Muller's translation of the Russian word, not a book sense of нигиндор. Unsupported second sense 'глазок/eye' removed (1↔1)."
+ },
+ {
+  "line": 6045,
+  "verdict": "OK"
+ },
+ {
+  "line": 6046,
+  "verdict": "REVIEW",
+  "reason": "saym/osi: мишень, цель only — ru 'укрытие; прикрытие (для стрельбы)' has no Tajik-side support; mru only translates those Russian words (укрытие воен. cover, shelter) and ru 4 vs en 3. Deleting two senses on one witness is not provable."
+ },
+ {
+  "line": 6052,
+  "verdict": "OK"
+ },
+ {
+  "line": 6055,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "славный; знаменитый; известный; знатный",
+  "en": "glorious; famous; well-known; noble",
+  "reason": "mru: известный 1 well-known; знаменитый famous, celebrated; славный 1 glorious, famous. en had 3 items for 4 ru: 'noble' (kept from the row) was paired with 'известный', leaving 'знатный' unglossed; 'well-known' is Muller's gloss for известный, restoring the 4↔4 pair."
+ },
+ {
+  "line": 6057,
+  "verdict": "PATCH",
+  "ru": "неблагополучный; несчастный; злополучный; то, что плохо кончается",
+  "en": "unfavourable; unfortunate; ill-fated; something that ends badly",
+  "reason": "saym: 3. неблагополучный, несчастный, злополучный; то, что плохо кончается; mru: неблагополучный unhappy, unfavourable; несчастный unfortunate; злополучный ill-fated. en's 'something; that ends badly' split one gloss at a stray semicolon (ru 4 vs en 6); 'невыгодный' has no saym/mru support, so it is dropped and the pair aligned 4↔4."
+ },
+ {
+  "line": 6058,
+  "verdict": "OK"
+ },
+ {
+  "line": 6060,
+  "verdict": "OK"
+ },
+ {
+  "line": 6065,
+  "verdict": "OK"
+ }
+]

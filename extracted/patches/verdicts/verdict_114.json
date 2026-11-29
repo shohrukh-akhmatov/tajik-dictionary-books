@@ -1,0 +1,152 @@
+[
+ {
+  "line": 5714,
+  "verdict": "OK",
+  "reason": "mru: законно lawfully, legally; юридически legally — both ru items are Russian-attested and the single en 'legally' covers the pair (2 ru synonyms to 1 en gloss, not a sense split); saym: по закону, согласно закона, законно."
+ },
+ {
+  "line": 5718,
+  "verdict": "OK",
+  "reason": "men: delete v вычеркивать, стирать matches ru 2 'стирать' and 'to delete' is the umbrella for ru 1 'удалять' (mru: удалять remove, clear away, ...); the saym body is the nominal ҳазф family ('линг. сокращение, усечение') and contradicts nothing in the row."
+ },
+ {
+  "line": 5722,
+  "verdict": "OK",
+  "reason": "mru: синхронизировать synchronize; координировать co-ordinate; согласовывать co-ordinate, adjust; men: synchronize v ... координировать, согласовывать во времени — every en item is book-attested for its ru item, 3:3 parallel."
+ },
+ {
+  "line": 5723,
+  "verdict": "OK",
+  "reason": "mru: координация co-ordination; согласование agreement; синхронизация тех. synchronization; saym: координация — ru and en run parallel 3:3 and 'alignment' is a legitimate English rendering of согласование beside the book's 'agreement'; the det flag is the hyphen in co-ordination."
+ },
+ {
+  "line": 5737,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "лесной сторож; лесник; лесничий; егерь",
+  "en": "forest watchman; forester; forestry officer; huntsman",
+  "reason": "mru: лесник woodsman, forester; лесничий forestry officer, forest warden; егерь huntsman; men: ranger n 2. лесничий — 'ranger'/'forest ranger' duplicate ru 3 'лесничий' and had pushed 'егерь' off the list, leaving 5 en for 4 ru. en item 4 restored to the book's 'huntsman' (4 ru ↔ 4 en)."
+ },
+ {
+  "line": 5752,
+  "verdict": "REVIEW",
+  "reason": "6 ru vs 4 en: en 4 'to allocate' lands on ru 4 'разъединять' (men: disconnect 1. разъединять, разобщать) while 'to allocate' is in no mru body, and ru 5-6 'выделять; распределять' have no mru entry; saym (~ кардан) gives отделять, изолировать, обособлять, разъединять, разлучать, отлучать but not отключать/выделять/распределять, so no book-backed pair can be written without dropping senses."
+ },
+ {
+  "line": 5753,
+  "verdict": "OK",
+  "reason": "saym: 2. чулки; носки (~и пашмин шерстяные носки); mru: носок 2 sock; kak: sock — 1:1, pos n correct."
+ },
+ {
+  "line": 5757,
+  "verdict": "OK",
+  "reason": "mru: поскольку 2 (так как) so long as, since — en 'because; since' renders that one causal sense (synonym expansion of a single ru item); saym: сокр. от азбаски; pos conj fits."
+ },
+ {
+  "line": 5758,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "наличие связей и отношений; связь; принадлежность; причастность",
+  "en": "presence of relationships; connection; belonging; participation",
+  "reason": "ru items 1-2 are one Russian phrase split at ';' ('наличие связей; отношений'), leaving the genitive fragment 'отношений' with no English counterpart (5 ru vs 4 en). Merging them restores item i ↔ item i. mru: принадлежность belonging; причастность participation; men: connection n 1. связь."
+ },
+ {
+  "line": 5768,
+  "verdict": "OK",
+  "reason": "mru: войска troops; men: troops pl n войска, army n армия — 'army' matches the parenthetical '(мн. от аскар)'; войска/солдаты/воины ↔ troops/soldiers/army is parallel and pos n fits."
+ },
+ {
+  "line": 5770,
+  "verdict": "OK",
+  "reason": "saym: (мн. от шеър) стихи; поэзия; ~и латиф изящные стихи; mru: стих1 verse, line; men: poetry n 1. поэзия; стихи — ru 'стих; стихи' are number variants covered by en 'poems', and 'поэзия' ↔ 'poetry'; 2 en items for the one sense plus poetry."
+ },
+ {
+  "line": 5772,
+  "verdict": "OK",
+  "reason": "saym: 1. семья, семейство (жена и дети); 2. разг. жена; женщина; mru: благоверная шутл. better half — ru 'жена; благоверная' are synonyms merged in en 'wife', then женщина ↔ woman and семья ↔ family are 1:1."
+ },
+ {
+  "line": 5774,
+  "verdict": "OK",
+  "reason": "saym: мн. от қут; mru: пища food; пропитание subsistence; продовольствие food; provisions; men: sustenance n 1. питание; пища, 2. средства к существованию — the three food/sustenance glosses sit on the three Russian items in matching order and 3:3 parity holds."
+ },
+ {
+  "line": 5775,
+  "verdict": "OK",
+  "reason": "saym: 1. сильный; крепкий; 3. обильный; богатый; 4. сильный; mru: обильный abundant, plentiful; состоятельный wealthy, solvent; men: abundant a обильный; wealthy a богатый, состоятельный — three parallel pairs, pos adj."
+ },
+ {
+  "line": 5777,
+  "verdict": "OK",
+  "reason": "4 ru ↔ 4 en parallel; mru: но but; даже even; возможно possibly back the en items; saym: 1. союз но; 2. союз более того; 3. частица даже and the body is truncated mid-example, so the unflagged 'возможно' is a headword-index gap rather than a contradiction."
+ },
+ {
+  "line": 5779,
+  "verdict": "REVIEW",
+  "reason": "6 ru vs 2 en: the aspect pairs carry ru 1-3/6 (mru: взять take; поднимать raise, lift, heave, hoist) but 'взимать; взымать' is the same verb twice (nonstandard spelling) with no saym support (saym: 1. взять, брать; 2. поднимать; ... 6. начинать; osi identical) and no English counterpart; cannot tell a modern levy sense from noise here."
+ },
+ {
+  "line": 5780,
+  "verdict": "OK",
+  "reason": "saym: 1. выбирать; избрать; отбирать; 2. предпочитать; mru: выбирать choose, select; отбирать choose, select, pick out; предпочитать prefer — ru 1-3 map 1:1 onto en 1-3, and ru 4-6 are the perfective partners (выбрать/отобрать/предпочесть) of those same three senses."
+ },
+ {
+  "line": 5782,
+  "verdict": "REVIEW",
+  "reason": "4 ru vs 3 en: mru glosses успешный, благополучный and удачный all as 'successful', so en 'lucky'/'happy' land on the wrong ru items and 'happy' is in no body (men: lucky a 1. счастливый, удачный; successful a удачный); saym is only 'см. бобарор', so no book body can settle the pair."
+ },
+ {
+  "line": 5788,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "счастливый; удачливый; радостный",
+  "en": "fortunate; lucky; joyful",
+  "reason": "mru: счастливый happy; fortunate, lucky; удачливый successful, lucky; радостный joyful; men: lucky a 1. счастливый, удачный; cheerful a бодрый, весёлый (not радостный). So 'happy' sat on ru 2 'удачливый' and 'cheerful' on ru 3 'радостный'; items 2-3 retied to the book glosses."
+ },
+ {
+  "line": 5792,
+  "verdict": "OK",
+  "reason": "men: statement n 1. утверждение, заявление; communique n официальное сообщение; коммюнике; mru: заявление declaration, statement (application = ходатайство); saym: 1. обращение; декларация — each ru item has its English counterpart in the same order, 3:3."
+ },
+ {
+  "line": 5793,
+  "verdict": "REVIEW",
+  "reason": "ru glosses are fragmented ('выискивающий повод; предлог; отговорки', 'прибегающий к уловкам; увёрткам') giving 6 ru vs 5 en; en 'adventurer' is a noun with no counterpart in any body (mru has only предлог1 excuse, pretext and придирчивый captious; men: quarrelsome a придирчивый); saym is only 'см. баҳонаҷӯ(й)'."
+ },
+ {
+  "line": 5795,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "стихотворение, посвященное весне; весенняя песня",
+  "en": "poem dedicated to spring; spring song",
+  "reason": "the ';' after 'стихотворение' split one Russian phrase into two ru items (3 ru vs 2 en) and left the modifier 'посвященное весне' dangling; a comma restores item i ↔ item i. saym: лит. бахория (касыда о весне, стихотворение, воспевающее весну); mru: стихотворение poem; men: poem n 1. поэма; стихотворение."
+ },
+ {
+  "line": 5796,
+  "verdict": "REVIEW",
+  "reason": "the Russian side is a split definition ('извлекающий пользу; выгоду; прибыль', 'прибегающий...') while en 'lucky; happy' have no matching ru item; mru's 'прибыль' body is only the phrase '~ сделки a profit on the transaction' (not 'выгода/польза') and men: profitable a выгодный, доходный; saym is only 'см. баҳраманд', so no clean pair can be rebuilt."
+ },
+ {
+  "line": 5798,
+  "verdict": "OK",
+  "reason": "mru: вечер evening (~ом in the evening); men: evening n 1. вечер; вечернее время/вечером ↔ evening time/in the evening in order, 3:3; saym is only 'см. бегоҳӣ' (cross-ref), nothing contradicts pos n."
+ },
+ {
+  "line": 5800,
+  "verdict": "REVIEW",
+  "reason": "6 ru vs 4 en: 'без обмера' and 'без обсчёта' have no English counterpart, and pos adv yet items 4-5 are adjectives ('точный; правильный' ↔ 'exact; accurate'), mixing adv and adj senses; saym gives безупречный/безупречно and '~у кост ... ровно, точно' but not 'правильно' (mru: правильно correctly); no book-backed pair can be built."
+ },
+ {
+  "line": 5811,
+  "verdict": "OK",
+  "reason": "mru: сокол falcon; ястреб hawk gives the exact ru↔en pairing; saym [I] сокол (~и шикорӣ охотничий сокол) backs the primary sense and kak 'falcon' agrees; ru item 2 'ястреб' is a second bird-of-prey rendering that no embedded body contradicts."
+ },
+ {
+  "line": 5812,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "остроумный; тонкий",
+  "en": "witty; fine",
+  "reason": "saym: остроумный, тонкий (ҷавоби ~ остроумный ответ) and osi identical — two senses only, no 'удачный'; mru: остроумный witty; men: witty a остроумный. The third ru item 'удачный' had no saym support and no English counterpart (3 ru vs 2 en); dropping it restores the pair."
+ }
+]

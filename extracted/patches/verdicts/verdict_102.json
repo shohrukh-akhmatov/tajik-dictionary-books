@@ -1,0 +1,145 @@
+[
+ {
+  "line": 4453,
+  "verdict": "OK",
+  "reason": "saym: ТӮМОР 'талисман, амулет'; mru: талисман talisman, амулет 'amulet, charm', ладанка amulet; men: amulet = амулет, талисман — all three ru and all three en glosses lie in the single amulet/talisman sense cluster."
+ },
+ {
+  "line": 4463,
+  "verdict": "REVIEW",
+  "reason": "en 'interest'/'consideration' have no book support for ru 'шансы'/'расчёт' (saym 2. расчёт, виды = 'expectation', men 'pl виды на будущее'; mru шанс chance), 'anxious'-type items are shifted, and more than one corrected 6-item order is possible — fix direction ambiguous."
+ },
+ {
+  "line": 4471,
+  "verdict": "OK",
+  "reason": "saym: УНИВЕРСИТЕТ 'см. донишгоҳ' (= университет) and mru: университет university, men: university = университет — ru/en pair correct, pos n."
+ },
+ {
+  "line": 4476,
+  "verdict": "REVIEW",
+  "reason": "saym: УФУҚ '1. горизонт; небосклон; 2. кн. направление; 3. кн. мир' does not contain 'кругозор', and en has no third item; mru does give кругозор 'horizon, mental outlook', so either dropping the ru gloss or adding an en item is defensible — direction ambiguous."
+ },
+ {
+  "line": 4483,
+  "verdict": "OK",
+  "reason": "saym: ФАВРАН 'немедленно, тотчас же, сразу, вмиг; экстренно, быстро, срочно'; mru: немедленно immediately, сразу at once, вмиг 'in the twinkling of an eye', экстренно urgently; en is the same immediate/urgent synonym cluster; pos adv correct."
+ },
+ {
+  "line": 4488,
+  "verdict": "OK",
+  "reason": "saym: ФАНД 'см. фиреб', фареб body = 'обман, надувательство; ~у найранг хитрость, уловки'; mru: обман 'fraud, deception', хитрость 'cunning ... trick', уловка 'trap, trick' — ru/en parallel; pos n."
+ },
+ {
+  "line": 4489,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "единица; индивидуум; одно двустишие; единичный; единственный; нечётный",
+  "en": "unit; individual, person; one distich; isolated; single; odd",
+  "reason": "saym: ФАРД '1. индивидуум; человек; 2. один; 3. единственный; 5. лит. один бейт (лучшее двустишие)'; mru: единица unit, индивидуум individual, единичный 'single, isolated', нечетный odd. en items 3–4 sat one slot out ('одно двустишие' must pair with 'one distich') and 'singular' is not Muller's gloss for 'нечётный'."
+ },
+ {
+  "line": 4491,
+  "verdict": "REVIEW",
+  "reason": "'injunction' appears in no Muller body and ru has 4 items vs 3 en; mru gives приказание order, повеление command, приказ 'order, command' and no usable body for ru 'распоряжение' (det: no English overlap), while saym body = 'приказ, приказание, распоряжение' — no attested English pair available."
+ },
+ {
+  "line": 4494,
+  "verdict": "REVIEW",
+  "reason": "en 'to deign' sits on ru 'распоряжаться' and 'to deign to say' (saym 3. изволить сказать) has no ru item; saym: ФАРМУДАН 1. приказывать, повелевать; распоряжаться; 2. соблаговолить; men: deign = соблаговолить, but mru has no body for распоряжаться/соблаговолить, so assigning the 5th English item is not book-decidable."
+ },
+ {
+  "line": 4498,
+  "verdict": "OK",
+  "reason": "saym: ФАРҚКУНАНДА '3. отличительный, различительный; аломати ~ отличительный знак'; mru: отличительный distinctive, различительный distinctive, дифференциальный differential; en parallel; pos adj correct."
+ },
+ {
+  "line": 4500,
+  "verdict": "REVIEW",
+  "reason": "saym body for фасоҳат is only 'см. фасеҳӣ', whose body ('ясность и понятливость, плавность и связность (языка, речи)') supports none of the six ru glosses; mru attests красноречие eloquence, правильность correctness, чистота purity, живость liveliness but has no body for 'красочность'/'верве' — no book-backed replacement for en 'verve'."
+ },
+ {
+  "line": 4501,
+  "verdict": "OK",
+  "reason": "saym: ФАТТОНӢ '1. пленительность, очаровательность, соблазнительность'; mru: чародейство 'magic, sorcery; charms', обаяние 'charm, fascination', пленительность fascination; en charm/fascination cover обаяние–очаровательность–пленительность, so the 4-vs-3 lists stay sense-complete; pos n."
+ },
+ {
+  "line": 4507,
+  "verdict": "OK",
+  "reason": "saym: ФАҲМИШ 'см. фаҳм I', фаҳм body = '1. понимание, разумение; постижение'; mru: постижение comprehension, понимание understanding; men: comprehension = понимание; pos n."
+ },
+ {
+  "line": 4511,
+  "verdict": "OK",
+  "reason": "saym: ФЕҲРАСТ 'см. феҳрист' (указатель; оглавление; опись; список; каталог); mru: оглавление '(table of) contents', указатель index, опись 'list, inventory', список 'list', каталог catalogue, табель 'table; time-board' — six-for-six parallel; pos n."
+ },
+ {
+  "line": 4519,
+  "verdict": "OK",
+  "reason": "saym: ФИШОРДИҲӢ 'см. фишороварӣ', body = '1. нажим, давление; 2. сдавливание, сжимание; выжимание' — all five ru glosses are book-attested; en pressure/compression/push/squeezing render the same pressure cluster (mru нажим pressure, выжимание 'pressing, squeezing'); pos n."
+ },
+ {
+  "line": 4520,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "зажать; зажимать",
+  "en": "to clutch; to grip",
+  "reason": "saym: ФИШУРДАН 'сжимать, стискивать; давить, сдавливать; жать, зажимать'; mru: зажимать 'clutch (в тисках, когтях); grip, hold tight (в руках)'. en carried five items for two ru glosses, including the malformed 'to squeeze press' and 'to stop up'/'to keep down' with no Muller body."
+ },
+ {
+  "line": 4524,
+  "verdict": "OK",
+  "reason": "saym: ФОИЗ 'см. фисад', фисад body = 'процент; даҳ ~ десять процентов'; mru: процент 'percentage; per cent', men: percentage = процент; en percent acceptable, pos n."
+ },
+ {
+  "line": 4533,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "трагический; бедственный",
+  "en": "tragic; disastrous",
+  "reason": "saym: ФОҶИАВӢ '1. трагический, драматический; катастрофический; 2. губительный'; mru: трагический tragic, бедственный 'calamitous; distressing'; men: disastrous = 'бедственный, гибельный'. ru 'трагедийный' and en 'tragedy' occur in no book, and 'tragedy' is a noun in an adj row."
+ },
+ {
+  "line": 4535,
+  "verdict": "OK",
+  "reason": "saym: ФУРОМАД 'спуск, сход, схождение; снижение'; mru: снижение 'decrease; reduction', упадок 'decline, decay'; en descent/convergence/decrease/decline covers the same descent/decline cluster; pos n."
+ },
+ {
+  "line": 4538,
+  "verdict": "OK",
+  "reason": "saym: ФУРӮРАВӢ '1. падение, обвал; 2. опускание, погружение; 3. заход; ~и офтоб заход солнца'; mru: обвал 'fall; avalanche', оседание 'settling, subsidence', погружение 'immersion, submergence', заход '(солнца) sunset' — en collapse/fall/settlement/subsidence/slipping/descent renders the same falling-sinking cluster; pos n."
+ },
+ {
+  "line": 4541,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "продавец; поставщик",
+  "en": "seller, salesman; supplier",
+  "reason": "mru: продавец 'seller; salesman, shop-assistant (в магазине)', поставщик supplier; saym: ФУРӮШАНДА '1. продающий, торгующий; 2. продавец; торговец'. en gave three seller words and no English item at all for ru 'поставщик', so item 2 was unpaired."
+ },
+ {
+  "line": 4544,
+  "verdict": "OK",
+  "reason": "saym: ФӮТА '1. фута (кусок ткани, которым обматывают бёдра); 2. накидка (одежда)'; mru: кушак 'sash, girdle', пояс '1 belt', накидка '(одежда) cloak; cape' — en sash/waistband/cape covers the same waist-cloth and cape senses; pos n."
+ },
+ {
+  "line": 4545,
+  "verdict": "REVIEW",
+  "reason": "pos adj but ru 5–6 'прохвост'/'гадина' are nouns (mru: прохвост scoundrel; 'гадина' has no Muller entry) and en 'skunk' appears in no body, while saym: ХАБИС lists only adjectives 'злобный; гадкий, мерзкий; порочный'; a noun-free 4-item pair is possible but which senses to drop is not book-decided."
+ },
+ {
+  "line": 4546,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "тревога; опасение; боязнь; обеспокоенный; озабоченный; встревоженный",
+  "en": "anxiety; apprehension; fear; anxious; worried; alarmed",
+  "reason": "saym: ХАВОТИР '2. тревоги, опасения, волнения; 3. разг. обеспокоенный, озабоченный, встревоженный'; mru: тревога 'alarm; anxiety', опасение apprehension, боязнь fear, озабоченный 'preoccupied; worried', встревоженный alarmed. en had four items for six ru glosses: 'anxious' sat on 'боязнь' and 'опасение'/'озабоченный' had none."
+ },
+ {
+  "line": 4553,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "доброжелательство; благосклонность; благоволение; сочувствие; отзывчивость",
+  "en": "benevolence; favour; goodwill; sympathy; responsiveness",
+  "reason": "saym: ХАЙРХОҲӢ 'доброжелательство, благосклонность, благоволение, отзывчивость'; mru: благосклонность 'favour; benevolence', благоволение goodwill, сочувствие sympathy, отзывчивость 'responsiveness, sympathy'. en put 'sympathy' on 'благоволение' (= goodwill, mru) and left ru 'сочувствие' unpaired."
+ }
+]

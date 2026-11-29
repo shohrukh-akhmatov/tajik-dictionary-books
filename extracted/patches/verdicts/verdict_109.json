@@ -1,0 +1,117 @@
+[
+ {
+  "line": 5149,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "дружба; товарищество; приятельские отношения; панибратство; семейственность",
+  "en": "friendship; partnership; friendly relationships; chummy manners; nepotism",
+  "reason": "saym (verbatim entry): '1. дружба, товарищество; приятельские отношения; 2. панибратство; семейственность' — no 'ухаживание'; mru: семейственность nepotism, so en 'attachment to family life' is not muller's sense. Dropped the unsupported 6th pair and aligned en item 5 with muller."
+ },
+ {
+  "line": 5154,
+  "verdict": "OK"
+ },
+ {
+  "line": 5155,
+  "verdict": "OK"
+ },
+ {
+  "line": 5156,
+  "verdict": "OK"
+ },
+ {
+  "line": 5157,
+  "verdict": "REVIEW",
+  "reason": "sense counts differ (4 ru vs 6 en) and items 3-6 are not parallel: mru: обязательство obligation; долг duty (обязанность), debt; en 'debt'/'obligation' do not follow ru 'обязанность; повинность', 'service'/'engagement' map to no ru item; 'долг' and 'повинность' are absent from saym ('обязательство; обязанность; ответственность за выполнение дела')."
+ },
+ {
+  "line": 5161,
+  "verdict": "OK"
+ },
+ {
+  "line": 5171,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "приложение; добавление; дополнение",
+  "en": "supplement; appendix; complement",
+  "reason": "men: supplement n добавление, дополнение, приложение; appendix 2. приложение (в книге); mru: добавление addition, supplement; дополнение complement, supplement. ru item 3 'дополнение' is muller 'complement', while en 'attachment'/'application' have no muller support for замима; en reordered to keep item i parallel."
+ },
+ {
+  "line": 5175,
+  "verdict": "OK"
+ },
+ {
+  "line": 5178,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "отрицание; отказ; запирательство",
+  "en": "denial; refusal; disavowal",
+  "reason": "mru: отрицание denial; отказ 1 refusal; denial; repudiation; запирательство denial, disavowal. en 'negation' is not muller's gloss for ru item 2 'отказ' (muller: refusal) and ru item 3 'запирательство' had no parallel English; en rebuilt as denial; refusal; disavowal."
+ },
+ {
+  "line": 5184,
+  "verdict": "OK"
+ },
+ {
+  "line": 5185,
+  "verdict": "OK"
+ },
+ {
+  "line": 5188,
+  "verdict": "REVIEW",
+  "reason": "ru item 4 'учение' is absent from saym (1. вероисповедание, религия, вера; 2. секта; 3. образ действий; 4. путь) and mru gives only вероисповедание religion, denomination; религия religion; секта sect; en 'faith' is paired with it without book support, so the parallel alignment cannot be resolved from the books."
+ },
+ {
+  "line": 5189,
+  "verdict": "OK"
+ },
+ {
+  "line": 5192,
+  "verdict": "OK"
+ },
+ {
+  "line": 5196,
+  "verdict": "OK"
+ },
+ {
+  "line": 5197,
+  "verdict": "OK"
+ },
+ {
+  "line": 5198,
+  "verdict": "OK"
+ },
+ {
+  "line": 5205,
+  "verdict": "OK"
+ },
+ {
+  "line": 5206,
+  "verdict": "OK"
+ },
+ {
+  "line": 5209,
+  "verdict": "OK"
+ },
+ {
+  "line": 5210,
+  "verdict": "OK"
+ },
+ {
+  "line": 5211,
+  "verdict": "REVIEW",
+  "reason": "mru: подражание imitation; имитация imitation; передразнивание mimicry, mimicking. en item 2 'mimicry' is muller's gloss for ru item 3 'передразнивание', not for 'имитация' (imitation), and en item 3 'simulation' is unattested in mru and men; no non-duplicating parallel pair is available, so left for review."
+ },
+ {
+  "line": 5215,
+  "verdict": "OK"
+ },
+ {
+  "line": 5217,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "полезный; благотворный; прибыльный; доходный",
+  "en": "useful; beneficial; profitable; lucrative",
+  "reason": "mru: благотворный beneficial; прибыльный profitable, lucrative; доходный profitable; men: wholesome a полезный; благотворный. en 'wholesome' (a gloss of полезный/благотворный) was placed on ru 'доходный' and 'beneficial' on 'полезный'; en reordered per muller, 'lucrative' being muller's second gloss for прибыльный."
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "line": 4752,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4754,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4756,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4763,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4774,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4785,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4789,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4791,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4802,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4808,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4809,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4812,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4857,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4873,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4899,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4910,
+  "qa_status": "AMENDED",
+  "code": "drops_valid_sense",
+  "ru": "сильный плач; истерия (у маленьких детей); мрачное настроение; обморок; потеря сознания",
+  "en": "severe crying; hysteria (of young children); gloomy mood; fainting; loss of consciousness",
+  "reason": "Dropping 'хандра/melancholy' is right (no book body attests it), but the patch also drops 'мрачное настроение/gloomy mood' on a claim contradicted by the pack's own saym_2006 body, which has sense 4 'недовольный, мрачный; расстроенный; встревоженный'; muller_en_ru also gives 'gloomy a 1. мрачный, темный'. Restored that pair in place, so ru/en stay parallel 5:5 (mru истерия hysteria, обморок faint)."
+ },
+ {
+  "line": 4916,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4929,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4979,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4989,
+  "qa_status": "APPROVED"
+ }
+]

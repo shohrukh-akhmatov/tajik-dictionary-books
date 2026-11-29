@@ -1,0 +1,23 @@
+[
+  {"line": 4990, "qa_status": "APPROVED"},
+  {"line": 4994, "qa_status": "APPROVED"},
+  {"line": 5006, "qa_status": "APPROVED"},
+  {"line": 5008, "qa_status": "APPROVED"},
+  {"line": 5012, "qa_status": "APPROVED"},
+  {"line": 5014, "qa_status": "APPROVED"},
+  {"line": 5018, "qa_status": "APPROVED"},
+  {"line": 5030, "qa_status": "APPROVED"},
+  {"line": 5076, "qa_status": "APPROVED"},
+  {"line": 5082, "qa_status": "APPROVED"},
+  {"line": 5104, "qa_status": "APPROVED"},
+  {"line": 5110, "qa_status": "REJECTED", "code": "missed_defect",
+   "reason": "OK is not defensible: ru items 3-4 'лязгающий; дребезжащий' and their English slots 'clanking; rattling' are supported by no Tajik body in the pack. The complete saym_2006 body is '1. звучащий; звенящий; позванивающий, позвякивающий; 2. лингв. звонкий; ҳамсадои ~ звонкий согласный' (osimi_1985 repeats it, kaikki_en empty), so the row ships two sound senses the book does not contain; the pack's own muller_en_ru 'rattling' body is '1. грохочущий; 2. сильный, быстрый...' (not дребезжащий), and лязгающий/дребезжащий are different onomatopoeic senses, not synonyms of the attested звучащий/звенящий/позвякивающий. evidence_strength 'book-verbatim' is therefore wrong."},
+  {"line": 5132, "qa_status": "APPROVED"},
+  {"line": 5145, "qa_status": "APPROVED"},
+  {"line": 5146, "qa_status": "APPROVED"},
+  {"line": 5176, "qa_status": "APPROVED"},
+  {"line": 5370, "qa_status": "APPROVED"},
+  {"line": 5404, "qa_status": "APPROVED"},
+  {"line": 5446, "qa_status": "APPROVED"},
+  {"line": 5503, "qa_status": "APPROVED"}
+]

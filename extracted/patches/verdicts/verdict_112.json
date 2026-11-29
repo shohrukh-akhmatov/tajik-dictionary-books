@@ -1,0 +1,152 @@
+[
+ {
+  "line": 5402,
+  "verdict": "OK",
+  "reason": "saym: 'мена, обмен, замена; ... либосро ~ кардан сменить одежду'; mru: менять change, shift, vary (изменять, переменять); exchange, barter, swop (обменивать на — for); переменить change, alter; переменять change; обменивать exchange (for) — 'to change; to swap; to exchange' cover the four ru verbs (aspect/synonym variants)."
+ },
+ {
+  "line": 5409,
+  "verdict": "OK",
+  "reason": "saym: 'отправление, посылание, передача'; mru: отправка dispatch; отгрузка dispatch — ru and en both give the single 'sending/dispatch' sense of ирсол; the 2↔2 split is synonym-level, not two distinct senses."
+ },
+ {
+  "line": 5413,
+  "verdict": "OK",
+  "reason": "saym (stem of итминон): 'уверенность, доверие; ~ доштан быть уверенным'; mru: уверять assure; make believe (that); заверять 1 assure — single en 'to assure' covers both ru glosses; pos v and the 'to ' form are correct."
+ },
+ {
+  "line": 5436,
+  "verdict": "OK",
+  "reason": "saym/osi: 'мат. координата'; mru: координата мат., геогр. coordinate — 1↔1 verbatim, pos n correct; the nature-vs-science 'domain_mismatch' flag is a tagging artefact (muller itself tags мат., геогр.)."
+ },
+ {
+  "line": 5437,
+  "verdict": "OK",
+  "reason": "men: disable v 1. делать неспособным, непригодным; 2. юр. делать неправоспособным; mru: отключать cut off, disconnect; выводить (из строя); saym: ~ шудан ... выходить из строя — the transitive корношоям кардан 'выводить из строя' and en 'to disable' are supported."
+ },
+ {
+  "line": 5441,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "коротать; скоротать; подстригать; обрезать",
+  "en": "to while away; to pass; to trim; to cut off",
+  "reason": "mru: коротать while away; подстригать clip, trim; обрезать cut off. ru has 4 items but en only 3, so 'обрезать' had no English counterpart; 'to cut off' added from muller обрезать cut off so item i stays parallel."
+ },
+ {
+  "line": 5442,
+  "verdict": "OK",
+  "reason": "saym: 'необходимые принадлежности; ~и хатнависӣ письменные принадлежности'; mru: принадлежности accessories, things; аксессуар accesory — ru/en are one 'accessories' pair (en item2 is the plural of item1, not a second sense)."
+ },
+ {
+  "line": 5448,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "словник; словарь",
+  "en": "glossary; dictionary",
+  "reason": "saym: 'словник; словарь'; mru: словник glossary; словарь dictionary. en item1 'dictionary' is muller's gloss of 'словарь', not of ru item1 'словник', and 'глоссарий' is absent from saym/osi, so the pair is reduced to the two book senses in parallel order."
+ },
+ {
+  "line": 5452,
+  "verdict": "REVIEW",
+  "reason": "saym: '1. вкус; ... 2. удовольствие, наслаждение' — 'аромат' is not a saym sense; en 'flavor; flavour' are spelling variants of one sense, so ru item2 has no English counterpart; mru: аромат fragrance / men: flavour I n 1. аромат, букет (вина) only gloss the Russian word — no clean book-supported pair."
+ },
+ {
+  "line": 5453,
+  "verdict": "REVIEW",
+  "reason": "ru 5 vs en 6 and the pairs are scrambled: mru разминать knead, mash; stretch and кромсать shred have no en counterpart; en 'to hack' (рубить) has no mru body; the aspect pair дробить/раздробить takes two ru slots for one meaning — no clean book-supported 5↔6 rebuild."
+ },
+ {
+  "line": 5454,
+  "verdict": "OK",
+  "reason": "saym: '1. площадь, площадка; поле; участок; ... 2. пер. арена, поле деятельности; сфера действия'; mru: площадь 1 square; плац ист. parade(ground); площадка 1 ground — ru/en 6↔6 and each English item renders its own Russian item."
+ },
+ {
+  "line": 5456,
+  "verdict": "OK",
+  "reason": "saym: 'питьё вина; пьянство; попойка; ~ кардан пьянствовать'; mru: пьянствовать drink hard / deep / heavily; выпивать drink; pos v — 'to booze' is the same heavy-drinking sense and carries the required 'to ' form."
+ },
+ {
+  "line": 5457,
+  "verdict": "OK",
+  "reason": "saym/osi: 'макароны'; mru: макароны macaroni; паста paste; men: pasta n кул. паста (вид макаронных изделий) — 'pasta' is the generic sense covering both ru items, so the 2↔1 split is synonym-level, not a missed sense."
+ },
+ {
+  "line": 5468,
+  "verdict": "OK",
+  "reason": "saym: 'см. мушовир'; mru: консультант consultant; советник adviser — both ru items are muller-attested and 'counselor; counsellor' are their standard English equivalents (one word, two spellings); pos n correct."
+ },
+ {
+  "line": 5471,
+  "verdict": "OK",
+  "reason": "saym: 'отчаявшийся, потерявший надежду; ~ шудан отчаяться, падать духом, прийти в отчаянье'; mru: разочаровывать disappoint; огорчать distress, pain, grieve; disappoint (разочаровывать) — en 'to disappoint; to let down' render the same disappointment/огорчение field."
+ },
+ {
+  "line": 5481,
+  "verdict": "OK",
+  "reason": "saym: '1. месячная заработная плата; месячный оклад; 2. месячный, помесячный; ҳисоботи ~ месячный отчёт'; mru: ежемесячный monthly; месячный monthly — the adjective sense (2) is the row's sense and en 'monthly' is 1↔1."
+ },
+ {
+  "line": 5484,
+  "verdict": "OK",
+  "reason": "saym: 'вмешательство; ~ кардан вмешаться'; mru: вмешательство interference; интервенция intervention; men: intervention n вмешательство; интервенция; interference n вмешательство — ru/en 2↔2, both words attested by muller/men for вмешательство."
+ },
+ {
+  "line": 5491,
+  "verdict": "OK",
+  "reason": "saym: 'объединение, сплочение; ~и қувваҳои сулҳпарвар'; mru: объединение unification; сплочение rallying; unity; воссоединение reunification; men: unification n объединение — ru/en 3↔3, each English item belongs to the same unification field as its Russian item."
+ },
+ {
+  "line": 5495,
+  "verdict": "OK",
+  "reason": "saym: '1. переселение; иммиграция; 2. эмигрирование, эмиграция'; mru: иммиграция immigration; миграция migration; переселение migration, emigration, transmigration; resettlement — en 'immigration; migration' covers the three ru items (migration = миграция/переселение)."
+ },
+ {
+  "line": 5502,
+  "verdict": "REVIEW",
+  "reason": "saym: 'обновление, восстановление' — ru 'модернизация'/'возобновление' are absent from the book; mru: обновление renewal; модернизация modernization; возобновление renewal; en 'upgrade' has no mru/men support and ru item2 'модернизация' faces 'renewal' although muller glosses it modernization."
+ },
+ {
+  "line": 5507,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "водружение; установление; назначение; установка; настройка",
+  "en": "hoisting; erecting; appointment; installation; setup",
+  "reason": "mru: назначение 1 appointment, nomination; men: installation n 3. тех. установка; ru item3 'назначение' was paired with en 'installation' while 'appointment' sat at item4 — en reordered so item i stays parallel (назначение appointment, установка installation)."
+ },
+ {
+  "line": 5510,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "губить; уничтожать",
+  "en": "to ruin; to destroy",
+  "reason": "saym: '~ кардан губить, уничтожать'; mru: губить ruin; загубить ruin; погубить ruin; men: destroy v разрушать; разбивать; уничтожать — 'to be the undoing' is a noun phrase (its men body is 'be at the ~ of'), and spoil/delete/remove have no book support."
+ },
+ {
+  "line": 5517,
+  "verdict": "OK",
+  "reason": "saym: '1. блюститель, наблюдатель; 2. инспектор; контролёр; 3. ист. министр; 4. делопроизводитель; управляющий'; mru: надзиратель supervisor; смотритель supervisor; управляющий manager; men: superintendent n заведующий, управляющий, директор — 'warden; superintendent' render the надзиратель/смотритель/управляющий set."
+ },
+ {
+  "line": 5523,
+  "verdict": "REVIEW",
+  "reason": "saym: 'см. раъйдиҳӣ' with no body; ru item4 'звучание' and en 'sounding' are not evidenced for овоздиҳӣ (mru only glosses the Russian word звучание); ru 4 vs en 5, ru item3 'подача голосов' faces 'sounding'; no book body to decide which side to cut."
+ },
+ {
+  "line": 5538,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "бросать; кидать; выбрасывать",
+  "en": "to throw",
+  "reason": "saym: '1. бросать, кидать, выбрасывать; швырять, отбрасывать, метать' — партофтан is a verb infinitive, so pos n with ru 'удаление; утилизация'/en 'disposal (of waste)' misreads it; 'утилизация' is absent from saym/osi; kaikki_en: to throw."
+ },
+ {
+  "line": 5539,
+  "verdict": "REVIEW",
+  "reason": "saym: '~ кардан а) снижать, понижать; убавлять, уменьшать; б) принижать; умалять; в) заглушать' — the row only glosses sense (в); mru: глушить stun; deaden, stifle; заглушать muffle, deaden; en 'to choke' is unattested and ru[3] 'оглушить' faces 'to stifle'; no mru body for снижать/понижать."
+ },
+ {
+  "line": 5542,
+  "verdict": "OK",
+  "reason": "saym: [II] '~ кардан а) мять, давить, раздавливать; нажимать; прессовать; ... тугмаи зангро ~ кардан нажимать кнопку звонка' and [I] 'передавать (по радио)'; mru: нажимать press (on), push; транслировать transmit; men: transmit 3. транслировать — 'to depress (a button); to transmit; to broadcast' match."
+ }
+]

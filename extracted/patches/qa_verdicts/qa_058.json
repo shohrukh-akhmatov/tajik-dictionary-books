@@ -1,0 +1,84 @@
+[
+ {
+  "line": 4083,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4085,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4087,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4101,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4111,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4114,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4116,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4119,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4128,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4139,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4157,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4181,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4209,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4240,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4284,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "leaving this row untouched is not defensible: en sense 2 'to fluctuate' does not render ru sense 2 'колебать' — mru: 'колебать shake', and Muller EN->RU has no 'fluctuate' headword, so no body supports it ('to fluctuate' = колебаться, intransitive). Also 6 ru items are paired with only 4 en items (ru 'трясти' and 'толкнуть' have no counterpart, 'заставлять вздрагивать' is item 5 in ru but item 4 in en)."
+ },
+ {
+  "line": 4290,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4301,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4304,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4306,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4313,
+  "qa_status": "APPROVED"
+ }
+]

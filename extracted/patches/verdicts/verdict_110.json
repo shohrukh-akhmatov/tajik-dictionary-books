@@ -1,0 +1,117 @@
+[
+ {
+  "line": 5222,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "лесть; заискивание; подхалимство",
+  "en": "flattery; fawning; toadying",
+  "reason": "saym: лесть, заискивание; подхалимство — no 'угождение'/'комплимент'; mru: лесть gross (fulsome) flattery; заискивание ingratiation, sycophancy; подхалимство grovelling, toadyism. ru had 5 items vs 4 en: 'угождение' and 'комплимент' have no saym or mru support, so both were dropped with en 'compliment'."
+ },
+ {
+  "line": 5223,
+  "verdict": "OK"
+ },
+ {
+  "line": 5228,
+  "verdict": "OK"
+ },
+ {
+  "line": 5229,
+  "verdict": "OK"
+ },
+ {
+  "line": 5231,
+  "verdict": "OK"
+ },
+ {
+  "line": 5232,
+  "verdict": "OK"
+ },
+ {
+  "line": 5233,
+  "verdict": "OK"
+ },
+ {
+  "line": 5234,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. мошенник, аферист, обманщик, жулик — ru adds плут/шарлатан (unattested) and drops жулик; mru gives only мошенник swindler, обманщик fraud, impostor, аферист swindler, so en cheater/deceiver/rogue have no book support and no parallel 4↔5 fix exists."
+ },
+ {
+  "line": 5235,
+  "verdict": "OK"
+ },
+ {
+  "line": 5237,
+  "verdict": "OK"
+ },
+ {
+  "line": 5241,
+  "verdict": "OK"
+ },
+ {
+  "line": 5244,
+  "verdict": "OK"
+ },
+ {
+  "line": 5247,
+  "verdict": "REVIEW",
+  "reason": "saym has only 'см. истодагӣ' (no body). mru: стойкость steadfastness; настойчивость persistence, but en item3 'resistance' (men: сопротивление; противодействие) does not gloss ru item3 'твёрдость (характера)' and no book gives English for твёрдость."
+ },
+ {
+  "line": 5249,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "чаша; пиала; большая чашка (для супа); долька; дека",
+  "en": "bowl; large cup; soup bowl; section; soundbox",
+  "reason": "saym: 1. каса, чаша, чашка; 2. муз. дека (~и боло муз. верхняя дека); mru: резонатор физ. resonator (physics domain, not the musical sense). ru item5 'резонатор' replaced by the book's муз. 'дека', which en 'soundbox' already glosses."
+ },
+ {
+  "line": 5251,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. поиски, розыски; изыскание; 2. обыск. en item3 'research' sits against ru 'обыск' while ru item4 'исследование' has no English (men: investigation 2. (научное) исследование); 4 ru vs 3 en, no clean book-attested parallel repair."
+ },
+ {
+  "line": 5255,
+  "verdict": "OK"
+ },
+ {
+  "line": 5262,
+  "verdict": "OK"
+ },
+ {
+  "line": 5263,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "редактирование; правка; редакция; исправление",
+  "en": "editing; revision; wording; correction",
+  "reason": "mru: редактирование editing; редакция 2 (текста) wording; men: correction n 1. исправление, поправка. en was 'editing; revision; correction; wording', i.e. 'correction' stood for ru3 'редакция' and 'wording' for ru4 'исправление'; reordered so item i stays parallel."
+ },
+ {
+  "line": 5271,
+  "verdict": "OK"
+ },
+ {
+  "line": 5275,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "рёв; шум; вопль; крик; волнение",
+  "en": "roar; noise; outcry; scream; excitement",
+  "reason": "mru: шум noise, tumult, clamour; вопль cry, wail; men: outcry n 1. громкий крик. en was 'roar; outcry; noise; scream; excitement', so 'outcry' stood for ru2 'шум' and 'noise' for ru3 'вопль'; reordered so item i stays parallel."
+ },
+ {
+  "line": 5276,
+  "verdict": "OK"
+ },
+ {
+  "line": 5277,
+  "verdict": "OK"
+ },
+ {
+  "line": 5278,
+  "verdict": "OK"
+ },
+ {
+  "line": 5281,
+  "verdict": "OK"
+ }
+]

@@ -1,0 +1,126 @@
+[
+ {
+  "line": 4873,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "отчаяние; горесть; печаль",
+  "en": "despair; sorrow; sadness",
+  "reason": "saym: «отчаяние; печаль; горесть; разочарование» — no «скука». ru#3 «скука»/en#3 «boredom» is a different semantic field; mru «скука boredom» only glosses the Russian word, it does not attest a Tajik sense. Removed that pair; the 3 remaining items stay parallel (отчаяние: mru despair; горесть: mru sorrow, grief)."
+ },
+ {
+  "line": 4874,
+  "verdict": "OK"
+ },
+ {
+  "line": 4876,
+  "verdict": "OK"
+ },
+ {
+  "line": 4887,
+  "verdict": "REVIEW",
+  "reason": "ru has 6 items vs 4 en. saym: «1. толстый длинный стебель камыша; 2. жердь; перекладина (преграждающая вход); заграждение» — no «рогатка»/«шлагбаум», and saym [II] (крик; шум; рёв) is absent from ru. mru «рогатка turnpike; catapult» gives no usable English for «шлагбаум», so no book-supported corrected pair can be built."
+ },
+ {
+  "line": 4889,
+  "verdict": "OK"
+ },
+ {
+  "line": 4894,
+  "verdict": "OK"
+ },
+ {
+  "line": 4895,
+  "verdict": "REVIEW",
+  "reason": "mru['не прямой'] is mis-keyed junk («не то or (else), otherwise…»), i.e. the two-word item is not a Russian headword; saym: «непрямой, косвенный; окольный». en carries 4 items for 3 ru and «oblique» is in neither mru (косвенный indirect) nor men (indirect a косвенный), so the pair cannot be repaired from the books."
+ },
+ {
+  "line": 4897,
+  "verdict": "OK"
+ },
+ {
+  "line": 4899,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "неправильное понимание; недоразумение; путаница",
+  "en": "mistaken understanding; misunderstanding; confusion",
+  "reason": "saym: «неправильное понимание, путаница». ru#1 «неправильное» and en#1 «wrong» are the comma-split remains of the single book gloss «неправильное понимание» (a dangling adjective is not a gloss); merged into item 1, restoring ru/en 3↔3. mru: недоразумение misunderstanding."
+ },
+ {
+  "line": 4905,
+  "verdict": "OK"
+ },
+ {
+  "line": 4910,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "сильный плач; истерия (у маленьких детей); обморок; потеря сознания",
+  "en": "severe crying; hysteria (of young children); fainting; loss of consciousness",
+  "reason": "saym: «1. сильный плач, истерия (у детей); 2. обморок; потеря сознания; 3. тошнота» — the body has no «хандра»/«мрачное настроение» and no melancholy/gloomy sense (mru «хандра melancholy» glosses only the Russian word). Removed that unsupported pair; remaining items 4↔4 (mru обморок faint; истерия hysteria)."
+ },
+ {
+  "line": 4911,
+  "verdict": "OK"
+ },
+ {
+  "line": 4912,
+  "verdict": "OK"
+ },
+ {
+  "line": 4915,
+  "verdict": "OK"
+ },
+ {
+  "line": 4916,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "боб; стручок",
+  "en": "bean; pod",
+  "reason": "saym: «бот. боб (стручок)»; mru: стручок pod, боб bean; men: bean n 1. боб. en#2 «beans» is just the plural of ru#1 and is not a gloss of «стручок»; replaced by mru's «pod», keeping ru/en parallel 2↔2."
+ },
+ {
+  "line": 4926,
+  "verdict": "OK"
+ },
+ {
+  "line": 4929,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "предыдущий; прежний; предварительный",
+  "en": "prior; previous; preliminary",
+  "reason": "saym: «предварительный, заблаговременный» is the book's primary sense; mru: предварительный preliminary (previous: mru прежний previous; prior: men prior a предшествующий). en had only 2 items for 3 ru, so the book-supported sense had no English; appended «preliminary», ru/en now pair 3↔3."
+ },
+ {
+  "line": 4930,
+  "verdict": "OK"
+ },
+ {
+  "line": 4934,
+  "verdict": "OK"
+ },
+ {
+  "line": 4944,
+  "verdict": "OK"
+ },
+ {
+  "line": 4947,
+  "verdict": "OK"
+ },
+ {
+  "line": 4949,
+  "verdict": "REVIEW",
+  "reason": "ru has 6 items vs 4 en. saym: «1. местопребывание; жилище, стоянка; становище; резиденция; 2. ставка (штаб); 3. пер. тайник» — no «бивак»/«штаб-квартира», and mru offers no entry for бивак, штаб-квартира or ставка (only местопребывание residence, жилище dwelling, стоянка stand), so the two extra ru items cannot be given book-supported English."
+ },
+ {
+  "line": 4952,
+  "verdict": "OK"
+ },
+ {
+  "line": 4953,
+  "verdict": "REVIEW",
+  "reason": "en carries a single item «train» for ru «поезд; перила»; saym: «1. ограда, палисад; 2. см. қатор 3» — neither «поезд» nor «перила» appears in the body, and mru (поезд train; перила railing) attests only the Russian words, so no book-supported sense list or 2↔2 pair can be rebuilt."
+ },
+ {
+  "line": 4958,
+  "verdict": "OK"
+ }
+]

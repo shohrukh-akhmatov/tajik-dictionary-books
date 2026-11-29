@@ -1,0 +1,140 @@
+[
+ {
+  "line": 5077,
+  "verdict": "OK",
+  "reason": "saym: грусть, печаль; тоска (горе разлуки); mru: печаль grief, sorrow; грусть melancholy; тоска melancholy — ru/en parallel 4:4, all near-synonyms, no contradiction."
+ },
+ {
+  "line": 5081,
+  "verdict": "OK",
+  "reason": "saym: 1. господствующий; царящий; 2. повелитель; mru: господствующий dominant; prevailing — ru/en in order (ruling/reigning/sovereign), trailing ru 'доминирующий' duplicates sense 1, no reorder."
+ },
+ {
+  "line": 5084,
+  "verdict": "OK",
+  "reason": "saym: 1. ремесленное производство, ремесленное мастерство; 2. мастерство, умение; mru: мастерство skill; даровитость giftedness; men: handicraft = ремесло, ручная работа — 5:5 parallel, all glosses within the book field."
+ },
+ {
+  "line": 5089,
+  "verdict": "REVIEW",
+  "reason": "ru 6 vs en 5: saym body is всасывать, впитывать, вбирать, поглощать, but ru 'поглощать' has no en counterpart (no muller RU->EN поглощать headword); mru: сосать suck, всасывать soak up, absorb; men: suck in = всасывать/засасывать, so 'to suck in' sits against 'вбирать' though the book uses it for всасывать. No book-supported 1:1 reorder."
+ },
+ {
+  "line": 5091,
+  "verdict": "PATCH",
+  "ru": "ответ; отзыв",
+  "en": "answer; opinion",
+  "reason": "mru: ответ 1 answer, reply, response; mru: отзыв opinion; recommendation; review (рецензия). en 'response' is Muller's gloss for ответ, not for ru item2 'отзыв', so item 2 is corrected to the book gloss to keep ru/en parallel."
+ },
+ {
+  "line": 5093,
+  "verdict": "OK",
+  "reason": "saym: 1. благородный; великодушный; 2. смелый, храбрый, отважный, доблестный, мужественный; mru: мужественный courageous; благородный noble; men: generous = благородный, великодушный; magnanimous = великодушный — 4:4 parallel."
+ },
+ {
+  "line": 5094,
+  "verdict": "OK",
+  "reason": "saym: 1. благородство, великодушие; 2. смелость, храбрость, отвага, доблесть, мужество; mru: мужество courage; доблесть valour; men: nobility = благородство; generosity 2. щедрость; magnanimous = великодушный — 5:5 in order."
+ },
+ {
+  "line": 5100,
+  "verdict": "OK",
+  "reason": "saym: 1. кн. воротник; ворот; 2. карман — contemporary sense 2 карман kept (mru: карман pocket), mru: пазуха bosom supports the second gloss; bookish 'воротник' sense omitted is acceptable; 2:2 parallel."
+ },
+ {
+  "line": 5101,
+  "verdict": "OK",
+  "reason": "saym: см. ҷалол (cross-reference); mru: величие grandeur, greatness; великолепие splendour; men: greatness n величие; magnificence n великолепие — ru/en 3:3 in order, no contradiction."
+ },
+ {
+  "line": 5102,
+  "verdict": "OK",
+  "reason": "saym: 2. группа людей; общество; община (mru: община commune; men: society n общество). en 'Soviet of the village; village council' are Muller's two renderings of ru 'сельсовет' (men: Soviet = совет), so the 6:6 split adds no sense reorder; community = община closes the list."
+ },
+ {
+  "line": 5105,
+  "verdict": "REVIEW",
+  "reason": "en order shifted: mru: собирание collection, collecting; сбор 1 collection, yield; уборка 1 с.х. harvesting; концентрация concentration — but en item3 'collecting' sits against ru 'уборка' (harvesting) and 'harvesting' against 'концентрация'; en 'picking' has no Muller support. A reorder would drop the saym sense накапливание, so no clean fix."
+ },
+ {
+  "line": 5109,
+  "verdict": "OK",
+  "reason": "saym: зародыш, эмбрион; mru: зачаток биол. rudiment, embryo; зародыш embryo; перен. germ; men: embryo n эмбрион, зародыш — 3:3 in order (embryo/fetus/germ), плод=fetus is the standard Russian gloss."
+ },
+ {
+  "line": 5111,
+  "verdict": "OK",
+  "reason": "saym: звон; звякание; mru: звон ringing; звякание tinkling, jingling; дребезжание rattle — 4:4 in order (ringing/tinkling/clang/rattling), no contradiction."
+ },
+ {
+  "line": 5114,
+  "verdict": "REVIEW",
+  "reason": "adv row: saym 1. смело, храбро, отважно, решительно; 2. смелый, храбрый, отважный, решительный. ru 'браво' is not in saym and mru: браво bravo (interjection), yet it is paired with en 'boldly' (mru: смело boldly); en item6 'brave' is an adjective in an adv row. No clean book-supported reorder."
+ },
+ {
+  "line": 5115,
+  "verdict": "OK",
+  "reason": "saym: см. ҷасорат; mru: смелость courage, audacity, daring; храбрость courage; отвага bravery, courage; men: bravery = храбрость — ru/en 6:6 in order (courage/bravery/valour/fearlessness/resoluteness/risk); only risk lacks a body snippet, nothing contradicts."
+ },
+ {
+  "line": 5119,
+  "verdict": "OK",
+  "reason": "saym: мировоззрение; mru: мировоззрение world-view, philosophy; идеология ideology; men: outlook 3. точка зрения — 2:2 core parallel with 'worldview' as spelling variant of 'world view' and 'outlook' an extra English gloss; no sense reorder."
+ },
+ {
+  "line": 5120,
+  "verdict": "PATCH",
+  "ru": "шкаф; комод; чулан",
+  "en": "cupboard; chest of drawers; store-room",
+  "reason": "mru: шкаф cupboard (платяной ~ wardrobe); комод chest of drawers; чулан store-room; larder. en had 4 items for 3 ru senses and 'closet/dresser' matched none by position, so en is re-aligned to the Muller glosses."
+ },
+ {
+  "line": 5127,
+  "verdict": "OK",
+  "reason": "saym: 1. преступность; 2. преступление; mru: злодейство crime, evil deed; men: crime — ru/en 3:3 in order (crime/evil intent/villainy), no contradiction."
+ },
+ {
+  "line": 5131,
+  "verdict": "OK",
+  "reason": "v row, every en sense has 'to '. saym: оборудовать; оснастить; обставлять, убирать; mru: оборудовать equip; обставлять furnish; убирать furnish, adorn — ru items 4-5 ('обставить; убрать') are perfective aspect mates of items 2-3, so the two English glosses cover the primary senses in order; no sense reorder."
+ },
+ {
+  "line": 5134,
+  "verdict": "PATCH",
+  "ru": "привлекающий; увлекающий; замечательный; примечательный; клёвый; модный",
+  "en": "attracting; fascinating; remarkable; notable; funky; fashionable",
+  "reason": "mru: замечательный remarkable; splendid; примечательный notable, remarkable; модный fashionable, fashion. en 'funky' (no Muller gloss) sat against ru 'примечательный', so notable↔примечательный and модный→fashionable restore position-by-position parallelism (6:6)."
+ },
+ {
+  "line": 5136,
+  "verdict": "PATCH",
+  "ru": "дарующий жизнь; живительный; животворный; преданный; жертвующий собой",
+  "en": "giving life; bracing; life-giving; devoted; self-sacrificing",
+  "reason": "saym: 1. живительный; бодрящий; 2. преданный; жертвующий собой; 3. дарующий жизнь. mru: живительный bracing, vivifying; животворный life-giving; преданный devoted. en had 4 items for 5 ru senses ('devoted' facing 'животворный'), so bracing inserted to restore parallel."
+ },
+ {
+  "line": 5137,
+  "verdict": "OK",
+  "reason": "saym: [I] 1. живой, одушевлённый; 2. живое существо; животное; mru: органический organic; men: organic a органический — ru/en 5:5 strictly in order (living/animated/organic/living creature/animal)."
+ },
+ {
+  "line": 5138,
+  "verdict": "REVIEW",
+  "reason": "pos adj but saym lists nouns: 1. заместитель; преемник; 2. наследник (престола); 3. смена; [II] лингв. местоимение. en 'young generation' has no Muller support (mru: смена 1 change 2 shift 3 воен. relief) and makes ru 3 vs en 4 non-parallel; no book-supported clean fix."
+ },
+ {
+  "line": 5143,
+  "verdict": "OK",
+  "reason": "saym: см. ҷузвадон (cross-reference); mru: папка file; портфель portfolio; brief-case; men: portfolio n 1. папка; портфель; folder n скоросшиватель — 2:2 in order, folder/file both render папка."
+ },
+ {
+  "line": 5144,
+  "verdict": "OK",
+  "reason": "saym: 1. помешанный, подверженный умопомешательству, сумасшедший; 2. истерический; 3. истерик; mru: помешанный mad; сумасшедший madman, lunatic; men: crazy = помешанный; hysterical = истерический — ru/en 5:5 in order."
+ },
+ {
+  "line": 5147,
+  "verdict": "OK",
+  "reason": "saym: 1. ручей; 2. арык; канава; mru: ручей stream; арык aryk, irrigation channel; канава ditch; gutter; men: creek = небольшая река, ручей — 4:5 aligned (brook duplicates ручей, creek closes with речка); no sense reorder."
+ }
+]

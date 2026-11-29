@@ -1,0 +1,116 @@
+[
+ {
+  "line": 795,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: no saym/men for 'дар як'; mru['за'] and mru['на (каждый)'] are truncated fragments with no usable gloss; ru carries 3 items ('в; за; на (каждый)') while en has only 'per', so the parallel pairing can neither be verified nor corrected from the books."
+ },
+ {
+  "line": 930,
+  "verdict": "OK"
+ },
+ {
+  "line": 939,
+  "verdict": "OK"
+ },
+ {
+  "line": 974,
+  "verdict": "OK"
+ },
+ {
+  "line": 976,
+  "verdict": "OK"
+ },
+ {
+  "line": 1041,
+  "verdict": "PATCH",
+  "ru": "нервный; раздражительный; невротический",
+  "en": "nervous; irritable; neurotic",
+  "reason": "mru: нервный nervous; раздражительный irritable; невротический мед. neurotic; saym: «1. нервный… 2. мед. неврастеник». en sense 2 'nerve (anatomy)' has no ru counterpart and no Muller gloss, so it is removed; ru/en are now 3↔3."
+ },
+ {
+  "line": 1085,
+  "verdict": "REVIEW",
+  "reason": "saym: «1. непорочный, безгрешный, невинный, невиновный; 2. безупречный, безукоризненный» — ru#5 is the adverb 'безукоризненно'; en has 6 items vs 5 ru, and 'in good order'/'correct' appear in neither mru (непорочный chaste, immaculate; безгрешный sinless) nor men (blameless a безупречный)."
+ },
+ {
+  "line": 1174,
+  "verdict": "REVIEW",
+  "reason": "ru follows saym «1. зверски, дико, жестоко, свирепо, варварски; 2. дикий…» (5 adv + 1 adj) but en has only 2 adv (brutally, barbarously) + 4 adj, so item order and pos do not pair; mru attests only зверски brutally, bestially, so no full book-supported re-pairing is possible."
+ },
+ {
+  "line": 1200,
+  "verdict": "PATCH",
+  "ru": "скидка; уступка; проход; прохождение",
+  "en": "discount; concession; passage; passing",
+  "reason": "mru: скидка discount; уступка concession; проход 1 passage; saym: «1. прохождение; … 2. уступка; скидка». en had no gloss for ru#2 'уступка', shifting the pair, so 'concession' is restored between discount and passage."
+ },
+ {
+  "line": 1212,
+  "verdict": "OK"
+ },
+ {
+  "line": 1251,
+  "verdict": "OK"
+ },
+ {
+  "line": 1252,
+  "verdict": "OK"
+ },
+ {
+  "line": 1283,
+  "verdict": "OK"
+ },
+ {
+  "line": 1333,
+  "verdict": "PATCH",
+  "ru": "собрание; заседание; беседа",
+  "en": "meeting; gathering; conversation",
+  "reason": "mru: собрание 1 meeting; заседание sitting; meeting; беседа conversation, talk, chat; men: gathering n 2. собрание, сборище. The en item 'gathering for having fun' is not a Muller headword or gloss; the book gloss for ru#2 'собрание' is 'gathering'."
+ },
+ {
+  "line": 1347,
+  "verdict": "OK"
+ },
+ {
+  "line": 1469,
+  "verdict": "OK"
+ },
+ {
+  "line": 1513,
+  "verdict": "REVIEW",
+  "reason": "en has 4 items vs 6 ru and the pairing is shifted (ru#3 'вымоина' now sits against 'washed out by water', which is saym sense 2 'размытый водой, снесённый водой'); mru['место в запруде'] is mis-keyed junk ('место sore (tender) spot'), so no book-supported parallel pair can be built."
+ },
+ {
+  "line": 1519,
+  "verdict": "REVIEW",
+  "reason": "en#4 'hanged' (казнённый через повешение) is not a sense of овеза: men: hanging n 1. вешание; подвешивание; 2. повешение. mru covers only подвесок pendant, подвеска (действие) hanging up, suspension, серьга earring; no mru/men gloss exists for ru#5-6 (подвесной, висячий), so the pair cannot be repaired."
+ },
+ {
+  "line": 1525,
+  "verdict": "OK"
+ },
+ {
+  "line": 1535,
+  "verdict": "OK"
+ },
+ {
+  "line": 1541,
+  "verdict": "OK"
+ },
+ {
+  "line": 1548,
+  "verdict": "OK"
+ },
+ {
+  "line": 1567,
+  "verdict": "OK"
+ },
+ {
+  "line": 1569,
+  "verdict": "OK"
+ },
+ {
+  "line": 1627,
+  "verdict": "OK"
+ }
+]

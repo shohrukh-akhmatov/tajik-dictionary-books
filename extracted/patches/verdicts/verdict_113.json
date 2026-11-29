@@ -1,0 +1,152 @@
+[
+ {
+  "line": 5556,
+  "verdict": "OK",
+  "reason": "saym: см. нурафкан 2; mru: прожектор searchlight; tg is the Russian loan прожектор and 'spotlight' is its standard English equivalent — no defect provable."
+ },
+ {
+  "line": 5566,
+  "verdict": "REVIEW",
+  "reason": "saym: рахна кардан = проделать брешь, прорвать; размыть; нарушить (границу); mru: взламывать break up; open (physical only); 'взламывать (компьютер)/to hack' has no book body — only перехватывать/intercept is attested."
+ },
+ {
+  "line": 5576,
+  "verdict": "OK",
+  "reason": "saym: рӯҳафтода = удручённый; ~ шудан удручаться; mru: угнетать oppress, перен. depress; удручать depress — en 'to depress' covers both ru items."
+ },
+ {
+  "line": 5579,
+  "verdict": "OK",
+  "reason": "saym: сайёр 1. передвижной; выездной; походный; men: portable a портативный, переносный, передвижной; mru: портативный portable."
+ },
+ {
+  "line": 5590,
+  "verdict": "OK",
+  "reason": "saym: см. намоишнома (сценарий); mru: сценарий script; men: scenario n сценарий — both en glosses attested for the single ru sense."
+ },
+ {
+  "line": 5596,
+  "verdict": "OK",
+  "reason": "saym: см. сода 2 (простак); mru: простак simpleton; men: sucker n 3. ам. разг. молокосос, простак — en and ru sense attested."
+ },
+ {
+  "line": 5598,
+  "verdict": "OK",
+  "reason": "saym: 1. чистосердечный, искренний; простодушный; 2. честный, бескорыстный; mru: добродушный good-natured; простодушный simple-hearted; men: sincere a искренний, чистосердечный; честный."
+ },
+ {
+  "line": 5612,
+  "verdict": "OK",
+  "reason": "saym: 1. пропаганда; агитатор; 2. проповедование; mru: пропаганда propaganda; агитация propaganda; реклама advertisement, publicity; men: advocacy n 2. пропаганда — en set matches the ru items."
+ },
+ {
+  "line": 5615,
+  "verdict": "PATCH",
+  "ru": "модернизировать; обновлять; совершенствовать; уточнять",
+  "en": "to modernise; to renew; to perfect; to specify",
+  "reason": "mru: модернизировать modernise; обновлять renew, renovate; совершенствовать perfect, improve; уточнять specify; make smth precise — en had 3 items for 4 ru senses and 'to upgrade; to refine' have no muller body; saym: ~ додан а) совершенствовать, улучшать."
+ },
+ {
+  "line": 5617,
+  "verdict": "REVIEW",
+  "reason": "FH: танзим ~ кардан = приводить в порядок, налаживать; регулировать; составлять (документ); систематизировать — ru 'отрегулировать; настраивать; конфигурировать' go beyond the body; mru: настраивать tune, attune, dispose; en 'to configure; to customise; to customize' has no muller body (4 ru vs 5 en)."
+ },
+ {
+  "line": 5625,
+  "verdict": "REVIEW",
+  "reason": "FH: тағйирот = изменения, перемены; преобразования — ru 'поправка; поворот; перелом; сдвиг' are not in saym; mru: изменение change; поправка amendment; поворот turn; перелом turning-point; сдвиг improvement: the en list is shifted one slot (amendment faces изменение), but ru senses 3-6 lack saym support so no fully book-quoted pair."
+ },
+ {
+  "line": 5627,
+  "verdict": "OK",
+  "reason": "saym: 1. посягательство; 2. вторжение, агрессия; 3. нарушение (границ); mru: агрессия aggression; вторжение invasion; посягательство encroachment; нападение attack, assault."
+ },
+ {
+  "line": 5635,
+  "verdict": "PATCH",
+  "ru": "сияющий; блестящий; лучезарный; ослепительный",
+  "en": "shining; brilliant; radiant; dazzling; bright",
+  "reason": "mru: сияющий shining, beaming; блестящий brilliant; лучезарный radiant; ослепительный dazzling — en had 'radiant' on блестящий and 'brilliant' on лучезарный (swapped); 'bright' matches saym: ясный; офтоби ~ яркое солнце."
+ },
+ {
+  "line": 5638,
+  "verdict": "OK",
+  "reason": "saym: неуклонно, всё более; день ото дня; mru: постоянно constantly; men: constantly adv постоянно; increasingly все больше и больше — ru/en items pair 1:1."
+ },
+ {
+  "line": 5639,
+  "verdict": "OK",
+  "reason": "saym: см. анкабут; mru: паук spider; men: spider n 1. паук; kak: spider."
+ },
+ {
+  "line": 5642,
+  "verdict": "PATCH",
+  "ru": "пища; еда; съестные припасы; добыча; жертва; приманка",
+  "en": "food; meal; foodstuffs; prey; victim; bait",
+  "reason": "en was shifted: 'eatables' (duplicate of foodstuffs) sat on ru 'добыча'. mru: пища food; еда food, meal; добыча prey; жертва victim; приманка bait; men: prey n 1. добыча 2. жертва; saym: 1. пища, еда, съестные припасы; 2. пер. добыча, жертва."
+ },
+ {
+  "line": 5649,
+  "verdict": "OK",
+  "reason": "saym: сценарий фильма; mru: киносценарий scenario, film script; men: scenario n сценарий — 'screenplay' is the same sense as mru's 'film script'."
+ },
+ {
+  "line": 5654,
+  "verdict": "OK",
+  "reason": "saym: сплетник; кляузник; доносчик; mru: сплетник gossip, talebearer; доносчик informer; ябеда slanderer, gossip — en gossip/informer/tattletale cover the same clusters."
+ },
+ {
+  "line": 5655,
+  "verdict": "OK",
+  "reason": "saym: хайрия благотворительный; mru: жертвовать give, перен. sacrifice; men: donate v дарить, жертвовать — en 'to donate (to charity)' matches."
+ },
+ {
+  "line": 5656,
+  "verdict": "OK",
+  "reason": "saym: см. харгӯшбача; mru: зайчик little hare; кролик rabbit — 'bunny' is the standard informal English rendering of a young rabbit; no provable defect."
+ },
+ {
+  "line": 5664,
+  "verdict": "REVIEW",
+  "reason": "FH/osi: хода = жердь; шест; багор; древко — the row's 4th sense 'насест/perch' (mru: насест perch, roost) is not in the book, and mru/men give no English body for древко (men: staff n … древко), so a book-quoted 4th pair cannot be built."
+ },
+ {
+  "line": 5667,
+  "verdict": "PATCH",
+  "ru": "униженный; оскорблённый; презренный; низкий; ничтожный; жалкий",
+  "en": "humiliated; offended; despicable; low; insignificant; miserable",
+  "reason": "ru 6 vs en 5: ru 'ничтожный' had no English gloss. mru: ничтожный insignificant; contemptible; презренный despicable; низкий 1 low; men: miserable a 1. жалкий; saym: 'презренный, низкий, ничтожный, жалкий'."
+ },
+ {
+  "line": 5668,
+  "verdict": "OK",
+  "reason": "saym: хостгорӣ сватовство, сватание; mru: свататься seek her hand in marriage; ухаживать 2. (за женщиной) court; men: woo v ухаживать, свататься."
+ },
+ {
+  "line": 5672,
+  "verdict": "PATCH",
+  "ru": "кровопийца; вампир",
+  "en": "bloodsucker; vampire",
+  "reason": "mru: кровопийца blood-sucker; вампир vampire — the en items were reversed against the ru sense order (farewell to parallel sense order)."
+ },
+ {
+  "line": 5679,
+  "verdict": "OK",
+  "reason": "saym: 1. древесина, лес (строительный); 2. палка; трость; посох; mru: кол stake, post; men: wood n; kak: wood, stick, pole — stake/post are the mru glosses of 'кол'."
+ },
+ {
+  "line": 5706,
+  "verdict": "REVIEW",
+  "reason": "FH: ғуррос задан = рычать, громко урчать; рокотать; грохотать; mru: жужжать buzz; гудеть buzz, hoot; рычать growl — en 'to whir; to whirr' are spelling variants of one unattested word and no muller body attests English for the book's урчать/рокотать/грохотать."
+ },
+ {
+  "line": 5708,
+  "verdict": "OK",
+  "reason": "saym: 1. государство, страна, держава; 2. территория; 3. уст. подвластная страна (область); mru: держава power; государство state; царство kingdom; men: realm n королевство, государство."
+ },
+ {
+  "line": 5710,
+  "verdict": "OK",
+  "reason": "saym: қарз — (ба) ~ додан давать в долг, давать взаймы; mru: одалживать lend — en 'to lend' covers both ru items."
+ }
+]

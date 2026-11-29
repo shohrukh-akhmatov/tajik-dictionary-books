@@ -1,0 +1,138 @@
+[
+ {
+  "line": 4761,
+  "verdict": "REVIEW",
+  "reason": "saym/osi: жалоба; сетование only; ru 'клевета' (mru: клевета slander, calumny) has no book support, but no book gives English for 'сетование', so a parallel ru/en correction cannot be book-quoted."
+ },
+ {
+  "line": 4763,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "журчание воды; шум; звякание; звон",
+  "en": "purling of water; noise; tinkling; ringing",
+  "reason": "mru: шум noise, tumult; звякание tinkling, jingling; звон ringing. en item 2 'jingling' belongs to ru item 3 (звякание), and ru 'шум' (saym: шум, возникающий при быстром течении воды) had no English sense."
+ },
+ {
+  "line": 4774,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "сок; сироп; настой",
+  "en": "juice, sap; syrup; infusion",
+  "reason": "saym: сок; ~и дарахт древесный сок (not 'древесная смола'); mru: сок juice, sap (растений); сироп syrup; настой infusion. Old en 'sap; juice; syrup; resin' mis-paired ru item 2 (сироп→juice) and 'resin' had no book basis."
+ },
+ {
+  "line": 4779,
+  "verdict": "OK"
+ },
+ {
+  "line": 4780,
+  "verdict": "OK"
+ },
+ {
+  "line": 4782,
+  "verdict": "REVIEW",
+  "reason": "pos adv, but ru items 1-4 are adjectives (торопливый; поспешный; проворный; быстрый) while all 6 en items are adverbial; saym: см. шитобкорона (adv+adj). Word-class alignment is not resolvable from the books."
+ },
+ {
+  "line": 4785,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "здравница; больница",
+  "en": "health resort; hospital",
+  "reason": "mru: здравница health resort; больница hospital; men: sanatorium санаторий. ru has 2 senses but en listed 3: 'sanatorium' is санаторий, which is not among the ru senses."
+ },
+ {
+  "line": 4790,
+  "verdict": "OK"
+ },
+ {
+  "line": 4791,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "веселье; радость; ликование",
+  "en": "fun; joy; exaltation",
+  "reason": "mru: веселье fun; радость joy; ликование exaltation. ru has 3 senses but en had 5; 'triumph' has no mru/men gloss for any ru item and 'rejoicing' duplicates веселье (men: rejoicing n веселье)."
+ },
+ {
+  "line": 4798,
+  "verdict": "OK"
+ },
+ {
+  "line": 4807,
+  "verdict": "OK"
+ },
+ {
+  "line": 4808,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "вызывающий сомнение; вызывающий подозрение; сомнительный; подозрительный; маловероятный",
+  "en": "questionable; doubtful; dubious; suspicious; unlikely",
+  "reason": "saym: вызывающий сомнение, вызывающий подозрение, сомнительный; mru: сомнительный doubtful; dubious; подозрительный suspicious; маловероятный improbable. ru carried adverb 'подозрительно' in an adj row (6 ru vs 5 en), duplicating подозрительный."
+ },
+ {
+  "line": 4809,
+  "verdict": "OK"
+ },
+ {
+  "line": 4819,
+  "verdict": "OK"
+ },
+ {
+  "line": 4820,
+  "verdict": "OK"
+ },
+ {
+  "line": 4833,
+  "verdict": "OK"
+ },
+ {
+  "line": 4838,
+  "verdict": "REVIEW",
+  "reason": "ru has 5 items vs 4 en; ru mixes the aspect pair публиковать/опубликовать (mru: both → publish). saym ~ кардан: объявлять, оповещать, провозглашать, анонсировать, рекламировать — no book basis to choose which item to drop."
+ },
+ {
+  "line": 4839,
+  "verdict": "REVIEW",
+  "reason": "saym: уверенность, вера, доверие only; ru 'милость'/'расположение' unsupported. en has 6 items for 5 ru and none for 'расположение' (its mru body is unrelated noise), so parallel order cannot be repaired from the books."
+ },
+ {
+  "line": 4841,
+  "verdict": "OK"
+ },
+ {
+  "line": 4844,
+  "verdict": "OK"
+ },
+ {
+  "line": 4848,
+  "verdict": "OK"
+ },
+ {
+  "line": 4849,
+  "verdict": "OK"
+ },
+ {
+  "line": 4855,
+  "verdict": "OK"
+ },
+ {
+  "line": 4859,
+  "verdict": "OK"
+ },
+ {
+  "line": 4860,
+  "verdict": "OK"
+ },
+ {
+  "line": 4866,
+  "verdict": "OK"
+ },
+ {
+  "line": 4871,
+  "verdict": "OK"
+ },
+ {
+  "line": 4872,
+  "verdict": "OK"
+ }
+]

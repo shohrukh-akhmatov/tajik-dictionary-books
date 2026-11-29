@@ -1,0 +1,145 @@
+[
+ {
+  "line": 2545,
+  "verdict": "REVIEW",
+  "reason": "en item 2 'bringing winning' is ungrammatical and no book field supplies an English rendering of ru 'приносящий выигрыш': mru gives only выигрышный 1 winning 2 advantageous; saym repeats the same Russian definition, so no book-supported corrected pair exists"
+ },
+ {
+  "line": 2589,
+  "verdict": "OK"
+ },
+ {
+  "line": 2620,
+  "verdict": "OK"
+ },
+ {
+  "line": 2654,
+  "verdict": "OK"
+ },
+ {
+  "line": 2661,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "мысль; мнение; предположение",
+  "en": "idea; opinion; supposition",
+  "reason": "mru: предположение supposition, hypothesis — 'suggestion' is not muller's gloss; men: idea — мысль, opinion — мнение; saym: 1. мысль; мнение; суждение; 3. предположение; догадка"
+ },
+ {
+  "line": 2664,
+  "verdict": "OK"
+ },
+ {
+  "line": 2750,
+  "verdict": "OK"
+ },
+ {
+  "line": 2752,
+  "verdict": "OK"
+ },
+ {
+  "line": 2755,
+  "verdict": "OK"
+ },
+ {
+  "line": 2763,
+  "verdict": "OK"
+ },
+ {
+  "line": 2769,
+  "verdict": "OK"
+ },
+ {
+  "line": 2808,
+  "verdict": "OK"
+ },
+ {
+  "line": 2872,
+  "verdict": "OK"
+ },
+ {
+  "line": 2882,
+  "verdict": "OK"
+ },
+ {
+  "line": 2900,
+  "verdict": "OK"
+ },
+ {
+  "line": 2915,
+  "verdict": "OK"
+ },
+ {
+  "line": 2916,
+  "verdict": "OK"
+ },
+ {
+  "line": 2926,
+  "verdict": "OK"
+ },
+ {
+  "line": 2938,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "вынужденный; насильственный; вынужденно; поневоле; насильно; через силу",
+  "en": "forced; forcible; involuntarily; willy-nilly; by force; through force",
+  "reason": "mru: вынужденный forced; насильственный forcible; forced; поневоле willy-nilly; насильно by force; saym: 2. вынужденно, поневоле; насильно. en had 5 items for 6 ru senses: 'violent' is not muller's gloss and by-force/through-force fell on the wrong senses"
+ },
+ {
+  "line": 2954,
+  "verdict": "OK"
+ },
+ {
+  "line": 2962,
+  "verdict": "OK"
+ },
+ {
+  "line": 3061,
+  "verdict": "REVIEW",
+  "reason": "en pairing shifted: mru has no body for утечка or усушка (mru: уменьшение decrease, убыль diminution, падение fall), so 'drain'/'leak' sit on uncertain senses; усушка would need 'shrinkage', which no book field attests"
+ },
+ {
+  "line": 3076,
+  "verdict": "OK"
+ },
+ {
+  "line": 3097,
+  "verdict": "OK"
+ },
+ {
+  "line": 3102,
+  "verdict": "OK"
+ },
+ {
+  "line": 3118,
+  "verdict": "OK"
+ },
+ {
+  "line": 3152,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "уменьшать; убавлять; умалить; уменьшаться; убавляться; худеть",
+  "en": "to reduce; to diminish; to belittle; to decrease; to become smaller; to lose weight",
+  "reason": "mru: убавлять diminish; reduce; уменьшаться diminish, decrease; убавляться become smaller, fall; saym: 3. худеть, терять (в весе). 'to lose weight' (худеть) sat on убавляться and 'to melt' had no ru sense"
+ },
+ {
+  "line": 3194,
+  "verdict": "OK"
+ },
+ {
+  "line": 3224,
+  "verdict": "OK"
+ },
+ {
+  "line": 3258,
+  "verdict": "REVIEW",
+  "reason": "sense order rotated: 'harmonious' sits on размеренный (mru: гармоничный harmonious), 'well-composed' on гармоничный, 'proportional' on стройный (mru: стройный slender, slim), 'symmetrical' on no ru item (saym: 2. пропорциональный, симметричный); corrected pair needs a synonym mru does not give"
+ },
+ {
+  "line": 3295,
+  "verdict": "OK"
+ },
+ {
+  "line": 3334,
+  "verdict": "OK"
+ }
+]

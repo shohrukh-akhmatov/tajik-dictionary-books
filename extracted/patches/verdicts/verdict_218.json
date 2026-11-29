@@ -1,0 +1,144 @@
+[
+{
+"line": 1640,
+"verdict": "REVIEW",
+"reason": "no_evidence for the English item: saym: межа; ~ кашидан межевать, проводить межу. mru has no 'межа' headword and the embedded men has no 'boundary entry', so en 'boundary path' cannot be verified; 'path' is not part of the book gloss."
+},
+{
+"line": 1643,
+"verdict": "OK"
+},
+{
+"line": 1657,
+"verdict": "OK"
+},
+{
+"line": 1658,
+"verdict": "OK"
+},
+{
+"line": 1663,
+"verdict": "OK"
+},
+{
+"line": 1730,
+"verdict": "OK"
+},
+{
+"line": 1735,
+"verdict": "OK"
+},
+{
+"line": 1780,
+"verdict": "OK"
+},
+{
+"line": 1832,
+"verdict": "OK"
+},
+{
+"line": 1848,
+"verdict": "PATCH",
+"pos": "n",
+"ru": "хитрец; обманщик; плут; интриган; лукавый; хитрый",
+"en": "cunning person; knave; cheat; intriguer; sly; cunning",
+"reason": "mru: плут cheat; интриган intriguer, schemer; лукавый sly, cunning; хитрец a sly/cunning one. en items 3-5 are shifted one sense early (intriguer sits on плут, sly on интриган), so плут has no counterpart; 'insidious' duplicates 'cunning'. saym: 1. хитрец, обманщик, плут, интриган; 2. хитрый, лукавый."
+},
+{
+"line": 1862,
+"verdict": "OK"
+},
+{
+"line": 1888,
+"verdict": "OK"
+},
+{
+"line": 1993,
+"verdict": "PATCH",
+"pos": "n",
+"ru": "технология",
+"en": "technology",
+"reason": "saym: технология (single gloss); osi: технология; mru: технология technology. The ru item 'техника' has no support in the Tajik book body, and mru glosses техника as 'technolodgy', i.e. the same technology sense, not a separate meaning of технология."
+},
+{
+"line": 2024,
+"verdict": "OK"
+},
+{
+"line": 2041,
+"verdict": "PATCH",
+"pos": "n",
+"ru": "передник; фартук",
+"en": "apron; pinafore",
+"reason": "saym: передник, фартук; osi: передник, фартук; mru: передник apron, фартук apron; men: pinafore n передник (особ. детский), фартук. The trailing ru item 'повязываемый при сборе хлопка' is a definition fragment with no book support and no English counterpart."
+},
+{
+"line": 2052,
+"verdict": "OK"
+},
+{
+"line": 2185,
+"verdict": "OK"
+},
+{
+"line": 2194,
+"verdict": "OK"
+},
+{
+"line": 2231,
+"verdict": "OK"
+},
+{
+"line": 2254,
+"verdict": "OK"
+},
+{
+"line": 2264,
+"verdict": "OK"
+},
+{
+"line": 2275,
+"verdict": "OK"
+},
+{
+"line": 2307,
+"verdict": "OK"
+},
+{
+"line": 2338,
+"verdict": "OK"
+},
+{
+"line": 2346,
+"verdict": "OK"
+},
+{
+"line": 2356,
+"verdict": "OK"
+},
+{
+"line": 2428,
+"verdict": "OK"
+},
+{
+"line": 2455,
+"verdict": "OK"
+},
+{
+"line": 2483,
+"verdict": "REVIEW",
+"reason": "ru/en parallel breaks from item 2: mru: рассудительный sober-minded; reasonable, толковый clear; intelligent, осмысленный intelligent, sensible, содержательный solid, rich; men: informative renders содержательный (~ book = содержательная книга). 'knowledgeable'/'knowledgeably' are unattested and no book-backed 1:1 pair can be built."
+},
+{
+"line": 2492,
+"verdict": "OK"
+},
+{
+"line": 2502,
+"verdict": "OK"
+},
+{
+"line": 2514,
+"verdict": "OK"
+}
+]

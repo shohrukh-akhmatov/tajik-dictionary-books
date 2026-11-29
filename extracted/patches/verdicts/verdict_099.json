@@ -1,0 +1,140 @@
+[
+ {
+  "line": 4237,
+  "verdict": "OK",
+  "reason": "saym: султан, правитель; король — primary sense «султан» first; mru: султан sultan, царь tsar/king, монарх monarch — ru/en parallel 4:4, monarch synonyms all attested."
+ },
+ {
+  "line": 4240,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "миролюбивый; мирный",
+  "en": "peace-loving; peaceful",
+  "reason": "saym: 1. миролюбивый, мирный; 2. сторонник мира — «смирный» is absent from the body; mru: смирный quiet; men: meek = кроткий, смиренный, not смирный, so en «meek» contradicts the selected ru sense."
+ },
+ {
+  "line": 4242,
+  "verdict": "OK",
+  "reason": "saym: живописец; художник; портретист; mru: живописец painter, портретист portraitist, фотограф photographer — ru/en parallel 3:3, «фотограф» modern sense attested by muller for the Russian item."
+ },
+ {
+  "line": 4244,
+  "verdict": "OK",
+  "reason": "saym: ягодица, зад; mru: ягодица buttock, зад back/rear part/posterior, седалище seat; men: buttock = ягодица — ru/en parallel 3:3, informal en «butt» renders зад/posterior."
+ },
+ {
+  "line": 4253,
+  "verdict": "OK",
+  "reason": "saym: 1. красноречивый; 2. литератор; писатель; поэт; mru: литератор man of letters, поэт poet — en 5 synonyms cover the same four-sense cluster (orator / literary person / poet)."
+ },
+ {
+  "line": 4255,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: saym: см. суханороӣ — cross-reference only, no body senses; ru item «умение красиво; увлекательно говорить» is split by the separator (4 ru vs 3 en), so no proven pair is possible."
+ },
+ {
+  "line": 4256,
+  "verdict": "OK",
+  "reason": "saym: сплетник; доносчик; mru: сплетник gossip/talebearer, доносчик informer, клеветник slanderer; men: informer = доносчик — ru/en parallel 4:4, extra ru synonyms book-attested for the Russian items."
+ },
+ {
+  "line": 4259,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: saym: см. сӯрох — cross-reference only; ru has 5 items (отверстие; дыра; щель; пробоина; нора) against 4 en items, and «пробоина»/«нора» have no muller body in the chunk."
+ },
+ {
+  "line": 4260,
+  "verdict": "OK",
+  "reason": "saym: 1. отношение; касательство; 2. принадлежность; 3. привязанность; mru: касательство connection, принадлежность belonging/membership, зависимость dependence; men: attitude = отношение — 6 en synonyms span the 4 ru items."
+ },
+ {
+  "line": 4267,
+  "verdict": "OK",
+  "reason": "saym: ~ кардан: пропагандировать; агитировать; кн. проповедовать; mru: рекламировать advertise; men: advertise ... рекламировать — ru/en 1:1 and verb form «to advertise» is correct."
+ },
+ {
+  "line": 4269,
+  "verdict": "REVIEW",
+  "reason": "ru has 4 senses but en only 3: saym: 3. сердцевина бамбука (употребляемая как медицинское средство) is untranslated, and the mru body for «белая глина» is a medical idiom, so no book-supported English can be supplied."
+ },
+ {
+  "line": 4275,
+  "verdict": "OK",
+  "reason": "saym: 1. рекомендация; аттестация; 2. препоручение; завещание; kak: recommendation, advice; mru: рекомендация recommendation, совет advice, аттестация attestation — en synonyms cover the ru cluster (5:6)."
+ },
+ {
+  "line": 4281,
+  "verdict": "REVIEW",
+  "reason": "ru 4 vs en 6: mru gives подготовка preparation, готовность readiness, приготовление preparation; «training»/«making»/«dues» have no support for this headword (saym: 1. см. омодагӣ; 2. приготовление, сборы), so no proven 1:1 pair."
+ },
+ {
+  "line": 4284,
+  "verdict": "OK",
+  "reason": "saym: толкать; встряхивать, трясти, колебать; mru: толкать push, колебать shake, встряхивать shake up; men: push = толкать — en 4 items cover the ru 6 (свить/толкнуть are aspect partners of the same glosses)."
+ },
+ {
+  "line": 4289,
+  "verdict": "OK",
+  "reason": "saym: 1. уничтожение, истребление; гибель; 2. утрата, потеря, ущерб; mru: уничтожение/истребление destruction, гибель ruin; men: extermination = уничтожение, истребление — ru/en parallel 6:6."
+ },
+ {
+  "line": 4290,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "старания; попытки; поиски; хлопоты; беспокойство; борьба",
+  "en": "efforts; attempts; searches; trouble; anxiety; fighting",
+  "reason": "mru: хлопоты bustle; care, trouble — en «chores» (household jobs) is unsupported; saym: 1. старания; попытки; 2. хлопоты, суета, беспокойство; mru поиски search, беспокойство anxiety keep positions 1-2 and 5."
+ },
+ {
+  "line": 4296,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: saym: см. тамоюл (osi same) — cross-reference only; ru 5 items vs en 6 (slope; inclination; mood; gradient; focus; tendency) cannot be verified against any body."
+ },
+ {
+  "line": 4299,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: saym: см. бинанда 2 (osi same) — cross-reference only; ru 4 items vs en 5, and en «audience» is a collective noun not found in the mru body for зритель (spectator; onlooker)."
+ },
+ {
+  "line": 4300,
+  "verdict": "OK",
+  "reason": "saym: ствол; ~и дарахт ствол дерева; mru: ствол (дерева) trunk, стебель stem, остов skeleton/frame; men: torso = туловище — en 5 items cover the ru 6 (корпус is a synonym of тело/остов)."
+ },
+ {
+  "line": 4301,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "передышка; перерыв; интервал; перемена; тайм-аут",
+  "en": "respite; break; interval; recess; time-out",
+  "reason": "ru has 5 senses, en had 6 because «time-out; timeout» duplicated the same sense; mru: передышка respite, перерыв interval/break, интервал interval; saym: 2. передышка; перерыв; перемена."
+ },
+ {
+  "line": 4304,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "недальновидность; ограниченность; скупость; жадность; зависть; завистливость",
+  "en": "short-sightedness; narrowness; avarice; greed; jealousy; envy",
+  "reason": "mru: недальновидность lack of foresight, short-sightedness; men: avarice = скупость, жадность, greed = жадность; saym: 1. недальновидность, ограниченность — en «non-wisdom» is not an attested English gloss."
+ },
+ {
+  "line": 4306,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "здоровье; здравоохранение",
+  "en": "health; healthcare",
+  "reason": "saym: здоровье; mru: здоровье health, здравоохранение care of public health — en listed 3 items (healthcare; health care) for 2 ru senses, duplicating the second sense."
+ },
+ {
+  "line": 4307,
+  "verdict": "OK",
+  "reason": "saym: 1. вить, свивать; прясть; тянуть; mru: вить twist, свивать twist/weave/wind, прясть spin — en 5 items cover ru 6 (свить/спрясть are aspect partners), and «to weave» renders свивать."
+ },
+ {
+  "line": 4313,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "танхо; наличные деньги; богатство; состояние; жалованье",
+  "en": "tankho; cash; wealth; fortune; salary",
+  "reason": "saym: 1. наличные деньги; богатство; состояние; 2. жалованье, вознаграждение; 3. ист. танхо; ru «лен» has no Farhangi support (mru лен flax is unrelated), and en «salary» had no ru counterpart (position 6 «состояние» = fortune, mru состояние fortune)."
+ }
+]

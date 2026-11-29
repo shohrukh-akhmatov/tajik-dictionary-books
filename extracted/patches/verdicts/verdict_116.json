@@ -1,0 +1,118 @@
+[
+ {
+  "line": 5908,
+  "verdict": "OK"
+ },
+ {
+  "line": 5909,
+  "verdict": "REVIEW",
+  "reason": "saym: см. ибораоро — ИБОРАОРО 1. красноречивый; высокопарный; 2. мастер слова; мастер пера. Chunk replaces the book's 'высокопарный' with 'живой; выразительный (о языке)' (mru only translates those words), and ru 5 / en 4 leaves 'мастер пера' with no English item; no mru/men body for 'высокопарный' to build an exact pair."
+ },
+ {
+  "line": 5910,
+  "verdict": "OK"
+ },
+ {
+  "line": 5912,
+  "verdict": "OK"
+ },
+ {
+  "line": 5913,
+  "verdict": "OK"
+ },
+ {
+  "line": 5919,
+  "verdict": "OK"
+ },
+ {
+  "line": 5921,
+  "verdict": "OK"
+ },
+ {
+  "line": 5922,
+  "verdict": "OK"
+ },
+ {
+  "line": 5925,
+  "verdict": "OK"
+ },
+ {
+  "line": 5926,
+  "verdict": "OK"
+ },
+ {
+  "line": 5934,
+  "verdict": "OK"
+ },
+ {
+  "line": 5937,
+  "verdict": "OK"
+ },
+ {
+  "line": 5938,
+  "verdict": "OK"
+ },
+ {
+  "line": 5939,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "занятый; имеющий дело (с кем-л., чем-л.)",
+  "en": "busy; dealing with (someone, something)",
+  "reason": "saym: КОРДОР 1. занятый чем-л.; 2. имеющий дело, отношение к кому-л., чему-л. — there is no 'управляющий' sense (mru управляющий manager only translates that added ru word). Old en split at the ';' inside 'dealing with someone; something', giving 4 en items against 2 ru."
+ },
+ {
+  "line": 5940,
+  "verdict": "REVIEW",
+  "reason": "saym: КОШКИ союз если, если бы. ru 3 / en 4 does not pair: 'добро' is an orphan fragment (of 'добро бы') with no English item, while 'oh if only; would that; if only' repeat one sense; mru 'хоть бы' body shows only хоть союз/частица, so a book-exact pair cannot be pinned down."
+ },
+ {
+  "line": 5941,
+  "verdict": "OK"
+ },
+ {
+  "line": 5943,
+  "verdict": "REVIEW",
+  "reason": "saym: КУЛӮЛА 1. ком, комок; пачка; 2. шар. en 'ball (of thread)' translates the non-book ru item 'клубок' (mru клубок ball), so the book's sense 'шар' has no English item at all; ru 4 / en 3 with pairwise misalignment."
+ },
+ {
+  "line": 5945,
+  "verdict": "OK"
+ },
+ {
+  "line": 5947,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "красноречивый; откровенный; прямой",
+  "en": "eloquent; frank; direct",
+  "reason": "saym: КУШОДАЗАБОН 1. красноречивый; 2. откровенный, прямой — exactly three adjectives. The trailing 'не умеющий хранить тайну' is an explanatory paraphrase with no book sense and no English counterpart (ru 4 / en 3); mru откровенный frank, men eloquent красноречивый."
+ },
+ {
+  "line": 5949,
+  "verdict": "OK"
+ },
+ {
+  "line": 5953,
+  "verdict": "REVIEW",
+  "reason": "saym: КӯҲПАЙКАР 1. см. кӯҳвор; 2. великан → КӮҲВОР 1. подобный горе, как гора, словно гора; 2. громадный, мощный, высокий. en is shifted by one: ru 'словно гора' has no English item ('strong as a mountain' pairs with 'крепкий как гора'), and en 'great' is unattested (mru громадный enormous; огромный huge, immense; грандиозный grand, grandiose)."
+ },
+ {
+  "line": 5954,
+  "verdict": "OK"
+ },
+ {
+  "line": 5955,
+  "verdict": "OK"
+ },
+ {
+  "line": 5962,
+  "verdict": "OK"
+ },
+ {
+  "line": 5963,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "оказывание помощи; поддержка",
+  "en": "rendering aid; support",
+  "reason": "saym: МАДАДРАСОНӢ оказывание помощи; поддержка. Old ru 'оказывание помощи; поддержки; …' was a flat ';'-split of one book gloss, leaving the dangling genitive 'поддержки'; 'подкрепление' has no saym sense (mru подкрепление воен. reinforcement only translates that Russian word)."
+ }
+]

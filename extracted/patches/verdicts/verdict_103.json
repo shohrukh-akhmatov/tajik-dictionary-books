@@ -1,0 +1,134 @@
+[
+ {
+  "line": 4560,
+  "verdict": "OK"
+ },
+ {
+  "line": 4561,
+  "verdict": "REVIEW",
+  "reason": "en has 5 items for 4 ru: 'pastry' is not a gloss of тесто (men: pastry = кондитерские изделия (пирожные, печенье), not dough) and 'sodden' conflicts with mru: сырой 1 (влажный) damp 2 (невареный) raw; saym's entry has only two sense groups (тесто; недопечённый, сырой), so the intended ru↔en cut for 'квашня'/'сырой' cannot be decided from the pack."
+ },
+ {
+  "line": 4568,
+  "verdict": "OK"
+ },
+ {
+  "line": 4571,
+  "verdict": "OK"
+ },
+ {
+  "line": 4577,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "письмоносец; курьер; связной; почтальон",
+  "en": "postman, letter carrier; courier, messenger; liaison; postman",
+  "reason": "en carried 6 items for 4 ru, and 'orderly' appears in no body. mru: письмоносец postman; амер. letter carrier; курьер courier; messenger; связной liaison; men: postman = почтальон. Restored 1:1 order (4:4) from those attested glosses."
+ },
+ {
+  "line": 4580,
+  "verdict": "OK"
+ },
+ {
+  "line": 4581,
+  "verdict": "OK"
+ },
+ {
+  "line": 4587,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "прут; прутик; веточка; лоза; хлыст; розга",
+  "en": "twig; small twig; sprig; withe; switch; rod",
+  "reason": "en had 4 items for 6 ru and the order contradicted the bodies (ru 'прутик' was paired with 'whip' although mru: прутик thin / short switch, small twig). mru: прут (ветка) twig; (хлыст) switch; веточка twig, sprig, shoot; men: withe = ивовый прут, лоза; rod = прут; порка розгами. Realigned 6:6."
+ },
+ {
+  "line": 4588,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "ум; разум; рассудок; мудрость",
+  "en": "mind; intelligence; reason; wisdom",
+  "reason": "en had 3 items for 4 ru: 'sense' appears in no body, and 'wisdom' was paired with ru 'рассудок' although men: wisdom = мудрость and mru: рассудок reason. mru: ум mind, intellect; разум mind, intelligence; men wisdom мудрость. Restored 1:1 order."
+ },
+ {
+  "line": 4591,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "палатка; шатёр",
+  "en": "tent; marquee",
+  "reason": "ru 'ореол' / en 'halo' is not a sense of хиргоҳ: the embedded saym and osi bodies give only 'палатка, шатёр' (with ~ задан / дар ~ нишастан examples), so the halo sense has no Tajik support; mru: палатка tent; men: marquee = большая палатка, шатёр. Trimmed the unsupported third sense."
+ },
+ {
+  "line": 4599,
+  "verdict": "REVIEW",
+  "reason": "en has only 2 items for 5 ru (спать; уснуть; полечь; улечься; дремать). mru: уснуть fall asleep; улечься см. укладываться (no English); no pack body glosses полечь or дремать, so a book-attested parallel list cannot be produced."
+ },
+ {
+  "line": 4603,
+  "verdict": "OK"
+ },
+ {
+  "line": 4606,
+  "verdict": "OK"
+ },
+ {
+  "line": 4616,
+  "verdict": "OK"
+ },
+ {
+  "line": 4622,
+  "verdict": "OK"
+ },
+ {
+  "line": 4626,
+  "verdict": "OK"
+ },
+ {
+  "line": 4637,
+  "verdict": "OK"
+ },
+ {
+  "line": 4645,
+  "verdict": "OK"
+ },
+ {
+  "line": 4649,
+  "verdict": "REVIEW",
+  "reason": "en has 2 items for 4 ru (спать; лежать; лечь; полежать). mru: лечь см. ложиться (no English); no body in the pack glosses полежать, and men 'to lie' covers only лежать, so the 'лечь/полежать' items have no verifiable English counterpart."
+ },
+ {
+  "line": 4650,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "статный; стройный; хорошо сложенный; складный",
+  "en": "stately; slender, slim; well-built; well-made",
+  "reason": "en had 3 items for 4 ru and ru 'статный' was paired with 'slender', although mru gives статный stately (стройный = slender, slim; 'складный' = well-knit, wellmade had no English). men: well-built = крепкий; хорошо сложенный. Realigned 4:4."
+ },
+ {
+  "line": 4651,
+  "verdict": "OK"
+ },
+ {
+  "line": 4652,
+  "verdict": "OK"
+ },
+ {
+  "line": 4654,
+  "verdict": "REVIEW",
+  "reason": "en item 4 'intelligence' pairs with ru 'понятливость' but mru gives понятливость comprehension (intelligence = ум, ru item 6), so items 4-6 are cross-paired; ru item 5 'хорошие способности' has no mru/men body, so a fully attested realignment is not decidable."
+ },
+ {
+  "line": 4656,
+  "verdict": "OK"
+ },
+ {
+  "line": 4661,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "сообразительность; понятливость; проницательность",
+  "en": "quick wit; comprehension; perspicacity",
+  "reason": "en had 4 items for 3 ru: 'insight' duplicates ru 'проницательность' (mru: perspicacity, insight, acumen) and 'intelligence' was paired with 'понятливость' although mru gives понятливость comprehension (intelligence = ум). mru: сообразительность quick wits, quickness of wit, quick-wittedness. Realigned 3:3."
+ },
+ {
+  "line": 4662,
+  "verdict": "OK"
+ }
+]

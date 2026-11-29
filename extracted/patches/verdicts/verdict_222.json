@@ -1,0 +1,154 @@
+[
+ {
+  "line": 5076,
+  "verdict": "OK"
+ },
+ {
+  "line": 5082,
+  "verdict": "OK"
+ },
+ {
+  "line": 5104,
+  "verdict": "OK"
+ },
+ {
+  "line": 5110,
+  "verdict": "OK"
+ },
+ {
+  "line": 5132,
+  "verdict": "OK"
+ },
+ {
+  "line": 5145,
+  "verdict": "OK"
+ },
+ {
+  "line": 5146,
+  "verdict": "OK"
+ },
+ {
+  "line": 5176,
+  "verdict": "OK"
+ },
+ {
+  "line": 5370,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "сначала; изначально",
+  "en": "at first; initially",
+  "reason": "mru: «сначала at first» — the en list is inverted: ru item 1 «сначала» is en item 2. Corrected pair keeps both book senses in parallel order (сначала=at first, изначально=initially)."
+ },
+ {
+  "line": 5404,
+  "verdict": "OK"
+ },
+ {
+  "line": 5446,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "логотип; эмблема",
+  "en": "logo; emblem",
+  "reason": "mru: «логотип logo, logotype» and «эмблема emblem». ru item 2 «эмблема» had no English at all (en was only «logo»), so the second sense was lost."
+ },
+ {
+  "line": 5474,
+  "verdict": "REVIEW",
+  "reason": "saym: «~ задан моргать, мигать» — only blink senses; ru «вздремнуть» and en «to nap; to doze» are unsupported, and pairing is broken (ru item 2 «моргать» sits opposite en «to doze»; mru: моргать blink, wink). No book English for «вздремнуть»."
+ },
+ {
+  "line": 5503,
+  "verdict": "OK"
+ },
+ {
+  "line": 5524,
+  "verdict": "OK"
+ },
+ {
+  "line": 5536,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "ступня (верблюда); носок; чулок",
+  "en": "foot (of a camel); sock; stocking",
+  "reason": "mru: «чулок stocking», «носок 1 (сапога, чулка) toe 2 sock». ru item 3 «чулок» was dropped from en; stocking restores it in parallel position."
+ },
+ {
+  "line": 5547,
+  "verdict": "OK"
+ },
+ {
+  "line": 5603,
+  "verdict": "OK"
+ },
+ {
+  "line": 5608,
+  "verdict": "OK"
+ },
+ {
+  "line": 5630,
+  "verdict": "OK"
+ },
+ {
+  "line": 5640,
+  "verdict": "OK"
+ },
+ {
+  "line": 5685,
+  "verdict": "OK"
+ },
+ {
+  "line": 5689,
+  "verdict": "OK"
+ },
+ {
+  "line": 5696,
+  "verdict": "OK"
+ },
+ {
+  "line": 5736,
+  "verdict": "OK"
+ },
+ {
+  "line": 5751,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "стирка; бельё (для стирки)",
+  "en": "washing; laundry",
+  "reason": "mru: «стирка (белья) washing»; men: «laundry 1. прачечная; 2. бельё для стирки». en order was inverted: ru item 1 «стирка» is washing, not laundry."
+ },
+ {
+  "line": 5763,
+  "verdict": "OK"
+ },
+ {
+  "line": 5786,
+  "verdict": "REVIEW",
+  "reason": "saym: «1. высокий; высоченный; 2. расположенный на возвышенности (о доме, саде и т. п.)». ru items 2–3 «с высокими стенами; с высоким потолком» are not in the book, and real sense 2 (on elevated ground) is missing; mru empty, so no English evidence for a corrected pair."
+ },
+ {
+  "line": 5818,
+  "verdict": "OK"
+ },
+ {
+  "line": 5835,
+  "verdict": "OK"
+ },
+ {
+  "line": 5872,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "подарок; гостинец",
+  "en": "present; gift",
+  "reason": "saym: «1. подарок, гостинец» (no «обычай»); mru: «подарок present, gift», «гостинец разг. present». ru item 3 «обычая» is ungrammatical and unsupported, and en «custom» rests on nothing in the books."
+ },
+ {
+  "line": 5894,
+  "verdict": "REVIEW",
+  "reason": "ru has 5 senses, en 4: «мастерство» has no English counterpart. saym: «1. могущество, сила; 2. умение, мастерство, превосходство»; mru has no «мастерство» entry (only могущество might, power; сила; умение skill) and men supports only «superiority». Cannot rebuild the pair from book evidence."
+ },
+ {
+  "line": 5911,
+  "verdict": "REVIEW",
+  "reason": "saym gives only «[I] мн. от азм II / [II] мн. от азим» — no Russian gloss; ru «великие; огромные» (adjective forms) under pos «n» is unverifiable. mru and men contain no «изом» entry."
+ }
+]

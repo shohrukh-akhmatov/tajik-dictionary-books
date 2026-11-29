@@ -1,0 +1,140 @@
+[
+ {
+  "line": 4050,
+  "verdict": "OK",
+  "reason": "saym: произрастать, всходить, прорастать; mru: расти grow, произрастать grow, sprout, всходить (о семенах) sprout; men: germinate прорастать — en 'to grow; to sprout (of sown seeds); to germinate' covers the 4 ru glosses (расти/произрастать share 'to grow')."
+ },
+ {
+  "line": 4053,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "покрышка; покрывало; покрытый; закрытый; укрытый; замаскированный",
+  "en": "covering; veil; covered; closed; sheltered; disguised",
+  "reason": "mru: покрышка cover(ing); покрывало shawl, veil; покрытый covered; закрыт|ый closed; укрытие cover, shelter; маскировать disguise. Old en 'tire' (=шина) is not покрышка, and 'sheltered; disguised; shaded' sat on the wrong Russian items — each en sense realigned to its ru item."
+ },
+ {
+  "line": 4054,
+  "verdict": "OK",
+  "reason": "saym: сновидение, грёза, видение; mru: сон sleep; dream (сновидение), сновидение dream; men: daydream грезы, мечты — dream/daydream render сон, сновидение, грёза."
+ },
+ {
+  "line": 4055,
+  "verdict": "OK",
+  "reason": "saym: вдохновение, одухотворённость; воодушевление, пафос; mru: вдохновение inspiration, воодушевление enthusiasm, пафос inspiration, enthusiasm; men: spirituality одухотворенность — every ru item has an en counterpart (подъём духа -> flow of spirits)."
+ },
+ {
+  "line": 4060,
+  "verdict": "OK",
+  "reason": "saym: вопрос (аломати ~ грам. вопросительный знак); mru: вопрос question, query; запрос inquiry; men: query n 1. вопрос — 'query' renders вопрос per mru, so question; query is sound."
+ },
+ {
+  "line": 4062,
+  "verdict": "REVIEW",
+  "reason": "saym: САВОРӢ верховой (о животном); аспи ~ верховая лошадь — the book confirms only that sense, while ru adds 'пассажирский; предназначенный для перевозки людей'. en 'saddle (about an animal)' is the noun, not верховой (mru: верховой1 ~ая езда horse-riding; the index returned only верховой2 up-river), and 'for public conveyance' has no mru/men headword."
+ },
+ {
+  "line": 4065,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. толчок, удар; 2. столкновение; авария; крушение; mru: толчок push; столкновение collision; крушение accident, wreck; катастрофа catastrophe. ru 'катастрофа' is absent from saym and en item 5 'collapse disaster' is an ungrammatical merge; both 'catastrophe' and 'collapse, disaster' are defensible corrections, so REVIEW."
+ },
+ {
+  "line": 4074,
+  "verdict": "OK",
+  "reason": "saym: 1. остановка; замедление; заминка; 2. апоплексический удар; обморок; mru: остановка stop, замедление slowing down, заминка hitch; men: apoplexy удар, numbness 1. оцепенение — six ru senses, six aligned en senses."
+ },
+ {
+  "line": 4076,
+  "verdict": "OK",
+  "reason": "saym: 1. ясный, красноречивый, выразительный; плавный (о речи); mru: ясный clear, выразительный expressive, связный connected, coherent — en clear/expressive/connected/smooth are parallel to the four ru items."
+ },
+ {
+  "line": 4077,
+  "verdict": "OK",
+  "reason": "saym: ясность, гладкость, плавность (речи, стихотворения); mru: ясность clarity, выразительность expressiveness, плавность smoothness; men: clarity 2. ясность — 3:3 parallel."
+ },
+ {
+  "line": 4079,
+  "verdict": "OK",
+  "reason": "saym: прохладный, нежаркий; свежий; ... имрӯз ҳаво ~ аст сегодня прохладно, сегодня свежо; mru: прохладный cool, свежий fresh, зябкий sensitive to cold, chilly — en cool/fresh/chilly cover the ru forms (свежо is the adverbial of свежий)."
+ },
+ {
+  "line": 4083,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "плодоносящий, плодоносный; плодотворный; производительный; эффективный; приносящий пользу",
+  "en": "fruit-bearing; fruitful; productive; effective; beneficial",
+  "reason": "saym: САМАРАБАХШ дающий результаты, результативный, плодотворный, эффективный; mru: плодоносный fruit( bearing); плодотворный fruitful; производительный productive; эффективный effective. Old en 'donating fruitage of something' is ungrammatical, 'fructiferous' is unattested, and there were 6 en items for 5 ru senses."
+ },
+ {
+  "line": 4085,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "дата; год; летосчисление",
+  "en": "date; year; chronology",
+  "reason": "saym: САНА год; дата; ~ҳои таърихӣ исторические даты; mru: летосчисление system of chronology, chronology, era. Old en had 4 items for 3 ru senses: 'calendar' has no Russian counterpart in the row and no mru support, so the pair is now 3:3."
+ },
+ {
+  "line": 4095,
+  "verdict": "OK",
+  "reason": "saym: хороший, отличный, отборный; чистый; без примеси; высокой пробы; высокого качества; mru: отборный select, picked, беспримесный unalloyed, pure — six ru items, six parallel en items."
+ },
+ {
+  "line": 4098,
+  "verdict": "OK",
+  "reason": "saym: см. сардор — глава; руководитель; начальник; mru: глава head (о человеке); руководитель leader; предводитель leader; men: leader 1. руководитель — en 'head; leader' collapses the two leader synonyms of ru."
+ },
+ {
+  "line": 4099,
+  "verdict": "REVIEW",
+  "reason": "saym only 'см. сардорӣ' (главенство, предводительство, руководство). mru: главенство supremacy, domination; руководство guidance, leadership; предводительство leadership — no mru/men entry supports 'headship', and 3 ru senses stand against 2 en, so no aligned book-supported pair."
+ },
+ {
+  "line": 4103,
+  "verdict": "OK",
+  "reason": "saym: увлечение, увлечённость; поглощённость; mru: увлечение 1. passion 2. (пыл) enthusiasm; воодушевление enthusiasm; men: inspiration 3. воодушевление — 3:3 parallel (passion/enthusiasm/inspiration)."
+ },
+ {
+  "line": 4106,
+  "verdict": "OK",
+  "reason": "saym: 1. ясный, чёткий, внятный; точный; 2. ясно, чётко, внятно; точно; mru: ясный clear, внятный distinct, точный exact — adjective senses plus the adverbial 'ясно' fit pos adv and the en list."
+ },
+ {
+  "line": 4110,
+  "verdict": "OK",
+  "reason": "saym: капитал; деньги, денежные средства; богатство; mru: капитал capital, актив active members, ~ы фин. assets; men: wealth богатство — capital; cash assets; wealth; asset mirrors the ru items in order."
+ },
+ {
+  "line": 4111,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "судьба, рок; предопределение; доля; жребий",
+  "en": "fate; predestination; share; lot",
+  "reason": "mru: рок fate; men: fate I n 1. рок, судьба, жребий; mru: предопределение predestination; men: share I 1. доля; mru: жребий lot, destiny. Old en put 'predestination' on рок and 'share' on предопределение and left жребий without any English."
+ },
+ {
+  "line": 4112,
+  "verdict": "REVIEW",
+  "reason": "saym only 'см. сурудан' (1. петь; напевать; 2. сочинять стихи, читать стихи); mru: петь sing, напевать hum. en 'to sing' gives no English for напевать (hum), and the ru items пропеть/спеть/напеть are aspect-prefix forms absent from the book, so 5 ru vs 1 en cannot be aligned without deleting ru glosses."
+ },
+ {
+  "line": 4115,
+  "verdict": "OK",
+  "reason": "saym: САРОШПАЗ шефповар; mru: шеф-повар chef, head-cook; men: chef n шеф-повар, главный повар — en 'chef; head cook' is exactly the Muller gloss for the single ru sense."
+ },
+ {
+  "line": 4116,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "спонсировать; покровительствовать",
+  "en": "to sponsor; to patronize",
+  "reason": "saym: САРПАРАСТӢ 4. спонсорство; ~ кардан заботиться, опекать; mru: покровительствовать patronise; men: patronize v 1. покровительствовать; men: sponsor n 5. спонсор. Old en 'to sponsor' had no English for the second Russian sense."
+ },
+ {
+  "line": 4119,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "упорный; стойкий; выносливый; неудачливый; несчастный",
+  "en": "persistent; firm; hardy; unlucky; unfortunate",
+  "reason": "saym: САРСАХТ 1. упорный; стойкий; выносливый; 2. неудачливый, несчастный — sense 1 was missing, and ru 'страдалец' is a noun not in the book (mru: страдалец sufferer). en per mru: упорный persistent; стойкий firm, steady; выносливый hardy; неудачливый unlucky; несчастный unfortunate."
+ }
+]

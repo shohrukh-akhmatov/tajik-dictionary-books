@@ -1,0 +1,23 @@
+[
+  {"line": 3647, "qa_status": "APPROVED"},
+  {"line": 3655, "qa_status": "APPROVED"},
+  {"line": 3665, "qa_status": "APPROVED"},
+  {"line": 3666, "qa_status": "APPROVED"},
+  {"line": 3678, "qa_status": "APPROVED"},
+  {"line": 3699, "qa_status": "REJECTED", "code": "missed_defect",
+   "reason": "OK is not defensible: en ships 6 items for 5 ru, and the lists are shifted. en1 'in a hopeless situation' has no ru counterpart (it renders saym sense 1 'находящийся в безвыходном положении', which is not in ru), so 'helpless' sits on en2 opposite ru1 'беспомощный' (mru: беспомощный helpless), and the trailing 'inevitably' is an adverb duplicating 'inevitable' with no ru slot (mru: неизбежный inevitable; неминуемый inevitable; вынужденный forced; нуждающийся needy)."},
+  {"line": 3701, "qa_status": "APPROVED"},
+  {"line": 3716, "qa_status": "APPROVED"},
+  {"line": 3739, "qa_status": "APPROVED"},
+  {"line": 3758, "qa_status": "APPROVED"},
+  {"line": 3759, "qa_status": "APPROVED"},
+  {"line": 3781, "qa_status": "APPROVED"},
+  {"line": 3790, "qa_status": "APPROVED"},
+  {"line": 3809, "qa_status": "APPROVED"},
+  {"line": 3818, "qa_status": "APPROVED"},
+  {"line": 3836, "qa_status": "APPROVED"},
+  {"line": 3855, "qa_status": "APPROVED"},
+  {"line": 3860, "qa_status": "APPROVED"},
+  {"line": 3866, "qa_status": "APPROVED"},
+  {"line": 3877, "qa_status": "APPROVED"}
+]

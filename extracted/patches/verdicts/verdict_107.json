@@ -1,0 +1,114 @@
+[
+ {
+  "line": 4973,
+  "verdict": "REVIEW",
+  "reason": "saym: '1. способный; даровитый;... 3. достойный; заслуживающий;... 4. разг. скромный'; ru 'восприимчивый' не подтверждён (mru: восприимчивый receptive), а en 'modest' (=скромный) не имеет пары в ru: списки смещены (даровитый->allowing). Правка требует перестройки обоих списков."
+ },
+ {
+  "line": 4974,
+  "verdict": "OK"
+ },
+ {
+  "line": 4983,
+  "verdict": "OK"
+ },
+ {
+  "line": 4990,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "загон для скота",
+  "en": "corral",
+  "reason": "saym: 'загон для скота' — единственный смысл (osi то же); ru 'изгородь' книгой не поддержано, mru даёт лишь 'изгородь fence', а en ставит на его место 'corral' (=загон). ru 2 vs en 3: 'corral/livestock enclosure/pen' — все передают загон, пара к 'изгородь' ошибочна."
+ },
+ {
+  "line": 4992,
+  "verdict": "OK"
+ },
+ {
+  "line": 4995,
+  "verdict": "REVIEW",
+  "reason": "saym body: только 'см. ҳавасангез' (значений нет); ru расщепляет фразу 'вызывающий охоту' на два пункта, mru 'охоту' — обрывок идиомы 'отбить охоту'; en 'will' и 'funny' не подтверждены (mru: занимательный entertaining)."
+ },
+ {
+  "line": 4998,
+  "verdict": "OK"
+ },
+ {
+  "line": 5003,
+  "verdict": "OK"
+ },
+ {
+  "line": 5008,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "удивительный; изумительный",
+  "en": "amazing; marvellous",
+  "reason": "saym: '1. удивительный, изумительный; 2. удивительно, изумительно' — 'недоуменный' в книге отсутствует (mru: недоуменный puzzling, но ни en, ни saym его не дают); ru 3 items vs en 2."
+ },
+ {
+  "line": 5018,
+  "verdict": "OK"
+ },
+ {
+  "line": 5023,
+  "verdict": "OK"
+ },
+ {
+  "line": 5027,
+  "verdict": "OK"
+ },
+ {
+  "line": 5030,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "равный; ровня; товарищ; приятель; супруг, супруга",
+  "en": "equal; peer; comrade; friend; spouse",
+  "reason": "saym: '1. супруг; супруга; ~ шудан стать мужем; стать женой;... 2. кн. равный, ровня' — супруг/супруга один смысл (mru: равный equal, ровня equal, товарищ comrade); ru 6 vs en 5: 'spouse' не покрывает оба пункта."
+ },
+ {
+  "line": 5036,
+  "verdict": "REVIEW",
+  "reason": "pos 'pron' противоречит saym '3. союз также, а также; тоже' (adv/conj); ru 6 items vs en 2 ('either' — не значение ҳамчунин); 'включительно' в saym отсутствует, en 'either' не поддержан mru/men; правка en потребовала бы неподтверждённых книгой переводов."
+ },
+ {
+  "line": 5039,
+  "verdict": "OK"
+ },
+ {
+  "line": 5046,
+  "verdict": "OK"
+ },
+ {
+  "line": 5047,
+  "verdict": "REVIEW",
+  "reason": "saym: 'страх, боязнь; испуг;... опасаться' (без 'ужас'); en 'fright horror' — слитая пара без ';' (ru 6 vs en 3); mru: страх fear, fright, scare, apprehension — однозначная разбивка не выводится."
+ },
+ {
+  "line": 5048,
+  "verdict": "OK"
+ },
+ {
+  "line": 5049,
+  "verdict": "OK"
+ },
+ {
+  "line": 5061,
+  "verdict": "OK"
+ },
+ {
+  "line": 5062,
+  "verdict": "OK"
+ },
+ {
+  "line": 5063,
+  "verdict": "OK"
+ },
+ {
+  "line": 5064,
+  "verdict": "OK"
+ },
+ {
+  "line": 5072,
+  "verdict": "OK"
+ }
+]
