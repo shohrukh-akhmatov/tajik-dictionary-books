@@ -1,0 +1,92 @@
+[
+ {
+  "line": 472,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 753,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 946,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 965,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 1249,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2116,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 2445,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3308,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: ru has 4 items but en only 3, and en item 3 'nobility' is placed against 'отвага' — muller_en_ru nobility = 'благородство, великодушие' while muller_ru_en gives отвага = 'bravery, courage', so 'nobility' belongs to ru 4 'благородство' (which is left with no English gloss) and 'bravery' for 'отвага' is missing."
+ },
+ {
+  "line": 3341,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "ru has 6 items, en only 4: 'именно' and 'в частности' have no English gloss, while the saym_2006/osimi body attests only 'особо, особенно, в особенности; специально; 2. исключительно' — 'исключительно' is dropped from ru and 'нарочно'/'именно' are not in any Tajik body; also 'специально' (=specifically?) is mispaired with 'specifically' while 'specially' sits on 'особенно'."
+ },
+ {
+  "line": 3498,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4332,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "en has 5 glosses for 4 ru and items 2-4 are cross-paired: muller_en_ru notion = 'понятие; представление', not 'воображение'; imagination = 'воображение', not 'предположение' (mru предположение = supposition, hypothesis); assumption = 'предположение', not 'понятие'. Correct order: представление→idea; воображение→imagination; предположение→assumption; понятие→notion/conception."
+ },
+ {
+  "line": 4666,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 4860,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5244,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5277,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5361,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5517,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5937,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "4 of the 5 ru senses are attested nowhere for this entry: saym_2006/osimi give only 'достигший своих желаний, удачливый' — 'удовлетворённый', 'полновластный' and 'могущественный' (and the matching satisfied/sovereign/powerful) are unattested extensions; only 'attained one's desires; happy' is traceable, so the row is over-extended rather than OK."
+ },
+ {
+  "line": 5942,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 5977,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "en items 2-3 are swapped against ru: 'required' (=требуемый) is paired with 'желанный' and 'wanted' with 'требуемый', while the pack's muller_en_ru 'wanted' body glosses it as 'разыскиваемый (о преступниках); нуждающийся', not 'желанный' (mru желаемый = desired). Correct en order: desired; wanted; required; necessary."
+ }
+]

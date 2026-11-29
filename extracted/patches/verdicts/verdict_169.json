@@ -1,0 +1,137 @@
+[
+ {
+  "line": 12361,
+  "verdict": "OK",
+  "reason": "saym: ~ кардан прятать, скрывать, утаивать; mru: прятать hide, спрятать (скрыть) hide, утаивать hide/keep secret; en hide+conceal matches; ru is the imperfective/perfective expansion of the three saym glosses; pos v."
+ },
+ {
+  "line": 12362,
+  "verdict": "REVIEW",
+  "reason": "ru 1 item 'притаиться' vs 4 en items; saym: ~ шудан скрываться, прятаться, укрываться (no 'keep quiet'); en 'to keep quiet' has no mru body (men body is the unrelated 'keep' entry) and the books give no English for укрываться/скрываться, so no unambiguous parallel pair."
+ },
+ {
+  "line": 12383,
+  "verdict": "OK",
+  "reason": "saym: пок ... (article truncated after the adjective senses; 'вытирать' is in the Farhangi body — det only flags the perfective 'вытереть'); mru: вытирать wipe; вытереть см. вытирать; en wipe/wipe dry are the same gloss; ru aspect pair; pos v."
+ },
+ {
+  "line": 12385,
+  "verdict": "OK",
+  "reason": "saym: ~ кардан чистить, очищать; mru: чистить clean, cleanse; scrub; brush (щеткой); scour; вычистить clean, polish, brush; en clean/brush/scour (=чистить) + peel (=очищать) follow the two saym glosses; ru aspect pairs; pos v."
+ },
+ {
+  "line": 12389,
+  "verdict": "OK",
+  "reason": "saym: 'разг., см. паҳлавон' (cross-reference, no body) and osi the same, so det's 'not in farhangi body' is a cross-ref artifact; mru: богатырь hero, strong man; силач strong man; атлет athlete; men: hero = герой; ru/en 5:5 parallel; pos n."
+ },
+ {
+  "line": 12396,
+  "verdict": "OK",
+  "reason": "saym: посбонӣ ~ кардан охранять, стеречь, караулить; ru сторожить is the same gloss family; mru: сторожить guard; watch over; keep watch (over); en guard/keep watch/watch = mru verbatim; pos v."
+ },
+ {
+  "line": 12397,
+  "verdict": "OK",
+  "reason": "saym: [II] разг. сбережения; ~ кардан копить, откладывать про запас; mru: копить save up; накопить accumulate; en save up/accumulate/lay up/store up/put by = 'откладывать про запас'; ru aspect pair; pos v."
+ },
+ {
+  "line": 12425,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "готовить; приготовить; сготовить; стряпать",
+  "en": "to cook",
+  "reason": "saym: пухтупаз — приготовление (пищи); варка; ~ кардан готовить, стряпать (no заготовить/подготовить); mru: заготовить 1 prepare 2 (запасать) lay in, store up — not a cooking sense, so the two non-cooking Russian glosses are dropped; en 'to cook' unchanged."
+ },
+ {
+  "line": 12426,
+  "verdict": "OK",
+  "reason": "mru: зарастать be overgrown; heal — exactly the ru aspect pair and the en items; saym body for the пӯшида stem is the truncated adjective article (закрытый/скрытый senses), so the '~ шудан' gloss falls beyond the excerpt; en 'to skin over' = heal; pos v."
+ },
+ {
+  "line": 12432,
+  "verdict": "OK",
+  "reason": "saym: [I] ~ кардан отправлять; направлять; посылать; mru: направлять 1 direct 2 (посылать) send; посылать send, dispatch; ~ по почте post; амер. mail; en send/forward/dispatch/post/mail correspond; pos v."
+ },
+ {
+  "line": 12433,
+  "verdict": "OK",
+  "reason": "saym: ~ кардан отправлять, посылать; mru: посылать send, dispatch; ~ по почте post; mail; услать см. усылать; en send/forward/dispatch/post/mail; ru is the aspect/directional expansion of the saym glosses; pos v."
+ },
+ {
+  "line": 12437,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "светлеть; посветлеть; просветлеть",
+  "en": "to brighten; to clear up",
+  "reason": "mru: светлеть become brighter; become clearer; просветлеть clear up; перен. brighten up — the books give only the become-light/clear senses; 'to show' has no mru body (men 'show' is the separate verb показывать), so it is dropped."
+ },
+ {
+  "line": 12439,
+  "verdict": "OK",
+  "reason": "saym: разм — битва, сражение, ратоборство; ~ кардан биться, сражаться; mru: биться 1 (бороться) fight 2 (о сердце) beat 3 (стараться) struggle (body cut after sense 3); ru lists the aspect forms биться/побиться and сражаться/сразиться; pos v."
+ },
+ {
+  "line": 12455,
+  "verdict": "REVIEW",
+  "reason": "en 'to enter; to join; to matriculate; to enroll' renders поступить in the 'enrol at a school' sense, but saym рафтор: 1. походка; 2. поведение, манеры; поступок; 3. обращение, обхождение (= behave/act/treat); mru: обходиться 3 (обращаться) treat; no book English for 'вести себя', so no complete pair."
+ },
+ {
+  "line": 12457,
+  "verdict": "OK",
+  "reason": "saym: ~ кардан устранять, снимать; ~ кардани маҳдудиятҳо снятие ограничений; mru: устранять remove; eliminate; снимать take off (away), draw off; en remove/eliminate render the saym glosses (remove also covers снимать); ru aspect pairs; pos v."
+ },
+ {
+  "line": 12466,
+  "verdict": "REVIEW",
+  "reason": "en 'to set in motion; to put in action; to set working' (= ба кор андохтан) and 'to allow' are not senses of раҳо додан; saym: ~ кардан освобождать, спасать; избавлять; открывать, раскрывать; mru's пускать body is a junk fragment (screw pitch) and no book body gives English for освобождать, so no corrected pair."
+ },
+ {
+  "line": 12476,
+  "verdict": "REVIEW",
+  "reason": "ru item1 'излишек' is unattested: saym: 1. проценты, нарастающие на капитал; 2. ростовщичество; 3. развитие; процветание; прогресс (osi identical); en 'surplus' follows that unsupported item and the book's ростовщичество sense is missing; mru gives only процент percentage, so no attested English for the missing sense."
+ },
+ {
+  "line": 12491,
+  "verdict": "REVIEW",
+  "reason": "ru 4 items vs en 3; saym and osi give only 'правдивый' (mru: правдивый truthful), so 'верный своему слову; обещанию; говорящий правду' rest on no book body, 'обещанию' is a dangling fragment and en 'promise' is a bare noun under pos adj; no attested parallel pair."
+ },
+ {
+  "line": 12492,
+  "verdict": "OK",
+  "reason": "saym: роғиб — желающий, стремящийся; ~ шудан ба чизе желать, стремиться, иметь склонность; mru: заинтересоваться become/grow interested (in); take an interest (in); интересоваться be interested in; ru is the perfective/imperfective pair, en = mru's own gloss; pos v."
+ },
+ {
+  "line": 12494,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "посторониться; сторониться",
+  "en": "to make way; to avoid",
+  "reason": "mru: посторониться make way, step aside; сторониться stand aside; avoid — en item1 'to avoid' belongs to ru item2 'сторониться' (order inverted) and ru item1 had no English; 'to shun' is men's gloss of избегать, not mru's of сторониться; en re-paired in ru order."
+ },
+ {
+  "line": 12497,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "отдыхать; отдохнуть; блаженствовать; наслаждаться; насладиться",
+  "en": "to rest; to be resting; to be on holiday; to be in bliss",
+  "reason": "saym: ~ кардан отдыхать; блаженствовать, наслаждаться (two senses); mru: отдыхать rest; блаженствовать be in bliss, be in a state of bliss — en rendered only sense 1 and dropped the saym bliss sense, so 'to be in bliss' (mru verbatim) is restored."
+ },
+ {
+  "line": 12503,
+  "verdict": "OK",
+  "reason": "saym: ~ кардан посылать, отправлять, направлять; mru: слать send; послать см. посылать; прислать см. присылать; услать см. усылать — the ru items are the send-family verbs of that gloss and en 'to send' renders them; pos v."
+ },
+ {
+  "line": 12509,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "разрешить; разрешать; позволить; позволять; санкционировать; отпустить",
+  "en": "to allow; to permit; to authorize; to let off",
+  "reason": "mru: разрешить 1 (позволять) allow, permit 2 (решать) solve (проблему, вопрос) — 'to resolve; to settle' render sense 2 (solve), which рухсат додан does not have: saym: разрешение, позволение; ~ додан разрешить; позволить; санкционировать; допускать."
+ },
+ {
+  "line": 12511,
+  "verdict": "OK",
+  "reason": "saym: 1. вырастить, взрастить; 2. взыскивать, получить; mru: выращивать (детей) bring up; (растения) grow, raise; растить raise, bring up; grow; взыскивать exact, recover; ru lists imperfectives then perfectives (вырастить, взыскать); en grow/recover/get follow the two saym senses; pos v."
+ }
+]

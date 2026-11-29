@@ -1,0 +1,139 @@
+[
+ {
+  "line": 12237,
+  "verdict": "OK",
+  "reason": "saym: онакалон 'разг. 1. бабушка; 2. прабабушка'; ru 'бабушка; бабка' and en 'grandmother' are supported (mru: бабка old woman, grandmother); missing 'прабабушка' sense is an omission, not an error"
+ },
+ {
+  "line": 12250,
+  "verdict": "OK"
+ },
+ {
+  "line": 12255,
+  "verdict": "OK"
+ },
+ {
+  "line": 12259,
+  "verdict": "OK",
+  "reason": "saym: оташин 'касеро ~ кардан разгневать, рассердить кого-л.'; ru 'раздражать; раздражить' is a near-equivalent (mru: раздражать irritate) and en matches ru"
+ },
+ {
+  "line": 12267,
+  "verdict": "OK"
+ },
+ {
+  "line": 12271,
+  "verdict": "OK"
+ },
+ {
+  "line": 12274,
+  "verdict": "OK",
+  "reason": "saym: ОШЁН 'см. ошёна'; ошёна '1. этаж; 2. гнездо (птичье)'; mru: этаж storey, floor; гнездо nest"
+ },
+ {
+  "line": 12287,
+  "verdict": "REVIEW",
+  "reason": "saym: пажуҳанда (ПАЖӮҲАНДА) '1. ищущий, разыскивающий; 2. исследующий; обследующий' — 'следователь' (criminal investigator) is not a meaning of the Tajik word; en 'researcher; investigator' merely mirrors the unsupported ru item and mru has no basis for a confident replacement pair"
+ },
+ {
+  "line": 12288,
+  "verdict": "OK"
+ },
+ {
+  "line": 12290,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "соскучиться; соскучиваться",
+  "en": "to miss",
+  "reason": "mru: соскучиться miss; saym: пазмон '~ шудан а) скучать, тосковать, грустить'. 'to become bored' does not render the selected Russian sense 'соскучиться' (= to miss), so en breaks parallel order"
+ },
+ {
+  "line": 12294,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "возникнуть; возникать; появляться; создаваться; завестись; закрасться",
+  "en": "to arise; to spring up; to crop up; to appear",
+  "reason": "saym: пайдо '~ шудан а) возникать, появляться; образовываться; б) обнаруживаться, находиться' — 'появление' is a noun in a pos=v row; replaced with the book's verbal 'появляться'; mru: возникать arise; появляться appear"
+ },
+ {
+  "line": 12302,
+  "verdict": "OK"
+ },
+ {
+  "line": 12309,
+  "verdict": "OK",
+  "reason": "saym: парвариш '~ кардан а) воспитывать; ухаживать, присматривать; б) выращивать, растить, разводить'; ru 'холить' is narrow but mru: холить tend, care for matches en 'to tend; to care for', so no provable defect"
+ },
+ {
+  "line": 12313,
+  "verdict": "OK"
+ },
+ {
+  "line": 12315,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "огорчаться; огорчиться; волноваться; взволноваться; заволноваться; поволноваться",
+  "en": "to grieve; to be upset; to worry",
+  "reason": "mru: огорчаться grieve; волноваться be upset, worry; заволноваться become agitated, begin to fret. 'to be disappointed' renders огорчение (disappointment), not огорчаться; 'to upset' is transitive and cannot gloss reflexive ~ шудан"
+ },
+ {
+  "line": 12319,
+  "verdict": "OK",
+  "reason": "saym: парирухсор 'см. паричеҳр(а)'; паричеҳр(а) 'красавица; с лицом как у пери'; mru/men: красавица beauty"
+ },
+ {
+  "line": 12322,
+  "verdict": "OK"
+ },
+ {
+  "line": 12324,
+  "verdict": "OK",
+  "reason": "saym: паррехта '1. потерявший перья, вылинявший (о птице); 2. пер. несчастный; обездоленный; беспомощный'; ru 'осиротевший' has mru support (осиротевший orphaned) and en matches item by item"
+ },
+ {
+  "line": 12325,
+  "verdict": "REVIEW",
+  "reason": "saym: париш 'летание, парение, полёт' (osi same) — no 'прыжок; перескакивание'; tg is spelled 'парриш' while the book headword is 'париш', so the jump senses cannot be verified or safely deleted"
+ },
+ {
+  "line": 12328,
+  "verdict": "OK",
+  "reason": "saym: партоб '3. бросание, кидание; ~ кардан бросать, кидать'; mru: hurl бросать, швырять; stray ru 'покидать' is unmatched by en but the throw field is correct"
+ },
+ {
+  "line": 12333,
+  "verdict": "OK"
+ },
+ {
+  "line": 12334,
+  "verdict": "REVIEW",
+  "reason": "saym: патёра 'кн. 1. несчастье, беда; 2. ужасный, страшный; 3. пер. див; 4. вражда; ненависть' — ru 'строгость; жестокость; скромность; стыд' unsupported; book senses 2–4 have no mru body, so no confident corrected pair can be stated"
+ },
+ {
+  "line": 12338,
+  "verdict": "REVIEW",
+  "reason": "saym: паҳлу '~ задан кн. равняться (по кому-л.); соревноваться' contradicts ru 'возиться' and en 'to mess around; to play around' (mru: возиться tinker, romp); mru has no body for 'равняться/соревноваться' to build the corrected en"
+ },
+ {
+  "line": 12341,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "застлать; застилать",
+  "en": "to cover; to lay; to spread",
+  "reason": "mru: застилать cover; lay, spread; saym: паҳн '~ кардан ... в) расстилать, раскладывать'. No book support for 'to cloud; to screen; to hide from view'"
+ },
+ {
+  "line": 12342,
+  "verdict": "OK",
+  "reason": "mru: расплываться (растекаться) run; saym: паҳн '~ шудан ... расширяться; распространяться' — ru 'исходить' is a loose extra but the run/spread pair is book-supported"
+ },
+ {
+  "line": 12348,
+  "verdict": "OK"
+ },
+ {
+  "line": 12357,
+  "verdict": "OK",
+  "reason": "saym: пешгӯӣ 'предсказание, предвидение; прогноз'; mru: прочить intend, destine; предсказывать foretell, forecast — ru/en pairs line up"
+ }
+]

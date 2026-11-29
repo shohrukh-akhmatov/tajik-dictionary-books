@@ -1,0 +1,84 @@
+[
+ {
+  "line": 17633,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 17641,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 17673,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 17696,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 17790,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 17796,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 17803,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 17806,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 17823,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 17932,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 17961,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 17964,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 17972,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 17973,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK was not defensible: ru item 4 'дружеский шарж' / en 'friendly cartoon' appears in no embedded body. saym body is only 'кн. шутка; подшучивание; насмешка' (3 senses, all already present), and the pack's own mru lookup for 'дружеский шарж' returns the unrelated headword 'дружеский friendly' (no шарж entry), i.e. the same corrupted-lookup defect this pack removes elsewhere (cf. lines 17796 'дым без пламени', 17932 'пение', 18036 'фарфор'). The extra sense breaks the saym-supported 3:3 set and should have been dropped."
+ },
+ {
+  "line": 18032,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 18036,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 18062,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 18085,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 18096,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 18113,
+  "qa_status": "APPROVED"
+ }
+]

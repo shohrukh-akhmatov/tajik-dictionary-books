@@ -1,0 +1,143 @@
+[
+ {
+  "line": 13654,
+  "verdict": "OK"
+ },
+ {
+  "line": 13657,
+  "verdict": "REVIEW",
+  "reason": "en 'to be going to; to intend to' renders only mru 'собираться 2 (намереваться) be going to'; the primary mru sense 'собираться 1 (вместе) gather, meet' and 'толпиться crowd' are unpaired, and no embedded evidence supplies an English item for ru 'сосредоточиться' (4 ru vs 2 en)."
+ },
+ {
+  "line": 13666,
+  "verdict": "OK"
+ },
+ {
+  "line": 13668,
+  "verdict": "OK"
+ },
+ {
+  "line": 13670,
+  "verdict": "OK"
+ },
+ {
+  "line": 13671,
+  "verdict": "REVIEW",
+  "reason": "saym: ҷаҳонгашта = поездивший по свету, повидавший мир / бывалый; the row's ru 'обходить; обойти; обхаживать' and en 'to evade; to circumvent' do not render that body, while en 'to travel around' has no ru counterpart (3 ru vs 5 en) - pairing cannot be resolved from embedded evidence."
+ },
+ {
+  "line": 13681,
+  "verdict": "OK"
+ },
+ {
+  "line": 13695,
+  "verdict": "OK"
+ },
+ {
+  "line": 13698,
+  "verdict": "OK"
+ },
+ {
+  "line": 13702,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "тужить; приуныть",
+  "en": "to grieve; to become sad",
+  "reason": "mru: тужить grieve; приуныть become sad - both ru senses are book-attested, but en gave only 'to grieve', leaving ru 2 'приуныть' with no parallel English item; saym: андӯҳгин ~ шудан печалиться, сокрушаться, грустить."
+ },
+ {
+  "line": 13706,
+  "verdict": "OK"
+ },
+ {
+  "line": 13712,
+  "verdict": "OK"
+ },
+ {
+  "line": 13717,
+  "verdict": "OK"
+ },
+ {
+  "line": 13718,
+  "verdict": "OK"
+ },
+ {
+  "line": 13721,
+  "verdict": "OK"
+ },
+ {
+  "line": 13727,
+  "verdict": "OK"
+ },
+ {
+  "line": 13731,
+  "verdict": "OK"
+ },
+ {
+  "line": 13732,
+  "verdict": "OK"
+ },
+ {
+  "line": 13733,
+  "verdict": "OK"
+ },
+ {
+  "line": 13735,
+  "verdict": "OK"
+ },
+ {
+  "line": 13742,
+  "verdict": "OK"
+ },
+ {
+  "line": 13752,
+  "verdict": "OK"
+ },
+ {
+  "line": 13753,
+  "verdict": "OK"
+ },
+ {
+  "line": 13755,
+  "verdict": "OK"
+ },
+ {
+  "line": 13763,
+  "verdict": "REVIEW",
+  "reason": "saym: ~ додан (кардан) а) заменять, сменять; б) превращать, преобразовать; навбатдорҳоро ~ кардан заменить дежурных - the row's ru 'чередовать'/'to alternate' is not supported by that body, but mru only covers the headword 'чередовать alternate', so no book-sourced English for заменять/превращать can be stated."
+ },
+ {
+  "line": 13765,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "характеристика (письменная); рекомендация; отзыв",
+  "en": "testimonial; recommendation; review (written)",
+  "reason": "en order did not follow ru: mru: рекомендация recommendation (ru 2); отзыв opinion; recommendation; review (рецензия) (ru 3); men: testimonial 1. аттестат, свидетельство; 3. рекомендательное письмо = a written characteristic (ru 1). en reordered so items pair 1:1."
+ },
+ {
+  "line": 13766,
+  "verdict": "OK"
+ },
+ {
+  "line": 13768,
+  "verdict": "OK"
+ },
+ {
+  "line": 13771,
+  "verdict": "REVIEW",
+  "reason": "pos adj but ru 'поющий песни'/'singing songs' (participial) is paired with ru 'певец'/'singer' (noun); saym is only a cross-reference (см. таронасаро), while mru: певец singer and men: singer n 1. певец attest the noun. Cannot tell from the books whether pos or the nominal gloss is the defect."
+ },
+ {
+  "line": 13772,
+  "verdict": "OK"
+ },
+ {
+  "line": 13773,
+  "verdict": "OK"
+ },
+ {
+  "line": 13775,
+  "verdict": "REVIEW",
+  "reason": "saym: тела ~ додан а) толкать, подталкивать, б) пер. подстрекать (kak corroborates 'to push'), yet neither ru nor en contains 'толкать/push'; en 'to put off' has no support (its men hit is the 'put a stop to' entry) and mru gives only отодвигать move aside (back) with столкнуть/оттолкнуть as cross-references."
+ }
+]

@@ -1,0 +1,84 @@
+[
+ {
+  "line": 12294,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12309,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12315,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12341,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12396,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12425,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12437,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12494,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12497,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12509,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12524,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12552,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12556,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12558,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12615,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12620,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12627,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12662,
+  "qa_status": "REJECTED",
+  "code": "unsupported_translation",
+  "reason": "ru 'силосовать' is book-attested (saym_2006: 'силос; ~ хобондан силосовать'), but the new English 'to silo, to ensile' occurs in no embedded body: the pack's muller_ru_en has only благодарить/отблагодарить (lookups of the old ru items), muller_en_ru and kaikki_en are empty, and the cited 'mru: силосовать с. х. silo, ensile' / 'men: ensile v силосовать' bodies are absent from the pack. The wholesale replacement of 'благодарить; отблагодарить; поблагодарить'/'to thank' is only half traceable, and the only evidence for the new sense is the auditor's own reason string."
+ },
+ {
+  "line": 12665,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 12676,
+  "qa_status": "APPROVED"
+ }
+]

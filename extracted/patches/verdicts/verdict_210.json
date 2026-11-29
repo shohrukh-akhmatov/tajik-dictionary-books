@@ -1,0 +1,130 @@
+[
+ {
+  "line": 17802,
+  "verdict": "OK"
+ },
+ {
+  "line": 17803,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "случай; несчастный случай; помеха; препятствие; осложнение",
+  "en": "happening; accident; interference; obstacle; complication",
+  "reason": "parallel: ru has 5 items but en 6; 'aftereffects of illness' has no ru counterpart and no mru/men body. mru: помеха hindrance; препятствие obstacle, impediment; men: happening 1. случай, событие; accident n несчастный (случай); saym: 1. случай; 2. болезнь — not 'aftereffects of illness'."
+ },
+ {
+  "line": 17806,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "торопящийся; поспешающий; спешный; поспешный; торопливый",
+  "en": "in a hurry; hurrying; urgent; hurried; hasty",
+  "reason": "parallel: ru 5 items, en 4, so 'спешный' had no English item and 'hasty' sat on 'поспешный'. mru: спешный urgent, pressing; поспешный prompt; hurried, thought less; торопливый hasty. en aligned to mru: спешный=urgent, поспешный=hurried, торопливый=hasty."
+ },
+ {
+  "line": 17809,
+  "verdict": "OK"
+ },
+ {
+  "line": 17821,
+  "verdict": "OK"
+ },
+ {
+  "line": 17823,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "просьба о прощении; извинение",
+  "en": "plea for forgiveness; excuse; apology",
+  "reason": "sense order: ru item 1 'просьба о прощении' = plea for forgiveness (men: plea n 1. мольба; просьба), yet en item 1 was 'apology'; mru: извинение excuse; apology, so apology/excuse belong to ru item 2. en reordered only, ru unchanged."
+ },
+ {
+  "line": 17826,
+  "verdict": "OK"
+ },
+ {
+  "line": 17828,
+  "verdict": "OK"
+ },
+ {
+  "line": 17830,
+  "verdict": "OK"
+ },
+ {
+  "line": 17832,
+  "verdict": "OK"
+ },
+ {
+  "line": 17833,
+  "verdict": "REVIEW",
+  "reason": "contradiction: saym: 1. чистый, без примеси; 2. чистое вино. ru 'лучшее; ароматное вино' is not in that body, ru item 3 'прозрачный (о вине)' is adjectival under pos n, and ru has 3 items against 2 en (men: transparent a 1. прозрачный only), so no book-supported 1:1 pair can be built."
+ },
+ {
+  "line": 17837,
+  "verdict": "REVIEW",
+  "reason": "evidence missing: saym is a bare cross-reference 'см. риққатовар'; pos adj but ru item 3 'сочувствие' / en item 3 'sympathy' are nouns, and ru item 2 with en 'causing compassion' rests on a spurious mru hit (mru: вызывающий defiant ...), so no book body attests that sense."
+ },
+ {
+  "line": 17839,
+  "verdict": "OK"
+ },
+ {
+  "line": 17850,
+  "verdict": "REVIEW",
+  "reason": "contradiction: saym: 1. прямота, правдивость; 2. справедливость — sense 2 should be 'справедливость', while ru/en give 'доброта/kindness'; mru has a body only for доброта (kindness) and none for справедливость, so a corrected ru/en pair cannot be quoted from the books."
+ },
+ {
+  "line": 17852,
+  "verdict": "OK"
+ },
+ {
+  "line": 17854,
+  "verdict": "OK"
+ },
+ {
+  "line": 17855,
+  "verdict": "REVIEW",
+  "reason": "pos conflict: saym body is nominal ('[I] кн. предок, предшественник'), but pos is adj and ru leads with 'прошлый; предшествующий; умерший (о ребёнке)' / en 'past; previous; deceased (about a child)', senses that no saym body carries; row mixes adjective and noun glosses."
+ },
+ {
+  "line": 17858,
+  "verdict": "REVIEW",
+  "reason": "pos conflict: saym body is nominal (основная часть; середина; сердцевина; ядро), the 'искренний' sense appearing only inside the phrase 'аз ~и қалб (дил) ... искренне', while the row is pos adj; also en has 5 items against ru 4 — 'cordial; intimate' for 'задушевный' has no mru/men body."
+ },
+ {
+  "line": 17860,
+  "verdict": "OK"
+ },
+ {
+  "line": 17863,
+  "verdict": "REVIEW",
+  "reason": "evidence missing: saym is only a cross-reference 'кн., см. саодатманд' with no body; mru: счастливый happy; fortunate, lucky and благополучный successful, so en 'prosperous' is not the Muller gloss and the tg↔ru pair is unattested in the primary body."
+ },
+ {
+  "line": 17867,
+  "verdict": "OK"
+ },
+ {
+  "line": 17869,
+  "verdict": "OK"
+ },
+ {
+  "line": 17872,
+  "verdict": "OK"
+ },
+ {
+  "line": 17888,
+  "verdict": "REVIEW",
+  "reason": "contradiction: saym: кн. неверный, неправильный, ошибочный; ложный — the body carries only wrong/false senses, while ru leads with 'больной; нездоровый; немощный' (mru keys больной = patient/sick person noun, немощный infirm); also en 6 items against ru 5 ('forged; fake' both render 'подложный')."
+ },
+ {
+  "line": 17891,
+  "verdict": "REVIEW",
+  "reason": "contradiction: saym: 1. лёгкость, нетрудность; 2. мягкость, нежность — sense 2 is softness/tenderness, but ru/en give 'незначительность/insignificance' (mru: незначительность insignificance); no mru/men body exists for мягкость or нежность, so the second sense cannot be rebuilt from the books."
+ },
+ {
+  "line": 17892,
+  "verdict": "OK"
+ },
+ {
+  "line": 17897,
+  "verdict": "OK"
+ }
+]

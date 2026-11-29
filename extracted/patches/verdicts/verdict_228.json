@@ -1,0 +1,160 @@
+[
+ {
+  "line": 10449,
+  "verdict": "REVIEW",
+  "reason": "saym: 'возможность, реальность; вероятность' — ru adds unsupported 'допустимость' and omits 'вероятность'; no mru/men entry for вероятность, so the en side cannot be patched from book evidence"
+ },
+ {
+  "line": 10489,
+  "verdict": "REVIEW",
+  "reason": "ru has 4 items vs en 3; saym adds noun sense '2. кино осветитель' present in neither list; no mru/men English for осветитель — cannot produce a book-supported pair"
+ },
+ {
+  "line": 10525,
+  "verdict": "OK"
+ },
+ {
+  "line": 10579,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "обмен; смена",
+  "en": "exchange; change",
+  "reason": "mru: обмен exchange; смена 1 change 2 (на заводе) shift 3 воен. relief. Senses must stay parallel: обмен→exchange, смена→change; 'substitution; replacement' have no mru/men support for these saym-less senses"
+ },
+ {
+  "line": 10614,
+  "verdict": "OK"
+ },
+ {
+  "line": 10626,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: mru['большой (о воротах)'] returns an unrelated 'большой ... to play for high stakes' fragment; no saym body; en 'large (for gate)' unverifiable"
+ },
+ {
+  "line": 10651,
+  "verdict": "OK"
+ },
+ {
+  "line": 10660,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "увеличиваться; увеличиться; прибавляться; прибавиться; расти; вырасти",
+  "en": "to increase; to rise; to grow",
+  "reason": "mru: увеличиваться increase; rise (повышаться) enlarge (расширяться); расти grow. The расти/вырасти sense had no English item at all — 'to grow' is book-attested and restores coverage of all three aspect pairs"
+ },
+ {
+  "line": 10760,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "вечный; долговечный; прочный",
+  "en": "eternal; long-lived; durable",
+  "reason": "mru: вечный eternal; долговечный long-lived; (прочный) lasting, durable. ru lists 3 senses but en only 2, leaving долговечный and прочный untranslated"
+ },
+ {
+  "line": 10789,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "ослаблять; ослабить; истощить; истощать; изнурить; изнурять",
+  "en": "to weaken; to exhaust; to wear out",
+  "reason": "saym: '~ кардан ослаблять; истощить; изнурить'; mru: ослаблять 1 weaken, истощать exhaust, изнурять wear out. en 'to loosen; to relax' left the истощить and изнурить senses untranslated"
+ },
+ {
+  "line": 10791,
+  "verdict": "OK"
+ },
+ {
+  "line": 10827,
+  "verdict": "OK"
+ },
+ {
+  "line": 10945,
+  "verdict": "REVIEW",
+  "reason": "saym: '~ кардан открывать, раскрывать' gives 2 senses (2 aspect pairs) but en lists 5 items, incl. 'to clear' with no mru/saym support; mru: открывать open/reveal, раскрывать open/uncover — pairing ambiguous"
+ },
+ {
+  "line": 10998,
+  "verdict": "OK"
+ },
+ {
+  "line": 10999,
+  "verdict": "OK"
+ },
+ {
+  "line": 11011,
+  "verdict": "OK"
+ },
+ {
+  "line": 11016,
+  "verdict": "OK"
+ },
+ {
+  "line": 11049,
+  "verdict": "REVIEW",
+  "reason": "pos 'n' contradicts the verbal tg (кардан); saym: 'группами; ~ шудан группироваться; собираться в группы' attests a verb, not noun 'группировка'; en 'classification; force' have no book support"
+ },
+ {
+  "line": 11093,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "жёсткий; твёрдый; не по зубам; не поддающийся уговорам; упрямый; непокладистый",
+  "en": "hard; rigid; tough; unyielding; stubborn; unmanageable",
+  "reason": "saym: '2. не поддающийся уговорам, упрямый, непокладистый'. 'persuasive' reverses that sense (not open to persuasion); 'unyielding' matches saym, and mru: упрямый obstinate / men: stubborn упрямый confirm the rest"
+ },
+ {
+  "line": 11168,
+  "verdict": "OK"
+ },
+ {
+  "line": 11185,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "восхищение; радость; грушевый; из груш сорта дилафруз",
+  "en": "admiration; joy; pear; pear variety (Dilafruz)",
+  "reason": "mru: восхищение admiration; радость joy; грушевый pear. Current en is misaligned ('pleasing to the heart' for восхищение, 'delightful' for грушевый); items reordered to parallel the ru list"
+ },
+ {
+  "line": 11206,
+  "verdict": "OK"
+ },
+ {
+  "line": 11230,
+  "verdict": "OK"
+ },
+ {
+  "line": 11240,
+  "verdict": "OK"
+ },
+ {
+  "line": 11241,
+  "verdict": "REVIEW",
+  "reason": "no_evidence for en 'classroom': mru['помещение для занятий'] returns only the generic 'помещение (жилое) premises 2 (действие) placing' article; no saym body to confirm the ru gloss"
+ },
+ {
+  "line": 11251,
+  "verdict": "OK"
+ },
+ {
+  "line": 11307,
+  "verdict": "OK"
+ },
+ {
+  "line": 11329,
+  "verdict": "OK"
+ },
+ {
+  "line": 11371,
+  "verdict": "OK"
+ },
+ {
+  "line": 11382,
+  "verdict": "OK"
+ },
+ {
+  "line": 11388,
+  "verdict": "OK"
+ },
+ {
+  "line": 11437,
+  "verdict": "OK"
+ }
+]

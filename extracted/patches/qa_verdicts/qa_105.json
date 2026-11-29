@@ -1,0 +1,10 @@
+[
+  {"line": 18135, "qa_status": "APPROVED"},
+  {"line": 18139, "qa_status": "REJECTED", "code": "missed_defect",
+   "reason": "OK not defensible. saym_2006 and osimi_1985 give exactly two senses: '1. неосведомлённость, незнание; 2. беззаботность, беспечность; невнимательность', so ru item 3 'неискушённость' (inexperience) and ru item 6 'легкомысленность' (frivolity) appear in no embedded Tajik body; muller only renders those Russian words (muller_en_ru inexperience = неопытность, not неискушённость; frivolity is absent), which is not evidence that ғофилӣ means them. Meanwhile the attested 'неосведомлённость' and 'невнимательность' are missing from ru. The 6:6 lists are parallel but two sense pairs are unsupported extensions and should have been dropped."},
+  {"line": 18166, "qa_status": "APPROVED"},
+  {"line": 18235, "qa_status": "APPROVED"},
+  {"line": 18240, "qa_status": "APPROVED"},
+  {"line": 18285, "qa_status": "APPROVED"},
+  {"line": 18296, "qa_status": "APPROVED"}
+]

@@ -1,0 +1,88 @@
+[
+ {
+  "line": 13453,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13463,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13480,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13517,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13544,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13549,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13641,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14319,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14463,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: ru 'трава' / 'зелень' (en 'grass' / 'greens') are attested by no Tajik body for набот — saym_2006 and osimi_1985 give набот [I] only 'растение' and [II] 'набот (кристаллический сахар, леденец)'; kaikki_en gives only 'plant' and 'rock candy, rock sugar'. muller_ru_en 'трава grass' and 'зелень 1 (растительность) verdure 2 (овощи) vegetables' are the RU→EN headwords, which do not attest the Tajik headword. The row also omits the book-attested sugar sense (saym II / kaikki 'rock candy, rock sugar')."
+ },
+ {
+  "line": 14711,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: ru item 1 'головокружение' / en 'dizziness' is attested by no Tajik body — saym_2006 and osimi_1985 give only '1. суета, хлопоты; мытарство; беспокойство; 2. блуждание, кружение; 3. разг. морока'. The pack's own muller_ru_en 'головокружение giddiness, dizziness' is only the RU→EN headword and does not attest саргардонӣ, so the OK reason is circular. Items 2-6 are book-verbatim."
+ },
+ {
+  "line": 14932,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 15518,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16167,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16295,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16327,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16664,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16701,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16780,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16888,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: the en list is transposed from item 3. muller_ru_en gives плут 'cheat' (en3 is 'intriguer', the gloss of ru4 интриган 'intriguer, schemer'), интриган 'intriguer, schemer' (en4 'sly' is the gloss of ru5 лукавый 'sly, cunning'), лукавый 'sly, cunning' (en5 'cunning'); en6 'insidious' has no body — the pack embeds no muller_ru_en entry for хитрый. Mixed POS too: adjectives лукавый/хитрый under pos n."
+ },
+ {
+  "line": 17283,
+  "qa_status": "APPROVED"
+ }
+]

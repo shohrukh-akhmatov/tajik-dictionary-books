@@ -1,0 +1,23 @@
+[
+ {"line": 10345, "qa_status": "APPROVED"},
+ {"line": 10350, "qa_status": "APPROVED"},
+ {"line": 10371, "qa_status": "APPROVED"},
+ {"line": 10449, "qa_status": "REJECTED", "code": "missed_defect",
+  "reason": "OK was not defensible: the complete saym_2006 and osimi_1985 bodies give only 'возможность, реальность; вероятность', so ru item 3 'допустимость' and its English slot 'admissibility' are in no embedded body, while the attested sense 'вероятность' (men possibility: возможность, вероятность) is missing from the row. The third sense pair is unsupported."},
+ {"line": 10489, "qa_status": "APPROVED"},
+ {"line": 10525, "qa_status": "APPROVED"},
+ {"line": 10579, "qa_status": "APPROVED"},
+ {"line": 10614, "qa_status": "APPROVED"},
+ {"line": 10651, "qa_status": "APPROVED"},
+ {"line": 10660, "qa_status": "APPROVED"},
+ {"line": 10760, "qa_status": "APPROVED"},
+ {"line": 10789, "qa_status": "APPROVED"},
+ {"line": 10791, "qa_status": "APPROVED"},
+ {"line": 10827, "qa_status": "APPROVED"},
+ {"line": 10945, "qa_status": "APPROVED"},
+ {"line": 10998, "qa_status": "APPROVED"},
+ {"line": 10999, "qa_status": "APPROVED"},
+ {"line": 11011, "qa_status": "APPROVED"},
+ {"line": 11016, "qa_status": "APPROVED"},
+ {"line": 11168, "qa_status": "APPROVED"}
+]

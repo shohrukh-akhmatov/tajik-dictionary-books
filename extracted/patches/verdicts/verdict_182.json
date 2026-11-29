@@ -1,0 +1,158 @@
+[
+ {
+  "line": 14167,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "пропавший понапрасну; утраченный; погибший; втуне",
+  "en": "wasted; lost; perished; in vain",
+  "reason": "ru 4 items vs en 3: ru item 4 'втуне' is a book gloss left without any English; mru: втуне — in vain. saym: пропавший, понапрасну погибший; напрасно утраченный supports items 1-3, so adding the Muller rendering restores 4/4 parallelism."
+ },
+ {
+  "line": 14172,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "посуда; сосуды; ёмкости (мн. от зарф)",
+  "en": "dishes; vessels; containers",
+  "reason": "mru: посуда — plates and dishes; crockery; china; cooking utensils, i.e. 'dishes', not 'vessels' (that renders ru item 2 'сосуды'). The row's en order is permuted against ru, so en must be dishes; vessels; containers (saym: мн. от зарф I)."
+ },
+ {
+  "line": 14176,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "продление; продолжение",
+  "en": "extension; continuation",
+  "reason": "saym: продление, продолжение; ~и сухан продолжение речи, разговора — no 'поспешность' sense. mru: поспешность — hurry, haste only glosses a different Russian headword, so the third ru/en pair has no Tajik book support."
+ },
+ {
+  "line": 14185,
+  "verdict": "REVIEW",
+  "reason": "pos adv but ru mixes three adverbs with three adjectives; saym: 1. невозможный, нереальный, невероятный; 2. невозможно, нереально, невероятно — no недопустимый/недопустимо (en 'unacceptable' rests on men: unacceptable — неприемлемый); ru 6 vs en 4, no book-supported re-pair."
+ },
+ {
+  "line": 14197,
+  "verdict": "OK",
+  "reason": "mru: перемещение transference, displacement; переезд removal (на другое место); переход transition — en items render ru items in order, all from saym sense 1 (перемещение; переезд; переход); det's military/music note touches only saym sense 3."
+ },
+ {
+  "line": 14226,
+  "verdict": "OK",
+  "reason": "mru: осуществляться — be carried out; come true; saym: ~ шудан исполняться, выполняться, осуществляться. pos v with every en item 'to '-prefixed; 'реализоваться' is a modern synonym (mru: realize), not a defect."
+ },
+ {
+  "line": 14234,
+  "verdict": "OK",
+  "reason": "saym: см. думкалта; mru: короткохвостый short-tailed; куцый dock-tailed, short — ru/en 2/2 parallel, pos adj correct; det's 'not in farhangi body' is only the cross-reference form."
+ },
+ {
+  "line": 14240,
+  "verdict": "OK",
+  "reason": "saym: неразумный, недалёкий; men: imbecile I a 1. слабоумный; unreasonable — неблагоразумный, безрассудный; ru/en 3/3 parallel and 'слабоумный' is a close synonym of the book's недалёкий."
+ },
+ {
+  "line": 14241,
+  "verdict": "REVIEW",
+  "reason": "saym body is only 'см. камчин' (no glosses); counts 5 vs 4 and the pairing drifts: en 'unique' sits against 'редкостный' (mru: редкостный — rare) while 'уникальный' is unpaired; mru backs only редкий rare / дефицитный scarce, so no clean book-supported 4/4 or 5/5 pair."
+ },
+ {
+  "line": 14244,
+  "verdict": "OK",
+  "reason": "saym: отчуждение, отдаление; стремление удаляться; уединённость, нелюдимость; избегание кого-л.; mru: отдаление removal, distance; отход departure, withdrawal. ru/en 4/4 parallel, no misassigned en."
+ },
+ {
+  "line": 14246,
+  "verdict": "OK",
+  "reason": "saym: 1. частица ну-ка, а ну (body: '~, кӣ бо ман рафтан мехоҳад? ну-ка, кто хочет…'); mru: ну-ка — now!, now then!, come!; ну — now, right. The four ru particles are variants merged into en 'just; now then'; det's 'ну not in body' is wrong."
+ },
+ {
+  "line": 14249,
+  "verdict": "OK",
+  "reason": "saym/osi: зоол. гриф; mru: гриф — griffin (птица), i.e. griffon vulture, and стервятник — vulture. en 'black vulture' renders 'чёрный гриф' while 'vulture' covers гриф/стервятник, so no ru sense is left unassigned."
+ },
+ {
+  "line": 14253,
+  "verdict": "OK",
+  "reason": "mru: болезнь illness; нездоровье ill-health; утомление fatigue — en 'illness; fatigue' are 1:1 merges of the four ru glosses (illness ← болезнь/нездоровье, fatigue ← утомление/утомлённость). saym: болезнь, нездоровье; леность, безделие lacks 'утомление', but no en sits against a wrong ru item."
+ },
+ {
+  "line": 14262,
+  "verdict": "OK",
+  "reason": "saym: писание, письмо (действие); mru: писание writing, writ; письмо (процесс) — letter; note; writing. en 'writing (process)' and 'scribe profession' render ru 1-3 transparently (mru: профессия profession, trade); no misassigned sense."
+ },
+ {
+  "line": 14264,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "поиски; раскапывание; раскопки",
+  "en": "search; unearthing; excavations",
+  "reason": "saym: поиски; раскапывание, раскопки (osi identical) — neither book body has 'вырез; разрез (на одежде)'; mru only glosses those as Russian headwords (вырез — cut), so ru/en items 4-5 have no Tajik support."
+ },
+ {
+  "line": 14266,
+  "verdict": "OK",
+  "reason": "saym: 1. успех, удовлетворённость; 2. счастье, удачливость; 3. жизнь в своё удовольствие; mru: удача — success, good luck; счастье — happiness; успех — success. The six ru/en pairs are 1:1 in order; полновластие/могущество are merely absent from the 2006 body, which is not a contradiction."
+ },
+ {
+  "line": 14267,
+  "verdict": "OK",
+  "reason": "saym: см. қонун (~и асосӣ); mru: конституция constitution; kak: constitution — ru/en 1/1, pos n correct; det's 'not in farhangi body' is only the cross-reference form."
+ },
+ {
+  "line": 14269,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "деловой; расторопный; проворный; ловкий",
+  "en": "businesslike; efficient; agile; deft",
+  "reason": "mru: деловой — business, businesslike; расторопный — efficient, sharp; проворный — agile, quick; men: deft — ловкий, искусный; проворный. The row's 'resourceful; industrious; capable' render none of the selected Russian senses (resourceful = находчивый)."
+ },
+ {
+  "line": 14273,
+  "verdict": "OK",
+  "reason": "saym: 1. оборотистый; ловкий; предприимчивый; 2. делец; ловкач; mru: изворотливый — resourceful, ловкий — adroit, smart; men: resourceful — находчивый; shrewd — хитрый. The three en items cover the three ru glosses (ловкач/shifty connotation) with no unassigned sense."
+ },
+ {
+  "line": 14275,
+  "verdict": "REVIEW",
+  "reason": "pairing shifts from item 3: en 'derogation' (men: умаление) sits at slot 3 while ru 'умаление' is slot 4, and 'flaw' (= изъян, a saym sense-3 gloss) has no ru counterpart; ru 'умаление' is absent from the saym body, so a corrected 6/6 pair needs a full rebuild."
+ },
+ {
+  "line": 14283,
+  "verdict": "REVIEW",
+  "reason": "saym: откровенность, искренность; прямота; непосредственность. The row swaps en: 'sincerity' stands against 'откровенность' (mru: frankness) and 'directness' against 'искренность' (mru: sincerity), while 'прямота' is missing from ru and 'великодушие/чистосердечность' are mru headwords; no book-supported re-pair."
+ },
+ {
+  "line": 14285,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "квартал (часть города); улица",
+  "en": "quarter (part of the city); street",
+  "reason": "saym: 1. улица; квартал; 2. дорога, путь — no 'дом' sense. mru: квартал (города) — block, (четверть года) — quarter; men: street — улица; the mru 'дом' body is a truncation artefact ('дом работу); withdraw…'), so ru/en item 3 is unsupported."
+ },
+ {
+  "line": 14292,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "часть горы; утёс; скала",
+  "en": "part of a mountain; cliff; rock",
+  "reason": "saym: часть горы; утёс; уступ горы; скала — 'отдельно стоящая гора' (freestanding mountain) contradicts the book body; men: cliff — отвесная скала, утёс; mru: скала — rock; osi is empty."
+ },
+ {
+  "line": 14295,
+  "verdict": "OK",
+  "reason": "saym: см. болаззат; mru: вкусный — delicious, tasty; упоительный — entrancing. ru item 4 'удовольствие' is the tail of item 3 ('доставляющий наслаждение, удовольствие') split at the comma; the three en items cover the three adjective senses."
+ },
+ {
+  "line": 14297,
+  "verdict": "OK",
+  "reason": "saym: нежность; изящество; утончённость, тонкость; mru: нежность tenderness; изящество grace; деликатность delicacy, tact; men: tenderness, grace. ru/en 4/4 parallel, pos n correct."
+ },
+ {
+  "line": 14300,
+  "verdict": "OK",
+  "reason": "saym: [I] часть; кусок (як ~ один кусок); mru: комок lump; сгусток clot. ru/en 3/3 parallel (en 'piece' covers часть/кусок); 'комок; сгусток' are current extensions not contradicted by the body, and saym's [II] 'булава' is a homograph the row rightly omits."
+ },
+ {
+  "line": 14302,
+  "verdict": "OK",
+  "reason": "saym: сокр. от лекин; mru: но — but; однако — however, (and) yet; зато — but. en 'but; however; though; nevertheless' are the standard English renderings, with 'впрочем; тем не менее' merged under 'nevertheless' (though = зато in '…, though')."
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "line": 5942,
+  "verdict": "OK"
+ },
+ {
+  "line": 5977,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "желаемый; желанный; требуемый; нужный",
+  "en": "desired; wanted; required; necessary",
+  "reason": "sense order: en put 'required' on ru2 желанный and 'wanted' on ru3 требуемый. saym: 1. желаемый; просимый; желанный; искомый; 2. требуемый; 3. нужный, необходимый; mru: желанный desired; нужный necessary; men: necessary необходимый, нужный. Only items 2-3 swapped, nothing added."
+ },
+ {
+  "line": 6075,
+  "verdict": "OK"
+ },
+ {
+  "line": 6125,
+  "verdict": "OK"
+ },
+ {
+  "line": 6153,
+  "verdict": "OK"
+ },
+ {
+  "line": 6160,
+  "verdict": "REVIEW",
+  "reason": "ru item 3 is the malformed fragment 'ровная земли' (no head noun; should be 'ровная земля') and matches no book body: saym: 1. площадь; 2. пол; площадка; 3. кн. металлический поднос. Items 1-2 are borne out (mru: площадь 1 square 2 мат area; пол1 floor), but the flat-land sense cannot be verified or corrected from the books."
+ },
+ {
+  "line": 6173,
+  "verdict": "OK"
+ },
+ {
+  "line": 6245,
+  "verdict": "OK"
+ },
+ {
+  "line": 6396,
+  "verdict": "OK"
+ },
+ {
+  "line": 6408,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "падёж; мор; эпизоотия; эпидемия",
+  "en": "loss of cattle; cattle-plague; epizootic; epidemic",
+  "reason": "parallel: ru 4 items, en 5 - 'murrain' duplicated 'cattle-plague' (men: murrain уст. чума (рогатого скота)) and pushed 'epizootic'/'epidemic' onto the wrong ru items. saym: 1. мор, падёж (скота), эпизоотия; 2. эпидемия; mru: мор plague; эпизоотия epizootic; эпидемия epidemic."
+ },
+ {
+  "line": 6447,
+  "verdict": "OK"
+ },
+ {
+  "line": 6503,
+  "verdict": "OK"
+ },
+ {
+  "line": 6514,
+  "verdict": "OK"
+ },
+ {
+  "line": 6557,
+  "verdict": "REVIEW",
+  "reason": "sense order broken though counts match: saym: 2. долговечность; длительность, but ru3 is постоянство while en3 is 'duration'; ru6 бытие has no English counterpart (en6 'firmness' = незыблемость) and mru carries no бытие entry, so no book-supported 1:1 pair can be rebuilt."
+ },
+ {
+  "line": 6611,
+  "verdict": "OK"
+ },
+ {
+  "line": 6614,
+  "verdict": "OK"
+ },
+ {
+  "line": 6615,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "хороший; лучший; превосходный; лучше",
+  "en": "good; best; excellent; better",
+  "reason": "mru: лучший the best, yet en item 2 gave 'better' and ru4 'лучше' had no English item. saym: 1. хороший, лучший; превосходный; 2. лучше; mru: превосходный splendid, excellent. 'better' already in the row is moved onto ru4 лучше."
+ },
+ {
+  "line": 6637,
+  "verdict": "OK"
+ },
+ {
+  "line": 6654,
+  "verdict": "OK"
+ },
+ {
+  "line": 6693,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "кризис; перелом",
+  "en": "crisis; turning point",
+  "reason": "saym: 1. мед. кризис; перелом; 2. полит., эк. кризис - the book has two glosses for sense 1 but ru gave only 'кризис' against 3 en items; 'fracture' is men's surgical sense (men: fracture I n 1. хир. перелом), not бӯҳрон. ru/en restored to a 1:1 pair."
+ },
+ {
+  "line": 6701,
+  "verdict": "OK"
+ },
+ {
+  "line": 6704,
+  "verdict": "OK"
+ },
+ {
+  "line": 6722,
+  "verdict": "OK"
+ },
+ {
+  "line": 6761,
+  "verdict": "OK"
+ },
+ {
+  "line": 6820,
+  "verdict": "OK"
+ },
+ {
+  "line": 6829,
+  "verdict": "OK"
+ },
+ {
+  "line": 6847,
+  "verdict": "OK"
+ },
+ {
+  "line": 6936,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "любовь; ласковое, нежное отношение; нежность",
+  "en": "love; tender attitude; tenderness",
+  "reason": "saym: любовь; ласковое, нежное отношение; ласка, нежность - ru split that phrase into 'ласковое' (a bare adjective) plus 'нежное отношение', giving 4 ru against 3 en; mru: любовь love; нежность tenderness. Merging restores the 1:1 pair, nothing dropped."
+ },
+ {
+  "line": 6982,
+  "verdict": "OK"
+ },
+ {
+  "line": 6990,
+  "verdict": "OK"
+ },
+ {
+  "line": 7096,
+  "verdict": "OK"
+ },
+ {
+  "line": 7102,
+  "verdict": "OK"
+ }
+]

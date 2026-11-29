@@ -1,0 +1,141 @@
+[
+ {
+  "line": 8929,
+  "verdict": "OK"
+ },
+ {
+  "line": 8950,
+  "verdict": "OK"
+ },
+ {
+  "line": 9008,
+  "verdict": "OK"
+ },
+ {
+  "line": 9043,
+  "verdict": "OK"
+ },
+ {
+  "line": 9046,
+  "verdict": "OK"
+ },
+ {
+  "line": 9049,
+  "verdict": "OK"
+ },
+ {
+  "line": 9051,
+  "verdict": "OK"
+ },
+ {
+  "line": 9063,
+  "verdict": "OK"
+ },
+ {
+  "line": 9145,
+  "verdict": "OK"
+ },
+ {
+  "line": 9167,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "единственное число; единственный; единичный",
+  "en": "singular; single; isolated",
+  "reason": "mru: единичный 'single, isolated'; men: unit n 1. единица — 'unit' renders RU единица, not единичный, so en item 3 'unit' is unsupported. saym: 1. единственный, единичный; 2. грам. единственное число."
+ },
+ {
+  "line": 9238,
+  "verdict": "OK"
+ },
+ {
+  "line": 9288,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "лёгкость, легковесность; облегчение; льгота; легкомыслие; несолидность",
+  "en": "lightness; relief; privilege; frivolity; lack of solidity",
+  "reason": "saym groups 1. лёгкость, легковесность; 2. облегчение; льгота; 3. легкомыслие; несолидность; безрассудство. En extra item 'childishness' is attested in no source (mru: облегчение relief; льгота privilege; легкомыслие flippancy), so en sat one sense late; realigned 1:1 with the saym grouping."
+ },
+ {
+  "line": 9297,
+  "verdict": "OK"
+ },
+ {
+  "line": 9302,
+  "verdict": "OK"
+ },
+ {
+  "line": 9336,
+  "verdict": "OK"
+ },
+ {
+  "line": 9395,
+  "verdict": "OK"
+ },
+ {
+  "line": 9402,
+  "verdict": "OK"
+ },
+ {
+  "line": 9424,
+  "verdict": "OK"
+ },
+ {
+  "line": 9426,
+  "verdict": "OK"
+ },
+ {
+  "line": 9499,
+  "verdict": "OK"
+ },
+ {
+  "line": 9546,
+  "verdict": "OK"
+ },
+ {
+  "line": 9547,
+  "verdict": "OK"
+ },
+ {
+  "line": 9554,
+  "verdict": "REVIEW",
+  "reason": "evidence_missing: saym is only 'см. парафшонӣ' (osi 'см. парафшонй') with no body, and mru/men are empty, so ru 'взмахивание крыльями; полёт (птицы)' / en 'flapping wings; flight (of bird)' cannot be checked against any book."
+ },
+ {
+  "line": 9562,
+  "verdict": "OK"
+ },
+ {
+  "line": 9568,
+  "verdict": "REVIEW",
+  "reason": "parallel_defect_unfixable: ru item 4 'сукун' (saym: 2. грам. сукун — надстрочный знак) has no English counterpart; en stops at 3 items and neither mru (покой rest, peace; неподвижность immobility) nor men gives an English term for the grammatical sense."
+ },
+ {
+  "line": 9576,
+  "verdict": "OK"
+ },
+ {
+  "line": 9598,
+  "verdict": "OK"
+ },
+ {
+  "line": 9618,
+  "verdict": "OK"
+ },
+ {
+  "line": 9623,
+  "verdict": "OK"
+ },
+ {
+  "line": 9635,
+  "verdict": "OK"
+ },
+ {
+  "line": 9652,
+  "verdict": "REVIEW",
+  "reason": "no_tj_source: saym/osi/kak empty for 'ба шатак кашидан' and men empty; only mru: буксировать tow supports ru 'буксировать' / en 'to tow', so the Tajik→Russian meaning itself is unverifiable."
+ },
+ {
+  "line": 9687,
+  "verdict": "OK"
+ }
+]

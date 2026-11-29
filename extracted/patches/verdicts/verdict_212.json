@@ -1,0 +1,137 @@
+[
+ {
+  "line": 17996,
+  "verdict": "OK"
+ },
+ {
+  "line": 17999,
+  "verdict": "REVIEW",
+  "reason": "ru 'приказание; повеление' absent from saym (господство, властвование, диктат); en item2 'dictation' mispaired with повеление (mru повеление — command)"
+ },
+ {
+  "line": 18000,
+  "verdict": "OK"
+ },
+ {
+  "line": 18005,
+  "verdict": "REVIEW",
+  "reason": "ru 6 items vs en 5; 'одобрение' and 'допущение' absent from saym (1. позволение, разрешение; 2. проверка; испытание); no muller evidence for a parallel correction"
+ },
+ {
+  "line": 18014,
+  "verdict": "REVIEW",
+  "reason": "ru 6 vs en 5; 'князь','бюрократ' absent from saym (тура, господин, сановник, чиновник); mru господин — gentleman/Mr., not 'master'"
+ },
+ {
+  "line": 18019,
+  "verdict": "OK"
+ },
+ {
+  "line": 18028,
+  "verdict": "OK"
+ },
+ {
+  "line": 18030,
+  "verdict": "OK"
+ },
+ {
+  "line": 18032,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "блеск; великолепие; пышность; честь; слава; ликование",
+  "en": "brilliance; splendour; magnificence; honour; glory; jubilation",
+  "reason": "mru: пышность — splendour, magnificence (en item3 'honour' was paired with пышность); saym: 2. величие; великолепие, пышность — restores parallel order"
+ },
+ {
+  "line": 18034,
+  "verdict": "OK"
+ },
+ {
+  "line": 18036,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "фаянс",
+  "en": "faience; pottery",
+  "reason": "saym: кн. фаянс (only sense); osi: кн. фаянс; mru: фаянс — pottery, faience; neither book body has фарфор/porcelain"
+ },
+ {
+  "line": 18037,
+  "verdict": "OK"
+ },
+ {
+  "line": 18052,
+  "verdict": "OK"
+ },
+ {
+  "line": 18054,
+  "verdict": "OK"
+ },
+ {
+  "line": 18056,
+  "verdict": "REVIEW",
+  "reason": "ru 4 vs en 1; ru item1 'плавно' is an adverb gloss for pos v; saym: плавно выступать; идти грациозной походкой — no muller entry for the missing en senses"
+ },
+ {
+  "line": 18062,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "самодеятельность; проявление инициативы; активность",
+  "en": "self-activity; initiative; activity",
+  "reason": "mru: самодеятельность — independent action, spontaneous activity; men: initiative — почин, инициатива; mru: активность — activity (current 'self-reliance' had no ru counterpart)"
+ },
+ {
+  "line": 18067,
+  "verdict": "REVIEW",
+  "reason": "saym/osi give 'обладающий приятным, хорошим произношением; см. хушатвор', not грациозный/изящный/кокетливый; ru 3 vs en 2; no English evidence"
+ },
+ {
+  "line": 18069,
+  "verdict": "OK"
+ },
+ {
+  "line": 18070,
+  "verdict": "REVIEW",
+  "reason": "saym/osi only 'см. дурага' (no body); ru 4 vs en 3; no book evidence to correct"
+ },
+ {
+  "line": 18072,
+  "verdict": "OK"
+ },
+ {
+  "line": 18075,
+  "verdict": "OK"
+ },
+ {
+  "line": 18076,
+  "verdict": "OK"
+ },
+ {
+  "line": 18080,
+  "verdict": "OK"
+ },
+ {
+  "line": 18083,
+  "verdict": "OK"
+ },
+ {
+  "line": 18085,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "красивый; изящный; игривый; весёлый; шутливый",
+  "en": "beautiful; elegant; playful; funny; jocular",
+  "reason": "mru: красивый — beautiful, pretty (en1 'nice' contradicts muller); saym: 1. красивый; изящный; 2. весёлый, шутливый"
+ },
+ {
+  "line": 18086,
+  "verdict": "OK"
+ },
+ {
+  "line": 18089,
+  "verdict": "OK"
+ },
+ {
+  "line": 18090,
+  "verdict": "REVIEW",
+  "reason": "ru 5 vs en 6; saym: 1. вред, зло; 2. злодейство; 3. уст. бунт, мятеж — 'распущенность/испорченность/разврат' absent (mru only immorality)"
+ }
+]

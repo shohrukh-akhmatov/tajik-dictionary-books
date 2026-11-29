@@ -1,0 +1,154 @@
+[
+ {
+  "line": 12683,
+  "verdict": "OK"
+ },
+ {
+  "line": 12716,
+  "verdict": "OK"
+ },
+ {
+  "line": 12773,
+  "verdict": "OK"
+ },
+ {
+  "line": 12780,
+  "verdict": "OK"
+ },
+ {
+  "line": 12812,
+  "verdict": "REVIEW",
+  "reason": "sense order not parallel: mru: завершение completion; окончание 1 termination; end (конец) 2 грам. ending. ru item 3 'завершение' sits against en 'termination' and ru item 4 'окончание' against 'conclusion' (supported by no embedded field); 'оканчивание/заканчивание' have no mru key, so no unique book-supported reordering."
+ },
+ {
+  "line": 12819,
+  "verdict": "OK"
+ },
+ {
+  "line": 12839,
+  "verdict": "REVIEW",
+  "reason": "ru 3 items vs en 2: 'распорядок' (mru: распорядок order) is a noun/collocation fragment with no English counterpart, while en 'breaking the order; disorganizer' (mru: дезорганизатор disorganizer) covers only 'нарушающий порядок' and 'дезорганизатор'; no saym/osi body, so it is undecidable whether ru is short or en."
+ },
+ {
+  "line": 12847,
+  "verdict": "OK"
+ },
+ {
+  "line": 12964,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "тянуть; вытянуть; потянуть; затягивать; затянуть",
+  "en": "to pull; to draw; to haul; to drag; to tighten",
+  "reason": "mru: затягивать 1 tighten 2 (срок) delay; men 'to lay a cable' returns only 'lay' (unrelated headword phrase) and is no sense of 'затянуть'. Replacing the junk 5th item with the book's first sense of затягивать keeps 5:5 order."
+ },
+ {
+  "line": 13032,
+  "verdict": "OK"
+ },
+ {
+  "line": 13037,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "выдумать; выдумывать",
+  "en": "to invent; to make up",
+  "reason": "mru: выдумывать invent (изобретать); make up (сочинять); men: invent v изобретать, придумывать. 'to concoct'/'to fabricate' appear in no embedded field (men 'to make up' snippet is unrelated phrase noise), leaving en 4 items against 2 ru items."
+ },
+ {
+  "line": 13055,
+  "verdict": "OK"
+ },
+ {
+  "line": 13093,
+  "verdict": "OK"
+ },
+ {
+  "line": 13155,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "некрасивый; неприятный на вид; непривлекательный внешне",
+  "en": "ugly; unpleasant in appearance; unattractive",
+  "reason": "mru: некрасивый ugly; неприятный на вид unpleasant, disagreeable; непривлекательный внешне unattractive, uninviting. men: homely = простой, обыденный; домашний, уютный — 'homely' does not render 'некрасивый', so en sense 1 contradicts the book."
+ },
+ {
+  "line": 13157,
+  "verdict": "REVIEW",
+  "reason": "ru 3 items vs en 2: saym: 1. еда, пища, съестное; 2. съедобный, годный в пищу. 'пища' has no en counterpart ('edible' renders 'съедобное', mru: съедобный edible) and the parallel fix would need a duplicated 'food' item, so the row cannot be repaired without guessing."
+ },
+ {
+  "line": 13169,
+  "verdict": "OK"
+ },
+ {
+  "line": 13185,
+  "verdict": "REVIEW",
+  "reason": "ru 5 items vs en 4: en 'decorating meadow' sits against ru 'краса цветника' and 'the beauty of meadows' against 'украшающий луг' — the list is short the gloss for 'краса цветника' (saym: краса цветника), and trailing 'beauty' must then serve 'красавица'; order cannot be restored without adding an unattested sense."
+ },
+ {
+  "line": 13187,
+  "verdict": "REVIEW",
+  "reason": "ru 'костить; раскостить' is unsupported: saym gives чанг кардан = пылить, поднимать пыль (and чанг II = лапа/когти, ~ задан вонзать когти). mru has no 'костить' key and no en body for the book's sense, so no book-supported correction can be stated."
+ },
+ {
+  "line": 13232,
+  "verdict": "OK"
+ },
+ {
+  "line": 13242,
+  "verdict": "OK"
+ },
+ {
+  "line": 13263,
+  "verdict": "REVIEW",
+  "reason": "en order does not parallel ru: ordinal indicates nouns ('шалун; озорник; хулиган') glossed by first adjectives 'playful; frolicsome', and mru: хулиган hooligan is displaced by 'mischievous child' (mru: шалун mischievous boy; озорник mischievous child, rascal); pos n also does not cover 'шаловливый/озорной'."
+ },
+ {
+  "line": 13268,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "имеющий сильные руки; сухорукий; с парализованной рукой; скупой; жадный",
+  "en": "with strong hands; having a withered arm; with a paralyzed arm; stingy; greedy",
+  "reason": "mru: скупой stingy; mean; жадный greedy, avaricious. en had 6 items for 5 ru: 'mean' and 'greedy' are both Muller glosses, but the split puts 'mean' against 'жадный' and strands 'greedy', so en must be 5 items."
+ },
+ {
+  "line": 13284,
+  "verdict": "OK"
+ },
+ {
+  "line": 13304,
+  "verdict": "OK"
+ },
+ {
+  "line": 13422,
+  "verdict": "OK"
+ },
+ {
+  "line": 13424,
+  "verdict": "REVIEW",
+  "reason": "en carries Muller phrase-key noise: men 'to be found'/'to turn up' snippets are unrelated ('be at the ~ of', 'turn a ~ ear') and 'to tire oneself by walking' has no source in any embedded field; only mru: находиться be is supported, so a book-backed parallel pair for 'найтись; находиться' cannot be stated."
+ },
+ {
+  "line": 13433,
+  "verdict": "OK"
+ },
+ {
+  "line": 13487,
+  "verdict": "OK"
+ },
+ {
+  "line": 13516,
+  "verdict": "REVIEW",
+  "reason": "ru 4 items vs en 5, and en contradicts the evidence: mru: обрыв precipice (not 'rupture'); mru: расторжение cancellation; 'dissolution' and 'suppression' occur in no embedded field (пресечение has no mru key), so the pair cannot be repaired from the chunk."
+ },
+ {
+  "line": 13518,
+  "verdict": "OK"
+ },
+ {
+  "line": 13529,
+  "verdict": "OK"
+ },
+ {
+  "line": 13551,
+  "verdict": "OK"
+ }
+]

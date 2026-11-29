@@ -1,0 +1,32 @@
+[
+ {"line": 11185, "qa_status": "APPROVED"},
+ {"line": 11444, "qa_status": "APPROVED"},
+ {"line": 11500, "qa_status": "APPROVED"},
+ {"line": 11581, "qa_status": "APPROVED"},
+ {"line": 12896, "qa_status": "APPROVED"},
+ {"line": 12902, "qa_status": "APPROVED"},
+ {"line": 12923, "qa_status": "APPROVED"},
+ {"line": 12941, "qa_status": "APPROVED"},
+ {"line": 12964, "qa_status": "APPROVED"},
+ {"line": 12992, "qa_status": "APPROVED"},
+ {"line": 13037, "qa_status": "APPROVED"},
+ {"line": 13040, "qa_status": "APPROVED"},
+ {"line": 13073, "qa_status": "APPROVED"},
+ {
+  "line": 13074,
+  "qa_status": "REJECTED",
+  "code": "unsupported_translation",
+  "reason": "The ru replacement is saym-verbatim (ХАБАРДОР '~ кардан аз чизе а) извещать, осведомлять, уведомлять, сообщать, информировать; б) предупреждать, предостерегать'), but the whole English half appears in no embedded body: the pack's muller_ru_en contains only the old lookup сказываться ('tell on') and muller_en_ru only 'to tell' (tell = рассказывать), while the quoted mru entries (извещать notify, уведомлять notify, осведомлять/информировать inform, предупреждать/предостерегать warn) are absent from the pack. 'to notify', 'to inform' and 'to warn' are untraceable, so the corrected pair cannot be verified."
+ },
+ {"line": 13095, "qa_status": "APPROVED"},
+ {"line": 13098, "qa_status": "APPROVED"},
+ {
+  "line": 13154,
+  "qa_status": "REJECTED",
+  "code": "unsupported_translation",
+  "reason": "Neither half of the replacement is traceable in the pack: the saym_2006 body for ХУНУК is cut off before '~ шудан' (it ends at '~ (сармо) задан а) побить морозом…'), the pack's muller_ru_en holds only the old lookup выдувать ('blow out'), and muller_en_ru is empty, so the new ru items (становиться холодным; остывать; стынуть; свежеть; охладевать) and the new en items (to get cold; to cool down; to become fresh; to grow cold) appear in no embedded body. The cited 'mru: остывать get cold, cool (down); свежеть become fresh / cool; охладевать grow cold' bodies are absent from the pack; the old ru/en were wrong, but the replacement rests only on the auditor's own reason strings."
+ },
+ {"line": 13155, "qa_status": "APPROVED"},
+ {"line": 13268, "qa_status": "APPROVED"},
+ {"line": 13309, "qa_status": "APPROVED"}
+]

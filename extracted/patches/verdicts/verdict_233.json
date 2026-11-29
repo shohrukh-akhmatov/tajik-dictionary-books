@@ -1,0 +1,145 @@
+[
+ {
+  "line": 14496,
+  "verdict": "REVIEW",
+  "reason": "pos inconsistency: pos=n yet sole ru gloss 'нефтяной' is an adjective; muller-only (mru: нефтяной oil), no saym/osi body to confirm noun vs adjective"
+ },
+ {
+  "line": 14507,
+  "verdict": "OK"
+ },
+ {
+  "line": 14523,
+  "verdict": "OK"
+ },
+ {
+  "line": 14545,
+  "verdict": "OK"
+ },
+ {
+  "line": 14547,
+  "verdict": "OK"
+ },
+ {
+  "line": 14577,
+  "verdict": "REVIEW",
+  "reason": "no saym body (osimi-only); en item 3 'noticing' has no ru counterpart (ru 2 vs en 3): osi: ~ кардан замечать; понимать; догадываться is verb-based, mru: понимание understanding, догадка guess"
+ },
+ {
+  "line": 14620,
+  "verdict": "OK"
+ },
+ {
+  "line": 14662,
+  "verdict": "OK"
+ },
+ {
+  "line": 14679,
+  "verdict": "OK"
+ },
+ {
+  "line": 14745,
+  "verdict": "OK"
+ },
+ {
+  "line": 14767,
+  "verdict": "OK"
+ },
+ {
+  "line": 14808,
+  "verdict": "OK"
+ },
+ {
+  "line": 14814,
+  "verdict": "OK"
+ },
+ {
+  "line": 14847,
+  "verdict": "OK"
+ },
+ {
+  "line": 14894,
+  "verdict": "OK"
+ },
+ {
+  "line": 14956,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "недостойное поведение; подлость; ослиное упрямство",
+  "en": "misbehavior; meanness; mulish obstinacy",
+  "reason": "saym: разг. 1. ослиное упрямство; 2. пер. недостойное поведение; подлость — no 'свинство' in book body; mru: подлость meanness, baseness; men: mulish obstinacy = ослиное упрямство"
+ },
+ {
+  "line": 14996,
+  "verdict": "OK"
+ },
+ {
+  "line": 15008,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "швея, портниха; портной",
+  "en": "seamstress; tailor",
+  "reason": "saym: разг. швея, портниха; портной (nouns only, no participles 'шьющий; зашивающий'); mru: швея seamstress; портной tailor"
+ },
+ {
+  "line": 15013,
+  "verdict": "OK"
+ },
+ {
+  "line": 15018,
+  "verdict": "OK"
+ },
+ {
+  "line": 15061,
+  "verdict": "OK"
+ },
+ {
+  "line": 15136,
+  "verdict": "OK"
+ },
+ {
+  "line": 15164,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "здешний",
+  "en": "local; of this place",
+  "reason": "mru: здешний local, of this place; men 'of this place' is the same entry — 'here' is adverbial and not a gloss of здешний"
+ },
+ {
+  "line": 15167,
+  "verdict": "OK"
+ },
+ {
+  "line": 15248,
+  "verdict": "OK"
+ },
+ {
+  "line": 15256,
+  "verdict": "OK"
+ },
+ {
+  "line": 15292,
+  "verdict": "OK"
+ },
+ {
+  "line": 15296,
+  "verdict": "OK"
+ },
+ {
+  "line": 15302,
+  "verdict": "OK"
+ },
+ {
+  "line": 15303,
+  "verdict": "OK"
+ },
+ {
+  "line": 15329,
+  "verdict": "OK"
+ },
+ {
+  "line": 15356,
+  "verdict": "REVIEW",
+  "reason": "saym: частотность, частота — no 'распространённость'; mru: частота frequency; en 'incidence' single item vs 2 ru items, so the extra Russian gloss is unverified"
+ }
+]

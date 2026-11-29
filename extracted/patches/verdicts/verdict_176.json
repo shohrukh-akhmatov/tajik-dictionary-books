@@ -1,0 +1,126 @@
+[
+ {
+  "line": 13331,
+  "verdict": "OK"
+ },
+ {
+  "line": 13346,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "сеять; посеять; просеивать",
+  "en": "to sow; to sow; to sift",
+  "reason": "mru: сеять sow; посеять sow; просеивать sift; saym: элак — сито; ~ кардан сеять, просеивать. 'to drill' has no mru support and 'to lose' (men: to lose — терять, потерять) is not a meaning of элак кардан."
+ },
+ {
+  "line": 13360,
+  "verdict": "REVIEW",
+  "reason": "saym and osi both give 'кн. потребность, необходимость; нужда; ~ кардан требовать' — the body of эҳтиёҷ, not эъҷоб, so the Tajik↔Russian side cannot be checked; ru↔en is supported (mru: удивление astonishment, surprise; изумление amazement; men: amazement изумление). Headword/body misalignment."
+ },
+ {
+  "line": 13361,
+  "verdict": "OK"
+ },
+ {
+  "line": 13362,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "почитать; уважать; почесть; почтить",
+  "en": "to honour; to esteem; to honour; to honour",
+  "reason": "saym: ~ кардан почитать, уважать; mru: почитать 1 honour; revere 2 consider, think 3 read a while; почесть honour; men: esteem v уважать. 'читать'/en 'to read' is the почитать homograph 'read a while', not a meaning of эҳтиром кардан; en re-ordered to ru."
+ },
+ {
+  "line": 13373,
+  "verdict": "OK"
+ },
+ {
+  "line": 13380,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. лошадь, не идущая вместе с другими; 2. пер. себялюбивый, эгоист, думающий только о себе; mru: себялюбивый selfish, egoistical; корыстный mercenary. en omits the primary noun sense and has 3 items for 4 ru items, so the lists are not parallel; no book English gloss for the noun sense is embedded."
+ },
+ {
+  "line": 13389,
+  "verdict": "OK"
+ },
+ {
+  "line": 13390,
+  "verdict": "OK"
+ },
+ {
+  "line": 13398,
+  "verdict": "OK"
+ },
+ {
+  "line": 13421,
+  "verdict": "OK"
+ },
+ {
+  "line": 13425,
+  "verdict": "OK"
+ },
+ {
+  "line": 13426,
+  "verdict": "OK"
+ },
+ {
+  "line": 13445,
+  "verdict": "OK"
+ },
+ {
+  "line": 13451,
+  "verdict": "OK"
+ },
+ {
+  "line": 13453,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "топить; потопить; утопить",
+  "en": "to sink; to sink; to drown",
+  "reason": "saym: ~ кардан топить, потоплять; погружать; mru: потопить sink; утопить drown. mru gives топить1 1 (печи) heat 2 (жиры, воск) melt — a different homograph, so 'истопить, растопить, втопить' are not meanings of ғарқ кардан."
+ },
+ {
+  "line": 13461,
+  "verdict": "OK"
+ },
+ {
+  "line": 13463,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "питать; напитать; кормить; накормить; покормить; прокормить",
+  "en": "to feed; to sate; to feed; to feed; to feed; to keep",
+  "reason": "saym: ~ додан питать, кормить; mru: питать feed, nourish; напитать sate, satiate; кормить 1 feed; nurse 2 (содержать) keep. 'to feel' and 'to supply' have no mru basis and are replaced by attested glosses for напитать (sate) and прокормить (keep)."
+ },
+ {
+  "line": 13468,
+  "verdict": "OK"
+ },
+ {
+  "line": 13476,
+  "verdict": "REVIEW",
+  "reason": "saym: ~ кардан шуметь, гудеть; mru: шуметь make a noise / be noisy; нашуметь make a lot of noise; пошуметь make a bit of a noise; гудеть buzz / hoot. en 'to kick up a row, to make a fuss, to talk a lot, to coo' have no mru support and ru 'гудеть' has no English item; the correction is unclear."
+ },
+ {
+  "line": 13479,
+  "verdict": "OK"
+ },
+ {
+  "line": 13480,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "заходить; зайти",
+  "en": "to set; to set",
+  "reason": "saym: ғуруб — заход солнца, закат; ~ кардан заходить, закатиться за горизонт (о солнце); mru: заходить 1 (о солнце) set 2 (посещать) drop in, call (on). The row's 'to go in / to call in at / to drop in / to pop in' are the visiting sense and 'to sun sets' is not a verb gloss."
+ },
+ {
+  "line": 13484,
+  "verdict": "OK"
+ },
+ {
+  "line": 13494,
+  "verdict": "OK"
+ },
+ {
+  "line": 13497,
+  "verdict": "REVIEW",
+  "reason": "saym body (truncated) gives 1. судьба, рок; предопределение; 2. случай; событие; 3. исполнение — 'смерть' and 'фатум' are not visible and mru has no фатум/fatum entry; the body is cut mid-sense, so the extra senses cannot be verified or refuted."
+ }
+]

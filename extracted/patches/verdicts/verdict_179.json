@@ -1,0 +1,130 @@
+[
+ {
+  "line": 13780,
+  "verdict": "REVIEW",
+  "reason": "en[5]='exclusively' has no selected ru counterpart (ru[5]='необыкновенно'; mru: исключительный='exceptional') and en[4]='extraordinarily' sits against adj ru[4]='чрезвычайный' (men: extraordinary). saym body = необыкновенный, поразительный, удивительный; adj/adv halves make a 1:1 order unresolvable from the evidence."
+ },
+ {
+  "line": 13781,
+  "verdict": "REVIEW",
+  "reason": "saym sense 3 = 'мед. дифтерия' (diphtheria) but ru[3]='ангина' (mru: ангина=quinsy) and en adds 'sore throat; angina' — a conflicting sense, not a synonym; ru 3 items vs en 4; saym sense 1 'петушок' absent. No book-supported 1:1 pair can be produced."
+ },
+ {
+  "line": 13782,
+  "verdict": "OK"
+ },
+ {
+  "line": 13784,
+  "verdict": "OK"
+ },
+ {
+  "line": 13787,
+  "verdict": "OK"
+ },
+ {
+  "line": 13793,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "пройтись; прохаживаться; проходиться",
+  "en": "to stroll; to stroll; to stroll",
+  "reason": "mru: 'пройтись см. прохаживаться' and 'прохаживаться stroll' — the only attested English for these ru items is 'to stroll'. The row's en 'to walking' is not an English gloss at all; parallel list restored per mru with verb form 'to '."
+ },
+ {
+  "line": 13796,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "презирать; презреть; выругаться",
+  "en": "to despise; to hold in contempt; to swear",
+  "reason": "mru: презирать='despise'; выругаться='swear'. ru[3]='выругаться' was glossed 'to disdain', which is not the attested sense of выругаться (saym: ругать, бранить, оскорблять); en[3] corrected to 'to swear'."
+ },
+ {
+  "line": 13801,
+  "verdict": "OK"
+ },
+ {
+  "line": 13803,
+  "verdict": "OK"
+ },
+ {
+  "line": 13805,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "вовеки; всегда; навек",
+  "en": "always",
+  "reason": "men: 'always adv всегда'; mru: всегда='always', навек='forever'. The selected senses (вовеки; всегда; навек) are adverbial, so pos 'n' is wrong; pos corrected to 'adv' (ru/en left unchanged)."
+ },
+ {
+  "line": 13819,
+  "verdict": "OK"
+ },
+ {
+  "line": 13826,
+  "verdict": "OK"
+ },
+ {
+  "line": 13834,
+  "verdict": "OK"
+ },
+ {
+  "line": 13835,
+  "verdict": "OK"
+ },
+ {
+  "line": 13837,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "обмазывать; покрывать слоем; штукатурить",
+  "en": "to coat; to cover; to plaster",
+  "reason": "mru: обмазывать='coat; putty; smear'; покрывать='cover'; штукатурить='plaster'. Against ru order (обмазывать; покрывать слоем; штукатурить) the parallel en is 'to coat; to cover; to plaster'; the row's en[2]/en[3] ('to plaster'/'to smear') are shifted by one."
+ },
+ {
+  "line": 13844,
+  "verdict": "OK"
+ },
+ {
+  "line": 13851,
+  "verdict": "REVIEW",
+  "reason": "saym: 'см. асроромез' (no body), so ru[4] 'раскрывающий тайну' and ru[5] 'разоблачающий' are unverifiable; mru: таинственный='mysterious', тайный='secret', чарующий='enchanting' while en[1]='secret', en[2]='mysterious' (crossed) and en has 4 items vs ru 5."
+ },
+ {
+  "line": 13864,
+  "verdict": "OK"
+ },
+ {
+  "line": 13865,
+  "verdict": "OK"
+ },
+ {
+  "line": 13867,
+  "verdict": "OK"
+ },
+ {
+  "line": 13880,
+  "verdict": "OK"
+ },
+ {
+  "line": 13882,
+  "verdict": "OK"
+ },
+ {
+  "line": 13886,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "город; область",
+  "en": "city; region",
+  "reason": "saym [II]: '1. город; 2. область; 3. страна' — there is no sense 'баллада' (mru: баллада='ballad', a different word), so ru[3]/en[3] are spurious. mru: город='city', область='region' gives the supported 2-item pair."
+ },
+ {
+  "line": 13888,
+  "verdict": "REVIEW",
+  "reason": "pos 'adj' conflicts with saym [II] (noun senses шутник; негодник; баламут beside adj умелый, ловкий); ru[3] 'способный (разг.)' is not in saym; en[3] 'good-for-nothing' glosses ru[4] 'никудышный' (not ru[3]), so order and count (4 vs 3) both break."
+ },
+ {
+  "line": 13889,
+  "verdict": "OK"
+ },
+ {
+  "line": 13890,
+  "verdict": "OK"
+ }
+]

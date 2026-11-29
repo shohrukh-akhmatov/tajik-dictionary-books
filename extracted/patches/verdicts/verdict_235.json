@@ -1,0 +1,149 @@
+[
+ {
+  "line": 16351,
+  "verdict": "OK"
+ },
+ {
+  "line": 16354,
+  "verdict": "OK"
+ },
+ {
+  "line": 16396,
+  "verdict": "OK"
+ },
+ {
+  "line": 16439,
+  "verdict": "OK"
+ },
+ {
+  "line": 16502,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "бескорыстный; чистосердечный; честно заработанный",
+  "en": "disinterested; sincere, frank, candid; honestly earned",
+  "reason": "mru: бескорыстный disinterested; mru: чистосердечный sincere, frank, candid (en 'ungrudging' unsupported); saym: нони ~ честно заработанный хлеб. en had 4 items for 3 ru senses, and чистосердечный had no matching English item."
+ },
+ {
+  "line": 16645,
+  "verdict": "OK"
+ },
+ {
+  "line": 16651,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "чрезмерность; крайность; излишество; избыток",
+  "en": "excessiveness; extremity; excess, overindulgence; surplus",
+  "reason": "ru has 4 senses, en 3. mru: чрезмерность excessiveness; крайность extremes, extremity; излишество excess, overindulgence; saym: избыток, излишек — so 'surplus' belongs to избыток, not to излишество."
+ },
+ {
+  "line": 16683,
+  "verdict": "OK"
+ },
+ {
+  "line": 16706,
+  "verdict": "OK"
+ },
+ {
+  "line": 16718,
+  "verdict": "OK"
+ },
+ {
+  "line": 16742,
+  "verdict": "OK"
+ },
+ {
+  "line": 16747,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "лоскутный; сшитый из лоскутков; сборный",
+  "en": "patchwork; sewn from patches; combined",
+  "reason": "mru: сборный combined (collapsible; prefabricated); mru: лоскутный scrappy — 'scrappy' renders лоскутный (item 1), not сборный (item 3); saym: сборный, комбинированный. Only item 3 is corrected."
+ },
+ {
+  "line": 16757,
+  "verdict": "OK"
+ },
+ {
+  "line": 16760,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "абджад",
+  "en": "abjad",
+  "reason": "saym: абджад (система счёта, основанная на числовом значении букв арабского алфавита); ҳисоби ~ счёт по абджаду is the book's example phrase, not a second sense; ru item 2 'хисоби -счёт по абджаду' leaked Tajik into a Russian gloss. kak: abjad."
+ },
+ {
+  "line": 16998,
+  "verdict": "OK"
+ },
+ {
+  "line": 17156,
+  "verdict": "OK"
+ },
+ {
+  "line": 17218,
+  "verdict": "OK"
+ },
+ {
+  "line": 17384,
+  "verdict": "OK"
+ },
+ {
+  "line": 17404,
+  "verdict": "OK"
+ },
+ {
+  "line": 17468,
+  "verdict": "OK"
+ },
+ {
+  "line": 17477,
+  "verdict": "REVIEW",
+  "reason": "ru has 3 senses (подобный быку; волообразный; сильный) but en 2 (strong as a bull; similar to a bull); mru['сильный'] body is truncated ('сильный физически) weak, feeble') and gives no usable English for волообразный, so no book-supported repaired pair; saym: подобный быку, громадный; богатырского сложения, сильный."
+ },
+ {
+  "line": 17496,
+  "verdict": "OK"
+ },
+ {
+  "line": 17510,
+  "verdict": "REVIEW",
+  "reason": "ru/en item 4 'женское платье / woman's dress' is absent from both saym and osi ('кн. кольчуга; латы, панцирь' — exactly 3 senses, ending at панцирь); ru also spells 'панцырь' where saym has 'панцирь'. Cannot prove the dress sense is spurious from the embedded books."
+ },
+ {
+  "line": 17511,
+  "verdict": "OK"
+ },
+ {
+  "line": 17577,
+  "verdict": "OK"
+ },
+ {
+  "line": 17590,
+  "verdict": "OK"
+ },
+ {
+  "line": 17640,
+  "verdict": "REVIEW",
+  "reason": "3 ru senses (изумлённый; поражённый; ошеломлённый) vs 2 en (amazed; stunned) — поражённый has no English item; no mru/men body at all, so no book-supported repaired pair; saym only: кн. изумлённый, поражённый; ошеломлённый."
+ },
+ {
+  "line": 17667,
+  "verdict": "OK"
+ },
+ {
+  "line": 17681,
+  "verdict": "OK"
+ },
+ {
+  "line": 17758,
+  "verdict": "OK"
+ },
+ {
+  "line": 17776,
+  "verdict": "OK"
+ },
+ {
+  "line": 17843,
+  "verdict": "OK"
+ }
+]

@@ -1,0 +1,143 @@
+[
+ {
+  "line": 18195,
+  "verdict": "REVIEW",
+  "reason": "ru 5 vs en 4 senses; saym: 1. кокетство, показ, демонстрация; 2. блеск, красота — 'сияние'/'проявление' not in saym and mru has no English gloss for 'кокетство' (allure only men as verb)"
+ },
+ {
+  "line": 18197,
+  "verdict": "OK"
+ },
+ {
+  "line": 18198,
+  "verdict": "OK"
+ },
+ {
+  "line": 18201,
+  "verdict": "REVIEW",
+  "reason": "saym primary senses: 1. доисламский период арабской истории; 2. времена язычества; 3. см. ҷоҳилӣ; ru (невежество/варварство) reflects only the cross-ref sense, and ru has 4 items vs en 3"
+ },
+ {
+  "line": 18203,
+  "verdict": "OK"
+ },
+ {
+  "line": 18205,
+  "verdict": "OK"
+ },
+ {
+  "line": 18206,
+  "verdict": "OK"
+ },
+ {
+  "line": 18207,
+  "verdict": "OK"
+ },
+ {
+  "line": 18208,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: saym body is only 'см. аробагард'; mru lacks 'колёсный' (проезжий public/traveller, passer-by); en 'for cart traffic' is an unattested phrase, ru 2 vs en 1"
+ },
+ {
+  "line": 18209,
+  "verdict": "OK"
+ },
+ {
+  "line": 18215,
+  "verdict": "OK"
+ },
+ {
+  "line": 18219,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: row has no mru/men for the English; saym: 1. неразумность; 2. легкомыслие, which ru недомыслие/нерассудительность only partly reflect"
+ },
+ {
+  "line": 18220,
+  "verdict": "OK"
+ },
+ {
+  "line": 18221,
+  "verdict": "OK"
+ },
+ {
+  "line": 18222,
+  "verdict": "OK"
+ },
+ {
+  "line": 18234,
+  "verdict": "OK"
+ },
+ {
+  "line": 18235,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "правосудие",
+  "en": "justice",
+  "reason": "saym: 1. правосудие; справедливость; 2. арбитраж; 3. судейское решение, решение судьи; 4. оппонентство; 5. распри, вражда — no 'владычество'; mru: правосудие justice; 'владычество' is unsupported by the book body"
+ },
+ {
+  "line": 18238,
+  "verdict": "OK"
+ },
+ {
+  "line": 18240,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "золотистый",
+  "en": "golden",
+  "reason": "mru: золотистый golden; en 'goldish' is not the muller gloss (saym only cross-refs 'см. зарнигор')"
+ },
+ {
+  "line": 18241,
+  "verdict": "OK"
+ },
+ {
+  "line": 18243,
+  "verdict": "OK"
+ },
+ {
+  "line": 18254,
+  "verdict": "OK"
+ },
+ {
+  "line": 18263,
+  "verdict": "OK"
+ },
+ {
+  "line": 18265,
+  "verdict": "OK"
+ },
+ {
+  "line": 18266,
+  "verdict": "OK"
+ },
+ {
+  "line": 18275,
+  "verdict": "REVIEW",
+  "reason": "conflicting evidence: saym: сычуг; рубец (часть желудка жвачных); mru: сычуг анат. abomasum; книжка book (no ruminant sense); en 'omasum' (= книжка) covers only ru item 1"
+ },
+ {
+  "line": 18282,
+  "verdict": "OK"
+ },
+ {
+  "line": 18285,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "море; моря",
+  "en": "sea; seas",
+  "reason": "saym: (мн. от баҳр I) кн. моря — only the plural; mru: море sea; no book source for 'удовольствия' / 'pleasures' / 'profits'"
+ },
+ {
+  "line": 18292,
+  "verdict": "OK"
+ },
+ {
+  "line": 18296,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "друг; собеседник; товарищ (кн.)",
+  "en": "friend; companion; comrade",
+  "reason": "mru: друг dear friend; собеседник interlocutor, companion; товарищ comrade, mate, fellow; en had only 2 items for 3 ru senses and 'companion' was aligned with 'друг'"
+ }
+]

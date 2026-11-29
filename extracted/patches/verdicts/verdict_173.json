@@ -1,0 +1,152 @@
+[
+ {
+  "line": 12890,
+  "verdict": "OK",
+  "reason": "saym: ТАҚ-ТАҚ 'звукоподр. стук; ~и дарвоза стук в ворота; ~ кардан (задан) стучать в дверь'; mru: застучать 'begin to knock, rap', стучать 'knock; bang'. ru застучать/стучать and en begin to knock/rap/knock are the books' own glosses, щёлкать/clack stay in the same onomatopoeic knock-click cluster; pos v, every en sense 'to '-prefixed."
+ },
+ {
+  "line": 12896,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "делиться; поделиться; подразделяться",
+  "en": "to be divided; to share; to be subdivided",
+  "reason": "mru: делиться '1 be divided 2 (с кем-либо) share (with)', подразделяться 'subdivide (into)'; saym: ТАҚСИМ '~ шудан а) делиться, разделяться на части ... б) распределяться'. App's single en 'to share' left the primary 'be divided' sense (ru items 1,3) with no English; разделиться duplicates делиться, folded under 'to be divided'."
+ },
+ {
+  "line": 12897,
+  "verdict": "OK",
+  "reason": "saym: ТАҲ II '~ кардан складывать, укладывать (вещи, бумагу и т.п.); ~ ба ~ в несколько слоёв (складок)'; mru: складывать '1 fold 2 (убирать) put away', укладывать '1 lay ... 2 (вещи) pack (up)'. ru is the book's aspect set, en put/lay are mru glosses and pile/heap/stack render the layered-stack sense; pos v, all 'to '."
+ },
+ {
+  "line": 12898,
+  "verdict": "OK",
+  "reason": "saym: ТАҲАММУЛ '~ кардан а) проявлять терпение, выдержку; б) ждать, терпеть'; mru: стерпеть 'bear, endure', мириться 'be reconciled with'. ru стерпеть/мириться and en bear/endure/put up with render the same two senses, en adds only mru's synonym; pos v, all 'to '."
+ },
+ {
+  "line": 12900,
+  "verdict": "OK",
+  "reason": "saym: ТАҲДИДОМЕЗ 'угрожающий, устрашающий; овози ~ угрожающий голос'; mru: угрожающий 'threatening', грозно 'threateningly, menacingly'. ru items 1-2 are saym-verbatim and item 3 грозно is mru's own headword glossed exactly as en item 3 menacingly, so the ru/en pairs stay parallel; pos adj fits the headword."
+ },
+ {
+  "line": 12902,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "учиться; выучиться; научиться; обучаться; обучиться",
+  "en": "to learn; to study",
+  "reason": "saym: ТАҲСИЛ '~ кардан учиться, обучаться'; mru: учиться 'learn; study', научиться 'learn', обучаться 'learn'. No book gloss for таҳсил кардан gives an apprentice sense, and the men line behind en item 3 ('be at the ~ of быть тайной причиной') is a broken lookup, so en is cut to the attested learn/study."
+ },
+ {
+  "line": 12916,
+  "verdict": "REVIEW",
+  "reason": "saym: ТЕЛБА 'разг. 1. торопливый; спешащий; суетливый, беспокойный; 2. уст. помешанный, безумный'. ru item 5 'опрометчивый'/en 'rash' has no book support (no опрометчивый entry in saym or mru), and en item 6 'reckless' does not render the уст. sense помешанный (chunk mru/men give no gloss for it), so no pair can be quoted as corrected."
+ },
+ {
+  "line": 12923,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "кусок; кусочек; ломоть; обломок",
+  "en": "piece; slice; chunk; fragment",
+  "reason": "mru: обломок 'fragment', кусочек 'piece', ломоть 'hunk, chunk; slice'; men: wreckage 'обломки крушения' is crash debris, not обломок (a fragment of anything). en item 4 mistranslated ru item 4, so 'wreckage' is replaced by Muller's 'fragment'."
+ },
+ {
+  "line": 12925,
+  "verdict": "OK",
+  "reason": "saym: ТИЛЛОХЕЗ '1. золотоносный; 2. пер. плодородный; водии ~ ... золотая долина'; mru: золотоносный 'gold-bearing', обильный 'abundant, plentiful', плодородный 'fertile'; men: abundant 'обильный, изобилующий; богатый', fertile 'плодородный'. ru is mru/men-verbatim and 4↔4 parallel with en; pos adj."
+ },
+ {
+  "line": 12926,
+  "verdict": "OK",
+  "reason": "saym: ТИНГ-ТИНГ '1. звон посуды; ~ задан звенеть (о посуде); 2. бренчанье, треньканье'; mru: звенеть 'ring; jingle', зазвенеть 'begin to ring / jingle', прозвенеть 'ring out'. ru is the book's verb plus aspects, en ring/jingle/clink are the same ringing cluster; pos v, all 'to '."
+ },
+ {
+  "line": 12930,
+  "verdict": "REVIEW",
+  "reason": "saym: ТИРА '~ шудан (гаштан) а) темнеть; делаться мрачным, становиться тусклым'; mru: темнеть 'get (grow) dark', меркнуть 'fade'. These support only darken/fade, while en items 2-3 'to be visible; to loom' have no mru/men support (the men 'to be visible' line returned 'be at the ~ of быть тайной причиной'), and ru's 4-item aspect set does not map cleanly onto the 3 en items."
+ },
+ {
+  "line": 12941,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "гнать; погонять; подгонять; загнать; погнать; гонять",
+  "en": "to drive; to drive on; to whip on",
+  "reason": "saym: ТОЗОН(И)ДАН 'гнать, подгонять, погонять (коня); аспро ~ загнать лошадь'; mru: гнать 'drive; chase', погонять 'drive', подгонять 'drive on'. en item 2 'to bring' renders none of the ru items (no mru entry for these verbs gives 'bring'); replaced by Muller's 'to drive on' (= подгонять)."
+ },
+ {
+  "line": 12948,
+  "verdict": "OK",
+  "reason": "ev=muller-only: no saym body in the chunk, but saym: ТОХТАН '1. бегать, бежать; побежать; 2. нападать; 3. скакать' backs the running sense and mru: нестись 'rush along' is exactly ru понестись/нестись (the '(о курице) lay eggs' sense correctly not selected); en rush off/dash off/tear along/tear off are synonyms of that one sense; pos v, all 'to '."
+ },
+ {
+  "line": 12963,
+  "verdict": "REVIEW",
+  "reason": "saym has only the noun тӯб — 'ТӮБ I кипа, рулон (ткани); ТӮБ II мяч' — with no 'тӯб шудан' phrase and no sense matching ru набраться/набираться (mru: набираться 'accumulate, collect'). The accumulate/collect meaning is unattested for this headword, so neither the tg↔ru link nor a corrected pair can be quoted from the books."
+ },
+ {
+  "line": 12965,
+  "verdict": "REVIEW",
+  "reason": "saym: ТӮС 'бот. берёза; дарахти ~ берёза' — the book's headword is the birch noun, with no 'тӯс шудан' phrase and no 'попятиться' sense; mru: пятиться 'back' supports the Russian side only. Either the tg headword or the ru gloss is wrong and the likely repair is in tg, which a PATCH cannot change."
+ },
+ {
+  "line": 12966,
+  "verdict": "OK",
+  "reason": "saym: ТӮТИЁ '1. медный купорос; 2. тутия (глазная мазь из окиси цинка); 3. пер. нечто редкое, трудно находимое, ценное'; mru: редкий 'rare', редкостный 'rare', драгоценный; men: precious 'драгоценный'. ru senses 1 and 3 are saym-verbatim and en blue copperas/rare/precious mirror them (the тутия ointment sense not selected); pos n."
+ },
+ {
+  "line": 12975,
+  "verdict": "OK",
+  "reason": "saym: УМУМИДУНЁӢ 'см. умумиҷаҳонӣ' = УМУМИҶАҲОНӢ 'всемирный'; mru: всемирный 'world; universal'; men: worldwide 'распространенный по всему свету', universal 'всеобщий; всемирный'. The one ru item is covered by en world/worldwide/universal as attested synonyms; pos adj."
+ },
+ {
+  "line": 12982,
+  "verdict": "OK",
+  "reason": "saym: УСУЛ '2. муз. ритм, такт; ~ кардан танцевать'; mru: танцевать 'dance', потанцевать 'have a dance ... dance'. ru aspects all render the one book sense and en 'to dance' is mru's gloss; pos v, 'to '-prefixed."
+ },
+ {
+  "line": 12990,
+  "verdict": "OK",
+  "reason": "saym: ФАРАҲМАНД '~ шудан радоваться, веселиться; ликовать'; mru: радоваться 'be glad; rejoice', обрадоваться 'be glad', веселиться 'have fun'; men: rejoice 'радовать(ся), веселиться'. All six ru items are aspects of the one rejoicing sense and en 'to rejoice' is the book gloss; pos v."
+ },
+ {
+  "line": 12992,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "предполагать; предположить; полагать; допускать; допустить",
+  "en": "to assume",
+  "reason": "saym: ФАРЗ '~ кардан предполагать, полагать, допускать'; mru: положить 'положить (за кого-либо) свою жизнь ...' is the класть/put sense, not 'suppose' (полагать's perfective is предположить); men: assume 'принимать на себя'. ru 'положить' is a false aspect partner of полагать, so it is removed."
+ },
+ {
+  "line": 12995,
+  "verdict": "REVIEW",
+  "reason": "saym: ФАРК 'бот. клён; ~и сафед явор' has nothing to do with ru отличать (mru: отличать 'distinguish'); the ru belongs to the homograph фарқ — saym: ФАРҚ I '~ кардан а) различать, отличать'. The tg field spells фарк (maple) instead of фарқ (difference), so the defect is in tg and an ru/en PATCH cannot repair it."
+ },
+ {
+  "line": 12997,
+  "verdict": "OK",
+  "reason": "saym: ФАРМОН '1. приказ, приказание, команда; 2. указ; ~ додан приказывать, отдавать приказания; командовать'; mru: приказывать 'order, command', командовать 'command', скомандовать 'give out an order'. ru aspects pair with en order/command in order, and распорядиться/предписывать render the указ sense; pos v, all 'to '."
+ },
+ {
+  "line": 13004,
+  "verdict": "REVIEW",
+  "reason": "saym: ФАРОХӮР 'достойный, приличествующий, подобающий; соответствующий, заслуживающий'; mru: достойный 'worthy, deserving', подобающий 'proper', пристойный 'decent, proper'; men: adequate 'соответствующий, адекватный'. Both 'adequate' (соответствующий) and 'worthy' (достойный) are book-attested for this headword, so the item-1 misalignment is real but the books do not settle which side to change."
+ },
+ {
+  "line": 13009,
+  "verdict": "OK",
+  "reason": "saym: ФАРСУДАН '1. стирать, протирать; изнашивать; 2. утомлять, изнурять; 3. протираться, изнашиваться, ветшать; 4. пер. утомляться, изнуряться'; mru: стирать1 'wipe off', протирать 'wear through; rub through', изнашивать 'wear out'. ru is saym-verbatim (6 items); en 1-6 cover the rub-wear and tire senses in order; pos v, all 'to '."
+ },
+ {
+  "line": 13010,
+  "verdict": "OK",
+  "reason": "saym: ФАРТУТ 'старый, ветхий, дряхлый; пири ~ дряхлый старик'; mru: дряхлый 'decrepit', ветхий 'old', старый 'old'; men: decrepit 'дряхлый; ветхий, изношенный', senile 'старческий; дряхлый'. All four ru items and the four en items are attested glosses of that aged/worn cluster; pos adj."
+ },
+ {
+  "line": 13011,
+  "verdict": "REVIEW",
+  "reason": "saym: ФАРЁД '2. зов; ~ кардан (задан) кричать, вопить; взывать о помощи, звать на помощь' — the book's verb means to shout/cry (for help), whereas ru 'подозвать; подзывать' (mru: подзывать 'call, summon, beckon') and en 'to call up; to beckon' describe summoning a person. A corrected ru (кричать; вопить) has no mru entry in the chunk to support its English, so no book-quoted pair can be written."
+ },
+ {
+  "line": 13029,
+  "verdict": "OK",
+  "reason": "saym: ФАҲМОНИДАН '1. разъяснять, объяснять; втолковывать; 2. давать понять, намекать'; mru: растолковывать 'explain', разъяснять 'elucidate', объяснять 'explain'; men: interpret 'объяснять, толковать'. ru items are the book's verbs plus aspects and en explain/interpret/clarify render the explain→elucidate range; pos v, all 'to '."
+ }
+]

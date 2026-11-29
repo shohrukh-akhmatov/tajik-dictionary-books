@@ -1,0 +1,88 @@
+[
+ {
+  "line": 13682,
+  "qa_status": "AMENDED",
+  "code": "sense_order_broken",
+  "ru": "оживлять; оживить; воодушевлять; воодушевить; ободрять; ободрить",
+  "en": "to revive; to revive; to inspire; to inspire; to encourage; to encourage",
+  "reason": "Adding en for the воодушевлять/ободрять senses is right (mru: воодушевлять inspire; ободрять encourage), but the patch appends 2 items to a 6-item ru list, leaving 7 en against 6 ru: item 5 'ободрять' then sits opposite 'to brighten up' and item 6 'ободрить' opposite 'to inspire'. Restored 6=6 item parallelism in ru order: оживлять/оживить revive (mru оживлять revive; enliven, brighten up), воодушевлять/воодушевить inspire, ободрять/ободрить encourage."
+ },
+ {
+  "line": 13702,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13730,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13765,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13793,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13796,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13805,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13837,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13854,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13886,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13928,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13942,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13973,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13985,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 13991,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14020,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14037,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14066,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14095,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14100,
+  "qa_status": "REJECTED",
+  "code": "unsupported_translation",
+  "reason": "The cross-reference body in the pack is only 'см. дилсард'; the дилсард article the patch quotes (становиться равнодушным, охладевать; разочаровываться) is in no embedded body. The only attested sense for this lemma is mru 'разлюбить cease to love / like', which the patch drops, and no body supports 'indifferent / grow cold / disappointed' here."
+ }
+]

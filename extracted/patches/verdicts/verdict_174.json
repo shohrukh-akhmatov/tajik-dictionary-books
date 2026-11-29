@@ -1,0 +1,155 @@
+[
+ {
+  "line": 13040,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "немедленно; тотчас же; сейчас же; незамедлительно",
+  "en": "immediately; just now",
+  "reason": "saym/osi ФИЛФАВР (полная статья): 'немедленно, тотчас же, сейчас же, незамедлительно'; ru 'спешно; поспешно' и en 'in haste; hastily' книгой не поддержаны. men: immediately '1. немедленно, тотчас же'; just now 'сейчас, сию минуту'."
+ },
+ {
+  "line": 13046,
+  "verdict": "OK",
+  "reason": "saym: 'см. фиристодан' -> ФИРИСТОДАН 'посылать, отправлять; ба ҳар сӯ ~ разослать'; mru: посылать send/dispatch, направлять direct/send, пересылать send, высылать send, откомандировывать send; men: forward '2. отправлять, пересылать', remit '5. пересылать, посылать по почте' — en matches."
+ },
+ {
+  "line": 13049,
+  "verdict": "REVIEW",
+  "reason": "en 'to sob' renders only ru 'рыдать' (mru рыдать sob); mru плакать = weep, cry and заплакать = start crying are unpaired, and muller has no body for ru 'стенать' (saym: 'рыдать; плакать; стенать') — no certifiable parallel pair."
+ },
+ {
+  "line": 13067,
+  "verdict": "OK",
+  "reason": "saym ФУРӮЗОН(И)ДАН: 'зажигать; разжигать'; mru: зажигать set fire to/light, разжигать kindle, вспыхивать flash, освещать illuminate; men: kindle '1. зажигать; 3. вспыхнуть' — ru:en items pair 6:6."
+ },
+ {
+  "line": 13071,
+  "verdict": "OK",
+  "reason": "saym ХАБАР: '~ кардан, ~ додан а) извещать, сообщать, оповещать; информировать; б) приглашать'; mru заявлять declare; men: declare '2. заявлять, провозглашать, объявлять публично' — ru 'заявить; заявлять' и en 'to declare; to announce' передают смысл 'сообщать/объявлять'."
+ },
+ {
+  "line": 13073,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "приносящий вести; посыльный; вестовой",
+  "en": "bringing news somewhere, to someone; messenger; orderly",
+  "reason": "saym/osi: 'разг., см. хабаровар'; ХАБАРОВАР: 'приносящий вести, известия откуда-л., от кого-л., посыльный; вестовой'; mru: посыльный messenger, вестовой orderly. en 'somewhere'/'to someone' — одна глосса, разбитая по ';'."
+ },
+ {
+  "line": 13074,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "извещать; осведомлять; уведомлять; сообщать; информировать; предупреждать; предостерегать",
+  "en": "to notify; to inform; to warn",
+  "reason": "saym/osi ХАБАРДОР: '~ кардан аз чизе а) извещать, осведомлять, уведомлять, сообщать, информировать; б) предупреждать, предостерегать'; mru: извещать notify, уведомлять notify, осведомлять/информировать inform, предупреждать/предостерегать warn. ru 'сказаться; сказываться' без опоры в книге."
+ },
+ {
+  "line": 13076,
+  "verdict": "OK",
+  "reason": "saym/osi ХАБАРКАШӢ: '~ кардан сплетничать, ябедничать, кляузничать, доносить'; mru: доносить denounce; сплетничать tell tales; ябедничать inform (on), tell tales, sneak (on) — ru matches; en 'to inform on; to report; to snitch; to gossip' renders that set."
+ },
+ {
+  "line": 13080,
+  "verdict": "REVIEW",
+  "reason": "saym/osi ХАВФОВАР: 'внушающий страх; страшный' (без 'опасный'); men: formidable '1. страшный, грозный', fearsome 'грозный, страшный'; mru опасный = dangerous keeps ru 'опасный' plausible — cannot certify whether to drop or keep it."
+ },
+ {
+  "line": 13084,
+  "verdict": "REVIEW",
+  "reason": "saym: 'колоть, вонзать, втыкать, протыкать; жалить'; mru: втыкать stick in, вонзать thrust/plunge, жалить sting, выколоть 'см. выкалывать'; muller has no entry for en 'to stab' and none for ru 'выколоть', so the 6:5 ru:en pair cannot be certified."
+ },
+ {
+  "line": 13089,
+  "verdict": "REVIEW",
+  "reason": "saym/osi ХАНДАОВАРОНА: '1. смешно, потешно, смехотворно; 2. см. хандаовар' — a pos:adv row whose ru mixes adjectival glosses ('вызывающий смех; смешной') and whose en renders the adj sense; muller only attests ridiculously = 'смехотворный, смешной', so sense order cannot be certified."
+ },
+ {
+  "line": 13091,
+  "verdict": "OK",
+  "reason": "saym/osi ХАНДОН(И)ДАН: 'смешить, потешать, забавлять'; mru: смешить make laugh, насмешить make smb laugh, рассмешить make laugh; men: amuse 'забавлять; вы меня смешите', entertain 'развлекать' — en 'to amuse; to entertain; to make laugh' matches."
+ },
+ {
+  "line": 13095,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "покупать; купить",
+  "en": "to buy; to purchase",
+  "reason": "saym/osi ХАРИД: '~ кардан делать покупки, покупать'; mru: покупать buy, купить buy (приобретать '2. (купить) buy'); en 'to bathe; to bath' has no muller basis for this headword."
+ },
+ {
+  "line": 13097,
+  "verdict": "OK",
+  "reason": "saym/osi ХАРОҶОТ: '~ кардан расходовать, тратить'; mru: расходовать spend, израсходовать use (up)/spend, тратить spend, потратить spend; men: consume '1. потреблять; расходовать', expend 'тратить, расходовать' — en all muller-backed."
+ },
+ {
+  "line": 13098,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "ссориться; поссориться; рассориться; скандалить; наскандалить",
+  "en": "to quarrel; to brawl, to make a row",
+  "reason": "saym/osi ХАРХАША: '~ кардан ссориться, скандалить'; mru: ссориться/поссориться/рассориться quarrel, скандалить brawl, make a row; men: argue = 'обсуждать; убеждать', not ссориться/скандалить."
+ },
+ {
+  "line": 13099,
+  "verdict": "OK",
+  "reason": "saym/osi ХАРҶ: '~ кардан расходовать, тратить'; mru: расходовать spend, израсходовать use (up)/spend, тратить spend, потратить spend; men: consume 'расходовать', expend 'тратить, расходовать' — en 'to spend; to expend; to consume; to use up' all muller-backed."
+ },
+ {
+  "line": 13103,
+  "verdict": "OK",
+  "reason": "saym/osi ХАСТА: '~ кардан утомлять; изнурять; сафар маро бисёр ~ кард'; mru: утомлять tire/fatigue, изнурять wear out; загонять tire out; men: weary v 'утомлять(ся)', fatigue v 'утомлять, изнурять' — en matches."
+ },
+ {
+  "line": 13111,
+  "verdict": "OK",
+  "reason": "saym/osi ХАШМГИН: '~ шудан приходить в ярость, рассердиться'; mru: рассердиться get angry, сердиться be angry, кипеть boil — en 'to get angry; to fume' renders the ru sense set."
+ },
+ {
+  "line": 13114,
+  "verdict": "OK",
+  "reason": "saym ХИЗМАТ: '~ кардан а) служить, работать; б) служить (в армии); ~ кардан ба касе ... обслуживать кого-л.'; mru: служить serve/work, обслуживать attend to/serve; men: attend '4. прислуживать; обслуживать' — en 'to serve; to attend' matches."
+ },
+ {
+  "line": 13119,
+  "verdict": "OK",
+  "reason": "saym/osi ХИШИР-ХИШИР: 'звукоподр. шелест, шорох; ~ кардан шелестеть, шуршать'; mru: шелестеть rustle, шуршать rustle, зашуршать begin to rustle — en 'to rustle' correct."
+ },
+ {
+  "line": 13124,
+  "verdict": "OK",
+  "reason": "saym/osi ХИҶИЛ: '~ шудан стыдиться; конфузиться, смущаться'; mru: стыдиться be ashamed, устыдиться be ashamed (of), конфузиться be disconcerted/shy — ru aspect set and en 'to be ashamed' match."
+ },
+ {
+  "line": 13130,
+  "verdict": "OK",
+  "reason": "saym/osi ХОЛӢ: '~ шудан а) пустеть, опорожниться; б) становиться свободным, освобождаться'; also 'аз кор ~ кардан освобождать от работы, увольнять'; mru: пустеть/опустеть become empty/deserted — en 'to empty; to become deserted' matches."
+ },
+ {
+  "line": 13132,
+  "verdict": "REVIEW",
+  "reason": "no_evidence for the phrase: saym bodies are ХОН (хан, правитель; дастархан) and contain no '~ задан'; ru 'схватывать' rests only on mru['схватывать'] = seize, grasp, catch — the Tajik→Russian link is unverified."
+ },
+ {
+  "line": 13139,
+  "verdict": "OK",
+  "reason": "saym/osi ХОРИҶКУНӢ: 'исключение; изгнание; удаление; отстранение, увольнение, отчисление'; mru: изгнание banishment/exile, удаление removal, отстранение dismissal, увольнение dismissal/discharge, вывод 'evacuation, removal' — ru:en 6:6 parallel."
+ },
+ {
+  "line": 13151,
+  "verdict": "REVIEW",
+  "reason": "no_evidence for headword 'худд': saym/osi bodies are the pronoun ХУД ('сам; свой'), kaikki 'self'; no Tajik book gloss 'подобие/сходство'. mru подобие likeness/similarity and men resemblance 'сходство' attest only the Russian words."
+ },
+ {
+  "line": 13154,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "становиться холодным; остывать; стынуть; свежеть; охладевать",
+  "en": "to get cold; to cool down; to become fresh; to grow cold",
+  "reason": "saym/osi ХУНУК: '~ шудан а) становиться холодным; остывать, стынуть; свежеть; б) пер. охладевать'; mru: остывать get cold, cool (down); свежеть become fresh / cool; охладевать grow cold. ru 'выдувать; выдуть'/en 'to blow out; to blow' belong to another headword."
+ },
+ {
+  "line": 13159,
+  "verdict": "OK",
+  "reason": "saym: 'см. хушҳолӣ'; mru: ликовать exult, triumph; men: exult 'радоваться, ликовать, торжествовать', rejoice 'радоваться' — ru 'ликовать' и en 'to rejoice; to triumph; to exult' consistent."
+ }
+]

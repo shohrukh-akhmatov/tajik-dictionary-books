@@ -1,0 +1,86 @@
+[
+ {
+  "line": 6722,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6761,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6820,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6829,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6847,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6936,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6982,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6990,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7086,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7096,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7102,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7332,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7575,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7900,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8782,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8891,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "Leaving this row untouched was not defensible: en item 6 'to engage' is supported by no body and does not render ru item 6 'зажечь'. The pack's muller_en_ru body for 'engage' is 'нанимать; заказывать; занимать (время); занимать, привлекать; обязывать(ся); вводить войска; тех. зацеплять; включать' — nothing of зажечь/афрӯхтан — and muller_ru_en has no 'зажечь' entry at all (only зажигать 'set fire to; light'). So the lists stay cross-paired: зажечь should carry the light/kindle gloss already used for items 1-2, and 'to engage' is an invented item. Also 'вспыхивать' is glossed 'to blaze up', while the book's rendering (muller_ru_en) is 'flash; flare up; перен. burst out' — a near synonym, not the attested gloss. The attested row would keep зажигать→to light, разжигать→to kindle, вспыхивать→to flash/flare up, озарять→to illuminate/light up, освещать→to illuminate."
+ },
+ {
+  "line": 8929,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8950,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9008,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9013,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible. (1) ru item 4 'плакальщица' appears in no book body: saym_2006 and osimi_1985 give sense 5 as only 'причитальщица', so 'плакальщица' is an invented synonym; the pack's muller evidence has neither word. (2) en item 3 'howler' is in no body either: muller_ru_en has no 'причитальщица' entry and muller_en_ru has no 'howler', so it cannot render 'причитальщица'. (3) ru still has 5 items against 3 en, so the pairing is broken: причитать/плакать items have no English partner and ru item 5 'бард' (muller_ru_en: 'бард поэт. bard') has no English partner ('bard'). The attested realignment is рассказчик→storyteller, сказитель→narrator, причитальщица→(wailing woman/mourner), бард→bard, with the unattested 'плакальщица' and 'howler' dropped."
+ }
+]
