@@ -55,3 +55,5 @@ extracted/patches/merged_verdicts.json
 extracted/patches/bridge_units/
 extracted/patches/qa_packs/
 extracted/migration/
+# Regenerable Wave-4 mining output (scripts/mine_examples.py)
+extracted/patches/example_candidates.json
