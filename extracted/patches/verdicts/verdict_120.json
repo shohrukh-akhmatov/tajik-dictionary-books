@@ -1,0 +1,170 @@
+[
+ {
+  "line": 6188,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "изменение; перемена; перелом; переворот",
+  "en": "change; alteration; turning point; upheaval",
+  "reason": "saym: изменение. mru: изменение change; alteration; перемена 1 change 2 (в школе) interval; перелом 2 (кризис) crisis 3 (поворотный пункт) turning-point; men: alteration 1. изменение; перемена. en had 5 items for 4 ru senses; the plural 'crises' is no book form (mru has only singular 'crisis', already covered by 'turning point'), so it is dropped to restore 4/4."
+ },
+ {
+  "line": 6193,
+  "verdict": "REVIEW",
+  "reason": "en 3 'watch' does not render ru 3 'хождение вокруг священного места', and ru 2 'оказание почестей'/'honoring' has no mru support (mru: 'оказание rendering' only). saym gives only '1. см. тавоф; 2. кн. дозор', so the тавоф body is missing from the chunk and the English of the circumambulation sense cannot be checked."
+ },
+ {
+  "line": 6201,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "бедный; несостоятельный; необеспеченный",
+  "en": "poor; insolvent; needy",
+  "reason": "saym: бедный, несостоятельный, необеспеченный — no 'скупой' and no 'лишающий себя…' (the ';' inside that phrase had split a single gloss into two ru items). mru: бедный poor; несостоятельный 1 insolvent; bankrupt; необеспеченный … needy; without means. 'insolvency/bankruptcy/good life' are not adjectival English for a pos adj row."
+ },
+ {
+  "line": 6203,
+  "verdict": "OK",
+  "reason": "mru: возбуждающий exciting; восхитительный delightful; радостный joyful; men: joyful a радостный, cheerful a бодрый, веселый; saym: веселящий, радующий, приносящий радость, веселье. The 5 ru/en items stay parallel, the tail being mru-attested near-synonym extension of 'радующий'."
+ },
+ {
+  "line": 6204,
+  "verdict": "OK",
+  "reason": "saym: радостный, весёлый; mru: радостный joyful; восхитительный delightful; delicious; men: joyful a радостный, cheerful a бодрый, веселый. 3 ru / 3 en parallel, every item book-attested."
+ },
+ {
+  "line": 6207,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "хмельной; полупьяный; навеселе; весёлый",
+  "en": "intoxicating; half-drunk; tipsy; cheerful",
+  "reason": "saym: 1. полупьяный, хмельной; 2. весельчак, шутник (sense 2 is nominal and does not fit pos adj). mru: хмельной intoxicating; drunk; полупьяный tipsy; half drunk; навеселе in one's cups; men: cheerful a бодрый, веселый. en was shifted one place (heady under полупьяный, tipsy under весёлый); re-aligned 4/4 on the adjectival senses."
+ },
+ {
+  "line": 6208,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. чертёжник; проектировщик; 2. конструктор — no 'художник/портретист', which contradict the book. But mru/men attest English only for художник (artist) and чертёжник (men: draftsman n 1. чертежник), so a corrected parallel ru/en for проектировщик and конструктор cannot be attested from the books; no PATCH possible."
+ },
+ {
+  "line": 6209,
+  "verdict": "OK",
+  "reason": "saym: см. тарҷума; mru: перевод 2 (на другой язык) translation; men: translation n 1. перевод. 1/1 correct, pos n right for тарҷима."
+ },
+ {
+  "line": 6210,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "справка; письменное подтверждение; свидетельство",
+  "en": "reference; written confirmation; certificate",
+  "reason": "saym: 1. ратификационная грамота; письменное подтверждение; 2. справка. mru: справка 1 information; reference 2 (документ) certificate; свидетельство 2 (документ) certificate, licence. en was shifted: 'reference' is mru's English for справка and 'certificate' for свидетельство, so items 1 and 3 are swapped."
+ },
+ {
+  "line": 6212,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "толкование; комментарий; объяснение",
+  "en": "interpretation; commentary; explanation",
+  "reason": "saym: толкование, объяснение; комментарий; ~ Қуръон комментарий к Корану. mru: толкование interpretation; commentary; комментарий commentary; объяснение explanation. ru had 4 items against 3 en, and 'трактовка' has no body in saym and no mru entry, so it is dropped to keep 3/3 parallel."
+ },
+ {
+  "line": 6215,
+  "verdict": "REVIEW",
+  "reason": "saym is only a cross-reference ('см. теъдод'), so the headword body is missing; mru covers исчисление (calculation), количество (quantity) and численность (number) only, leaving 'пересчитывание/recounting' and en 5 'size' (mru: численность number) unattested. Cannot verify or attest a corrected 5/5 list."
+ },
+ {
+  "line": 6217,
+  "verdict": "REVIEW",
+  "reason": "mru: сочинитель author; men: composer n композитор — so en 2 'composer' is not the attested English of сочинитель. But saym is only 'см. муаллиф' and mru gives a single 'author' for both автор and сочинитель, so a corrected parallel list cannot be settled from the books."
+ },
+ {
+  "line": 6225,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "стрельба; перестрелка; ружейный огонь",
+  "en": "shooting; exchange of fire; gunfire",
+  "reason": "saym: стрельба, пальба, обстрел, огонь; mru: стрельба shooting; перестрелка exchange of fire; ружейный gun, rifle. en item 2 'gunfire' renders ru 3 'ружейный огонь' while 'exchange of fire' is mru's gloss of перестрелка (ru 2), so the pair is re-aligned."
+ },
+ {
+  "line": 6226,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "детство; младенчество",
+  "en": "childhood; infancy",
+  "reason": "saym: см. туфулият (детство); mru: детство childhood; младенчество infancy; men: infancy n младенчество. en had a third item 'babyhood' with no book support (3 en vs 2 ru), so it is dropped to keep 2/2 parallel."
+ },
+ {
+  "line": 6228,
+  "verdict": "OK",
+  "reason": "saym: 1. блеск, сияние, сверкание; 2. игра, оттенок (о камнях); 4. оттенок (значения). mru: блеск lustre, brilliance; сияние radiance; сверкание sparkling, twinkling. 5/5 parallel; shine/sparkle/hue are the noun renderings of the body senses."
+ },
+ {
+  "line": 6231,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "вспыльчивый; раздражительный; запальчивый",
+  "en": "hot-tempered; irritable; quick-tempered",
+  "reason": "saym: вспыльчивый, раздражительный (no 'горячий', no 'нервный'). mru: вспыльчивый hot-tempered; раздражительный irritable; запальчивый quick-tempered. en had 4 items for 5 ru senses and was shifted one place (irritable glossed горячий); ru/en are cut to the three book-attested pairs, 3/3."
+ },
+ {
+  "line": 6236,
+  "verdict": "REVIEW",
+  "reason": "pos n, but saym lists '1. верх, верхняя часть; 2. верхний; 3. в сл. предл. ~и' (noun, adjective and prepositional usage), and en is shifted (вершина→above, сверху→over, вверху→beyond). mru attests верх top, вершина summit, сверху from above, but nothing for свыше/превосходящий or 'transcending', so no fully attested correction."
+ },
+ {
+  "line": 6237,
+  "verdict": "OK",
+  "reason": "saym: см. фозил 1, 2; mru: образованный (well)educated; совершенный 1 (идеальный) perfect; превосходный splendid, excellent; men: excellent a превосходный. 6/6 parallel; learned/highly erudite are near-synonyms of фозил."
+ },
+ {
+  "line": 6238,
+  "verdict": "OK",
+  "reason": "saym: см. фараҳманд; mru: жизнерадостный cheerful; радостный joyful; men: buoyant a 2. жизнерадостный, бодрый; joyful a радостный. 4/4 parallel and book-attested."
+ },
+ {
+  "line": 6241,
+  "verdict": "OK",
+  "reason": "saym: собирание воедино; соединение, создавание; men: gathering n 1. собирание; connection n 1. связь; соединение; mru: сочетание combination; соединение 2 (сочетание) combination. 4/4 parallel; 'gathering together' is men's 'собирание'."
+ },
+ {
+  "line": 6246,
+  "verdict": "OK",
+  "reason": "saym: 1. культурный, относящийся к культуре; 2. образованный, учёный; mru: культурный cultured; словарный lexical, vocabulary; образованный (well)educated; men: cultural a культурный; reasonable a 1. благоразумный, умеренный. 5/5 parallel."
+ },
+ {
+  "line": 6252,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "победитель; победный; победоносный; счастливый; преуспевающий; успешный",
+  "en": "winner; victorious; triumphant; happy; prosperous; successful",
+  "reason": "mru: победитель victor; победный victorious, triumphant; победоносный victorious; men: winner n победитель; prosperous a 1. процветающий; успешный. en had 5 items for 6 ru senses and was shifted (победоносный glossed 'happy'), so mru's 'triumphant' is restored for ru 3 and each ru sense gets an item, 6/6."
+ },
+ {
+  "line": 6253,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "победно; счастливо",
+  "en": "victoriously; happily",
+  "reason": "pos is adv, but ru items 4-6 (победный, победоносный, счастливый) and en 3-6 (victorious, happy, prosperous, successful) are adjectives, and en 2 'happily' did not render ru 2. mru: победный victorious, triumphant; счастливо happily; men: happily adv счастливо. Keeping the two attested adverb senses restores pos-consistent 2/2 parallelism."
+ },
+ {
+  "line": 6254,
+  "verdict": "OK",
+  "reason": "saym: см. пирӯзмандӣ; mru: победа victory; удача success; good luck; успех success; men: luck n good luck удача; success n успех, удача. 6/6 parallel, all items book-supported."
+ },
+ {
+  "line": 6255,
+  "verdict": "REVIEW",
+  "reason": "saym is only 'см. афтодан' and en has 4 items for 6 ru senses; mru: валиться fall (down); обрушиваться come down; попадать 1 (куда-либо) get. 'collapse' does not render валиться and 'to find oneself' (ru 4-5) has no mru support, so a fully attested parallel list cannot be produced."
+ },
+ {
+  "line": 6257,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "увеличивать; умножить; прибавлять; увеличиваться",
+  "en": "to increase; to multiply; to add; to grow",
+  "reason": "saym: см. афзудан; mru: увеличивать increase; прибавлять add, increase; увеличиваться increase; rise; men: multiply 1. увеличивать(ся); add 1. прибавлять. ru listed both the transitive and the reflexive form of the same three verbs (6 ru vs 4 en); keeping one item per en gloss (умножаться/прибавляться duplicate to multiply / to add) restores 4/4 while every en sense stays covered."
+ },
+ {
+  "line": 6260,
+  "verdict": "OK",
+  "reason": "saym: блестящий; ясный, яркий; сияющий; mru: блестящий brilliant; светлый light, bright; clear (ясный); ясный clear, bright. 5/5 parallel; 'светлый' is the mru-attested extension of the body sense."
+ }
+]

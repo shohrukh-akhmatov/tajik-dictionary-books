@@ -1,0 +1,92 @@
+[
+ {
+  "line": 6226,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6231,
+  "qa_status": "AMENDED",
+  "code": "drops_valid_sense",
+  "ru": "вспыльчивый; раздражительный; запальчивый; нервный",
+  "en": "hot-tempered; irritable; quick-tempered; nervous",
+  "reason": "count/order fix is right (mru: вспыльчивый hot-tempered, раздражительный irritable, запальчивый quick-tempered), but the patch also deletes ru 'нервный', whose English is attested in the pack's own body (mru 'нервный nervous'); dropping that pair is over-editing. 'горячий' has no mru body in the pack, so its removal stands. Restoring nervous keeps 4/4 and item-for-item parallel."
+ },
+ {
+  "line": 6252,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6253,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6257,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6297,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6300,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6305,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6306,
+  "qa_status": "REJECTED",
+  "code": "unsupported_translation",
+  "reason": "new en gloss 'river' appears in no embedded body: the only support is osimi_1985's Russian 'река, протекающая через город', the pack's muller_ru_en has no 'река' entry (only a junk 'большой головной канал' hit) and muller_en_ru is empty, so the English rendering is untraceable. The 2-ru/1-en defect is real, but the new gloss is not book-attested."
+ },
+ {
+  "line": 6343,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6348,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6356,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6367,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6390,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6414,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6429,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6445,
+  "qa_status": "AMENDED",
+  "code": "sense_order_broken",
+  "ru": "убитый горем; грустный; несчастный",
+  "en": "greatly saddened; sad; unfortunate",
+  "reason": "pos n->adj is right (saym body is adjectival: 'убитый горем, опечаленный; несчастный; ~ шудан'), but the change leaves 3 ru items against a single en item, so items 2-3 still have no English. mru attests грустный 'sad' and несчастный 'unfortunate', so the missing partners are supplied book-verbatim; ru/en are now 3=3 and parallel."
+ },
+ {
+  "line": 6453,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6464,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6816,
+  "qa_status": "APPROVED"
+ }
+]

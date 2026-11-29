@@ -1,0 +1,138 @@
+[
+ {
+  "line": 6794,
+  "verdict": "REVIEW",
+  "reason": "saym supports only 'лютость, свирепость; волчий', but ru adds жестокость/алчность/жадность (en cruelty/cupidity/greed) with no saym/osi support and omits свирепость; the extra senses are plausible metaphor, so the book cannot settle it."
+ },
+ {
+  "line": 6799,
+  "verdict": "OK"
+ },
+ {
+  "line": 6808,
+  "verdict": "REVIEW",
+  "reason": "saym only 'см. даводавӣ' (no body); ru 5 items vs en 4 ('спешка' has no English item) and mru: гонка — haste, hurry, so en 'race' is not muller-attested; correction direction ambiguous."
+ },
+ {
+  "line": 6811,
+  "verdict": "OK"
+ },
+ {
+  "line": 6816,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "дворницкая; сторожка; надзирательница (при гареме)",
+  "en": "gatehouse; yard cleaner's lodge; overseer at harem",
+  "reason": "saym: 1. дворницкая; сторожка; 2. ист. надзирательница (при гареме) — no sense 'женщина' (ru 3 vs en 4); en trimmed to the book's three senses."
+ },
+ {
+  "line": 6821,
+  "verdict": "OK"
+ },
+ {
+  "line": 6822,
+  "verdict": "OK"
+ },
+ {
+  "line": 6823,
+  "verdict": "OK"
+ },
+ {
+  "line": 6826,
+  "verdict": "OK"
+ },
+ {
+  "line": 6831,
+  "verdict": "OK"
+ },
+ {
+  "line": 6833,
+  "verdict": "OK"
+ },
+ {
+  "line": 6837,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "имеющий касательство, отношение; касающийся",
+  "en": "relating; concerning",
+  "reason": "saym: имеющий касательство, отношение к кому-л., чему-л., касающийся кого-л. — no sense 'соответственный/соответствующий'; mru: касающийся concerning, so en 'respective' matched no ru sense (counts were 5 vs 4)."
+ },
+ {
+  "line": 6850,
+  "verdict": "OK"
+ },
+ {
+  "line": 6864,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. видение, зрение; 2. взгляд; точка зрения; мнение — ru 'соображение; предположение' (en consideration; assumption) is not in the body and the book's 'мнение' is missing; which senses to keep is ambiguous."
+ },
+ {
+  "line": 6869,
+  "verdict": "OK"
+ },
+ {
+  "line": 6873,
+  "verdict": "OK"
+ },
+ {
+  "line": 6881,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "спокойно; уверенно; спокойный; уверенный",
+  "en": "calmly; confidently; calm; sure",
+  "reason": "mru: уверенно — confidently, with confidence; en 'surely' is not a gloss of уверенно (men: surely — безопасно, надёжно, несомненно, верно)."
+ },
+ {
+  "line": 6882,
+  "verdict": "OK"
+ },
+ {
+  "line": 6889,
+  "verdict": "OK"
+ },
+ {
+  "line": 6891,
+  "verdict": "OK"
+ },
+ {
+  "line": 6896,
+  "verdict": "OK"
+ },
+ {
+  "line": 6900,
+  "verdict": "REVIEW",
+  "reason": "no saym body (см. дорчин(и)ранг); ru has 2 items vs 1 en ('brown') and pos 'n' conflicts with the adjectival gloss 'коричневый'; evidence insufficient to fix."
+ },
+ {
+  "line": 6905,
+  "verdict": "OK"
+ },
+ {
+  "line": 6912,
+  "verdict": "OK"
+ },
+ {
+  "line": 6917,
+  "verdict": "OK"
+ },
+ {
+  "line": 6919,
+  "verdict": "OK"
+ },
+ {
+  "line": 6922,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "далёкий; дальний",
+  "en": "distant; remote",
+  "reason": "saym: 1. далёкий, дальний; 2. далеко; аз ~ издалека — headword is adj/adv, not noun, and ru 'даль' (distance) is not in the body; mru: дальний — distant, remote."
+ },
+ {
+  "line": 6923,
+  "verdict": "OK"
+ },
+ {
+  "line": 6925,
+  "verdict": "OK"
+ }
+]

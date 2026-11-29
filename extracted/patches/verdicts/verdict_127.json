@@ -1,0 +1,152 @@
+[
+ {
+  "line": 6937,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "симпатичный; миловидный; привлекательный",
+  "en": "nice; pretty; attractive",
+  "reason": "saym: симпатичный, миловидный, привлекательный (тифли ~ хорошенький ребёнок); mru: миловидный pretty, симпатичный nice, привлекательный attractive — ru item2 'славный' (mru: glorious, famous; разг. nice) is not in the saym body and does not render en 'pretty'."
+ },
+ {
+  "line": 6942,
+  "verdict": "OK",
+  "reason": "saym: см. усқуф; farhangi усқуф = кн. епископ; mru: епископ bishop; men: bishop 1. епископ — 1↔1 aligned."
+ },
+ {
+  "line": 6950,
+  "verdict": "OK",
+  "reason": "saym: см. закитабъ; farhangi закитабъ = умный, одарённый, сообразительный; mru: умный clever, intelligent; сообразительный quick-witted; men: clever умный, сообразительный; en 'smart' is a synonym of ru 'сообразительный'."
+ },
+ {
+  "line": 6951,
+  "verdict": "OK",
+  "reason": "farhangi зам IV (not in the chunk snippet): прибавление, добавление; ~ кардан добавлять, прибавлять; mru: прибавление addition, augmentation; добавление addition — ru supported; en 'adding' covers both ru synonyms."
+ },
+ {
+  "line": 6953,
+  "verdict": "OK",
+  "reason": "saym: 1. основа, основание, база; фундамент; 2. фон; почва; mru: фон background; men: premise 1. лог. предпосылка; ru 'предпосылка' is a near-synonym of 'основа'; 4↔4 aligned."
+ },
+ {
+  "line": 6954,
+  "verdict": "OK",
+  "reason": "saym: см. зилзила; farhangi зилзила = землетрясение; mru: землетрясение earthquake; kak: earthquake, seism."
+ },
+ {
+  "line": 6956,
+  "verdict": "OK",
+  "reason": "saym: век, эпоха; время; mru: период period; эпоха epoch; men: period 1. период; время, эпоха; century столетие, век — 4↔4 aligned."
+ },
+ {
+  "line": 6958,
+  "verdict": "REVIEW",
+  "reason": "saym: с женским характером (о мужчине) only. ru 'обходительный; мягкий; нежный' and en 'courteous; soft; gentle' have no saym support, and mru gives обходительный pleasant, urbane (not 'courteous'); cannot tell if farhangi's one-line gloss is complete."
+ },
+ {
+  "line": 6959,
+  "verdict": "REVIEW",
+  "reason": "saym: см. занмизоҷ → с женским характером (о мужчине) only; the 4-item ru/en lists (обходительный/мягкий/нежный, courteous/soft/gentle) go far beyond that gloss and mru renders обходительный as pleasant, urbane — no book-supported corrected pair."
+ },
+ {
+  "line": 6966,
+  "verdict": "OK",
+  "reason": "saym: пословица; phr: зарбулмасал ва ~ҳо пословицы и поговорки; mru: пословица proverb; поговорка saying; изречение maxim, saying; men: aphorism афоризм, краткое изречение — 3↔3 aligned."
+ },
+ {
+  "line": 6983,
+  "verdict": "OK",
+  "reason": "saym: см. зимистона; farhangi зимистона 2. зимний (либоси ~ зимняя одежда); mru: зимний winter; men: winter attr. зимний, wintry 1. зимний — both en items render the single ru 'зимний'."
+ },
+ {
+  "line": 6989,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. вредительски; 2. вредительский (no 'пагубно'); en has 4 items vs 3 ru with 'subversive' unpaired; mru has no вредительски/вредительский entry, only пагубно ruinously, perniciously, banefully — no unambiguous corrected pair."
+ },
+ {
+  "line": 6992,
+  "verdict": "REVIEW",
+  "reason": "ru 6 vs en 5: en 'to erase' (men: erase стирать, соскабливать) sits on ru 'вычистить', and ru 'почистить' has no en item; mru: счищать clean off, brush off; соскабливать scrape off; saym only счищать, соскабливать; шлифовать."
+ },
+ {
+  "line": 6993,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "догадливый; понятливый; восприимчивый",
+  "en": "quick-witted; quick in the uptake; receptive",
+  "reason": "mru: догадливый quick-witted; понятливый quick-witted, quick in the uptake; восприимчивый (об уме) receptive, quick on the uptake. en 'understanding' (men: understanding a понимающий, разумный) does not render ru 'понятливый'; en now follows ru order 1:1."
+ },
+ {
+  "line": 7010,
+  "verdict": "REVIEW",
+  "reason": "saym: уважение; почесть; почтение; иззату ~ почёт и уважение (no 'подарок'); ru 4 vs en 3, en 'present' hanging on the unsupported ru 'подарок' (mru: подарок present, gift) — no book-supported way to keep the lists parallel."
+ },
+ {
+  "line": 7011,
+  "verdict": "OK",
+  "reason": "saym: см. иллатнок; farhangi иллатнок = 1. больной, болезненный, страдающий недугом; 2. имеющий недостаток, изъян, порок; дефектный; men: sickly болезненный, defective дефектный; mru: болезненный painful; дефектный imperfect, faulty."
+ },
+ {
+  "line": 7014,
+  "verdict": "OK",
+  "reason": "saym: 1. средство, способ; выход (из затруднительного положения); 2. целебное средство; mru: лекарство medicine; men: method 1. метод, способ; exit 1. выход — 4↔4 aligned."
+ },
+ {
+  "line": 7016,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. прибегание к защите, к покровительству; 2. упрашивание; просьба; мольба (no 'искание справедливости'); en 6 items vs ru 3: 'to patronage'/'mercy' unpaired and 'to' is no noun sense; mru only искание quest, search."
+ },
+ {
+  "line": 7020,
+  "verdict": "OK",
+  "reason": "saym: стройка, домостроительство; mru: застройка building, development; постройка building; строительство construction; men: building 3. строительство; construction 1. строительство, стройка — en 'building' covers ru 1–2, 'construction' ru 3."
+ },
+ {
+  "line": 7024,
+  "verdict": "OK",
+  "reason": "saym: 1. итак, следовательно, значит; 2. вот, смотри, так; 3. ныне, теперь; mru: итак so, and so; таким образом thus, in this way; men: so 1. так, таким образом — 3↔3 aligned."
+ },
+ {
+  "line": 7039,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "выборный; избирательный",
+  "en": "elective; electoral",
+  "reason": "mru: выборный elective; voting (item 1), избирательный electoral (item 2) — en was reversed, so ru item 1 did not pair with its English; ru unchanged, en restored to mru order."
+ },
+ {
+  "line": 7041,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "так же; так; таким образом; такой; подобный; равно",
+  "en": "in the same way; so; this way; such; like; alike",
+  "reason": "en items 1–2 transposed against ru: ru1 'так же' = 'in the same way', ru2 'так' = 'so' (men: so 1. так; таким образом); en6 'nor' renders nothing — ru6 'равно' = 'alike' (mru: равно equals; alike; всё ~ it's all the same)."
+ },
+ {
+  "line": 7043,
+  "verdict": "OK",
+  "reason": "saym: 1. ограждение, заграждение; 2. ограничение, стеснённость; 3. блокада; ~ кардан осаждать, блокировать; mru: осада siege; блокада blockade; стеснение constraint; men: restriction ограничение — 4↔4 aligned."
+ },
+ {
+  "line": 7058,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. термин; 2. идиома, идиоматическое выражение; 3. выражение, оборот речи (no 'словоупотребление'/'понимание'); mru/men do attest those ru items (словоупотребление word usage; понимание understanding) but farhangi does not; en 5 vs ru 6 — no unambiguous fix."
+ },
+ {
+  "line": 7062,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. заимствование; 2. лит. метафора, переносное выражение; иносказание; аллегория — no 'троп'; mru: заимствование borrowing; метафора metaphor; троп trope. Lists 4 ru vs 3 en and the 4th ru item ('троп') has no farhangi support."
+ },
+ {
+  "line": 7076,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. соединение; присоединение; связь, сочетание; 2. эл. контакт; замыкание; 3. кн. встреча, свидание — no 'совокупление'; mru: совокупление copulation. 4↔4 but ru item4 lacks saym support while saym's sense 3 (встреча) is missing; no unambiguous pair."
+ },
+ {
+  "line": 7079,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "начало; начинание; открытие",
+  "en": "start; undertaking; opening",
+  "reason": "en item3 'discovery' misreads ru 'открытие': saym has 'маросими ~ церемония открытия; ~ кардан открывать (собрание)', mru: открытие 1 opening 2 (научное) discovery; kak: opening — en item3 corrected to 'opening'; ru unchanged."
+ }
+]

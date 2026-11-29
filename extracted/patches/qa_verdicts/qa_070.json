@@ -1,0 +1,90 @@
+[
+ {
+  "line": 5991,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6027,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6044,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6055,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6057,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6097,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6100,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6111,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6112,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6119,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6136,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6149,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6171,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6184,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6188,
+  "qa_status": "AMENDED",
+  "code": "drops_valid_sense",
+  "ru": "изменение; перемена; перелом; переворот",
+  "en": "change; alteration; turning point, crisis; upheaval",
+  "reason": "The 5-en/4-ru count fix is right in principle, but 'crises' is not invented: the embedded muller body for the kept ru item 3 reads 'перелом 1 (кости) fracture 2 (кризис) crisis 3 (поворотный пункт) turning-point'. Dropping it loses a book-attested rendering of перелом, so both attested renderings are kept in the single item 3 (mru изменение change; alteration; перемена change; переворот overturn; revolution); ru 4 = en 4 and item i still matches item i."
+ },
+ {
+  "line": 6201,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6207,
+  "qa_status": "AMENDED",
+  "code": "drops_valid_sense",
+  "ru": "хмельной; полупьяный; навеселе; весёлый; весельчак, шутник",
+  "en": "intoxicating; half-drunk; tipsy; cheerful; joker, wag",
+  "reason": "The drink-sense realignment is right (mru хмельной intoxicating; drunk; полупьяный tipsy; half drunk; навеселе in one's cups) and the patch removes the shifted pairing, but it also deletes saym_2006 sense 2 'весельчак, шутник', which the book body itself attests under this same headword ('1. полупьяный, хмельной; 2. весельчак, шутник'); a nominal second sense is not a reason to erase an attested sense. Restored it with the pack's attested English (muller_ru_en шутник joker, wag), so nothing attested is lost and ru 5 = en 5 parallel."
+ },
+ {
+  "line": 6210,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6212,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 6225,
+  "qa_status": "APPROVED"
+ }
+]

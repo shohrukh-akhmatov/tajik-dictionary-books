@@ -1,0 +1,13 @@
+[
+ {"line": 6837, "qa_status": "APPROVED"},
+ {"line": 6881, "qa_status": "APPROVED"},
+ {"line": 6922, "qa_status": "APPROVED"},
+ {"line": 9483, "qa_status": "REJECTED", "code": "missed_defect",
+  "reason": "OK not defensible: the saym_2006/osimi_1985 body attests only '1. крепость, форт; цитадель; ... 2. пер. оплот, твердыня', but ru items 'укрепление', 'город' and 'замок' (en fortification, city, castle) appear in no body — the body's 'городская крепость/городская стена' belongs to the phrase ~и шаҳр, not to a 'город' sense, and kaikki_en gives only 'fortress'; meanwhile the attested figurative sense 'оплот, твердыня' is missing from the row. muller_ru_en only renders those Russian words into English, it does not attest them as senses of қалъа."},
+ {"line": 9861, "qa_status": "APPROVED"},
+ {"line": 12582, "qa_status": "REJECTED", "code": "missed_defect",
+  "reason": "OK not defensible: ru item 2 'опьянение' / en 'intoxication' appear in no embedded body — saym_2006/osimi_1985 give '1. тяжесть в голове (от чего-л.); 2. пер. гнев; недовольство; раздражение; обида' (5 senses, no intoxication), and muller_ru_en опьянение -> intoxication only renders that Russian word rather than attesting it as a sense of саргаронӣ. En item 1 'dullness in one's head' is likewise unsupported (mru: тяжесть 'weight; burden', i.e. heaviness)."},
+ {"line": 15973, "qa_status": "APPROVED"},
+ {"line": 16307, "qa_status": "APPROVED"},
+ {"line": 18464, "qa_status": "APPROVED"}
+]

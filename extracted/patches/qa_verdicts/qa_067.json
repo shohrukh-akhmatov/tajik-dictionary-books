@@ -1,0 +1,23 @@
+[
+  {"line": 933, "qa_status": "APPROVED"},
+  {"line": 952, "qa_status": "APPROVED"},
+  {"line": 1444, "qa_status": "APPROVED"},
+  {"line": 1718, "qa_status": "APPROVED"},
+  {"line": 1766, "qa_status": "APPROVED"},
+  {"line": 1953, "qa_status": "APPROVED"},
+  {"line": 2586, "qa_status": "APPROVED"},
+  {"line": 2909, "qa_status": "APPROVED"},
+  {"line": 3011, "qa_status": "APPROVED"},
+  {"line": 3383, "qa_status": "APPROVED"},
+  {"line": 4363, "qa_status": "APPROVED"},
+  {"line": 4498, "qa_status": "APPROVED"},
+  {"line": 4930, "qa_status": "APPROVED"},
+  {"line": 5062, "qa_status": "REJECTED", "code": "missed_defect",
+   "reason": "leaving this row as OK is wrong: the en list is positionally scrambled against ru. saym has '1. мудрость; премудрость; 2. философские науки; философия; 3. суть, сущность; 4. секрет, тайна', yet ru item 3 'мудрое изречение' faces en 'philosophical sciences', ru 4 'философские науки' faces 'philosophy', ru 5 'философия' faces 'medicine' and ru 6 'медицина' faces 'maxim'. 'мудрое изречение', 'wise aphorism' and 'maxim' also appear in no book body in the pack, and saym senses 3-4 (суть/секрет) are dropped. Should be re-ordered and the unsupported aphorism pair removed/re-attested."},
+  {"line": 5091, "qa_status": "APPROVED"},
+  {"line": 5120, "qa_status": "APPROVED"},
+  {"line": 5134, "qa_status": "APPROVED"},
+  {"line": 5136, "qa_status": "APPROVED"},
+  {"line": 5149, "qa_status": "APPROVED"},
+  {"line": 5171, "qa_status": "APPROVED"}
+]

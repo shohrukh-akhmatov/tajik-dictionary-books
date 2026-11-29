@@ -1,0 +1,149 @@
+[
+ {
+  "line": 6520,
+  "verdict": "OK",
+  "reason": "saym is only 'см. бадзод', so absent glosses prove nothing; ru 4 items ↔ en 4 items parallel (mru: негодяй scoundrel, плут cheat; men: scoundrel негодяй). Substantival glosses are normal for a substantivised adj; nothing in the books contradicts."
+ },
+ {
+  "line": 6522,
+  "verdict": "OK",
+  "reason": "saym: недоброкачественный, низкосортный; mru: недоброкачественный of poor quality, bad; men: bad дурной, плохой. ru 2 ↔ en 2 parallel, pos adj correct."
+ },
+ {
+  "line": 6525,
+  "verdict": "OK",
+  "reason": "saym cross-ref to пойгоҳ 1,5; mru: база base; basis; kak: base. 'base; station' are two English renderings of the single Russian sense 'база'; no book contradicts."
+ },
+ {
+  "line": 6530,
+  "verdict": "OK",
+  "reason": "saym cross-ref to баниодам; mru: человечество humanity; mankind; men: mankind 1. человечество. ru/en 1:1, pos n."
+ },
+ {
+  "line": 6539,
+  "verdict": "REVIEW",
+  "reason": "en slips one place against ru from item 2: mru gives беспокоиться worry, be anxious, расстраиваться be upset, волноваться be upset/worry, so 'to be agitated' sits under беспокоиться and 'to be confused' under волновать. The transitive senses волновать/беспокоить end unpaired and mru has no смущаться entry, so no reliable book-supported realignment."
+ },
+ {
+  "line": 6544,
+  "verdict": "OK",
+  "reason": "mru: наперекор in defiance of; counter to — the two en items are the book's renderings of the one Russian sense; pos adv correct."
+ },
+ {
+  "line": 6546,
+  "verdict": "OK",
+  "reason": "saym: 1. восстановитель; 2. восстановительный; mru: учредитель founder, constitutor; men: restorer 2. восстановитель. ru 2 ↔ en 2 parallel; 'учредитель' is a plausible substantivised sense of барқароркунанда and no book entry contradicts it."
+ },
+ {
+  "line": 6549,
+  "verdict": "PATCH",
+  "pos": "adv",
+  "ru": "много; очень; часто; многие",
+  "en": "much; very; often; many",
+  "reason": "saym: 1. много; множество; многие; 2. часто, i.e. adverbial quantity (men: much I adv 1. много; 2. очень; 3. гораздо; often adv часто), so pos 'n' is wrong; ru/en 4:4 already parallel, only the pos tag is corrected."
+ },
+ {
+  "line": 6551,
+  "verdict": "OK",
+  "reason": "saym: воен., тех. батарея; mru: батарея 1 воен. battery 2 radiator; en 'battery' matches ru 'батарея' on the primary (military) sense; pos n."
+ },
+ {
+  "line": 6556,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "белизна; антология",
+  "en": "whiteness; anthology",
+  "reason": "saym: [I] 1. белизна; белоснежность; 2. черновик; рукопись; 3. баяз, альбом стихов; [II] целина — no 'чистота'; every sense is a noun, so pos must be n not adj. mru: белизна whiteness, антология anthology. Unsupported 'чистота' and the duplicated 'сборник стихов различных авторов' are dropped so ru/en stay parallel 2:2."
+ },
+ {
+  "line": 6563,
+  "verdict": "OK",
+  "reason": "saym cross-ref to баҳонаҷӯ(й); mru: предлог1 (повод) excuse, pretext. 'выискивающий повод; предлог' renders the one 'pretext/excuse' notion and 'отговорки' ≈ en 'subterfuges'; it is one synonym cluster, nothing contradicts the books."
+ },
+ {
+  "line": 6565,
+  "verdict": "REVIEW",
+  "reason": "ru lists 5 senses but en only 3: mru: выполнение fulfilment (execution only for обязанностей), исполнение execution, совершение accomplishment/perpetration, so en's 'discharge of duties' belongs to ru item 3 'отправление обязанностей' while ru items 4-5 ('совершение; осуществление') have no English counterpart; mru has no entry for осуществление, so the pair cannot be rebuilt from the books."
+ },
+ {
+  "line": 6566,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "беспощадный; безжалостный; беспощадно; безжалостно",
+  "en": "ruthless; merciless; ruthlessly; mercilessly",
+  "reason": "saym: 1. беспощадный, безжалостный; 2. беспощадно, безжалостно — no 'живущий под страхом' and no 'беззащитный' (that mru key returned an unrelated article); mru: беспощадный ruthless, merciless; men: ruthless безжалостный. en realigned to ru strictly from these bodies."
+ },
+ {
+  "line": 6574,
+  "verdict": "OK",
+  "reason": "saym cross-ref to бегоҳ; mru: вечер evening (evening-party, evening); men: evening 1. вечер. ru/en 3:3 parallel (вечер evening, вечернее время evening time, вечером in the evening)."
+ },
+ {
+  "line": 6577,
+  "verdict": "REVIEW",
+  "reason": "en tail is rotated: ru item 4 'не имеющий художественного вкуса' carries en 'without pleasure' and 'tasteless' (saym: 3. безвкусный; не имеющий вкуса) only appears at item 6 under 'без наслаждения'. Also 'недовольный' is absent from saym's body (1. равнодушный, безразличный; 2. не получающий удовольствия; 3. безвкусный), so a fully book-supported pair cannot be stated."
+ },
+ {
+  "line": 6580,
+  "verdict": "REVIEW",
+  "reason": "books contradict the current alignment: ru item 5 'равнодушно' is paired with en 'ungracious' (mru: нелюбезный ungracious, cold) and the adjective 'нелюбезный' at item 6 with 'inattentive', while men: indifferently 1. равнодушно; an adj gloss also sits in an adv row, so the realignment is not fixable from the evidence."
+ },
+ {
+  "line": 6583,
+  "verdict": "OK",
+  "reason": "saym: одинокий; покинутый; беспомощный; mru: одинокий lonely, solitary; men: friendless одинокий, lonely 1. одинокий. Both lists are one lonely/abandoned cluster, 4:4, and no gloss contradicts the books."
+ },
+ {
+  "line": 6585,
+  "verdict": "OK",
+  "reason": "saym: 1. безвкусный, невкусный; неаппетитный; 2. неприятный; 3. невкусно; mru: безвкусный tasteless, неприятный unpleasant; men: tasteless безвкусный, unpleasant неприятный. ru/en 4:4 parallel, pos adj."
+ },
+ {
+  "line": 6588,
+  "verdict": "OK",
+  "reason": "saym cross-ref to беморхона; mru: больница hospital; kak: hospital. 1:1, pos n correct."
+ },
+ {
+  "line": 6589,
+  "verdict": "OK",
+  "reason": "saym: 1. неизящный, нехудожественный; грубый; 2. неизящно, нехудожественно; грубо; mru: грубо roughly, coarsely; rudely, тяжеловесный heavyweight; men: graceless некрасивый, heavy тяжелый. ru/en 6:6 stay parallel, pos adj."
+ },
+ {
+  "line": 6596,
+  "verdict": "OK",
+  "reason": "saym: 1. беспорядок, неразбериха, путаница, хаос; 3. непоследовательность, сбивчивость; mru: беспорядок disorder; confusion, несообразность incongruity; men: confusion неразбериха, inconsistency несообразность. ru/en 2:2 parallel, pos n."
+ },
+ {
+  "line": 6603,
+  "verdict": "OK",
+  "reason": "saym: 1. слабый; болезненный, немощный; 2. нетерпеливый; mru: больной sick, нетерпеливый impatient; men: unwell нездоровый, impatient нетерпеливый. ru/en 4:4 parallel, pos adj."
+ },
+ {
+  "line": 6605,
+  "verdict": "OK",
+  "reason": "saym: 1. неразумный; 2. нерассудительный, легкомысленный; 3. не размышляя, не думая; mru: нерассудительный unreasonable; men: foolish глупый, безрассудный. ru/en 2:2 parallel, pos adj."
+ },
+ {
+  "line": 6618,
+  "verdict": "REVIEW",
+  "reason": "6 ru senses against 5 en: ru item 3 'шероховатый' is given 'not glossy' although mru: шероховатый rough, while 'rough' is attached to 'неотшлифованный'; mru: неблестящий not brilliant and ru item 6 'без глянца' has no English. The missing glosses are not in mru, so the pair cannot be rebuilt from the books."
+ },
+ {
+  "line": 6621,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "строительство; стройка; зодчество",
+  "en": "construction; building; architecture",
+  "reason": "mru: строительство construction; стройка building, construction; зодчество architecture; men: construction 1. строительство, стройка, architecture архитектура, зодчество. 'architecture' was mis-placed under 'стройка' and 'зодчество' had no English, so en is realigned 3:3 to the book glosses."
+ },
+ {
+  "line": 6623,
+  "verdict": "OK",
+  "reason": "saym cross-ref to ҳаётшинос; mru: биолог biologist. 1:1, pos n."
+ },
+ {
+  "line": 6629,
+  "verdict": "OK",
+  "reason": "saym: ум, разумность, рассудительность; благоразумие; mru: рассудительность reasonableness; discretion, понятливость comprehension; men: intelligence 1. ум, рассудок. ru/en 3:3 parallel (considerateness, intelligence, reasonable behaviour), pos n."
+ }
+]
