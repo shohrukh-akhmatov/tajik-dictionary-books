@@ -1,0 +1,156 @@
+[
+ {
+  "line": 7746,
+  "verdict": "OK",
+  "reason": "saym: 1. знамя, флаг; 2. помпон; бахрома -> ~и гиреҳзада завиток волос; локон; mru: знамя banner, флаг flag, локон lock, curl; men: ensign = знамя, флаг and topknot = пучок перьев, лент / чуб, хохолок. Every ru sense has an attested English item; en's extra 'ensign (flag)' duplicates the flag sense (men ensign = флаг) and хохол/topknot matches saym's помпон via men topknot."
+ },
+ {
+  "line": 7757,
+  "verdict": "REVIEW",
+  "reason": "ru 4 vs en 2 with no parallel mapping, and the saym body gives adverbial/adjectival meanings (беспрерывно, непрерывно, постоянно; последовательно; беспрерывный, непрерывный, постоянный) while the row is tagged pos 'n' and glossed with nouns (беспрерывность, непрерывность); 'вперемежку' is unattested in saym. No book-attested 1:1 pair can be built."
+ },
+ {
+  "line": 7758,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "геройство; удаль; богатырский",
+  "en": "heroism; daring; heroic",
+  "reason": "saym: 1. геройство, отвага; доблесть; 2. обладающий богатырской силой; mru: удаль boldness, daring; богатырский Herculean, athletic. en had 4 items for 3 ru: 'boldness' only repeats mru's own 'boldness, daring' for удаль and pushed 'heroic' into the богатырский slot."
+ },
+ {
+  "line": 7760,
+  "verdict": "OK",
+  "reason": "saym: 1. ширина; 2. простор; ширь; mru: ширина width, breadth; широта 1 breadth; простор space, room; men: width = ширина, широта; spacious = просторный, обширный. 6 ru / 6 en in exact parallel order; the adjectival glosses are extra to the saym body but every pair is attested by mru/men."
+ },
+ {
+  "line": 7761,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "широкий; просторный; необъятный; обширный",
+  "en": "wide; spacious; immense; extensive",
+  "reason": "saym: широко раскинувшийся, широкий, обширный; mru: просторный spacious; необъятный immense; обширный extensive, vast. en listed 5 items for 4 ru: 'unbounded' has no mru attestation and shifts 'extensive' off the обширный slot."
+ },
+ {
+  "line": 7772,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "передовой; авангардный; ведущий; вожатый",
+  "en": "advanced; vanguard; leading; guide, leader",
+  "reason": "saym: 1. пионер, первооткрыватель; 2. вожак, предводитель; 3. авангард; 4. передовик; mru: передовой advanced; авангардный vanguard; ведущий leading, chief. en had 5 items for 4 ru - 'guide' and 'leader' both render вожак/предводитель; merged into one slot so order stays parallel."
+ },
+ {
+  "line": 7773,
+  "verdict": "OK",
+  "reason": "saym: 1. движение вперёд; развитие; прогресс; 2. успех; достижение; mru: продвижение advancement; прогресс progress; men: advancement = продвижение, успех, прогресс. 3/3 parallel (движение вперёд = forward motion, продвижение = advancement, прогресс = progress)."
+ },
+ {
+  "line": 7778,
+  "verdict": "OK",
+  "reason": "saym: подполье, подпольная деятельность; mru: подполье underground, сокрытие concealment. 4 ru / 4 en in parallel order (нелегальное положение = illegal position; подполье = underground; подпольная деятельность = underground activity; сокрытие = cover-up). 'illegal position' and 'cover-up' are loose renderings but the selected senses align 1:1."
+ },
+ {
+  "line": 7792,
+  "verdict": "OK",
+  "reason": "saym: 1. невинность, непорочность; целомудрие; 2. честность, добродетельность; mru: невинность innocence; непорочность chastity, immaculacy, purity; целомудрие purity; men: purity = чистота, непорочность. 4/4 parallel; 'virginity' is a looser rendering of непорочность/целомудрие but every ru sense keeps its English slot."
+ },
+ {
+  "line": 7803,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "низовье; пойма",
+  "en": "lower reaches; flood-lands",
+  "reason": "mru: низовье lower reaches; пойма flood-lands; (заливной луг) water-meadow; saym: низовье (реки). en carried a single item 'flood plain', so it sat on ru's first sense (низовье) while belonging to the second (пойма); the lists were misaligned, mru supplies English for both."
+ },
+ {
+  "line": 7807,
+  "verdict": "OK",
+  "reason": "saym: 1. чешуйка, чешуя (у рыб); 2. блёстка, блёстки (для украшения); 3. эл. ролик; mru: чешуйка (fish) scale; чешуя scales; хлопья (снега) flakes. 5 ru / 5 en in parallel order, parentheses balanced; the 'хлопья/flake' pair is mru-attested."
+ },
+ {
+  "line": 7808,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "имеющий деньги; богатый; денежный",
+  "en": "having money; rich; money, financial",
+  "reason": "saym: 1. богатый, состоятельный; денежный; одами ~ денежный человек; mru: денежный money; financial. ru has 3 items but en only 2, so the selected sense 'денежный' had no English counterpart; mru attests 'money; financial' for it."
+ },
+ {
+  "line": 7810,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "имеющий деньги; богатый; денежный",
+  "en": "having money; rich; money, financial",
+  "reason": "saym: см. пулдор (i.e. богатый, состоятельный; денежный); mru: денежный money; financial. Same defect as line 7808 - 3 ru items against 2 en, leaving 'денежный' without English; kept identical to its base headword."
+ },
+ {
+  "line": 7815,
+  "verdict": "REVIEW",
+  "reason": "ru 5 vs en 6 and the interleaved extra 'rough' shifts 'alarming' and 'full of excitement' off their slots; mru['полный волнения'] is a corrupt cell for the lemma 'полный' (full to the brim), and 'бурный' is absent from the saym body (возбуждённый, взволнованный; тревожный; смятенный). Cannot produce a clean book-attested pair."
+ },
+ {
+  "line": 7820,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "мучительный; трудный",
+  "en": "painful; difficult",
+  "reason": "saym: мучительный; изнурительный; тяжёлый; mru: мучительный excruciating, agonising; затруднительный difficult; men: painful = мучительный, болезненный, трудный; difficult = трудный. ru had 3 items for 2 en: 'затруднительный' is not in the saym body and its mru English is the same 'difficult' already used for трудный."
+ },
+ {
+  "line": 7821,
+  "verdict": "OK",
+  "reason": "saym: тяжёлый, полный страданий; mru: бедственный calamitous; distressing; опасный dangerous; men: disastrous = бедственный, гибельный. 3/3 parallel: бедственный = disastrous, опасный = dangerous, тяжёлый = hard."
+ },
+ {
+  "line": 7824,
+  "verdict": "OK",
+  "reason": "saym: яркий, блестящий, сверкающий; чашмони ~ лучистые глаза; mru: яркий bright; блестящий brilliant; men: sparkling = сверкающий, блестящий. 4/4 parallel (яркий = bright, ярко освещенный = brightly lighted, блестящий = brilliant, сверкающий = sparkling); 'ярко освещенный' is a derived adjectival sense of the same saym word."
+ },
+ {
+  "line": 7832,
+  "verdict": "REVIEW",
+  "reason": "ru 4 vs en 3; 'дельный' is in neither saym (1. опытный, знающий своё дело; 2. осторожный, осмотрительный, предусмотрительный; бережливый) nor mru, mru gives 'skilful' for both умелый and искусный, so 'efficient' cannot be tied to a Russian sense, and saym's second sense has no counterpart at all."
+ },
+ {
+  "line": 7837,
+  "verdict": "OK",
+  "reason": "saym: 1. процветание, подъём, оживление, развитие; 2. кн. блеск, великолепие; 3. кн. свежесть; mru: блеск lustre, brilliance; сияние radiance; процветание prosperity; men: prosperity = процветание. 5 ru / 5 en in parallel order; 'shine' is a looser noun rendering of блеск but the pairs align."
+ },
+ {
+  "line": 7839,
+  "verdict": "OK",
+  "reason": "saym: 1. беглость; гладкость, плавность (речи); 2. плавность (движения); mru: подвижность mobility; текучесть fluidity; беглость fluency, dexterity, speed; men: fluency = плавность, беглость. 6/6 parallel; the three non-saym Russian glosses are each mru-attested."
+ },
+ {
+  "line": 7845,
+  "verdict": "REVIEW",
+  "reason": "ru 6 vs en 4 and out of order ('to be squeamish' sits 4th while брезговать is ru 5th; чуждаться and испугаться have no English); men['to get scared'] is a corrupt 'get' cell, and mru only covers пугаться (be frightened of), избегать (avoid), чуждаться (avoid, keep away from) - the remaining Tajik senses have no English evidence in chunk."
+ },
+ {
+  "line": 7847,
+  "verdict": "OK",
+  "reason": "saym is only a cross-reference (см. рангин), so the Tajik side cannot be checked from this body; the 6 ru / 6 en lists are in exact parallel and every pair is attested by mru/men (цветной = coloured; цветистый = flowery; красочный = colourful; крашеный = painted, dyed; окрашенный = painted)."
+ },
+ {
+  "line": 7848,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "маляр",
+  "en": "house-painter",
+  "reason": "mru: маляр house-painter; saym: 1. см. рангмол; 2. живописец, художник. ru has a single item but en two ('painter; paper-hanger'); 'paper-hanger' has no ru counterpart and no book support, and mru's verbatim English for маляр is 'house-painter'."
+ },
+ {
+  "line": 7850,
+  "verdict": "REVIEW",
+  "reason": "ru 5 vs en 4; mru gives подкраска (действие) tincturing (the row has 'tinting'), раскраска colouring, painting, and окрашивание has no mru cell, so a 1:1 book-attested pair cannot be built without duplicating 'colouring'/'painting' across slots."
+ },
+ {
+  "line": 7852,
+  "verdict": "OK",
+  "reason": "saym: 1. огорчённый, обиженный; измченный; 2. больной, немощный; mru: немощный infirm; измученный exhausted, worn out; men: exhausted = истощённый, изнурённый, измученный. 5/5 in parallel order; 'weak' for немощный and 'upset' for огорчённый are loose but consistent pairs."
+ },
+ {
+  "line": 7853,
+  "verdict": "OK",
+  "reason": "saym: 1. огорчение; печаль; 2. нездоровье, немощь; mru: болезнь illness; немощь infirmity, feebleness, sickness; страдание suffering. 4/4 parallel (болезнь = illness, немощь = weakness, страдание = suffering, огорчение = chagrin)."
+ }
+]

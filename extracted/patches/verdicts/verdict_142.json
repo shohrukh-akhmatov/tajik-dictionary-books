@@ -1,0 +1,95 @@
+[
+ {
+  "line": 8890,
+  "verdict": "OK"
+ },
+ {
+  "line": 8891,
+  "verdict": "OK"
+ },
+ {
+  "line": 8894,
+  "verdict": "OK"
+ },
+ {
+  "line": 8896,
+  "verdict": "OK"
+ },
+ {
+  "line": 8900,
+  "verdict": "REVIEW",
+  "reason": "en 'slide'/'sturdiness' unsupported: mru горка = 1 hill 2 cabinet, no 'slide'; ru 'крепость' not in saym (1. высота; 2. высота, холм, бугор; 3. возвышенность; sense 4 truncated); ru 4 items vs en 5, order broken. Cannot rebuild en without inventing a gloss."
+ },
+ {
+  "line": 8903,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "рабство; неволя",
+  "en": "slavery; bondage",
+  "reason": "saym: 1. рабство, неволя; 2. прислуживание; 3. покорность — no sense 'долг раба божьего'/'долг человека' (mru for those strings falls back to head 'долг duty; debt'). mru: рабство slavery; servitude, bondage."
+ },
+ {
+  "line": 8907,
+  "verdict": "OK"
+ },
+ {
+  "line": 8910,
+  "verdict": "OK"
+ },
+ {
+  "line": 8911,
+  "verdict": "OK"
+ },
+ {
+  "line": 8916,
+  "verdict": "OK"
+ },
+ {
+  "line": 8925,
+  "verdict": "OK"
+ },
+ {
+  "line": 8926,
+  "verdict": "OK"
+ },
+ {
+  "line": 8927,
+  "verdict": "REVIEW",
+  "reason": "saym has 3 senses (безвкусность/отсутствие вкуса у пищи; разг. беспорядок, безобразие; пошлость); ru adds бесцветность, бессодержательность, глупость with no saym support and omits sense 2; en 'colorless' is an adjective in a noun row and 'platitude' has no mru support. No book English for sense 2 to patch."
+ },
+ {
+  "line": 8932,
+  "verdict": "REVIEW",
+  "reason": "saym sense 2 = растерявшийся, озадаченный, опешивший; ru 'перепуганный'/en 'frightened' (mru перепуганный) is a different meaning and the saym sense is unglossed in mru, so no book-supported English for 'растерявшийся' is available to patch."
+ },
+ {
+  "line": 8933,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. бесконечный, бескрайний, безграничный, беспредельный; 2. пер. беззаветный — no 'бездонный'; mru бездонный bottomless only restates the Russian word, so ru/en pair 2 has no Tajik support; mru gives no English for 'беззаветный' to patch."
+ },
+ {
+  "line": 8934,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "бесцветный; бледный; бессодержательный",
+  "en": "colorless; pale; empty",
+  "reason": "saym: 1. бесцветный; блёклый; 2. бледный, бескровный (о лице); 3. пер. бессодержательный, беспредметный, пустой — no 'белый'; mru 'белый' body is only the phrase '~ хлеб white bread', so the 'белый/white' pair has no book support."
+ },
+ {
+  "line": 8936,
+  "verdict": "OK"
+ },
+ {
+  "line": 8937,
+  "verdict": "REVIEW",
+  "reason": "ru 'лишённый благополучия' and 'запутанный' not in saym (бедный, неимущий; неустроенный; беспорядочный; безалаберный, неаккуратный; пер. необеспеченный); en 'without providing the necessary' mistranslates 'не обеспеченный необходимым' (mru for that string falls back to 'не' entries). No book English for бедный/неимущий to patch."
+ },
+ {
+  "line": 8938,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "несвежий; бледный; тривиальный",
+  "en": "stale; pale; trivial",
+  "reason": "saym: 1. несвежий, поблёкший, увядший, вялый; 2. блёклый, бледный, неоригинальный, бесцветный; 3. пер. некрасивый — no 'расти/цвести' sense; mru 'цвести (о растении)' gives only flower, so the ru/en plant pair has no support."
+ }
+]

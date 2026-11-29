@@ -1,0 +1,133 @@
+[
+ {
+  "line": 8114,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "красноречивый; речистый; красиво; увлекательно говорящий",
+  "en": "eloquent; voluble; beautifully; fascinatingly speaking",
+  "reason": "mru: речистый voluble; красноречивый eloquent. en 'speechy' (flag unattested_english) has no English body support; sense 1-4 order kept parallel to ru. saym: 'см. суханоро' (cross-ref only)."
+ },
+ {
+  "line": 8115,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. речь, разговор; 2. доклад, лекция — sense 2 is absent from ru, while ru[3-4] 'ведение беседы; собеседование' have no body support; en 'dialoging' also unsupported (mru: собеседование interview). No attested English for доклад/лекция pair."
+ },
+ {
+  "line": 8123,
+  "verdict": "OK"
+ },
+ {
+  "line": 8127,
+  "verdict": "OK"
+ },
+ {
+  "line": 8131,
+  "verdict": "OK"
+ },
+ {
+  "line": 8141,
+  "verdict": "REVIEW",
+  "reason": "saym cross-ref only ('см. таҳқиқ 1'), so no body to verify ru 'обстоятельное исследование'; ru has 5 senses vs en 6 ('survey; inquiry' unpaired). Evidence too thin to build an attested corrected pair."
+ },
+ {
+  "line": 8142,
+  "verdict": "OK"
+ },
+ {
+  "line": 8143,
+  "verdict": "OK"
+ },
+ {
+  "line": 8146,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. давление, напор; сжатие, сдавливание; 2. давление, нажим — ru[5-6] 'притеснение; насилие' unsupported (mru has no притеснение entry here, so 'harassment/violence' unattested) and en order is shifted ('compression' sits under напор; mru: сжатие compression)."
+ },
+ {
+  "line": 8149,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "беготня; суета; хлопоты; поиски",
+  "en": "running about; fuss; bustle; search",
+  "reason": "mru: беготня running about; суета fuss; хлопоты bustle; care, trouble. en 'vanity' is a false friend for суета and 'bustle' was misaligned on беготня; saym: беготня, суета; хлопоты; (в поисках чего-л.)."
+ },
+ {
+  "line": 8157,
+  "verdict": "OK"
+ },
+ {
+  "line": 8161,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "внушение; наставление",
+  "en": "suggestion; instruction",
+  "reason": "saym body: внушение; наставление, поучение — 'разъяснение; пояснение; толкование; истолковывание' have no body support at all. mru: внушение suggestion; наставление (руководство, инструкция) directions, instructions; so ru/en stay parallel."
+ },
+ {
+  "line": 8166,
+  "verdict": "OK"
+ },
+ {
+  "line": 8168,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. полный, тучный, дородный; 2. могучий, сильный — ru[4] 'храбрый'/en 'brave' is contradicted by the body, but no mru/men English body for могучий/сильный is embedded, so no fully attested corrected pair."
+ },
+ {
+  "line": 8176,
+  "verdict": "OK"
+ },
+ {
+  "line": 8182,
+  "verdict": "REVIEW",
+  "reason": "saym body for тариф: 1. описание, характеристика; определение, дефиниция; 2. хвала, похвала, восхваление — ru 'тариф'/en 'tariff' is unsupported by the body yet is the living modern loan sense; homograph cannot be resolved from the embedded evidence."
+ },
+ {
+  "line": 8186,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. раскалять, накалять, нагревать; 2. возбуждать, разгорячить — en order is misaligned (накалить -> 'to glow', while men gives glow = накаляться, intransitive); no attested English body to rebuild the six-item pair."
+ },
+ {
+  "line": 8187,
+  "verdict": "OK"
+ },
+ {
+  "line": 8188,
+  "verdict": "OK"
+ },
+ {
+  "line": 8191,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "инициативность; старание; рвение; усердие",
+  "en": "initiative; effort; ardour; zeal",
+  "reason": "men: initiative инициатива; mru: старание effort; diligence; рвение fervour, ardour; усердие zeal. en[1] 'spearheading' had no ru counterpart (4 ru vs 5 en) and shifted every sense; saym: проявление инициативы; инициативность."
+ },
+ {
+  "line": 8192,
+  "verdict": "OK"
+ },
+ {
+  "line": 8194,
+  "verdict": "OK"
+ },
+ {
+  "line": 8195,
+  "verdict": "OK"
+ },
+ {
+  "line": 8198,
+  "verdict": "OK"
+ },
+ {
+  "line": 8205,
+  "verdict": "OK"
+ },
+ {
+  "line": 8209,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. нестерпимый, невыносимый; 2. нетерпеливый — ru[3] 'неотложный'/en 'urgent' is contradicted by the body (sense 2 is нетерпеливый), but the row carries no mru/men body for нетерпеливый, so the en side cannot be attested."
+ },
+ {
+  "line": 8211,
+  "verdict": "OK"
+ }
+]

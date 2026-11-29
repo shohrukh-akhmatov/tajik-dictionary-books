@@ -1,0 +1,161 @@
+[
+ {
+  "line": 7636,
+  "verdict": "OK"
+ },
+ {
+  "line": 7637,
+  "verdict": "OK"
+ },
+ {
+  "line": 7638,
+  "verdict": "REVIEW",
+  "reason": "ru 'помощь; защита' have no support in the saym body (победа, триумф; торжество), and mru['помощь'] is a corrupt cell ('помощь first aid 2: ~ое будущее near future'), so the extra pair cannot be verified or cleanly repaired from the embedded evidence."
+ },
+ {
+  "line": 7641,
+  "verdict": "OK"
+ },
+ {
+  "line": 7642,
+  "verdict": "OK"
+ },
+ {
+  "line": 7648,
+  "verdict": "OK"
+ },
+ {
+  "line": 7650,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "влажный; мокрый; водянистый",
+  "en": "damp; wet; watery",
+  "reason": "saym: обнок — 1. жидкий, водянистый; 2. сочный; 3. влажный, сырой; mru: влажный moist, humid; damp (сырой) — мокрый wet; водянистый watery. ru had 4 items vs 3 en on a 3-sense body: 'содержащий воду' is the обдор gloss and damp/wet sat on the wrong slots."
+ },
+ {
+  "line": 7655,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "лейка",
+  "en": "watering can",
+  "reason": "saym: обпошак — лейка (one sense only); mru: лейка watering-pot; men: watering can n лейка. The extra 'детская игра; children's game' has no book support — the mru hit for 'детская игра' is the unrelated 'детская nursery'."
+ },
+ {
+  "line": 7663,
+  "verdict": "OK"
+ },
+ {
+  "line": 7665,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "звуковой",
+  "en": "sound",
+  "reason": "saym: овознок — 'см. овоздор' (no body in the pack); mru: звуковой sound. The 2 ru items face 3 en items, and 'voiced; dubbed' have no book evidence ('dubbed' is film-dubbing noise); restored the one attested pair."
+ },
+ {
+  "line": 7669,
+  "verdict": "REVIEW",
+  "reason": "ru item 2 'человеческое существе' is truncated/malformed, and pos adj carries a noun phrase; saym is only 'см. одамизод(а)' (no body) while mru/men attest human only for 'человеческий', so repair needs the book entry itself."
+ },
+ {
+  "line": 7672,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "страстный; жадный; алчный",
+  "en": "passionate; greedy; avid",
+  "reason": "ru has 3 items but en only 2; mru: страстный passionate; жадный greedy, avaricious; алчный avid — muller's third gloss ('avid') was missing, and saym is just 'см. озвар', so the mru list is the authority here."
+ },
+ {
+  "line": 7674,
+  "verdict": "OK"
+ },
+ {
+  "line": 7691,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "училище; учебное заведение",
+  "en": "school; educational institution",
+  "reason": "saym: омӯзишгоҳ — училище, учебное заведение (no 'школа'); mru: училище school, college. ru was 3 items vs 2 en, and the mru['школа'] cell is a corrupt 'swimming school' hit, so 'школа; school' is unsupported."
+ },
+ {
+  "line": 7696,
+  "verdict": "REVIEW",
+  "reason": "ru/en slots are crossed: en[1] 'wise' is muller's gloss of ru[2] мудрый (mru: мудрый wise), while ru[1] знающий has no mru English ('learned' is unattested); 'sagacious/insightful' vs прозорливый/проницательный is also ambiguous (men: sagacious = проницательный, прозорливый)."
+ },
+ {
+  "line": 7698,
+  "verdict": "REVIEW",
+  "reason": "en item 4 'chagrin offence' is malformed (no separator) and en items 5-6 (misfortune; disaster) have no ru slot (ru: вред; ущерб; урон; повреждение; огорчение; обида); mru['урон'] ('lasses, casualties') and mru['ущерб'] ('cause damage') are corrupt, so no parallel pair can be rebuilt."
+ },
+ {
+  "line": 7699,
+  "verdict": "OK"
+ },
+ {
+  "line": 7700,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "небесного цвета; голубой; лазурный",
+  "en": "sky blue; light blue; azure",
+  "reason": "saym: осмонгун — 'см. осмонранг' (небесного цвета, голубой; лазурный, лазоревый); mru: голубой light blue; лазурный azure; синий blue. ru 5 items vs 3 en with 'azure' sitting on голубой; restored a 3:3 muller-order pair."
+ },
+ {
+  "line": 7701,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "небесного цвета; голубой; лазурный",
+  "en": "sky blue; light blue; azure",
+  "reason": "saym: осмонранг — небесного цвета, голубой; лазурный, лазоревый (no 'синий'); mru: голубой light blue; лазурный azure; kak: sky blue. ru 5 vs en 3 and 'azure' was paired with голубой; 'лазоревый' only duplicates лазурный."
+ },
+ {
+  "line": 7702,
+  "verdict": "REVIEW",
+  "reason": "ru 6 items (incl. perfective pairs успокоиться/отдохнуть) vs 4 en; en 'to relax' has no mru support (men: relax = ослаблять(ся), mru keys are only успокаиваться calm down, покоиться rest, отдыхать rest), so the parallel pairing cannot be repaired from the pack."
+ },
+ {
+  "line": 7704,
+  "verdict": "OK"
+ },
+ {
+  "line": 7714,
+  "verdict": "OK"
+ },
+ {
+  "line": 7716,
+  "verdict": "OK"
+ },
+ {
+  "line": 7718,
+  "verdict": "OK"
+ },
+ {
+  "line": 7719,
+  "verdict": "REVIEW",
+  "reason": "pos n but ru mixes the noun утро with adj утренний and adverbs утром/поутру (4 items vs 2 en); saym is only 'см. пагоҳӣ' (no body), so neither the pos nor the 4-vs-2 parallel list can be settled."
+ },
+ {
+  "line": 7721,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "прощание; расставание",
+  "en": "farewell; parting",
+  "reason": "saym: падруд — 1. прощание, расставание; ~ гуфтан расставаться, прощаться; 2. прощай! (no 'разрешение/позволение'); mru: прощание parting; men: farewell n прощание. ru 4 vs en 3: the 'разрешение; позволение уйти' / 'permission to leave' pair is unsupported."
+ },
+ {
+  "line": 7722,
+  "verdict": "REVIEW",
+  "reason": "pos adj but ru item 3 'сцепщик' / en 'coupler' is a noun (men: coupler n 1. тех. сцепщик), and ru 'союзный' (mru: союзный allied) is not in the saym body (соединяющий, скрепляющий; соединительный); settling it would mean deleting book senses."
+ },
+ {
+  "line": 7723,
+  "verdict": "OK"
+ },
+ {
+  "line": 7736,
+  "verdict": "OK"
+ },
+ {
+  "line": 7738,
+  "verdict": "OK"
+ }
+]

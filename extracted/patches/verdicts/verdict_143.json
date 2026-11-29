@@ -1,0 +1,107 @@
+[
+ {
+  "line": 8940,
+  "verdict": "OK",
+  "reason": "adv set: saym 1. бессистемный/беспорядочный, 2. неряшливый/неаккуратный, 3-4. adverbial; en follows ru item for item (men: messy '2. беспорядочный'; mru: безалаберный 'careless, negligent, dis orderly')."
+ },
+ {
+  "line": 8945,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "ослабевший; усталый; плохо себя чувствующий; слабый; хилый; немощный",
+  "en": "weakened; tired; ill; powerless; sickly; infirm",
+  "reason": "mru: хилый 'sickly; ailing'; mru: немощный 'infirm'; men: sickly 'a 1. болезненный; слабый'. en had only 5 items for 6 ru and put 'relaxed' on хилый, leaving немощный with no English."
+ },
+ {
+  "line": 8955,
+  "verdict": "OK",
+  "reason": "saym 1. ветряной, 2. чванливый/хвастливый, 3. ветреный/непостоянный; pairs align (men: inflated 'надутый, напыщенный'; mru: хвастливый 'boastful'; mru: чванливый 'boastful')."
+ },
+ {
+  "line": 8956,
+  "verdict": "OK",
+  "reason": "saym 1. танцор, 2. игрок, 3. актёр, 4. весельчак/проказник; en follows the same six-item order and mru supports танцор 'dancer', шалун 'mischievous boy', проказник 'mischievous person'."
+ },
+ {
+  "line": 8960,
+  "verdict": "REVIEW",
+  "reason": "en shifted against ru (прелестный->'graceful', нежный->'refined', осторожный->'delicate', деликатный->'slender'); mru attests изящный 'elegant', прелестный 'charming, delightful, lovely', осторожный 'cautious, careful', but no book gloss exists for нежный/тонкий, so no fully attested repair."
+ },
+ {
+  "line": 8992,
+  "verdict": "REVIEW",
+  "reason": "ru/en misaligned: 'увесистый'->'restless', 'тяжкий'->'valuable', 'обременительный'->'expensive'. mru: увесистый 'weighty', неспокойный 'restless' show the shift, but valuable/expensive belong to saym sense 4 (дорогой, драгоценный) which ru lacks, and the saym body is cut at '5. выс', so the intended sense set is unclear."
+ },
+ {
+  "line": 8993,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "тяжесть; тяжеловесность; тягость; обременительность",
+  "en": "heaviness; ponderousness; burden; burdensomeness",
+  "reason": "mru: тяжесть 'weight; burden (бремя)'; mru: тяжеловесность 'heaviness; (перен.) ponderousness'; mru: тягость 'burden'; men: heaviness '1. тяжесть'. ru 'ценность' has no saym support (body: 1. тяжесть..., 2. дороговизна..., 3. тягость, обременительность) and no English."
+ },
+ {
+  "line": 8994,
+  "verdict": "OK",
+  "reason": "saym 1. вращаться/вертеться/кружиться, 2. объезжать/обходить, 3. ходить; en rotational/returning set matches (mru: вращаться 'revolve; turn'; mru: крутиться 'spin'; mru: поворачиваться 'turn (round)')."
+ },
+ {
+  "line": 8997,
+  "verdict": "REVIEW",
+  "reason": "ru 6 senses vs en 4; saym gives 1. брать/взять/получать, 2. принять/взять, 3. занять/захватить, 4. вырастить (body truncated), with no gloss for вести/проводить/снимать and mru 'вести' resolves only to война idioms - an attested parallel list cannot be built."
+ },
+ {
+  "line": 9001,
+  "verdict": "REVIEW",
+  "reason": "en shifted: mru: прохождение 'passing, going through/past', mru: проход 'passage', yet en pairs проход with 'route' and переправа with 'street'. 'путь следования' is absent from the saym body and has no mru/men gloss, so the intended ru set cannot be established."
+ },
+ {
+  "line": 9005,
+  "verdict": "OK",
+  "reason": "saym 1. перехватывающий дыхание / сдавливающие горло (гиряи ~), 2. неприятный; en items match (mru: удушливый 'suffocating'; mru: душный 'stuffy'; men: stuffy '1. спертый, душный')."
+ },
+ {
+  "line": 9010,
+  "verdict": "OK",
+  "reason": "saym 1. убегать, 2. сбегать, 3. сторониться/избегать, 4. уклоняться; pairs align (mru: убегать 'run away, make off'; mru: скрываться 'hide'; men: flee '1. бежать, спасаться бегством; избегать'; mru: избегать 'avoid')."
+ },
+ {
+  "line": 9012,
+  "verdict": "OK",
+  "reason": "saym 1. угол/уголок, 2. край + ~и хилват 'укромное место'; en set (corner/nook/snug place/privy place) tracks ru closely (mru: уголок 'corner; nook'; men: nook '2. укромный уголок, закоулок')."
+ },
+ {
+  "line": 9013,
+  "verdict": "OK",
+  "reason": "saym 1. говорящий, 2. рассказчик/сказитель, 3. певец, 4. поэт, 5. причитальщица, 6. автор; ru items are book-supported and the attested en (mru: рассказчик 'story-teller, narrator'; сказитель 'narrator'; бард 'поэт. bard') pair in order; en simply omits плакальщица/бард."
+ },
+ {
+  "line": 9014,
+  "verdict": "OK",
+  "reason": "saym 1. лекарство, снадобье, целебное средство; en remedy/medicine/drug gloss that cluster in order (men: remedy '1. средство от болезни, лекарство'; men: medicine '2. лекарство'; mru: лекарство 'medicine')."
+ },
+ {
+  "line": 9017,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "болеющий; больной; болезненный; страдающий; испытывающий душевные муки; сострадательный",
+  "en": "ailing; ill; sickly; suffering; experiencing spiritual unrest; sympathetic",
+  "reason": "mru: болезненный 'painful'; men: sickly 'a 1. болезненный; слабый'; mru: сострадательный 'sympathetic'; mru: больной 'a patient, sick person'. en gave 5 items for 6 ru and shifted them, so 'compassionate' sat on испытывающий душевные муки and сострадательный lost its attested English."
+ },
+ {
+  "line": 9019,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "вводить; вносить; ввозить; впускать; вдевать; вкладывать",
+  "en": "to introduce; to bring in; to import; to let in; to thread (a needle); to insert",
+  "reason": "mru: ввозить 'import'; mru: вводить 'introduce, insert'; mru: вносить 'carry, get in; enter, list, book'; men: introduce 'вводить, вставлять, помещать'. en was shifted by one: 'to thread (a needle)' stood on впускать and 'to shove' on вкладывать."
+ },
+ {
+  "line": 9022,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "наткнуться; натыкаться; драть; порвать; раздирать",
+  "en": "to stumble; to knock (against); to tear; to tear up; to tear to pieces",
+  "reason": "mru: наткнуться 'см. натыкаться'; mru: натыкаться 'knock, stumble (against)'; mru: драть 'tear; whip, flog'; saym: '1. рвать на куски, драть; терзать'. en offered 4 items for 5 ru with 'to run'/'to come' unsupported by any mru/men body."
+ }
+]
