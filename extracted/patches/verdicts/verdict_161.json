@@ -1,0 +1,126 @@
+[
+ {
+  "line": 11053,
+  "verdict": "OK"
+ },
+ {
+  "line": 11063,
+  "verdict": "OK"
+ },
+ {
+  "line": 11072,
+  "verdict": "OK"
+ },
+ {
+  "line": 11079,
+  "verdict": "REVIEW",
+  "reason": "saym (ДАВОН(И)ДАН): 1. заставлять бежать, гнать, погонять; 2. покрывать (напр., краской); 3. в сл. глаг. — no 'высыпать/выступать (о сыпи)' sense, so en 'to come out; to break out (a rash)' has no Tajik source; en is also shifted ('погонять' unpaired, 'to paint' sits against 'выступать'), so no book-supported 6/6 re-pair."
+ },
+ {
+  "line": 11080,
+  "verdict": "OK"
+ },
+ {
+  "line": 11082,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "долг; обязанность",
+  "en": "debt; duty",
+  "reason": "saym: 1. кн. долг (денежный); 2. долг, обязанность — the body has no adjective senses; 'гуноҳи ӯ ба гарданаш ~ карда шуд' (его вина была доказана) glosses the verb дайн кардан, not the noun. mru: долг duty (обязанность); debt; men: debt n долг; duty n долг, обязанность."
+ },
+ {
+  "line": 11094,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. ломающий зубы; 2. очень жёсткий, чёрствый (о пище); 3. очень высокий (о цене); 4. резкий, сокрушительный; трудный — 'очень холодный; ледяной (о воде)' is absent from the body while book sense 4 is missing from ru; mru attests only ледяной icy, so there is no English for резкий/трудный to build an attested pair."
+ },
+ {
+  "line": 11095,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "жать; пожать; сжать; косить; скосить",
+  "en": "to reap; to mow",
+  "reason": "saym: ДАРАВ жатва; покос; ~ кардан жать, косить. mru: жать2 с. х. reap; косить1 с. х. mow. The row's en (press/squeeze/pinch/hurt/be tight) renders the жать1 '(давить)' and 'об обуви' homograph, not this agricultural sense."
+ },
+ {
+  "line": 11097,
+  "verdict": "OK"
+ },
+ {
+  "line": 11101,
+  "verdict": "OK"
+ },
+ {
+  "line": 11102,
+  "verdict": "OK"
+ },
+ {
+  "line": 11109,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "учиться; выучиться; научиться; заниматься; заняться",
+  "en": "to learn; to study",
+  "reason": "saym: ДАРС ~ гирифтан учиться, заниматься; брать уроки. mru: учиться learn; study; заниматься … to study; men: learn v 1. учиться. 'to be an apprentice' is a fragment of the men 'be' entry (be at the ~ of …), not a sense of дарс гирифтан."
+ },
+ {
+  "line": 11121,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "постижение; уразумение; догадка; находка; добыча; получение",
+  "en": "understanding; comprehension; guess; finding; prey; receipt",
+  "reason": "saym: 1. постижение, уразумение; догадка; 2. находка, добыча; 3. получение — no 'заработок'. mru: постижение comprehension; находка find; добыча prey; получение receipt. en 'bag' repeated 'prey' and left the ru item unglossed."
+ },
+ {
+  "line": 11122,
+  "verdict": "OK"
+ },
+ {
+  "line": 11128,
+  "verdict": "OK"
+ },
+ {
+  "line": 11135,
+  "verdict": "OK"
+ },
+ {
+  "line": 11154,
+  "verdict": "OK"
+ },
+ {
+  "line": 11162,
+  "verdict": "OK"
+ },
+ {
+  "line": 11179,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "сменить; сменять",
+  "en": "to change; to supersede; to replace; to relieve",
+  "reason": "mru: сменять 1 change 2 воен. relieve; men: supersede v 1. заменять; replace v … заменять. 'to take place' means происходить, which is no sense of сменять (saym: ~ шудан изменяться, становиться другим)."
+ },
+ {
+  "line": 11180,
+  "verdict": "OK"
+ },
+ {
+  "line": 11183,
+  "verdict": "REVIEW",
+  "reason": "saym: '~ бохтан, ~ додан ба касе влюбиться в кого-л.' — the book sense is 'fall in love', not the row's восхищаться/admire; but mru has no entry for влюбиться and men none for 'fall in love', so no book-attested English can be supplied for a PATCH."
+ },
+ {
+  "line": 11190,
+  "verdict": "REVIEW",
+  "reason": "saym: ~ шудан тосковать, печалиться; приходить в уныние, грустить; mru: тосковать pine (for), be sick at heart; печалиться/грустить be sad. en 'to be bored' and 'to long' are men fragments ('be at the ~ of', 'longeron') and 'to miss'/'to grieve' are unattested, so no fully attested 5/5 pair can be produced."
+ },
+ {
+  "line": 11202,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "скучать",
+  "en": "to be bored; to miss",
+  "reason": "mru: скучать be bored; ~ по ком-либо miss smb. men 'to have a tedious time' is a fragment of the 'have' entry (have a good ~ manner), not a gloss of скучать; saym: ~ шудан а) беспокоиться, тревожиться; б) приходить в уныние."
+ },
+ {
+  "line": 11220,
+  "verdict": "OK"
+ }
+]

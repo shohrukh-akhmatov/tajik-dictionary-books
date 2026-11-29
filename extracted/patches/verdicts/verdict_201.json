@@ -1,0 +1,130 @@
+[
+ {
+  "line": 16911,
+  "verdict": "REVIEW",
+  "reason": "saym only cross-ref 'см. девонаавзоъ' (body absent); en 'freaky' has no mru support (взбалмошный = extravagant, eccentric; сумасбродный = mad, wild) and 'silly/придурковатый' has no mru entry; en order also shifted vs ru evidence."
+ },
+ {
+  "line": 16914,
+  "verdict": "OK"
+ },
+ {
+  "line": 16917,
+  "verdict": "REVIEW",
+  "reason": "ru 5 items vs en 4; saym: 1. совершенствование, усовершенствование; 2. дополнение, пополнение — row's оканчивание/завершение/исполнение are not in the body and book sense 2 is missing; mru only завершение completion, исполнение execution."
+ },
+ {
+  "line": 16919,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "повар",
+  "en": "cook",
+  "reason": "saym: повар, готовящий блюда из субпродуктов (only sense); osi same; mru: повар cook. Row's 'ног' is mru's head-phrase entry ('я ног под собой не чувствую'), and бестолковый/непонятливый have no saym support."
+ },
+ {
+  "line": 16922,
+  "verdict": "OK"
+ },
+ {
+  "line": 16923,
+  "verdict": "OK"
+ },
+ {
+  "line": 16924,
+  "verdict": "OK"
+ },
+ {
+  "line": 16927,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "бледножёлтого цвета; рыжий; белокурый; русый",
+  "en": "pale yellow; ginger; blond; light brown",
+  "reason": "mru: русый light brown; men: ginger = рыжеватый цвет (волос); mru: рыжий red, auburn; saym: рыжий, жёлтый с красноватым оттенком. 'blood-brown' is not attested in any mru/men body and misrenders русый."
+ },
+ {
+  "line": 16928,
+  "verdict": "OK"
+ },
+ {
+  "line": 16932,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. равенство (в обществе); 2. мат. уравнение — параллелизм/нейтральность/безразличие not in body; mru has равенство, параллелизм, нейтральность but no безразличие, and en 'indifference'/'equation' have no mru/men evidence (men: parallelism, neutrality only)."
+ },
+ {
+  "line": 16936,
+  "verdict": "OK"
+ },
+ {
+  "line": 16940,
+  "verdict": "OK"
+ },
+ {
+  "line": 16945,
+  "verdict": "OK"
+ },
+ {
+  "line": 16946,
+  "verdict": "REVIEW",
+  "reason": "ru 5 vs en 4 (непроизводный (лингв.) has no English); saym body lists 1. разлитый, 2. опавший (absent from row) and supports литой/отшлифованный/чеканный, but not 'стройный' or 'непроизводный'; mru at hand only литой cast."
+ },
+ {
+  "line": 16951,
+  "verdict": "OK"
+ },
+ {
+  "line": 16952,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "малодушный; трусливый",
+  "en": "fainthearted; cowardly",
+  "reason": "saym: 1. малодушный, трусливый; 2. спокойный, безмятежный — row's 'чувствующий облегчение/feeling relief' is not in the body, and 'трус/coward' is a noun inside an adj row; mru: малодушный fainthearted; трусливый cowardly."
+ },
+ {
+  "line": 16961,
+  "verdict": "OK"
+ },
+ {
+  "line": 16962,
+  "verdict": "OK"
+ },
+ {
+  "line": 16963,
+  "verdict": "OK"
+ },
+ {
+  "line": 16965,
+  "verdict": "OK"
+ },
+ {
+  "line": 16967,
+  "verdict": "OK"
+ },
+ {
+  "line": 16968,
+  "verdict": "OK"
+ },
+ {
+  "line": 16977,
+  "verdict": "OK"
+ },
+ {
+  "line": 16978,
+  "verdict": "OK"
+ },
+ {
+  "line": 16981,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "глупость, бестолковость; невежество",
+  "en": "stupidity; ignorance",
+  "reason": "saym: глупость, бестолковость; невежество (no 'духовная бедность'); mru lookup for 'духовная бедность' returned the entry for 'духовная' = will, testament, so 'spiritual poverty' is unattested; men: stupidity n глупость, тупость; ignorance n невежество."
+ },
+ {
+  "line": 16982,
+  "verdict": "OK"
+ },
+ {
+  "line": 16988,
+  "verdict": "OK"
+ }
+]

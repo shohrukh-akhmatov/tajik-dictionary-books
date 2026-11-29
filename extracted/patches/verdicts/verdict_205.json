@@ -1,0 +1,165 @@
+[
+ {
+  "line": 17267,
+  "verdict": "OK"
+ },
+ {
+  "line": 17268,
+  "verdict": "REVIEW",
+  "reason": "count mismatch ru 4 / en 5: en «eager» (men: eager a «жаждущий, стремящийся») and «assiduous» (men: assiduous a «прилежный; неутомимый») both sit opposite ru 4 «усердный», which mru already glosses «zealous» like ru 3 «ревностный»; saym has only «инициативный». Two English candidates for one ru item is an arbitrary choice, so no single book-supported repair can be written."
+ },
+ {
+  "line": 17269,
+  "verdict": "REVIEW",
+  "reason": "count mismatch ru 6 / en 5: from ru 3 the lists shift, and en «assiduity» faces ru 5 «инициативность». mru: инициатива initiative, усердие zeal, рвение «fervour, ardour»; no separate English body exists for «инициативность»/«старательность» (only via инициатива/старательный), so a book-supported 1:1 pair cannot be produced."
+ },
+ {
+  "line": 17273,
+  "verdict": "OK"
+ },
+ {
+  "line": 17283,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "мерзость; пакость; порочность",
+  "en": "abomination; obscenity; depravity",
+  "reason": "saym: см. хабисий — 2. «мерзость; пакость»; mru: мерзость abomination, пакость «dirty trick; obscenity», порочность «depravity, viciousness». ru has 3 items but en 4 — «filth» and «vice» are no Muller gloss for any ru item, so en realigned 3/3."
+ },
+ {
+  "line": 17285,
+  "verdict": "REVIEW",
+  "reason": "pos adj but ru item 2 «ярость» is a noun (its en «rage» likewise); saym has only «вызывающий гнев» and the chunk's mru/men contain no body for «вызывающий злобу» / «causing spite» (the lookup returned the unrelated «вызывающий… выигрывать» article), so the surplus senses cannot be corrected from book evidence."
+ },
+ {
+  "line": 17286,
+  "verdict": "REVIEW",
+  "reason": "count mismatch ru 6 / en 4: mru maps стеснительность onto «shyness, diffidence» (words already used for ru 1-2), so en «uneasiness» faces ru 3 wrongly, and ru 5 «стеснение», ru 6 «смущение» have no English item; there is no embedded mru/men body for стеснение/смущение to build a 1:1 repair."
+ },
+ {
+  "line": 17291,
+  "verdict": "OK"
+ },
+ {
+  "line": 17293,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "печатный",
+  "en": "printed",
+  "reason": "saym: см. чопи — «печатный; ҷузъи ~ печатный лист»; mru: печатный printed. ru item 2 «напечатанный типографским способом» is a definition of the same sense and has no separate English item (ru 2 / en 1), so the pair is realigned 1/1."
+ },
+ {
+  "line": 17296,
+  "verdict": "OK"
+ },
+ {
+  "line": 17297,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "пристыженность; сконфуженность; позор; срам",
+  "en": "being ashamed; embarrassment; disgrace; shame",
+  "reason": "mru: позор disgrace; срам shame — items 3/4 were crossed (позор faced «shame», срам faced «disgrace»). saym: см. шармандаги — «1. пристыженность, сконфуженность; 2. позор, срам». ru list unchanged, en re-ordered."
+ },
+ {
+  "line": 17302,
+  "verdict": "OK"
+ },
+ {
+  "line": 17305,
+  "verdict": "OK"
+ },
+ {
+  "line": 17307,
+  "verdict": "OK"
+ },
+ {
+  "line": 17312,
+  "verdict": "OK"
+ },
+ {
+  "line": 17317,
+  "verdict": "OK"
+ },
+ {
+  "line": 17318,
+  "verdict": "OK"
+ },
+ {
+  "line": 17320,
+  "verdict": "OK"
+ },
+ {
+  "line": 17324,
+  "verdict": "OK"
+ },
+ {
+  "line": 17325,
+  "verdict": "OK"
+ },
+ {
+  "line": 17327,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "скрип (напр. арбы); скрежет",
+  "en": "creaking; gnashing of teeth",
+  "reason": "ru has 2 items but en 4. mru: скрип «creaking (двери, пола); scratching (пера)», скрежет «gnashing of teeth»; saym: см. ғаҷар-ғаҷар — «звукоподр. скрежет, скрежетание». «squeak; gritting; grinding sound» have no Muller body for these items, so en realigned 2/2."
+ },
+ {
+  "line": 17328,
+  "verdict": "REVIEW",
+  "reason": "count mismatch ru 2 / en 3: mru: скрип «creaking (двери, пола)» and men: squeak «II n 1. писк; 2. скрип» both gloss ru 1, so two of the three English items compete for one Russian sense, «creak» has no body at all, and ru 2 «скрипение» gets no distinct attested English — no book-supported 1:1 repair."
+ },
+ {
+  "line": 17331,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "скрип; скрежет (зубов); хруст",
+  "en": "creaking; gnashing of teeth; crunch",
+  "reason": "saym: «звукоподр. скрип, скрипение, скрежет (напр., зубов)»; mru: скрип creaking, скрежет (зубов) «gnashing of teeth», хруст «crunch; crackle»; men: crunch n хруст. en «gritting» faced скрип wrongly and «grinding sound» faced скрежет, so en re-ordered 3/3."
+ },
+ {
+  "line": 17334,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "ценитель; знаток",
+  "en": "connoisseur; expert",
+  "reason": "mru: ценитель «judge, connoisseur»; знаток «expert, connoisseur» — the pairs were crossed (ценитель faced «expert», знаток faced «connoisseur»). saym: см. қадрдон — «1. ценитель, знаток». ru unchanged, en re-ordered."
+ },
+ {
+  "line": 17341,
+  "verdict": "OK"
+ },
+ {
+  "line": 17348,
+  "verdict": "REVIEW",
+  "reason": "count mismatch ru 2 / en 1: only «безделье» has body support (mru: безделье idleness; men: idleness n «праздность, лень, безделье»), while ru 1 «хождение без дела» (= saym «праздношатание») returns the unrelated mru article «хождение walking; circulation» and has no English counterpart, so no parallel pair can be built."
+ },
+ {
+  "line": 17353,
+  "verdict": "OK"
+ },
+ {
+  "line": 17354,
+  "verdict": "REVIEW",
+  "reason": "count mismatch ru 5 / en 4 with shifted pairs: en «violence» faces ru 2 «притеснение» although mru gives притеснение «oppression, restriction», and ru 5 «нанесение обиды» has no English item. The embedded mru covers only угнетение/притеснение/насилие — no body for «несправедливое отношение» or «нанесение обиды» — so no fully evidenced 1:1 repair is available."
+ },
+ {
+  "line": 17357,
+  "verdict": "OK"
+ },
+ {
+  "line": 17359,
+  "verdict": "OK"
+ },
+ {
+  "line": 17373,
+  "verdict": "OK"
+ },
+ {
+  "line": 17375,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "немощный; больной",
+  "en": "infirm; sick",
+  "reason": "saym: «кн. больной, хилый, слабый» — adjectival glosses, so pos must be adj, not n. mru: немощный infirm; больной «I сущ. a patient, sick person»; men: infirm a «немощный, дряхлый». en had 3 items for 2 ru items («feeble» unpaired), realigned 2/2."
+ }
+]

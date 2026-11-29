@@ -1,0 +1,155 @@
+[
+ {
+  "line": 12066,
+  "verdict": "OK",
+  "reason": "saym: нафрат 'отвращение, антипатия; ненависть; презрение', ~ кардан 'гнушаться'; mru: ненавидеть 'hate', возненавидеть 'см. ненавидеть'; men: loathe '2. ненавидеть', detest 'ненавидеть' — ru aspect pair collapses to one sense, en synonyms are book-backed; every pos:v item 'to '-prefixed."
+ },
+ {
+  "line": 12098,
+  "verdict": "OK",
+  "reason": "saym: '1. смотреть, глядеть, взирать; осматривать; 2. пер. размышлять; обдумывать'; mru: озирать 'view', осматривать 'inspect, examine; look at'. ru's озирать/наблюдать are the look-around/watch counterparts of en items 2/4, so the grouped 6 ru -> 4 en ordering holds; pos v all 'to '."
+ },
+ {
+  "line": 12102,
+  "verdict": "OK",
+  "reason": "saym: only 'см. нигаҳдорӣ' (no gloss body); mru: храниться 'be kept', сохраниться 'remain; be well preserved' = aspect pair of the same passive sense; en 'to be kept' matches saym's noun base (нигаҳдорӣ=storage). Nothing contradicts the books."
+ },
+ {
+  "line": 12103,
+  "verdict": "OK",
+  "reason": "saym: '1. возглас, восклицание; ~ кардан восклицать, издавать звук; 2. грам. междометие'; mru: восклицать/воскликнуть 'exclaim', выкрикивать 'scream out' — ru выкрикивать pairs with en 'to cry'; pos v, all en items 'to '."
+ },
+ {
+  "line": 12104,
+  "verdict": "OK",
+  "reason": "saym: 'ссора, спор... ~ кардан ссориться, спорить'; mru: ссориться/поссориться/рассориться 'quarrel', men: argue '1. обсуждать; 2. убеждать' renders the спорить sense. ru is the aspect-pair expansion of two book senses; en 'to argue' covers the спорить one; pos v 'to ' ok."
+ },
+ {
+  "line": 12107,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "недожаренный; слегка поджаренный",
+  "en": "underdone; slightly fried",
+  "reason": "saym: 'недожаренный' (osi identical); men: underdone 'a 1. недоделанный; 2. недожаренный'; mru for 'слегка поджаренный' yields only 'слегка somewhat, slightly'. No ru item means 'raw/сырой', so en slot 2 'raw' has no counterpart and is dropped; 2 ru : 2 en now pair."
+ },
+ {
+  "line": 12113,
+  "verdict": "OK",
+  "reason": "saym: 'разг. кроха, крошка, лялька'; mru: крошка '2 little one (ребенок)', младенец 'infant; baby'; men: baby '1. ребенок, младенец', newborn '1. новорожденный'. ru/en 3:3, each en item book-backed; pos n correct."
+ },
+ {
+  "line": 12123,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: this is the only row with no saym and no osi at all (ev muller-only), so the Tajik side is unverified; mru: намечать '1 (кандидатов) nominate 2 (план) outline' gives the English of the row's ru glosses, not of en 'to aim', so the tg->ru->en chain cannot be checked."
+ },
+ {
+  "line": 12127,
+  "verdict": "OK",
+  "reason": "saym: 'намерение, цель; помысел; ~ кардан намереваться'; mru: намереваться 'intend', задумать 'plan, intend'; men: intend '1. намереваться, иметь в виду'. ru 2 senses vs en 3 synonyms (intend; be about; mean) all render намереваться; pos v with 'to '."
+ },
+ {
+  "line": 12143,
+  "verdict": "OK",
+  "reason": "saym: only 'разг., см. нодор' (no body, so the tg side cannot be disproved); mru: неимущий 'poor', несостоятельный 'insolvent; bankrupt', бедный 'poor'; men: insolvent 'несостоятельный'. ru 3 -> en 2 with 'poor' covering неимущий/бедный; pos adj ok."
+ },
+ {
+  "line": 12146,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "стонать; застонать; простонать",
+  "en": "to moan; to groan",
+  "reason": "saym: '~ кардан а) стонать, плакать, рыдать; б) ныть'; mru: стонать 'moan, groan', застонать 'begin to moan / groan', простонать 'groan, moan'. The book has no 'страдать/томиться' for нола кардан, so en slots 3-4 'to suffer; to languish' have no ru counterpart and are dropped; ru left unchanged."
+ },
+ {
+  "line": 12156,
+  "verdict": "OK",
+  "reason": "saym: '~ кардан беспокоить, волновать'; mru: беспокоить '1 (волновать) worry 2 (мешать, тревожить) disturb, trouble', побеспокоить 'trouble', волновать 'excite; upset, worry'. ru побеспокоить/взволновать are the perfective partners of the two book senses; en synonyms (disquiet/perturb) are the same field; pos v 'to '."
+ },
+ {
+  "line": 12158,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "недостигающий; короткий; недлинный; невысокий; низкий",
+  "en": "not reaching; short; not long; low",
+  "reason": "saym: '1. не достигший чего-л.; 2. короткий; недлинный; невысокий, низкий; 3. пер. слабый, бессильный'; mru: недостающий 'missing, failing' is the unrelated Russian word, not the book's 'не достигший'. ru slot 2 'недостающий' has no saym support and no en counterpart, so it is dropped; remaining 5 ru items group into the 3 en senses."
+ },
+ {
+  "line": 12160,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "беспокоить; побеспокоить; волновать; взволновать; мешать",
+  "en": "to worry; to disquiet; to perturb; to disturb; to trouble",
+  "reason": "saym: '~ кардан нарушать покой, беспокоить, волновать; мешать'; mru: беспокоить '1 (волновать) worry 2 (мешать, тревожить) disturb, trouble', побеспокоить 'trouble', волновать 'excite (возбуждать); up set, worry'. The book's 'мешать' is the disturb sense; 'перемешать' (to mix) is a different verb with no support anywhere, so ru slot 6 is dropped; en unchanged, 5 ru : 5 en."
+ },
+ {
+  "line": 12164,
+  "verdict": "OK",
+  "reason": "saym: '1. больной, нездоровый; 2. болезненный; ~ шудан заболеть, захворать'; mru: заболеть 'fall ill', заболевать 'fall ill', хворать 'be ill'. ru заболевать/хворать are aspect/lexical partners of the book senses; en get sick/fall ill/come down with = the same sense; pos v 'to '."
+ },
+ {
+  "line": 12174,
+  "verdict": "REVIEW",
+  "reason": "saym: '1. редкий, редко встречающийся, уникальный; 2. труднонаходимый; дефицитный' — ru 'не находимый' (slot 3) is absent from the body, and the mru lookups for 'трудно находимый' and 'не находимый' return unrelated stubs (no lemma), so en 'impossible to find' is unverified; only редкий/rare and труднонаходимый/hard to find are book-backed, no clean 3:3 fix provable."
+ },
+ {
+  "line": 12176,
+  "verdict": "OK",
+  "reason": "saym: '1.см. маст; 2. бестолковый, несообразительный'; mru: нетрезвый 'not sober, drunk'; en drunk; intoxicated = the 'маст' sense, which is the primary book sense (sense 2 is a secondary figurative one, omission only); pos adj ok."
+ },
+ {
+  "line": 12185,
+  "verdict": "OK",
+  "reason": "saym: '1. клюв; ~ задан клевать; долбить клювом'; mru: клевать 'peck, pick; bite, nibble (о рыбе)', клюнуть 'см. клевать'. ru клевать/клюнуть is the aspect pair of the one book sense; en 'to peck; to bite' both from mru; pos v with 'to '."
+ },
+ {
+  "line": 12187,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "купаться; выкупаться; искупаться; плавать; поплавать",
+  "en": "to bathe; to swim",
+  "reason": "saym: 'купание; плавание; ~ кардан купаться; плавать' — 'плавать' is an explicit book sense; mru: купаться 'bathe', плавать '1 swim; float (на поверхности воды)', поплавать 'have / take a swim'. en 'to take a bath' (men body unrelated: 'take a seat...') left плавать/поплавать with no English item, so en slot 2 is corrected to mru's 'swim'; 2 grouped ru senses : 2 en."
+ },
+ {
+  "line": 12198,
+  "verdict": "OK",
+  "reason": "saym: '~ кардан вешать, развешивать (напр., картины)'; mru: вешать1 '1 hang up 2 (казнить) hang', развешивать 'weigh out; spread; hang' (the 'weigh out' gloss is the Russian homograph развешивать2). ru повесить/развесить/развешать are aspect forms of the two book-supported verbs; en 'to hang' leads and 'to weigh (out)' is mru-attested for развешивать. pos v with 'to '."
+ },
+ {
+  "line": 12199,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "повиснуть; виснуть; повисать; свисать",
+  "en": "to hang; to hang down; to droop",
+  "reason": "saym: '~ шудан повиснуть; свисать'; mru: виснуть 'hang', повисать 'droop; hang; hover', свисать 'hang down, dangle, trail'. ru slot 5 'свиснуть' is not a Russian word (no mru entry) and slot 6 'вис' is a truncated fragment; both are unsupported so dropped. en already matches виснуть/свисать/повисать."
+ },
+ {
+  "line": 12200,
+  "verdict": "OK",
+  "reason": "saym: 'подвешенный; ~ мондан вешать, подвешивать; развешивать'; mru: висеть 'hang', повисеть '(некоторое время) hang for a time' = aspect pair of one sense; en 'to be hanging' matches the passive/resultative of подвешенный; pos v, en starts with 'to '."
+ },
+ {
+  "line": 12203,
+  "verdict": "OK",
+  "reason": "saym: '1. наполнять, пополнять; набивать; 2. пер. закрывать, прикрывать'; mru: наполнять 'fill', набивать 'fill, pack, ... stuff', начинять 'stuff (with), fill (with)'. ru is the imperfective/perfective expansion of the fill/stuff senses; en 'to fill; to stuff' covers them; pos v 'to '."
+ },
+ {
+  "line": 12209,
+  "verdict": "OK",
+  "reason": "saym: '2. привычка; навык, манера' (body truncated at noun senses, no ~ кардан gloss); mru: привыкать 'get accustomed (to), get used to', ужиться 'см. уживаться'. The leading ru pair привыкнуть/привыкать is the aspect pair of the book's привычка sense and 'to get used to' is exactly mru; повадиться/ужиться are secondary lexical variants; pos v 'to '."
+ },
+ {
+  "line": 12228,
+  "verdict": "REVIEW",
+  "reason": "saym: 'пачкать, марать, загрязнять, пятнать; худро ~ измазать, вымараться' — the book senses are dirty/soil/stain, while the row's ru 'салить; засалить; осалить' (mru: салить 'grease, make grease') and en 'to grease; to catch' are the narrower grease/tag field; mru confirms only the Russian word, and 'to catch' has no mru support — cannot choose between retranslating and leaving."
+ },
+ {
+  "line": 12230,
+  "verdict": "REVIEW",
+  "reason": "saym: '2. везение; удача; ~ кардан везти, удаваться; увенчаться успехом'; mru: везти '1 carry 2 ему везет he always has luck', удаваться 'be a success', свезти 'см. свозить'. ru mixes the luck sense (везти/повезти/удаваться/удаться) with transport perfectives 'отвезти; свезти' that the book does not give, and en has only 'to be lucky' — no book-supported re-pairing."
+ },
+ {
+  "line": 12233,
+  "verdict": "OK",
+  "reason": "saym: '1. готовый, подготовленный; ~ кардан готовить, приготовлять, подготавливать'; mru: готовить 'prepare, make ready; cook (пищу)', заготовить '1 prepare 2 (запасать) lay in', подготавливать 'prepare'. ru is the aspect/synonym expansion of the book senses; en 'to cook' is mru's second gloss of готовить (narrower than 'prepare' but not contradicted); pos v 'to '."
+ }
+]

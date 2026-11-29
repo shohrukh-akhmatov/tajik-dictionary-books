@@ -1,0 +1,119 @@
+[
+ {
+  "line": 11343,
+  "verdict": "OK"
+ },
+ {
+  "line": 11344,
+  "verdict": "OK"
+ },
+ {
+  "line": 11355,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: saym ЗИЧ gives only adj/adv senses (плотный; тесный; густо) with no gloss for the compound 'зич кардан'; 'сомкнуть; смыкать' unattested (mru: смыкать close only)."
+ },
+ {
+  "line": 11363,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "явить; являть",
+  "en": "to show",
+  "reason": "saym: зоҳир ~ кардан — обнаруживать, выявлять; обличать; mru: являть show. 'to be' has no book support (men['to be'] body is a spurious lookup: 'be at the ~ of ...'), so only 'to show' is attested."
+ },
+ {
+  "line": 11391,
+  "verdict": "OK"
+ },
+ {
+  "line": 11393,
+  "verdict": "REVIEW",
+  "reason": "saym: изҳор ~ кардан = обнаруживать, проявлять; заявлять, излагать, высказывать — 'гласить' is not in the body; en 'to say; to run; to read' expands mru 'гласить say, read' with 3 items for 1 ru sense."
+ },
+ {
+  "line": 11425,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "открыть; выявить",
+  "en": "to open; to reveal",
+  "reason": "saym: инкишоф ~ кардан — открыть, выявить; mru: открывать open; reveal; выявлять discover; reveal. 'процветать' absent from body and en 'to inaugurate' (= открывать памятник, back-translation) / 'to bare' unsupported."
+ },
+ {
+  "line": 11429,
+  "verdict": "OK"
+ },
+ {
+  "line": 11443,
+  "verdict": "OK"
+ },
+ {
+  "line": 11450,
+  "verdict": "OK"
+ },
+ {
+  "line": 11453,
+  "verdict": "OK"
+ },
+ {
+  "line": 11472,
+  "verdict": "OK"
+ },
+ {
+  "line": 11473,
+  "verdict": "OK"
+ },
+ {
+  "line": 11479,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "исполнение; удовлетворение",
+  "en": "execution; satisfaction",
+  "reason": "saym: истифо 1. кн. исполнение обещанного, выполнение; удовлетворение; 2. ист. полный сбор земельного налога; mru: исполнение execution; удовлетворение satisfaction. 'уплата', 'удовольствие', 'наслаждение' are absent from the body."
+ },
+ {
+  "line": 11481,
+  "verdict": "OK"
+ },
+ {
+  "line": 11492,
+  "verdict": "OK"
+ },
+ {
+  "line": 11496,
+  "verdict": "OK"
+ },
+ {
+  "line": 11506,
+  "verdict": "REVIEW",
+  "reason": "saym: ихроҷ 1. изгнание; высылка; 2. исключение; изъятие; 3. очищение; ~ кардан изгонять; исключать; очищать — nothing supports 'утечь; утекать', and the book has no entry for the ~ шудан form."
+ },
+ {
+  "line": 11507,
+  "verdict": "OK"
+ },
+ {
+  "line": 11514,
+  "verdict": "REVIEW",
+  "reason": "pos v but ru item 'обозначение' is a noun; saym: ишорат ~ кардан подавать знак; mru: обозначать mark; mean — en 'to emphasize; to bring out' unattested for this verb."
+ },
+ {
+  "line": 11516,
+  "verdict": "OK"
+ },
+ {
+  "line": 11544,
+  "verdict": "OK"
+ },
+ {
+  "line": 11552,
+  "verdict": "REVIEW",
+  "reason": "saym: камарбаста 2. готовый к выполнению чего-л., решившийся на что-л.; 3. уст. прислуга — ru 'преданный' diverges from sense 2, and en 'ready for services' is not attested in mru/men."
+ },
+ {
+  "line": 11561,
+  "verdict": "OK"
+ },
+ {
+  "line": 11563,
+  "verdict": "OK"
+ }
+]

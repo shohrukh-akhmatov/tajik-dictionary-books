@@ -1,0 +1,90 @@
+[
+ {
+  "line": 863,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3549,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9080,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9085,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9088,
+  "qa_status": "REJECTED",
+  "code": "drops_valid_sense",
+  "reason": "The patch drops ru 'перекапывать', but it IS attested in this pack's muller_ru_en ('перекапывать dig over again'), so the stated reason is false. The drop also re-breaks order: after the change item 3 is раскапывать -> 'to dig over', while muller gives раскапывать dig up/unearth/excavate and 'dig over' belongs to перекапывать. 'to break' (обрывать = tear off) and 'to wrest' (no body) are still unbacked."
+ },
+ {
+  "line": 9107,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9121,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9129,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9163,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9180,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9189,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9218,
+  "qa_status": "REJECTED",
+  "code": "drops_valid_sense",
+  "reason": "The dropped ru 'убирать' is attested in the pack's muller_ru_en with precisely the оростан sense ('убирать ... furnish, adorn, trim, decorate (коврами, цветами)'), so the reason (убирать = only remove/take away) is wrong and a valid sense is lost. The retained pair строить -> 'to build' is traceable to no body either: saym has only 'саф ~ строиться в шеренгу' (to form ranks) and no build/строить entry exists in the muller evidence."
+ },
+ {
+  "line": 9250,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9256,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9260,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9261,
+  "qa_status": "REJECTED",
+  "code": "no_effective_change",
+  "reason": "change.ru and change.en are identical to old / old_en, so no gloss defect is fixed. The only proposed edit is pos adv->adj, but saym равшан explicitly includes adverbial senses ('4. светло, ясно; 5. отчётливо, чётко, ясно'), so 'adv' is book-supported and the PATCH is a no-op."
+ },
+ {
+  "line": 9319,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9322,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9326,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9329,
+  "qa_status": "REJECTED",
+  "code": "unsupported_translation",
+  "reason": "en item 1 'pole' is supported by no body: the only muller_en_ru hit is the homograph 'Pole n поляк', while muller_ru_en gives столб = pillar, post, shaft. The patch re-aligned the remaining en items but kept the unsupported 'pole' on столб and dropped the attested 'post', so the row still carries an invented gloss."
+ }
+]

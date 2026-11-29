@@ -1,0 +1,22 @@
+[
+  {"line": 9337, "qa_status": "APPROVED"},
+  {"line": 9344, "qa_status": "APPROVED"},
+  {"line": 9349, "qa_status": "APPROVED"},
+  {"line": 9350, "qa_status": "APPROVED"},
+  {"line": 9368, "qa_status": "APPROVED"},
+  {"line": 9392, "qa_status": "APPROVED"},
+  {"line": 9403, "qa_status": "REJECTED", "code": "missed_defect", "reason": "OK not defensible: saym_2006 and osimi_1985 give only 'колоться; вонзаться', so ru items 2 'врезаться' and 3 'колоть' are attested by no body; and the lists are cross-paired — item 2 'врезаться' carries en 'to sink into', but the pack's mru body gives врезаться 'cut into' (~ в память), while 'sink into'/'go into' is mru's rendering of вонзаться (item 1, already 'to pierce'). The row should drop the unbooked items or realign (вонзаться→pierce, врезаться→cut into) and render 'колоться', which the book attests."},
+  {"line": 9440, "qa_status": "APPROVED"},
+  {"line": 9444, "qa_status": "APPROVED"},
+  {"line": 9474, "qa_status": "REJECTED", "code": "unsupported_translation", "reason": "The body reads '1. зоол. газель; 2. пер. возлюбленная', so the patch correctly drops 'серна', but it leaves ru item 2 'красавица' / en 'beauty', which no embedded body attests (muller_ru_en красавица is only the RU→EN lookup of that Russian word, not evidence for the Tajik headword), while the book's actual sense 2 'возлюбленная' is still missing. The attestation fix is incomplete: item 2 must be 'возлюбленная' (beloved), not 'красавица'."},
+  {"line": 9479, "qa_status": "APPROVED"},
+  {"line": 9493, "qa_status": "APPROVED"},
+  {"line": 9511, "qa_status": "REJECTED", "code": "drops_valid_sense", "reason": "The patch's own body says '2. сознание, чувство', so 'чувство' is a book-verbatim Russian gloss of ҳуш and the patch deletes it (old ru had it, new ru does not). The actual defect was only the flat-list shift (чувство was paired with 'memory'); it is fixed by realigning, not by deleting a book-attested sense. The new ru also retains 'память', which appears in no body, so the row both loses an attested gloss and keeps an untraceable one."},
+  {"line": 9573, "qa_status": "APPROVED"},
+  {"line": 9592, "qa_status": "APPROVED"},
+  {"line": 9625, "qa_status": "APPROVED"},
+  {"line": 9702, "qa_status": "APPROVED"},
+  {"line": 9718, "qa_status": "APPROVED"},
+  {"line": 9760, "qa_status": "APPROVED"},
+  {"line": 9796, "qa_status": "APPROVED"}
+]

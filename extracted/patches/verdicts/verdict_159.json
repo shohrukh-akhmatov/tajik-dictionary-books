@@ -1,0 +1,121 @@
+[
+ {
+  "line": 10767,
+  "verdict": "OK"
+ },
+ {
+  "line": 10775,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "бедный; неимущий; несчастливый; неудачливый; бедняк",
+  "en": "poor; unlucky; unhappy; poor man",
+  "reason": "mru: бедный poor; неимущий poor; men: unlucky a 1. неудачный; 2. несчастливый. 'pour' / 'pour man' are misspellings of Muller's 'poor' / 'poor man'."
+ },
+ {
+  "line": 10776,
+  "verdict": "OK"
+ },
+ {
+  "line": 10777,
+  "verdict": "OK"
+ },
+ {
+  "line": 10782,
+  "verdict": "OK"
+ },
+ {
+  "line": 10786,
+  "verdict": "OK"
+ },
+ {
+  "line": 10796,
+  "verdict": "OK"
+ },
+ {
+  "line": 10803,
+  "verdict": "OK"
+ },
+ {
+  "line": 10809,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "нерассудительный; легкомысленный; непонятливый; неразумный; невоспитанный; невежливый",
+  "en": "foolish; frivolous; slow-witted; unreasonable; boorish; rude",
+  "reason": "mru: непонятливый slow-witted, dull — 'blunt' (тупой о лезвии) does not render it; mru: нерассудительный unreasonable, легкомысленный frivolous; men: boorish/rude match невоспитанный/невежливый."
+ },
+ {
+  "line": 10810,
+  "verdict": "OK"
+ },
+ {
+  "line": 10811,
+  "verdict": "OK"
+ },
+ {
+  "line": 10830,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "основывать; основать; строить; выстроить; построить; состроить",
+  "en": "to found; to build",
+  "reason": "saym: ~ кардан основывать, строить, построить; mru: основывать found; построить build, construct; выстроить build — ru 'строить/выстроить/построить' need en 'to build', while 'to base' has no Farhangi/Muller gloss."
+ },
+ {
+  "line": 10836,
+  "verdict": "OK"
+ },
+ {
+  "line": 10853,
+  "verdict": "OK"
+ },
+ {
+  "line": 10856,
+  "verdict": "OK"
+ },
+ {
+  "line": 10857,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "приобретать; добывать; получать выгоду; наживаться; приобрести; добыть",
+  "en": "to acquire; to obtain; to profit; to make a fortune",
+  "reason": "saym: бозёфтан приобретать, добывать; получать выгоду, прибыль; mru: приобретать acquire; добывать get, obtain; наживаться make a fortune — 'to scalp' is unattested (men: profit = польза, выгода)."
+ },
+ {
+  "line": 10858,
+  "verdict": "OK"
+ },
+ {
+  "line": 10862,
+  "verdict": "OK"
+ },
+ {
+  "line": 10863,
+  "verdict": "OK"
+ },
+ {
+  "line": 10866,
+  "verdict": "OK"
+ },
+ {
+  "line": 10867,
+  "verdict": "OK"
+ },
+ {
+  "line": 10871,
+  "verdict": "OK"
+ },
+ {
+  "line": 10874,
+  "verdict": "REVIEW",
+  "reason": "saym/osi: боре кн. достопочтенный; досточтимый — book body does not support ru 'однажды'/en 'one day'; mru only glosses the Russian 'однажды' (once) and no chunk field supplies the English of достопочтенный."
+ },
+ {
+  "line": 10881,
+  "verdict": "REVIEW",
+  "reason": "tg 'ботлоқ кардан' is a verb phrase but row is pos n with nominal ru 'заболачивание' (exact mru match: swamping, flooding, turning into marsh); saym body has only the noun ботлоқ (болото) and no ~ кардан, so intended POS/sense is unsettled."
+ },
+ {
+  "line": 10897,
+  "verdict": "REVIEW",
+  "reason": "saym: см. бинсир (cross-reference only); osi: см. биисир; mru: безымянный nameless, anonymous (truncated, no 'палец'); men empty — no chunk evidence for 'ring (finger)'."
+ }
+]

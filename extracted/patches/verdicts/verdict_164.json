@@ -1,0 +1,140 @@
+[
+ {
+  "line": 11566,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: saym body is the noun 'канда' (ров вокруг крепости), no verb glosses for 'канда шудан'; en has 5 items vs ru 3 and item 3 'to take off' does not render 'оборваться'; mru only gives отрываться: come off / tear oneself away."
+ },
+ {
+  "line": 11576,
+  "verdict": "OK"
+ },
+ {
+  "line": 11580,
+  "verdict": "OK"
+ },
+ {
+  "line": 11584,
+  "verdict": "REVIEW",
+  "reason": "evidence-only muller, no saym; sense order broken: ru отымать/вырывать/выдёргивать aligned with en bereave/amputate/subtract; mru отнимать 1 take away 2 (ампутировать) amputate, вырывать pull out / tear out. Cannot fix pairing from book."
+ },
+ {
+  "line": 11585,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: saym body belongs to adj/noun 'кашида' (вышитое покрывало, вычерченный, высокий), not the verb; mru протянуться is only 'см. протягиваться', so 'to crawl'/'to drag on' are unsupported."
+ },
+ {
+  "line": 11588,
+  "verdict": "OK"
+ },
+ {
+  "line": 11589,
+  "verdict": "OK"
+ },
+ {
+  "line": 11594,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "покоситься; коситься",
+  "en": "to sink to one side; to look sideways",
+  "reason": "mru: покоситься (о постройке) sink to one side; be lop-sided; коситься be(come) twisted, look side ways. Old en item 2 'to be lop-sided' belongs to покоситься, leaving коситься untranslated; saym: каҷ = покосившийся, накренившийся."
+ },
+ {
+  "line": 11610,
+  "verdict": "OK"
+ },
+ {
+  "line": 11656,
+  "verdict": "OK"
+ },
+ {
+  "line": 11663,
+  "verdict": "OK"
+ },
+ {
+  "line": 11666,
+  "verdict": "OK"
+ },
+ {
+  "line": 11678,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "попытаться; пытаться",
+  "en": "to try; to attempt",
+  "reason": "en 'to tried to' is ungrammatical and not an English sense; mru: попытаться try, attempt, endeavour; пытаться attempt, try. Aspect pair ru kept, rendered by two attested English glosses."
+ },
+ {
+  "line": 11679,
+  "verdict": "REVIEW",
+  "reason": "homograph conflict: ru 'раствориться' is attested only as mru 'хим. dissolve', while the Tajik verb means to open/unfold; en items 'to show oneself'/'to display oneself' are unpaired; saym body is the adjective 'кушода' (открытый, откровенный)."
+ },
+ {
+  "line": 11684,
+  "verdict": "OK"
+ },
+ {
+  "line": 11703,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "разорвать; разрывать; рвать; разодрать; раздирать",
+  "en": "to tear; to tear asunder; to break off; to rend; to rip",
+  "reason": "mru: разрывать 1 tear 2 (порывать) break off; рвать1 1 tear; rend; rip; saym: ~ кардан разорвать, разодрать, разорванный на куски. 'to dig up' and 'to rummage through' have no book support."
+ },
+ {
+  "line": 11704,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "тлеющий уголь; жар; уголь; уголёк",
+  "en": "smoldering coal; heat; coal; coal",
+  "reason": "saym: разг. 1. тлеющий уголь, жар; 2. уголь, уголёк; 3. пер. чёрный — no 'арго'. mru: арго лингв. slang belongs to a different Russian word, so en 'slang' is a mis-extraction; уголёк = coal."
+ },
+ {
+  "line": 11705,
+  "verdict": "OK"
+ },
+ {
+  "line": 11706,
+  "verdict": "OK"
+ },
+ {
+  "line": 11711,
+  "verdict": "OK"
+ },
+ {
+  "line": 11712,
+  "verdict": "OK"
+ },
+ {
+  "line": 11720,
+  "verdict": "OK"
+ },
+ {
+  "line": 11723,
+  "verdict": "OK"
+ },
+ {
+  "line": 11738,
+  "verdict": "OK"
+ },
+ {
+  "line": 11751,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: saym only 'мн. от макрама'; ru item 3 'честь (мн. от макрама)' is a grammatical note, not a gloss, and en carries 4 items for 3 ru items; phr gives no RU/EN glosses to fix the pair."
+ },
+ {
+  "line": 11753,
+  "verdict": "OK"
+ },
+ {
+  "line": 11775,
+  "verdict": "REVIEW",
+  "reason": "sense mismatch: saym defines марғӯла задан via 'трель, переливы (о голосе)', but mru заливаться gives 'be poured; overflow with, break into (tears, laughter)' and en 'to pour' follows that wrong sense; no book English exists for the trill sense."
+ },
+ {
+  "line": 11788,
+  "verdict": "OK"
+ },
+ {
+  "line": 11792,
+  "verdict": "OK"
+ }
+]

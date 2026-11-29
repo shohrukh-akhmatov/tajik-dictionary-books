@@ -1,0 +1,149 @@
+[
+{
+"line": 11223,
+"verdict": "PATCH",
+"pos": "n",
+"ru": "крик; вопль; взывание к правосудию",
+"en": "shout; wail; appeal to justice",
+"reason": "saym: '1. крик, вопль; 2. кн. взывание к правосудию' — 'рёв' and 'плач' are not in the body (osi identical). mru: крик 'cry, shout', вопль 'cry, wail', плач 'weeping', so en 'crying' misrendered the unsupported ru item; 3 ru : 3 en restored."
+},
+{
+"line": 11236,
+"verdict": "REVIEW",
+"reason": "saym: '1. стремящийся к знаниям; любознательный, пытливый; 2. исследователь, научный работник' — no 'мудрец'. mru only offers мудрец 'sage', so the book sense 2 (исследователь/научный работник) has no attested English; no book-sourced ru/en pair can be built."
+},
+{
+"line": 11239,
+"verdict": "PATCH",
+"pos": "n",
+"ru": "суматоха; переполох; спор; столкновение; ссора",
+"en": "bustle; commotion; dispute; confrontation; quarrel",
+"reason": "mru: суматоха 'bustle' (row had 'clutter'), переполох 'commotion'; saym: '1. спор, столкновение, ссора; переполох, суматоха; 2. пер. напыщенность, важничание' — no 'манера поведения'/'manner of behavior' in the body, so that unsupported pair is dropped."
+},
+{
+"line": 11249,
+"verdict": "OK"
+},
+{
+"line": 11250,
+"verdict": "OK",
+"reason": "saym: '~ кардан, ~ андохтан, ~ додан дымить; коптить'; mru: дымить '(give off) smoke; fill with smoke', коптить '1 to smoke, cure in smoke' — the ru aspect forms and the 3 en glosses are all covered."
+},
+{
+"line": 11252,
+"verdict": "REVIEW",
+"reason": "ru 5 aspect forms vs en 1 ('to doubt'). saym: '~ шудан не решаться, сомневаться, колебаться' and mru: колебаться '2 (не решаться) hesitate' — the 'to hesitate' sense has no English, but fixing it requires thinning the aspect list, which the body does not itself determine."
+},
+{
+"line": 11253,
+"verdict": "REVIEW",
+"reason": "saym gives only '~ кардан задымить; закоптить', and mru renders both задымить and закоптить as 'begin to smoke'. Row has 5 ru incl. закапчивать/коптить (no book support) and 4 en (to smoke / to fill with smoke / to blacken) that cannot be paired 1:1 with the body."
+},
+{
+"line": 11259,
+"verdict": "REVIEW",
+"reason": "saym: 'преследование; ~ кардан касеро преследовать кого-л.' — the book verb sense is pursue/persecute, absent from ru (проследить; прослеживать; следить). mru gives 'trace'/'track'/'spy' for those, while en has 5 items for 3 ru incl. 'to retrace; to trace back'; no book-sourced realignment of the primary sense."
+},
+{
+"line": 11260,
+"verdict": "OK",
+"reason": "saym: 'искушённый, опытный, бывалый, видавший виды'; mru/men attest 'experienced' for опытный/бывалый — the 3 ru and 3 en items align; pos n accepted as the headword's listed class."
+},
+{
+"line": 11262,
+"verdict": "PATCH",
+"pos": "adj",
+"ru": "мировой; мирской; светский (не духовный)",
+"en": "world; mundane; secular",
+"reason": "mru: мировой 'world', мирской 'mundane; secular; communal', светский 'secular, temporal'. Row had 3 ru vs 2 en ('world; worldly'); 'worldly' is not the mru gloss and ru3 'светский (не духовный)' had no English. saym: 'см. дунявӣ' (no body)."
+},
+{
+"line": 11265,
+"verdict": "OK",
+"reason": "mru: отходить 'leave, go away from' and men: 'go ... идти, ходить, пойти' support the ru pair and the go-away/move-away verbs of the en list."
+},
+{
+"line": 11269,
+"verdict": "REVIEW",
+"reason": "ru 4 aspect forms vs 5 en: 'to reform; to redress' has no book support (saym: '~ кардан исправлять, ремонтировать'; mru: ремонтировать 'repair', отремонтировать 'repair, refit; recondition'). Reducing to исправлять/ремонтировать would discard aspect pairs the row keeps as separate items."
+},
+{
+"line": 11281,
+"verdict": "OK",
+"reason": "saym: 'шить; зашивать'; mru: шить 'sew', зашивать 'sew up; mend', сшить 'make; sew together'; kak: 'to sew' — the en pair renders the leading body senses."
+},
+{
+"line": 11285,
+"verdict": "OK",
+"reason": "saym: '~ кардан входить, вступать куда-л.'; men: enter '1. входить ... войти в комнату'; mru: войти 'to come into the room' — en 'to enter; to go in; to come in' covers the sense."
+},
+{
+"line": 11290,
+"verdict": "REVIEW",
+"reason": "saym: '1. водяное колесо; водочерпальное колесо; 2. пер. шумный, многолюдный, оживлённый; 3. пер. запутанный; беспорядочный' — the primary noun sense 'водяное колесо' is absent from ru and pos 'adj' ignores it; en 'rambling'/'busy' are unattested (mru: шумный 'noisy', многолюдный 'crowded')."
+},
+{
+"line": 11292,
+"verdict": "OK",
+"reason": "saym: 'разг. 1. подъём; бугорок, холмик; 2. выпуклость, выступ'; mru: холмик 'hillock, knoll', выпуклость 'salience, protuberance, prominence', выступ 'prominence, protuberance' — the 6 ru : 6 en pairs hold, 'шишка/lump' as a loose synonym."
+},
+{
+"line": 11298,
+"verdict": "OK",
+"reason": "saym: '1. глубокий, углублённый; 2. внимательный, проницательный, осторожный, осмотрительный'; men: acute 'острый (ум), проницательный', sagacious 'проницательный, дальновидный; прозорливый'; mru: осторожный 'cautious, careful' — 6 ru : 6 en align."
+},
+{
+"line": 11299,
+"verdict": "OK",
+"reason": "saym: '1. глубина; 2. проницательность, прозорливость; предусмотрительность'; mru: глубина 'depth', проницательность 'perspicacity, insight, acumen', прозорливость 'sagacity, perspicacity, insight'; men: insight/sagacity confirm — 6 ru : 6 en align."
+},
+{
+"line": 11308,
+"verdict": "OK",
+"reason": "muller-only (ev): mru 'ушибаться hurt (oneself)' renders both ru aspect forms with en 'to hurt'; no body contradicts."
+},
+{
+"line": 11310,
+"verdict": "PATCH",
+"pos": "v",
+"ru": "забить; забиться",
+"en": "to start to beat; to beat",
+"reason": "mru: забить 'start to beat', забиться '(о сердце) beat'; забивать 'hammer in, drive in (гвоздь)' is a different sense. en 'to score; to make a goal' has no book support (the men hit for 'to make a goal' is the unrelated 'make' entry), leaving ru1 unpaired; 2 ru : 2 en restored."
+},
+{
+"line": 11314,
+"verdict": "REVIEW",
+"reason": "saym for this stem gives only '[I] кн. холод, стужа' and '[II] кн. челюсть' — no 'add' sense — while ru has 6 items and en 1 ('to add'); mru only supports добавлять/прибавлять 'add'. The 'зам кардан = добавлять' sense is not in the book body."
+},
+{
+"line": 11317,
+"verdict": "OK",
+"reason": "saym: 'разг. 1. женщина; бабёнка; 2. обращение к своей жене'; mru: женщина 'woman (pl. women), female', девка 'груб. girl'; men: woman, dame 'госпожа, дама' — the slang en items are loose but no body contradiction."
+},
+{
+"line": 11319,
+"verdict": "OK",
+"reason": "saym: 'женатый, семейный; ~ шудан жениться'; mru: жениться 'marry', пожениться 'marry, get married' — 2 ru : 2 en align."
+},
+{
+"line": 11331,
+"verdict": "OK",
+"reason": "saym: '1. сокровищница, казна; 2. пер. богатый; золотоносный'; mru: сокровищница 'treasure house', казна 'exchequer, treasury', обильный 'abundant, plentiful'; men: treasury '1. сокровищница; казна' — 5 ru : 5 en align, 'обильный/plentiful' being a loose synonym of the figurative sense."
+},
+{
+"line": 11334,
+"verdict": "PATCH",
+"pos": "n",
+"ru": "победитель; триумфатор",
+"en": "winner; triumpher",
+"reason": "pos n, but en 'triumphant' is an adjective (men: triumphant '1. победоносный; 2. торжествующий'). mru: триумфатор 'ист. triumpher; (перен.: победитель) victor'; men: winner 'победитель'. A noun is required for ru2 'триумфатор'; saym: '2. победитель'."
+},
+{
+"line": 11336,
+"verdict": "PATCH",
+"pos": "v",
+"ru": "запасти; запасать; накопить; копить",
+"en": "to stock; to store; to accumulate; to save up",
+"reason": "mru: запасать 'store; stock', накопить 'accumulate', копить 'save up'; saym: '~ кардан запасти, откладывать про запас; накопить'. en had 3 items for 6 ru incl. the typo 'to tore' (= to store); the pairing is restored 4 ru : 4 en on mru glosses."
+}
+]

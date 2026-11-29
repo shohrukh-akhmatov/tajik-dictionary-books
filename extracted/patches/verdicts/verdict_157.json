@@ -1,0 +1,141 @@
+[
+ {
+  "line": 10468,
+  "verdict": "REVIEW",
+  "reason": "count mismatch: ru 4 items but en 3 - both 'тонкий' (no saym support; saym: худой, тощий) and 'сухощавый' (flag) compete for the single 'lean', so no unique book-supported pair; mru: худой thin, lean; сухощавый lean, meagre; men: weak = слабый"
+ },
+ {
+  "line": 10471,
+  "verdict": "OK"
+ },
+ {
+  "line": 10476,
+  "verdict": "OK"
+ },
+ {
+  "line": 10478,
+  "verdict": "OK"
+ },
+ {
+  "line": 10486,
+  "verdict": "OK"
+ },
+ {
+  "line": 10487,
+  "verdict": "OK"
+ },
+ {
+  "line": 10488,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "гневный; разгневанный; возмущенный",
+  "en": "wrathful; incensed; indignant",
+  "reason": "en item 1 'rejoicing' renders веселье/празднование (men: rejoicing n веселье), the opposite of the Tajik sense; mru: гневный wrathful; разгневанный incensed, infuriated; возмущенный indignant; saym: гневный, взбешённый; разгневанный"
+ },
+ {
+  "line": 10499,
+  "verdict": "OK"
+ },
+ {
+  "line": 10504,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "земледелие; хлебопашество",
+  "en": "agriculture; arable farming, tillage",
+  "reason": "mru: земледелие agriculture; хлебопашество arable farming, tillage. en carried 4 ';' items for 2 ru senses: 'farming' duplicates 'agriculture' (men: farming n сельское хозяйство) and 'tillage' is listed by mru under хлебопашество, not as a third sense"
+ },
+ {
+  "line": 10506,
+  "verdict": "OK"
+ },
+ {
+  "line": 10508,
+  "verdict": "OK"
+ },
+ {
+  "line": 10512,
+  "verdict": "OK"
+ },
+ {
+  "line": 10516,
+  "verdict": "REVIEW",
+  "reason": "count mismatch: ru 4 (хруст; треск; стук; шум) vs en 5 (crunch; crackle; knock; clatter; noise); saym body gives only хруст, треск; mru: хруст crunch, crackle; треск crash, crack; стук knock, rap ... clatter - but no mru entry for шум here, so the extra ru/en items cannot be re-paired from the books"
+ },
+ {
+  "line": 10519,
+  "verdict": "OK"
+ },
+ {
+  "line": 10520,
+  "verdict": "OK"
+ },
+ {
+  "line": 10522,
+  "verdict": "OK"
+ },
+ {
+  "line": 10524,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "усердный, ревностный; энергичный; терпеливый; выносливый",
+  "en": "zealous; energetic; patient; hardy",
+  "reason": "mru: усердный zealous; ревностный zealous - both ru items are glossed identically, i.e. one sense; mru: энергичный energetic; выносливый hardy; men: patient = терпеливый. 5 ru items vs 4 en left 'энергичный' unpaired and 'vigorous' misplaced"
+ },
+ {
+  "line": 10526,
+  "verdict": "OK"
+ },
+ {
+  "line": 10528,
+  "verdict": "OK"
+ },
+ {
+  "line": 10529,
+  "verdict": "REVIEW",
+  "reason": "saym body: 1. учёность, мудрость; 2. кн. философия - no 'медицина'; ru item 2 'медицина' / en 'medicine' has no Tajik evidence in saym, mru and osi, yet saym's учёность/мудрость senses are missing too, so the intended gloss set cannot be reconstructed from the books"
+ },
+ {
+  "line": 10534,
+  "verdict": "OK"
+ },
+ {
+  "line": 10535,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "колдунья, чародейка; волшебница",
+  "en": "sorceress; enchantress",
+  "reason": "mru: колдунья sorceress; чародейка sorceress; волшебница enchantress; men: sorceress n колдунья, чародейка - the first two ru items are the same sense, so 3 ru vs 2 en left one ru item unpaired and 'witch' is unattested in the books"
+ },
+ {
+  "line": 10543,
+  "verdict": "REVIEW",
+  "reason": "book-stem row, count mismatch: ru 5 aspect forms (лаять; залаять; полаять; тявкать; тявкнуть) vs en 2; mru: лаять bark; залаять begin to bark; тявкать yap, yelp - no mru entry for полаять/тявкнуть and 'to bay' is unattested, so no unique book-supported 1:1 pair"
+ },
+ {
+  "line": 10552,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "сторонник справедливости; поборник правосудия; справедливый",
+  "en": "supporter of justice; champion of justice; fair",
+  "reason": "mru: сторонник adherent, supporter; поборник advocate, champion. ru has 3 items but en only 2: 'champion of justice' was attached to сторонник (mru => supporter) while поборник правосудия had no English counterpart; re-paired per mru. saym: см. адолатхоҳ"
+ },
+ {
+  "line": 10553,
+  "verdict": "REVIEW",
+  "reason": "count mismatch: ru 6 vs en 5; mru: нескончаемый interminable; беспредельный boundless; бесконечный endless, interminable; men: unlimited = безграничный/беспредельный - nothing for неиссякаемый and nothing deciding невыполнимый/неосуществимый vs impossible/inexecutable, so a book-supported 6-item en cannot be built"
+ },
+ {
+  "line": 10560,
+  "verdict": "REVIEW",
+  "reason": "book-stem row, count mismatch: ru 1 ('томить') vs en 5; saym: ~ додан = причинять муки, страдания, притеснять, обижать; mru: томить wear; torment; men: to torment = мучить - the books do not select the same set (weary/tire/wear out/torture) nor give a matching ru list, so no 1:1 pair can be proven"
+ },
+ {
+  "line": 10567,
+  "verdict": "OK"
+ },
+ {
+  "line": 10575,
+  "verdict": "REVIEW",
+  "reason": "book-stem row, count mismatch: ru 3 (aspect forms пылать; воспылать; запылать) vs en 5; mru: пылать blaze, be in flames; воспылать be inflamed; запылать blaze up, flare up, burst into flame; saym: пламенеть, ярко сверкать, гореть - extra en items (to be ablaze; to glow; to burn) have no ru counterpart, and the books do not settle how many senses these verbs have"
+ }
+]

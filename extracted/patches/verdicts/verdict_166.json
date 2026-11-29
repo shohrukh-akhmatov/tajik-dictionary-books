@@ -1,0 +1,153 @@
+[
+ {
+  "line": 11957,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "содействовать; посодействовать; благоприятствовать; способствовать; поспособствовать",
+  "en": "to assist; to help; to favour; to promote; to contribute",
+  "reason": "mru: содействовать assist; посодействовать assist, help; (чему-либо) further, promote, contribute; благоприятствовать favour; saym: ~ кардан содействовать, благоприятствовать, способствовать. Old en item 4 'to promote contribute' merged two senses and item 5 'to make' is mru's truncated tail, not a meaning."
+ },
+ {
+  "line": 11959,
+  "verdict": "OK",
+  "reason": "2 ru / 2 en parallel (беседовать≈to talk, побеседовать≈to converse); saym: ~ шудан беседовать; mru: беседовать talk, chat; побеседовать have a talk — nothing contradicted."
+ },
+ {
+  "line": 11960,
+  "verdict": "OK",
+  "reason": "2 ru / 2 en parallel; saym: ~ кардан беседовать; mru: беседовать talk, chat; побеседовать have a talk; no contradiction."
+ },
+ {
+  "line": 11964,
+  "verdict": "REVIEW",
+  "reason": "saym: ~ шудан укрепляться, упрочиваться (from крепкий; прочный; ~ кардан крепить, укреплять), not 'прикрепляться'; en item 2 'to register' has no basis (men: register n журнал, регистр) and no mru/men body exists for the correct English of 'укрепляться', so no corrected pair can be quoted."
+ },
+ {
+  "line": 11966,
+  "verdict": "REVIEW",
+  "reason": "saym: ~ шудан аз чизе подвергнуться влиянию чего-л.; расстраиваться, огорчаться — the ru list реагировать/отреагировать/прореагировать/среагировать is absent from the book body (det: not in farhangi body); en 2 items for 4 ru; no mru/men body for the book's own senses, so no book-supported replacement pair."
+ },
+ {
+  "line": 11971,
+  "verdict": "OK",
+  "reason": "saym: ~ шудан думать, обдумывать что-л., задумываться, размышлять — matches the en set think/consider/reflect/ponder; mru: подумать think; 'to believe' is within думать's range and ru's 2 forms are the aspectual pair."
+ },
+ {
+  "line": 11976,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "шутить; острить; сострить",
+  "en": "to joke; to jest; to make a witty remark",
+  "reason": "saym: ~ кардан шутить, острить; mru: шутить joke; острить joke, jest; сострить make a witty remark. Old ru 'выострить' is not a Russian word and 'заострить' (to sharpen) is no sense of мутоиба; 'to make fun'/'to be in jest' have no mru body."
+ },
+ {
+  "line": 11979,
+  "verdict": "OK",
+  "reason": "mru: винить blame; men: accuse v обвинять; saym: ба чизе ~ кардан обвинять в чём-л. — 2 ru / 2 en parallel, nothing contradicted."
+ },
+ {
+  "line": 11981,
+  "verdict": "REVIEW",
+  "reason": "saym and osi both read '3. пер. подлый, низкий человек', not 'трус'; en item 3 'coward' translates the same wrong ru item. mru only has трус coward because the row listed it, and no mru/men body exists for 'подлый/низкий человек', so the en item cannot be re-quoted from a book."
+ },
+ {
+  "line": 11987,
+  "verdict": "OK",
+  "reason": "6 ru = 3 aspectual pairs vs 5 en, but every en item is book-attested: mru: расстраивать disconcert, discompose, perturb, derange, untune; взволновать agitate, excite; men: shatter '2. расстраивать (здоровье)' — no unsupported English."
+ },
+ {
+  "line": 11993,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "наблюдать; видеть; созерцать",
+  "en": "to observe; to see; to contemplate",
+  "reason": "saym: ~ кардан наблюдать; видеть; созерцать; замечать, обнаруживать; mru: наблюдать watch, observe; увидеть see; созерцать contemplate. Old en 'to take care' and 'to supervise' have no mru basis (their men excerpts are unrelated fragments) and 6 ru / 5 en left senses unpaired."
+ },
+ {
+  "line": 11994,
+  "verdict": "OK",
+  "reason": "mru: удаваться be a success (удаться см. удаваться); ru удаться/удаваться are the aspectual pair and 'to turn out well'/'to work well'/'to succeed' render that same sense; saym: ~ шудан ... удаваться — nothing contradicted."
+ },
+ {
+  "line": 12003,
+  "verdict": "REVIEW",
+  "reason": "saym: ~ кардан готовить, приготовить; подготовить; mru: готовить prepare, make ready; cook (пищу); заготовить prepare, lay in, store up; приготавливать prepare. en has the single item 'to cook' for 6 ru senses, so the prepare/create ('шароит ~ кардан') senses are unpaired; a parallel pair cannot be built without dropping attested ru senses."
+ },
+ {
+  "line": 12007,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "сражаться; сразиться; биться",
+  "en": "to fight; to join battle; to struggle",
+  "reason": "saym: ~ кардан сражаться, биться, вести бой; mru: сражаться to fight; биться 1 (бороться) fight 2 beat 3 (стараться) struggle. Old en 'to play'/'to have a game' have no mru basis (their men excerpts are unrelated fragments) and побиться only yields mru 'break', not a battle sense."
+ },
+ {
+  "line": 12013,
+  "verdict": "REVIEW",
+  "reason": "mru: препираться have an altercation, wrangle, squabble; спорить argue, dispute; заспорить begin to argue — all 3 en items render ru item 1 only, leaving спорить/ссориться unpaired (saym: ~ кардан препираться, спорить, ссориться); mru has no body for ссориться, so no corrected pair can be quoted."
+ },
+ {
+  "line": 12020,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "сражаться; сразиться; биться",
+  "en": "to fight; to join battle; to struggle",
+  "reason": "saym: ~ кардан вести бой, сражаться, биться; mru: сражаться to fight; биться 1 (бороться) fight 2 beat 3 (стараться) struggle. Old en 'to play'/'to have a game' have no mru basis (unrelated men fragments) and побиться only yields mru 'break', so those two items are not battle senses."
+ },
+ {
+  "line": 12024,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "появление первых плодов; юность, молодость",
+  "en": "appearance of first fruits; youth",
+  "reason": "saym and osi: 1. появление первых плодов; 2. пер. юность, молодость; men: appearance n 1. появление; youth n 1. юность. Old ru item 1 'период созревания фруктов' is not in the book body and its en duplicate 'fruit ripening period' displaced the book's sense 1, leaving юность/молодость collapsed into one en item."
+ },
+ {
+  "line": 12025,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "дежурить; отдежурить; караулить",
+  "en": "to be on duty; to come off duty; to watch",
+  "reason": "saym: ~ кардан дежурить; караулить; mru: дежурить be on duty; отдежурить (кончить дежурство) come off duty; караулить watch. Old en had 2 items for 4 ru, leaving отдежурить ('come off duty') and караулить unpaired; подежурить has no mru body in the chunk."
+ },
+ {
+  "line": 12031,
+  "verdict": "REVIEW",
+  "reason": "mru: писаться spell, be spelt — those 2 en items both render ru item 1, while 'написаться'/'описаться' are different Russian verbs, not senses of навишта шудан; saym's body is for навишта (написанный, записанный; запись; сочинение; судьба), not the verb шудан, so ru items 2-3 have no book support."
+ },
+ {
+  "line": 12034,
+  "verdict": "OK",
+  "reason": "mru: плакать weep, cry; заплакать start crying; поплакать shed a few tears; saym: ~ кардан плакать, оплакивать покойника; men: mourn v оплакивать, горевать — the 4 ru forms are 2 lexical verbs plus their aspectual pairs sharing the attested 3-item en set."
+ },
+ {
+  "line": 12035,
+  "verdict": "OK",
+  "reason": "mru: оглядеть examine, look over; оглядывать look over — exactly the 2 ru items; en 2 / ru 2 parallel; saym's назар body is truncated before its ~ кардан line, so it neither supports nor contradicts."
+ },
+ {
+  "line": 12040,
+  "verdict": "REVIEW",
+  "reason": "saym: ~ кардан пропитывать влагой, увлажнять, смачивать, and 'нам' = влага, сырость; сырой, влажный — 'умыть; умывать' is not a sense of нам кардан (mru only has умывать wash because the row listed it). No mru/men body for the book's 'увлажнять/смачивать' is present, so no corrected English can be quoted."
+ },
+ {
+  "line": 12045,
+  "verdict": "OK",
+  "reason": "mru: продемонстрировать show, display; demonstrate; демонстрировать demonstrate — all 3 en items are book-attested for the 2 ru aspectual forms; saym's намоиш body is cut at '1.показ, представление; выставка' so ~ додан cannot be checked there."
+ },
+ {
+  "line": 12047,
+  "verdict": "OK",
+  "reason": "mru: обозначаться appear, show; saym: ~ шудан обнаруживаться, показываться; появляться, выглянуть; men: to appear показываться, являться — 2 ru / 2 en parallel."
+ },
+ {
+  "line": 12054,
+  "verdict": "REVIEW",
+  "reason": "mru: доводиться1 разг. have occasion; chance, happen — 2 ru / 4 en, and en 'to be' has no basis (its men excerpt is a fragment of 'be at the ~ of'); saym only gives ~и касе шудан 'выпасть на чью-л. долю', so the 1:1 pairing cannot be restored from the books."
+ },
+ {
+  "line": 12065,
+  "verdict": "OK",
+  "reason": "saym and osi are only a cross-reference 'см. нафосат', so the tg-ru link rests on the cross-reference; every ru-en link is attested: mru изящество grace; тонкость subtlety; нежность tenderness; men grace n изящество, subtlety n тонкость — 4/4, nothing contradicted."
+ }
+]

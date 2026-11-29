@@ -1,0 +1,88 @@
+[
+ {
+  "line": 15102,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 15409,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 15446,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 15484,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 15555,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 15750,
+  "qa_status": "AMENDED",
+  "code": "sense_order_broken",
+  "ru": "стремящийся извлечь выгоду; доброжелатель",
+  "en": "seeking profit; well-wisher",
+  "reason": "The sense-1 cleanup is right (saym/osimi: '1. стремящийся к выгоде, стремящийся извлечь выгоду; 2. доброжелатель'), but the patch leaves 2 ru items against 3 en, so ru item 2 'доброжелатель' is still paired with en 'gain'; 'gain' is only a second rendering of выгода (mru прибыль profit), not a sense partner. Removed it so ru and en stay 2=2 item-for-item: доброжелатель well-wisher (mru: доброжелатель well-wisher)."
+ },
+ {
+  "line": 15820,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 15830,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 15845,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 15857,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 15884,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 15957,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "Leaving the row untouched was not defensible: saym and osimi give only '1. интеллигент; 2. просвещённый, образованный; интеллигентный; ~он интеллигенция', yet the row's first three items 'обладающий ясным умом; ясно и чётко мыслящий; разумный' appear in no book body — they are literal decompositions of равшан+фикр. The pack's muller evidence for 'ясно и чётко мыслящий' is only the fragment 'ясно clear', and no body ties 'разумный' to равшанфикр; the attested glosses (просвещённый; образованный; интеллигентный) are the ones the row should have kept."
+ },
+ {
+  "line": 15985,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16015,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16025,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16060,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16062,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16070,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16081,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 16097,
+  "qa_status": "APPROVED"
+ }
+]

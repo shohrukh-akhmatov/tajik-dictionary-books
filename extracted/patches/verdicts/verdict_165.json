@@ -1,0 +1,154 @@
+[
+ {
+  "line": 11794,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "убежище; приют",
+  "en": "shelter; refuge",
+  "reason": "saym: МАХЛАС 1. убежище, приют, пристанище; 2. спасение, избавление; 3. пер. конец, окончание — no 'псевдоним'/'литературный псевдоним'/'прозвище'; mru: убежище refuge; shelter; приют shelter, refuge"
+ },
+ {
+  "line": 11801,
+  "verdict": "OK",
+  "reason": "saym: разг. ссора, скандал; спор; ru synonym cluster within that sense; mru/men support quarrel/bickering/bad language"
+ },
+ {
+  "line": 11810,
+  "verdict": "REVIEW",
+  "reason": "saym: МАЪКУЛ кн. провизия, провиант — no 'маъкул шудан' and nothing for любо/приглянуться; en 'to it is pleasant' is ungrammatical (mru: любо = it is pleasant); intended sense unresolvable"
+ },
+ {
+  "line": 11811,
+  "verdict": "OK",
+  "reason": "saym: ~ кардан а) известить; б) выявить; mru: возвещать announce, proclaim; men: herald возвещать, proclaim провозглашать"
+ },
+ {
+  "line": 11823,
+  "verdict": "OK",
+  "reason": "saym: ~ шудан ожидать, ждать; mru: ожидать expect; men: anticipate ожидать"
+ },
+ {
+  "line": 11828,
+  "verdict": "OK",
+  "reason": "saym: ~ кардан побеждать, покорять; mru: побеждать conquer, покорять subdue; men: defeat побеждать, prevail одолевать"
+ },
+ {
+  "line": 11834,
+  "verdict": "REVIEW",
+  "reason": "saym: ~ афтодан (шудан) быть принятым, приниматься, одобряться; ru угодить/угождать not book-supported; en 'to fall; to get; to bang; to bump; to hit' is mru's literal 'hit/land' sense of угодить, unrelated; no mru English for приниматься to patch"
+ },
+ {
+  "line": 11841,
+  "verdict": "OK",
+  "reason": "saym: МАҲПАЙКАР см. моҳпайкар — луноликая, луноподобная; senses match, en corroborated by men beauty красавица"
+ },
+ {
+  "line": 11850,
+  "verdict": "OK",
+  "reason": "saym: 1. сумма, совокупность, итог, общее количество; 2. всё, множество; mru: сумма sum, совокупность aggregate, итог total; en matches"
+ },
+ {
+  "line": 11854,
+  "verdict": "OK",
+  "reason": "saym: разг., см. шошидан; mru: мочиться urinate; men: urinate v мочиться"
+ },
+ {
+  "line": 11858,
+  "verdict": "OK",
+  "reason": "saym: ~ кардан трудиться; mru: потрудиться work; men: labour труд/work; synonyms fine"
+ },
+ {
+  "line": 11865,
+  "verdict": "OK",
+  "reason": "saym: ~ задан клевать; mru: клевать peck, pick; bite, nibble; en to peck/to bite attested"
+ },
+ {
+  "line": 11878,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "скотоводство",
+  "en": "cattle-breeding",
+  "reason": "saym: МОЛДОРӢ скотоводство; ~ кардан заниматься скотоводством (only sense; богатство/состоятельность/зажиточность belong to adj МОЛДОР); mru: скотоводство cattle-breeding"
+ },
+ {
+  "line": 11886,
+  "verdict": "OK",
+  "reason": "saym: разг. см. дӯзанда; mru: портной tailor; men: tailor n портной"
+ },
+ {
+  "line": 11891,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "ссориться; поссориться; рассориться; скандалить; наскандалить",
+  "en": "to quarrel",
+  "reason": "saym: ~ кардан ссориться, скандалить; mru: ссориться quarrel (with); поссориться quarrel; рассориться quarrel (with); men: argue 1. обсуждать; 2. убеждать — 'to argue' unsupported"
+ },
+ {
+  "line": 11896,
+  "verdict": "OK",
+  "reason": "saym: МУБАДДАЛ преобразованный, изменённый; mru: превращать turn, change (into), reduce (to); men: convert превращать"
+ },
+ {
+  "line": 11897,
+  "verdict": "OK",
+  "reason": "saym: ~ шудан (гаштан) преобразовываться; измениться; mru: превращаться turn (into); men: become становиться"
+ },
+ {
+  "line": 11906,
+  "verdict": "OK",
+  "reason": "saym: МУВОФИҚ ... ~ омадан соответствовать, подходить; mru: применяться adapt oneself, conform (to); приспосабливаться adapt oneself; en matches"
+ },
+ {
+  "line": 11918,
+  "verdict": "OK",
+  "reason": "saym: ~ кардан вмешаться; mru: ввязываться become engaged in, meddle in; en to get involved attested"
+ },
+ {
+  "line": 11921,
+  "verdict": "OK",
+  "reason": "saym: ~ шудан волноваться, беспокоиться; mru: волноваться worry, be upset; беспокоиться worry, bother"
+ },
+ {
+  "line": 11923,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "совершенствовать; усовершенствовать",
+  "en": "to perfect; to improve",
+  "reason": "saym: ~ кардан совершенствовать, улучшать; дополнять, пополнять — 'оформлять/обогащать' absent; mru: совершенствовать perfect, improve; en 'to mount; to get up; to design; to register officially' has no support"
+ },
+ {
+  "line": 11925,
+  "verdict": "REVIEW",
+  "reason": "saym: МУКАРРАР ~ шудан повторяться; ru полагаться/положиться and en 'to rely' contradict the body; no mru/men English evidence for повторяться, so no book-supported pair can be built"
+ },
+ {
+  "line": 11926,
+  "verdict": "OK",
+  "reason": "saym: ~ кардан беседовать, вести беседу; обсуждать; mru: беседовать talk, chat; обсуждать discuss; en to talk/converse attested"
+ },
+ {
+  "line": 11929,
+  "verdict": "REVIEW",
+  "reason": "saym: МУЛ кн. вино — no 'мул кардан' and nothing for умножать/увеличивать; ru and en are internally consistent (mru: умножать increase, multiply) but Tajik↔Russian evidence is missing/contradictory"
+ },
+ {
+  "line": 11933,
+  "verdict": "OK",
+  "reason": "saym: МУМ воск; mru: вощить wax, polish with wax; men: polish with wax wax, polish with wax"
+ },
+ {
+  "line": 11938,
+  "verdict": "REVIEW",
+  "reason": "saym: ~ шудан ждать, дожидаться; ru ok but en 'to end' has no mru support (mru: дожидаться wait out); correct English not determinable from evidence"
+ },
+ {
+  "line": 11941,
+  "verdict": "OK",
+  "reason": "saym: ~ кардан лечить; излечивать; mru: лечить treat; men: heal излечивать; aspect variants fine"
+ },
+ {
+  "line": 11942,
+  "verdict": "OK",
+  "reason": "saym: ~ кардан б) усложнять; mru: осложнять complicate; en to complicate attested"
+ }
+]

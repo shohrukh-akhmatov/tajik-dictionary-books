@@ -1,0 +1,162 @@
+[
+ {
+  "line": 16989,
+  "verdict": "OK",
+  "reason": "4=4 parallel and every en item is a Muller gloss: mru хитрость 'cunning, artfulness, slyness...', джигитовка 'fancy / trick riding'; men deceit 'обман', knavery 'мошенничество, плутовство'. saym/osi list only хитрость, обман, плутовство (bare synonym list, no refutation), so the S3 flag is absence, not contradiction."
+ },
+ {
+  "line": 16993,
+  "verdict": "OK",
+  "reason": "3=3 parallel: mru трахома 'мед. trachoma'; men trachoma 'мед. трахома'; saym 'слезящиеся, больные (о глазах)' is split identically in ru and en (items 1-2), трахома is a disease name so pos n holds. No book field contradicts any item."
+ },
+ {
+  "line": 16995,
+  "verdict": "REVIEW",
+  "reason": "unparallel: ru 3 items vs en 2 — 'кавардак' has no English item, and mru has no кавардак headword to quote. mru 'жаркое roasting pan' is a truncated/misaligned hit (Muller extraction artefact), so en 'roast' cannot be confirmed against the book; no book-quoted repair available."
+ },
+ {
+  "line": 16996,
+  "verdict": "REVIEW",
+  "reason": "parallel broken: ru splits saym's comma pair 'близкая, тесная дружба' into two items (5 ru vs 3 en). 'дорожить' is a verb and absent from saym (1. признание достоинств; знание цены; 2. благодарность; 3. дружба, поддержка); mru 'дорожить value' gives no nominal repair, so no unambiguous corrected pair."
+ },
+ {
+  "line": 16997,
+  "verdict": "OK",
+  "reason": "2=2: mru умение (способность) 'skill, ability', дорожить 'value'; men ability 'способность, ловкость, умение, дарование', cherish 'лелеять, хранить'. 'ability to value; cherish' render the two selected ru items; saym is only a cross-reference (см. қадрдонӣ), so no body was available to refute."
+ },
+ {
+  "line": 17001,
+  "verdict": "OK",
+  "reason": "3=3 in order, all attested: mru равенство 'equality', супружество 'matrimony'; men partnership 'участие; товарищество, сотрудничество'. saym 1. супружество; 2. равенство confirms the two main senses; 'товарищество' is an extra synonym carried by men partnership, not contradicted."
+ },
+ {
+  "line": 17002,
+  "verdict": "OK",
+  "reason": "6=6 in order: men trickery 'обман; хитрость', deception 'обман'; mru хитрость 'cunning, slyness', обман 'fraud, deception', плутовство 'trickery'. махинации/интриганство render machination/intriguing transparently; saym is only см. ҳилагарӣ (no body), so S3 flags are absence noise."
+ },
+ {
+  "line": 17003,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "снятие; сбор; уборка урожая",
+  "en": "taking down; collection; harvesting",
+  "reason": "ru 3 vs en 1: only 'harvesting' was rendered. mru: снятие 'taking down; removal'; сбор '1 collection; yield (урожай)'; уборка урожая 'уборка 1 с.х. harvesting'. en completed 1:1 from Muller with no sense the book lacks; ru left unchanged."
+ },
+ {
+  "line": 17004,
+  "verdict": "OK",
+  "reason": "4=4 in order: mru невежда 'ignoramus', мракобес 'obscurantist', обскурант 'obscurant'; men ignoramus 'невежда'; тёмный человек = ignorant person (men ignorant 'невежественный, несведущий'). saym only см. ҷаҳолатпараст, so the S3 'not in farhangi body' flags are absence-of-body noise."
+ },
+ {
+  "line": 17006,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "построение; структура предложения; формулировка; оборот речи",
+  "en": "construction; sentence structure; formula; locution",
+  "reason": "en items 1-2 were shifted: mru построение 'construction', структура 'structure', формулировка 'formula'; men locution 'выражение, оборот речи'. 'wording' has no Muller entry for any ru item, and 'sentence structure' belongs to 'структура предложения', not 'построение'. ru unchanged."
+ },
+ {
+  "line": 17007,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "построение; структура предложения; формулировка; оборот речи",
+  "en": "construction; sentence structure; formula; locution",
+  "reason": "same row content as 17006 (saym: см. ҷумлабандӣ), so same repair: mru построение 'construction', структура 'structure', формулировка 'formula'; men locution 'выражение, оборот речи'. en 1-2 were shifted ('sentence structure; wording'), 'wording' unattested. ru unchanged."
+ },
+ {
+  "line": 17009,
+  "verdict": "OK",
+  "reason": "1=1: mru республиканский 'republican'; men republican 'I a республиканский; II n 1. республиканец'. saym is only см. ҷумҳуриявӣ; the adjectival -ӣ derivation is regular, so the row is supported."
+ },
+ {
+  "line": 17020,
+  "verdict": "REVIEW",
+  "reason": "parallel broken at item 6: en 'quietly' has no ru counterpart (saym 6 'спокойно' is absent from ru) while ru 6 'безвредно' (= saym 5) has none; and ru 2-5 are adjectives/participles under pos adv, so no single-pos book-quotable repair (mru безвредный 'harmless', беспрепятственный 'unimpeded, unhindered')."
+ },
+ {
+  "line": 17024,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "внушительный; устрашающий; грозный",
+  "en": "imposing; terrible; menacing",
+  "reason": "en 'frighten' is a verb and 'scared' means 'испуганный' (wrong direction for грозный). mru: грозный 'terrible (страшный); menacing (угрожающий)'; men: imposing 'внушительный'; saym: устрашающий, грозный. en rebuilt 1:1 onto ru with book glosses; ru unchanged."
+ },
+ {
+  "line": 17025,
+  "verdict": "OK",
+  "reason": "3=3 colour terms in order: mru фиолетовый 'violet', лиловый 'purple, violet'; men lilac 'сирень; сиреневый'; цвета фиалки = violet. The English set uses Muller's own overlapping colour synonyms for the Russian set, all three pairs semantically match."
+ },
+ {
+  "line": 17026,
+  "verdict": "OK",
+  "reason": "3=3 in order: mru требовательность 'exactingness', арест 'arrest'; ru 'жёсткий режим' and en 'hard mode' are the same calque, so they pair; saym is only см. гирогир (no body), so the S3 flags are absence, not divergence."
+ },
+ {
+  "line": 17030,
+  "verdict": "REVIEW",
+  "reason": "pos adv but ru 4-6 (верующий; религиозный; набожный) are adjectival; en is also shifted — en3 'believer' (= ru4 верующий, mru 'believer') sits on ru3 'благочестиво', and religious/devout/pious follow one position late, leaving 'благочестиво' without an attested adverb. No single-pos repair is book-quotable."
+ },
+ {
+  "line": 17032,
+  "verdict": "OK",
+  "reason": "2=2: mru растительность 'vegetation', зелень '1 (растительность) verdure 2 (овощи) vegetables'; men vegetation '1. растительность'. saym II: '~у дарахт растительность'; the S3 flag only reflects that the book lists a phrase rather than the bare noun."
+ },
+ {
+  "line": 17039,
+  "verdict": "OK",
+  "reason": "4=4 in order: mru изгиб 'bend', загиб '1 bend', завиток 'lock; tendril; flourish'; складка = fold. saym is only см. шиканҷ (no body available), so the divergence flags are absence noise, not contradiction."
+ },
+ {
+  "line": 17042,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "старомодная шапка; шляпа; царская шапка; венец; корона; шапка дервиша",
+  "en": "old-fashioned hat; hat; royal hat; wreath; crown; dervish hat",
+  "reason": "ru 6 vs en 5 and 'corona' is not a Muller gloss. mru: венец 'crown, wreath', корона 'crown', шляпа body '...this hat...'; men: royal 'царский', old-fashioned 'старомодный'. en rebuilt 1:1 in ru order; ru unchanged."
+ },
+ {
+  "line": 17044,
+  "verdict": "REVIEW",
+  "reason": "unparallel: ru gives two synonyms (вложение; капиталовложение) against a single en 'investment'. mru: вложение 'enclosure; investment'; men: investment '1. капиталовложение, помещение денег, инвестирование; инвестиция; вклад' — the book yields no distinct second English gloss, so this is ambiguous rather than provably wrong."
+ },
+ {
+  "line": 17050,
+  "verdict": "OK",
+  "reason": "2=2: men prophet '1. пророк'; mru посланник 'envoy, emissary' (the mru 'пророк utter' hit is a truncated extraction); saym: пророк; kaikki: prophet. en 'prophet; envoy' is confirmed by men/mru despite the truncated lookup."
+ },
+ {
+  "line": 17052,
+  "verdict": "OK",
+  "reason": "4=4: saym 1. молящийся, совершающий [намаз]; osi 2. религиозный, набожный; mru религиозный 'religious; pious', набожный 'devout, pious'; men religious 'религиозный', performing 'исполнительский'. Both sides cover the book's two sense groups in order."
+ },
+ {
+  "line": 17054,
+  "verdict": "OK",
+  "reason": "3=3: saym 1. больной, нездоровый, болезненный; 2. нездоровый, неблагоприятный; mru болезненный 'painful', вредный 'harmful; bad; (нездоровый) unhealthy'; men unhealthy '1. болезненный; 2. вредный', sickly '1. болезненный'. 'unwholesome' is a synonym of вредный, not contradicted."
+ },
+ {
+  "line": 17057,
+  "verdict": "REVIEW",
+  "reason": "pairs 1-2 do not match: mru обломки 'wreckage', развалины 'ruins' (руины also 'ruins'), so en1-2 'splinters; fragments' are misaligned; обвал/крушение have no mru entry; saym attests only развалины, руины. The book gives no distinct English for both развалины and руины, so no quotable 5-item repair."
+ },
+ {
+  "line": 17060,
+  "verdict": "OK",
+  "reason": "5=5 exact: mru взволнованный 'agitated, uneasy', встревоженный 'alarmed', рассеянный 'absent-minded'; men excited 'возбужденный, взволнованный', inattentive 'невнимательный'. saym is truncated ('взволноваться, возбуж-') but osi confirms both sense groups; pos adj fits."
+ },
+ {
+  "line": 17062,
+  "verdict": "OK",
+  "reason": "6=6 exact: men excited 'возбужденный, взволнованный', inattentive 'невнимательный'; mru встревоженный 'alarmed', рассеянный 'absent-minded'. расстроенный/огорчённый = upset/distressed in the same order; saym is a cross-reference only (см. парешонхотир)."
+ },
+ {
+  "line": 17064,
+  "verdict": "OK",
+  "reason": "identical ru/en content to 17062 and equally supported: men excited 'возбужденный, взволнованный', inattentive 'невнимательный'; mru встревоженный 'alarmed', рассеянный 'absent-minded'; 6=6 parallel. saym cross-reference (см. парешонхотир, osi см. парешоихотир)."
+ },
+ {
+  "line": 17066,
+  "verdict": "OK",
+  "reason": "2=2: mru красочный 'dye; colourful'; en 'painted; colourful' renders разрисованный; красочный in order. saym is only см. пурнақшунигор, so the S3 flag that 'красочный' is not in the body is absence, and mru attests the second item directly."
+ }
+]

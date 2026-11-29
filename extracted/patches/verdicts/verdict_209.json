@@ -1,0 +1,129 @@
+[
+ {
+  "line": 17665,
+  "verdict": "OK"
+ },
+ {
+  "line": 17669,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. переправа; брод; 2. фарватер — ru adds переезд/переход/проход/паром (absent from saym) and omits фарватер; en1 'passage' contradicts mru: переправа = ford / temporary bridge / ferry. No book-supported parallel pair."
+ },
+ {
+  "line": 17673,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "печальный; грустный; унылый",
+  "en": "sad; sorrowful; gloomy",
+  "reason": "saym: кн. печальный; грустный, огорчённый — no 'элегический'; mru: унылый gloomy; dreary; in low spirits, so en 'dull' and the unattested 'elegiac' are unsupported; унылый kept with its muller gloss gloomy."
+ },
+ {
+  "line": 17674,
+  "verdict": "OK"
+ },
+ {
+  "line": 17675,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. отрезанный; разрезанный; разорванный; 2. обездоленный, лишённый — ru решительный/окончательный/твёрдый have no saym support and the book's sense 2 is missing; embedded mru has only окончательный final, so the en side cannot be rebuilt."
+ },
+ {
+  "line": 17687,
+  "verdict": "OK"
+ },
+ {
+  "line": 17692,
+  "verdict": "REVIEW",
+  "reason": "count mismatch: ru has 6 items vs en 5 — 'сходный' has no English counterpart (mru: сходный suitable; similar, which would duplicate 'similar'); saym supports only подобный/похожий, so no book-supported 6:6 pair can be written."
+ },
+ {
+  "line": 17696,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "воспитанный; благовоспитанный; корректный; вежливый; образованный",
+  "en": "well-bred; well brought-up; correct; polite; educated",
+  "reason": "mru: воспитанный well-bred; благовоспитанный well brought-up; корректный correct; proper; men: polite a любезный, вежливый. ru has 5 senses but en only 4, so the pairs were shifted from item 1; restored one English gloss per Russian sense."
+ },
+ {
+  "line": 17701,
+  "verdict": "OK"
+ },
+ {
+  "line": 17714,
+  "verdict": "REVIEW",
+  "reason": "count mismatch ru 4 vs en 3: parallel breaks from item 2 (ru разломанный has no counterpart; en 'refracted' sits under разломанный, 'zigzag' under преломлённый). saym has only сломанный/разломанный/разбитый + рассыпанный/разбросанный; mru only зигзагообразный zigzag."
+ },
+ {
+  "line": 17716,
+  "verdict": "OK"
+ },
+ {
+  "line": 17730,
+  "verdict": "OK"
+ },
+ {
+  "line": 17735,
+  "verdict": "REVIEW",
+  "reason": "ru has 6 items vs en 5 and pos adj carries three adverb glosses (продолжительно; длительно; долго); 'long-term'/'for a long time' are not in the embedded muller bodies and saym lists only продолжительный, длительный, долгий. No unambiguous book-supported pair."
+ },
+ {
+  "line": 17739,
+  "verdict": "REVIEW",
+  "reason": "count mismatch ru 6 vs en 5: 'рассеянный' has no English counterpart and mru: рассеянный = absent-minded, not 'scattered'; saym lists only разбросанный; разрозненный, разъединённый, so no book-supported corrected pair exists."
+ },
+ {
+  "line": 17748,
+  "verdict": "OK"
+ },
+ {
+  "line": 17751,
+  "verdict": "OK"
+ },
+ {
+  "line": 17754,
+  "verdict": "OK"
+ },
+ {
+  "line": 17760,
+  "verdict": "OK"
+ },
+ {
+  "line": 17767,
+  "verdict": "OK"
+ },
+ {
+  "line": 17770,
+  "verdict": "OK"
+ },
+ {
+  "line": 17772,
+  "verdict": "OK"
+ },
+ {
+  "line": 17777,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. суть, сущность; 2. звание; положение; 3. ист. количество — the primary sense суть/сущность is missing while полнота/предел/начало/основание/происхождение have no saym support (mru only confirms those Russian headwords); no book-supported re-pairing possible."
+ },
+ {
+  "line": 17790,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "невоплощённый; неолицетворённый; неплотный; немассивный",
+  "en": "non-embodied; non-personifying; loose; non-massive",
+  "reason": "saym: 1. невоплощённый; неолицетворённый; 2. неплотный, немассивный — four senses, but ru had five because 'не принявший телесного облика' is a gloss of невоплощённый (its mru lookup returns the unrelated 'не то' entry). Removed it so ru/en pair 4:4."
+ },
+ {
+  "line": 17796,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "медь; латунь",
+  "en": "copper; brass",
+  "reason": "saym: 1. медь; 2. латунь; mru: медь copper. ru sense 2 'дым без пламени' is not a sense in the book body (the mru hit is the unrelated 'дым smoke' headword) and contradicts saym's sense 2 латунь, rendered brass."
+ },
+ {
+  "line": 17797,
+  "verdict": "OK"
+ },
+ {
+  "line": 17800,
+  "verdict": "OK"
+ }
+]
