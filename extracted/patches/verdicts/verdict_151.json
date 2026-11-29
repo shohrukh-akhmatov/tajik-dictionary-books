@@ -1,0 +1,167 @@
+[
+ {
+  "line": 9589,
+  "verdict": "OK",
+  "reason": "saym: 'см. нишастухез' (no body); mru covers the ru nouns (общение 'contact', поведение 'behaviour, conduct') and en social intercourse / association / conduct render them; 3 ru : 3 en, nothing contradicted by any evidence field."
+ },
+ {
+  "line": 9592,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "необязательный (для исполнения)",
+  "en": "optional",
+  "reason": "saym: 'необязательный (для исполнения и т.п.)' is the whole body, no 'неправильный'; mru: необязательный 'not obligatory; (факультативный) optional, facultative'; men: optional 'необязательный'. 'неправильный/wrong' is a different Russian headword, not a sense of this word, so it is dropped."
+ },
+ {
+  "line": 9594,
+  "verdict": "OK",
+  "reason": "saym: 'союз как ни, сколько ни; ~ гуфтам, гӯш накард...' backs ru; en 'no matter how / no matter how many / no matter how much' is a synonym expansion of the same two conjunctions (сколько ни = how much/many), pos conj; nothing contradicted."
+ },
+ {
+  "line": 9596,
+  "verdict": "OK",
+  "reason": "saym: 'красота' (terse body); ru beauty-cluster maps 1:1 onto en beauty/elegance/pleasantness/grace/charm, and mru: красота beauty, изящество grace, грация grace corroborate; pos n; no item is contradicted."
+ },
+ {
+  "line": 9617,
+  "verdict": "OK",
+  "reason": "saym: 'см. аккосӣ'; ru 'фотографический' / en 'photographic' agree 1:1 and mru: фотографический 'photographic', men: photographic 'фотографический' attest the pair; pos adj consistent with the adjectival gloss."
+ },
+ {
+  "line": 9622,
+  "verdict": "OK",
+  "reason": "saym: 'см. алоқадор'; ru 'связанный; имеющий отношение' maps to en 'connected; related; having connection' (connected/related both = связанный, having connection = имеющий отношение); mru: связанный 'tied, connected', men: connected 'связанный'. No contradiction."
+ },
+ {
+  "line": 9625,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "печальный; грустный; унылый; пригорюнившийся",
+  "en": "saddened; cheerless; being downcast",
+  "reason": "pos n is wrong for this -нок adjective: every ru item is a Russian adjective (печальный, грустный, унылый) and every en item an adjective; saym: 'см. андӯҳгин' (adj.); mru: грустный 'sad', унылый 'gloomy'; men: cheerless 'a унылый, мрачный'. Only pos corrected; ru/en left unchanged."
+ },
+ {
+  "line": 9627,
+  "verdict": "OK",
+  "reason": "mru: антенна 'antenna, aerial'; men: antenna '1. рад., телев. антенна'; ru 'антенна' = en 'antenna; aerial' as a synonym pair; pos n."
+ },
+ {
+  "line": 9646,
+  "verdict": "REVIEW",
+  "reason": "contradiction: saym body for аълоӣ is '1. пестрота; 2. пер. злобность, свирепость, сердитость (о взгляде)' while ru is 'превосходство; совершенство' and en 'excellence' (meн: excellence 'превосходство'; mru: превосходство 'superiority'). Either the saym body was mis-assigned or ru is wrong — cannot resolve from the chunk, so human check."
+ },
+ {
+  "line": 9671,
+  "verdict": "OK",
+  "reason": "saym: 'см. барқароркунӣ'; both ru items are synonyms of restoration (mru: восстановление 'restoration', реставрация 'restoration'; men: restoration '1. реставрация; 2. восстановление'), so the 2 ru : 1 en ratio is a synonym cluster, pos n."
+ },
+ {
+  "line": 9684,
+  "verdict": "REVIEW",
+  "reason": "saym has two senses ('1. не имеющий достоинств; 2. бессодержательный, пустой') but the row carries 6 ru / 6 en and the en slots do not pair: ru 4 'пустой' faces 'pointlessly', ru 5 'лишённый основания' faces 'emptily', ru 6 'неосновательный' faces 'without intention' (adverbs in an adj row; mru: бессодержательный 'worthless; empty', неосновательный 'unfounded'). No book-grounded 6-item order."
+ },
+ {
+  "line": 9697,
+  "verdict": "OK",
+  "reason": "saym[I]: '1. бот. цитрон (плод); 2. см. бодиринг' — the row glosses the бодиринг sense (огурец); mru: огурец 'cucumber', men: cucumber 'огурец'; pos n. (The бот. 'цитрон' sense is omitted but nothing is contradicted; no attested English for it is available.)"
+ },
+ {
+  "line": 9699,
+  "verdict": "OK",
+  "reason": "modern computing sense: saym shows only бор 'груз/плод' and the 2006 body cannot contain a network sense; mru: загружать 'load'; ru 'загружать (в сеть)' and en 'to upload' are internally coherent (upload = load into the network) and, per the audit rules, a valid modern sense is not deleted for being absent from the 2006 index; pos v with 'to '."
+ },
+ {
+  "line": 9700,
+  "verdict": "REVIEW",
+  "reason": "saym lists 4 senses ('1. энергичный, усердный; 2. имеющий охоту, желание; 3. энергично, усердно; 4. с охотой, с желанием') but the row has 6 ru / 6 en that split sense 2 into two slots and add 'предприимчивый/предприимчиво' (not in the body) while dropping 'усердный'; mru only attests энергичный 'energetic' and предприимчивый 'enterprising'. Neither a 4/6 parallel nor a book-quoted correction is possible."
+ },
+ {
+  "line": 9702,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "резать; отрезать",
+  "en": "to cut; to cut off",
+  "reason": "saym: '[II] 1. резать, отрезать; обрезать, отрубать; рубить' — no 'разрывать'; mru: отрезать 'cut off' (mru's 'разрывать 1 tear 2 break off' is a different Russian verb); kak: 'to cut, to slice'. The old ru 'разрывать' and the single en 'to sever' were unpaired; now 2 ru : 2 en."
+ },
+ {
+  "line": 9711,
+  "verdict": "REVIEW",
+  "reason": "counts differ 4 ru (искушение; соблазн; наваждение; мнительность) vs 3 en; saym gives '1. искушение, соблазн, обольщение; 2. подстрекательство; 3. мнительность; 4. истерия' — 'наваждение' is not in the body, and en 'obsession' (mru: obsession 'навязчивая идея', not мнительность) has no ru slot; no book-grounded 4/3 order."
+ },
+ {
+  "line": 9718,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "зависимый (от кого-л., чего-л.)",
+  "en": "dependent",
+  "reason": "saym: 'связанный с кем-л., чем-л.; зависимый от кого-л., чего-л.' — no 'наркоман'; mru: зависимый 'dependent'; mru: наркоман 'drug addict; junkie' is a separate Russian headword. The row's ru 'наркоман' + en 'addict' had no book support and pos n was wrong for this adjective."
+ },
+ {
+  "line": 9723,
+  "verdict": "OK",
+  "reason": "saym: 'нагреватель, подогреватель; ~и барқӣ электрический нагреватель'; ru 'обогреватель; нагреватель' both map to en 'heater' (mru: обогреватель 'heater', нагреватель 'тех. heater'; men: heater 'нагревательный прибор'), pos n — synonym cluster, nothing contradicted."
+ },
+ {
+  "line": 9729,
+  "verdict": "OK",
+  "reason": "saym: 'см. ҳандаса'; mru: геометрия 'geometry', kak 'geometry'; ru 'геометрия' = en 'geometry' 1:1; pos n."
+ },
+ {
+  "line": 9734,
+  "verdict": "OK",
+  "reason": "saym: 'хим. гидроген'; mru: водород 'hydrogen'; men: hydrogen '1. водород'; ru 'водород' = en 'hydrogen'; pos n."
+ },
+ {
+  "line": 9735,
+  "verdict": "OK",
+  "reason": "saym: 'огорчённый; подавленный; удручённый' + 'грустный' as a near-synonym; ru/en align 4:4 (огорчённый≈distressed, подавленный≈dejected/depressed, удручённый≈disheartened, грустный≈depressed — same sad cluster); mru: подавленный 'depressed, dispirited', men: disheartened, depressed 'подавленный'; pos adj; nothing contradicted."
+ },
+ {
+  "line": 9751,
+  "verdict": "OK",
+  "reason": "saym: 'см. гуфтугузор'; ru 'вести переговоры; договариваться' corresponds to en 'to negotiate' (men: negotiate '1. вести переговоры; ~ a loan договариваться об условиях займа'); mru: договариваться 'agree (on)'; pos v with 'to '."
+ },
+ {
+  "line": 9757,
+  "verdict": "REVIEW",
+  "reason": "evidence gap: saym's дам body covers only 'вздох; дыхание' and 'лезвие, остриё' and shows no culinary '~ кардан'; mru: тушить 'put out, extinguish; blow out; switch off; turn off (газ)' attests only the fire sense, while en 'to stew' needs the second, culinary sense of тушить, which no evidence field shows. Cannot decide without the book."
+ },
+ {
+  "line": 9760,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "поддерживать; помогать",
+  "en": "to support; to help",
+  "reason": "saym: 'помощь; поддержка; опора; ~ кардан ба касе, касеро помогать, оказывать поддержку кому-л.' — the book senses are help/support; 'одобрять' (mru: одобрять 'approve (of)') is a different Russian headword, and en 'to endorse' (men: endorse '1. расписываться на обороте; 2. индоссировать; 3. перен.') left 'поддерживать' unpaired."
+ },
+ {
+  "line": 9764,
+  "verdict": "REVIEW",
+  "reason": "counts differ 6 ru (звать; позвать; приглашать; пригласить; созывать; созвать) vs 4 en; saym: '~ кардан звать, приглашать; созывать, призывать' backs звать/приглашать/созывать, but en 'to call upon; to engage' have no ru slot and the perfectives позвать/созвать have no en slot; men's 'to call' body is a stub ('call ... копать лопатой'), so no book order restores 6/4."
+ },
+ {
+  "line": 9765,
+  "verdict": "OK",
+  "reason": "saym: 'см. даъво'; ru 4 : en 4 parallel (иск≈claim, тяжба≈suit, претензия≈complaint, утверждение≈statement), corroborated by mru: иск 'юр. suit, claim', претензия 'claim', утверждение 'affirmation; statement' and men: complaint 'жалоба', statement 'утверждение'; pos n."
+ },
+ {
+  "line": 9766,
+  "verdict": "OK",
+  "reason": "saym: 'см. даҳанбанд'; mru: кляп 'gag'; ru 'кляп' = en 'gag' 1:1; pos n. (Headword даҳонбанд vs saym's даҳанбанд is orthographic variant only.)"
+ },
+ {
+  "line": 9773,
+  "verdict": "OK",
+  "reason": "saym: 'см. дилшикаста 1'; ru 'грустный; печальный' = en 'sad; sorrowful' (men: sad '1. печальный', sorrowful '1. печальный'; mru: грустный 'sad', печальный 'sad, mournful'); pos adj."
+ },
+ {
+  "line": 9776,
+  "verdict": "OK",
+  "reason": "saym: 'коварный, злонамеренный; недоброжелательный'; ru 'недоброжелательный; злой; жестокий' maps to en 'malevolent; evil; cruel' (mru: недоброжелательный 'malevolent, spiteful', злой 'wicked', жестокий 'cruel'; men: cruel '1. жестокий'); pos adj; nothing contradicted."
+ },
+ {
+  "line": 9787,
+  "verdict": "OK",
+  "reason": "saym: 'перспектива'; ru 'перспектива; прогноз' vs en 'perspective; prospect; outlook' — all items are the same outlook/forecast cluster (mru: перспектива '1 perspective 2 (виды на будущее) outlook', прогноз 'prognosis; forecast'; men: outlook '1. вид, перспектива'); pos n; no contradiction, only synonym-level expansion."
+ }
+]

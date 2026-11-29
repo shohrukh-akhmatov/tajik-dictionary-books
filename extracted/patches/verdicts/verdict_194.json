@@ -1,0 +1,174 @@
+[
+{
+"line": 16070,
+"verdict": "PATCH",
+"pos": "v",
+"ru": "вырождаться; деградировать",
+"en": "to degenerate; to degrade",
+"reason": "mru: вырождаться degenerate; деградировать degrade, become degraded. en carried only one item for two ru senses; saym: ~ кардан(ёфтан) падать, приходить в упадок, регрессировать supports 'деградировать'."
+},
+{
+"line": 16072,
+"verdict": "REVIEW",
+"reason": "saym: 1. кн. понижение, снижение; 2. уст. процент (по векселю), проценты за взятую в долг сумму; 3. рел. ниспослание... — no 'скидка'/'учёт векселя' in the body; en 'accounting of bills' renders 'учёт', not 'процент по векселю'; mru gives only скидка discount, no entry for 'учёт векселя' or 'процент' to fix the pair."
+},
+{
+"line": 16073,
+"verdict": "OK",
+"reason": "saym: см. танзимгар (танзим 'регулирование'); ru 'регулирующий; нормативный' rendered by the single en 'regulatory'; mru: нормативный normative does not contradict."
+},
+{
+"line": 16081,
+"verdict": "PATCH",
+"pos": "v",
+"ru": "детонировать; взрывать",
+"en": "to detonate; to blow up",
+"reason": "mru: детонировать1 тех. хим. detonate; взрывать blow up; men: detonate v детонировать, взрывать(ся); saym: взрывать. en dropped the second ru sense."
+},
+{
+"line": 16088,
+"verdict": "OK",
+"reason": "saym: развлечение; прогулка, отдых; ~ кардан развлекаться; mru/men: развлечение amusement, увеселение amusement, entertainment, забава amusement; en entertainment; amusement; lark; fun matches the ru synonym set 4:4."
+},
+{
+"line": 16097,
+"verdict": "PATCH",
+"pos": "v",
+"ru": "подражать; передразнивать",
+"en": "to imitate; to mimic",
+"reason": "saym: ~ кардан подражать, имитировать, копировать; mru: подражать imitate; передразнивать mimic. en 'to mimic' covered only the 2nd ru sense."
+},
+{
+"line": 16098,
+"verdict": "OK",
+"reason": "mru: рецензент reviewer; обозреватель author of survey / review; амер. columnist; saym: см. муқарриз. en 'reviewer' is the normal cover of both ru items."
+},
+{
+"line": 16129,
+"verdict": "OK",
+"reason": "saym: фонтан; ~ задан бить фонтаном; фонтанировать; mru: брызгать splash; spatter (mru entry for 'пускать струю' is OCR-corrupt). ru 'брызгать; пускать струю' / en 'to squirt' are coherent water-jet renderings; nothing contradicted."
+},
+{
+"line": 16135,
+"verdict": "OK",
+"reason": "saym: 1. охватывающий; 2. окружающий; mru: всеобъемлющий all-embracing, комплексный complex, composite; en 'comprehensive; all-encompassing; inclusive' covers the ru synonym set item by item."
+},
+{
+"line": 16136,
+"verdict": "OK",
+"reason": "saym: живущий счастливо, радостно; счастливый; mru: весело merrily, gaily. en 'living happily; joyfully' renders ru 1 and ru 2/3 (весело/радостно as one English adverb pair)."
+},
+{
+"line": 16142,
+"verdict": "OK",
+"reason": "mru: смутьян troublemaker; men: troublemaker n нарушитель спокойствия; смутьян — both ru items and en attested; saym: см. фитнаангез 1."
+},
+{
+"line": 16144,
+"verdict": "OK",
+"reason": "saym: см. фоҷиавӣ; mru: трагический tragic; пагубный baneful, pernicious; men: tragical a трагический; disastrous a бедственный. ru/en are 4:4 synonym sets in the same order; 'disastrous'/'distressing' are admissible renderings of пагубный/бедственный — no clear defect."
+},
+{
+"line": 16149,
+"verdict": "OK",
+"reason": "saym: мешочек; кисет; men: pouch n 1. сумка; мешочек; mru: сумочка small bag, handbag. Both ru items ('сумочка; мешочек') are covered by en 'pouch'."
+},
+{
+"line": 16157,
+"verdict": "OK",
+"reason": "saym body is the adjective хира (тусклый, неясный, тёмный); 'хира кардан' = make dim/unclear; mru: размывать erode; wash away (fig. to blur); en 'to blur' and ru 'размывать' are coherent figurative renderings."
+},
+{
+"line": 16162,
+"verdict": "OK",
+"reason": "saym: недожаренный, полусырой; сверху поджаренный, а внутри полусырой; mru: сырой (невареный) raw; men: underdone a недожаренный. ru 3 / en 3 align (недоваренный/undercooked, недожаренный/underdone, сырой/raw)."
+},
+{
+"line": 16166,
+"verdict": "OK",
+"reason": "saym: уст. 1. уважаемый, влиятельный человек; 2. господин, хозяин; глава; 3. учёный, просвещённый; mru: хозяин master, господин gentleman. ru 'ходжа; господин; хозяин; почтенный наставник (уст.)' / en 'khwaja; master; lord; venerable elder' are 4:4 and the уст. label is present."
+},
+{
+"line": 16170,
+"verdict": "OK",
+"reason": "mru: вендетта vendetta; saym: см. хунталабӣ (кровная месть). en 'vendetta' = кровная месть, so both ru items are covered."
+},
+{
+"line": 16190,
+"verdict": "OK",
+"reason": "saym: чоруки (вид обуви из сыромятной кожи без подмётки и каблуков); mru: сандалия sandal. ru 'сандалия' / en 'sandal' 1:1 and consistent with the body."
+},
+{
+"line": 16191,
+"verdict": "REVIEW",
+"reason": "saym: 1. вкушение, отведывание; 2. дегустация; 3. кн. вкус, букет; 4. пер. поцелуй. ru 5th 'приправа' is not in the body and the book's 'поцелуй' sense has no ru/en item; ru 5 vs en 4 so no count-preserving correction; mru: проба trial/test/sample, букет bunch of flowers — no support for 'приправа'."
+},
+{
+"line": 16199,
+"verdict": "OK",
+"reason": "saym: разящий мечом; рубящий саблей, клинком; mru: фехтовальщик fencer; men: swordsman n фехтовальщик. en 'swordsman; fencer' covers ru 'мечник; фехтовальщик', ru 3rd being the saym descriptive phrase."
+},
+{
+"line": 16200,
+"verdict": "PATCH",
+"pos": "v",
+"ru": "стыдиться; стесняться; смущаться",
+"en": "to be ashamed; to be shy; to be embarrassed",
+"reason": "saym: стыдиться, стесняться, смущаться (three senses only; застыдиться/постыдиться/устыдиться are aspect duplicates); mru: стыдиться be ashamed; стесняться feel embarrassed, be (feel) shy; смущаться be confused, embarrassed. 'to embarrassed' / 'to shy' are not valid English verb forms."
+},
+{
+"line": 16208,
+"verdict": "OK",
+"reason": "saym: 1. городок; 2. жилой массив города; 3. посёлок (современного типа); men: township n 2. ам. район (часть графства); mru: район district. Both ru items ('посёлок; район') map onto en 'township'."
+},
+{
+"line": 16212,
+"verdict": "REVIEW",
+"reason": "saym: 1. влюблённость, увлечённость, страсть; очарованность; 2. изумление, восхищение. en drifts after item 2: 'passion' serves both увлечение and страсть, 'being charmed' pairs with ru4 очарованность, 'amazement' with ru5 изумление; ru6 'смущение' is absent from saym and en 'confusion; embarrassment' (items 5-6) both render it — correct 1:1 pairing not derivable."
+},
+{
+"line": 16215,
+"verdict": "OK",
+"reason": "saym: журчание воды, шум воды; mru: звон ringing; звякание tinkling, jingling; журчание murmur, babble, ripple. ru 5 / en 5 sound-synonym sets in the same order (журчание/purling, шум воды/noise of water, звон/ringing, звякание/tinkling, позвякивание/jingling)."
+},
+{
+"line": 16220,
+"verdict": "OK",
+"reason": "saym: шифер; mru: шифер slate; сланец shale, slate. ru 'шифер; сланец' and en 'slate' 2:1 where 'slate' covers both per mru."
+},
+{
+"line": 16238,
+"verdict": "OK",
+"reason": "saym: разг., см. якдафъа(г)ӣ 1 (one occasion); mru: одноразовый non-permanent, valid for one occasion only; disposable; разовый билет single ticket. en 'disposable; one-time; single-use' renders ru1 and ru2 (two en items for 'разовый')."
+},
+{
+"line": 16239,
+"verdict": "REVIEW",
+"reason": "saym: единодушный, солидарный; ~у якҷон шудан становиться единодушным... — only 2 senses attested. en items 4-6 do not render ru 4-6 ('solidary' vs привязанный сердцем, 'concur with someone' — a verb phrase in an adj row — vs любящий, 'heart-bound' vs искренний); mru only has единодушный/единогласный unanimous, солидарный in solidarity, so the right pair for ru 4-6 cannot be derived."
+},
+{
+"line": 16240,
+"verdict": "OK",
+"reason": "saym: единодушие, единогласие, совместность и согласованность действий; сговор; mru: единодушие unanimity; единогласие unanimity; солидарность solidarity; men: unanimity n единодушие. ru 4 / en 4 pair in order (единодушие/consentaneity, единогласие/unanimity, согласие/consent, солидарность/solidarity)."
+},
+{
+"line": 16245,
+"verdict": "OK",
+"reason": "saym: зоол., см. қутос; mru: як зоол. yak; men: yak n зоол. як. ru 'як' / en 'yak' confirmed both ways."
+},
+{
+"line": 16250,
+"verdict": "OK",
+"reason": "saym: см. мағрур; mru: гордый proud; надменный haughty; men: proud a гордый, надменный; arrogant a высокомерный, надменный. ru 3 / en 3 (proud; haughty; arrogant) pair in order."
+},
+{
+"line": 16251,
+"verdict": "REVIEW",
+"reason": "pos is adj but saym body is a noun: глубокое место (в реке, озере и т.п.), омут; водоворот, пучина; ~ кардан заливать водой, затоплять. ru has 2 items ('покрытый; залитый водой') but en has 3 ('...; afloat'); mru: покрытый covered; men: afloat adv на воде, на плаву — en 'afloat' has no ru item and the pos/word-class conflict is not resolvable from the books."
+},
+{
+"line": 16254,
+"verdict": "OK",
+"reason": "saym: звукоподр. 1. шум, рокот; рокотание; 2. пение, трель (birds); mru: булькать gurgle; журчать murmur, babble, ripple. en 'to gurgle' covers both ru water verbs; nothing contradicted."
+}
+]

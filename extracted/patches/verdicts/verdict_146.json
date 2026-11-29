@@ -1,0 +1,124 @@
+[
+ {
+  "line": 9171,
+  "verdict": "OK",
+  "reason": "saym cross-ref 'см. мӯъҷизанок' resolves to чудесный/удивительный; mru чудесный wonderful, marvellous; чудодейственный wonder-working, miraculous; ru/en parallel"
+ },
+ {
+  "line": 9172,
+  "verdict": "OK",
+  "reason": "saym: чудесный, удивительный, необыкновенный; mru чудесный wonderful, marvellous; men wonderful = удивительный, замечательный; en parallel"
+ },
+ {
+  "line": 9175,
+  "verdict": "REVIEW",
+  "reason": "no_body: saym only cross-ref 'см. наззора'; ru 'смотрение; глядение; взгляд' unsupported (osi: наблюдатель/наблюдение, осмотр); mru only 'взгляд' = collocation; cannot build a book-supported pair"
+ },
+ {
+  "line": 9180,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "нить; нитка; волокно",
+  "en": "thread; thread; fibre",
+  "reason": "saym: '1. нить, нитка; волокно' — no 'клетчатка' (ru was 4 items, en 3); mru: нитка thread; волокно fibre, filament; men: fibre n волокно, нить — dropped unsupported 'клетчатка' and aligned нитка→thread, волокно→fibre"
+ },
+ {
+  "line": 9188,
+  "verdict": "OK",
+  "reason": "saym: 1. знак; метка; пометка; 2. цель, мишень — leading ru senses and en sign/target/mark match; признак backed by men feature = признак; mru знак/признак/цель present (snippets truncated)"
+ },
+ {
+  "line": 9189,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "сажать; усаживать; посадить; усадить",
+  "en": "to seat; to place",
+  "reason": "mru: сажать '1 seat 2 (помещать) put 3 (о растениях) plant'; усаживать seat; посадить '2 (усадить) seat, place' — en item 'to offer a seat' is in no book body; replaced by attested 'to place'"
+ },
+ {
+  "line": 9193,
+  "verdict": "REVIEW",
+  "reason": "saym truncated ('... 2. капр'); ru/en misaligned (элегантность↔coquetry, жеманство↔whim); грация/изящество/элегантность/жеманство not in saym body — cannot construct a book-supported parallel pair"
+ },
+ {
+  "line": 9201,
+  "verdict": "OK",
+  "reason": "saym: 1. бессилие, слабость, немощность; беспомощность; 2. бедность, нужда; mru бессилие powerlessness, impotence; беспомощность helplessness; men inability = неспособность; near-synonym lists"
+ },
+ {
+  "line": 9204,
+  "verdict": "REVIEW",
+  "reason": "parallel counts 6 ru vs 5 en: 'яркий' has no English item, 'gracious' (mru: добрый, милостивый) matches neither блещущий nor яркий; saym has only светлый/ясный/яркий + пер. благообразный, приятный"
+ },
+ {
+  "line": 9212,
+  "verdict": "OK",
+  "reason": "saym: 1. огонь; 2. озар (месяц); mru пламя flame; men fire = огонь, пламя; ru/en fire/flame parallel (month sense omitted, not wrong)"
+ },
+ {
+  "line": 9214,
+  "verdict": "OK",
+  "reason": "saym: 1. смешивание, соединение; скрещение; mru смесь mixture; соединение junction/combination; men mixture = смешивание, смесь — ru smes'/soedinenie ↔ mixture/compound, 2:2"
+ },
+ {
+  "line": 9215,
+  "verdict": "OK",
+  "reason": "saym: 1. смешивать, перемешивать, мешать; mru перемешивать (inter)mix, shuffle; примешивать add, admix; ru/en senses covered, all verbs marked 'to '"
+ },
+ {
+  "line": 9216,
+  "verdict": "OK",
+  "reason": "saym: готовить, приготовить, подготовить; mru готовить prepare; заготовить 1 prepare 2 lay in, store up; men prepare = приготавливать; aspect synonyms with single en 'to prepare'"
+ },
+ {
+  "line": 9218,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "украшать; разукрашивать; наряжать; строить; создавать",
+  "en": "to decorate; to adorn; to dress up; to build; to create",
+  "reason": "saym: '1. украшать, разукрашивать; наряжать; худро ~ нарядиться; ... саф ~ строиться в шеренгу'; en was shifted one item (наряжать↔to build, строить↔to create); mru убирать = remove/take away (primary) — dropped ru 'убирать' to restore 1:1 order"
+ },
+ {
+  "line": 9219,
+  "verdict": "OK",
+  "reason": "saym: 1. огненный; 2. пер. горячий, пламенный, страстный; 3. пер. разгневанный, негодующий; mru огненный fiery, пламенный flaming, страстный passionate; ru/en 6:6 parallel"
+ },
+ {
+  "line": 9220,
+  "verdict": "OK",
+  "reason": "saym cross-ref 'см. оғо'; mru господин gentleman; Mr.; men mister = мистер, господин; en Sir/mister are address forms of the single sense"
+ },
+ {
+  "line": 9230,
+  "verdict": "REVIEW",
+  "reason": "en shifted one item: en[2] canopy = полог (ru[3]), mru занавеска curtain / занавес curtain / полог canopy, curtain; en 'covering; cover' unpaired; ru завеса/портьера/гардина unbacked in chunk — cannot build book-supported pair"
+ },
+ {
+  "line": 9234,
+  "verdict": "OK",
+  "reason": "saym: 1. стрелять, расстреливать; 2. бросать, кидать; метать; mru расстреливать shoot; выстрелить shoot, fire; en to shoot/shoot down/throw/cast match the selected senses"
+ },
+ {
+  "line": 9235,
+  "verdict": "OK",
+  "reason": "saym: 1. воздержание; 2. диета; 3. пер. набожность; mru воздержание abstention, temperance; умеренность moderation, temperance; диета diet — ru/en 3:3 parallel"
+ },
+ {
+  "line": 9245,
+  "verdict": "REVIEW",
+  "reason": "en 'dodgy' unattested and off-register for изворотливый; ru 'подвижный' absent from saym; mru проворный agile, (быстрый) quick; ловкий adroit, smart — no attested English for изворотливый, patch would invent gloss"
+ },
+ {
+  "line": 9247,
+  "verdict": "OK",
+  "reason": "saym: 1. спотыкание; 2. пер. оплошность: ошибка; mru спотыкание stumbling; ошибка mistake, error; неправильный wrong — ru/en 3:3 parallel"
+ },
+ {
+  "line": 9250,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "база; опора; основание; стоянка",
+  "en": "base; support; foundation; station",
+  "reason": "en items 2-3 inverted vs ru: mru опора support; база base, basis; стоянка stand, stop; saym: '1. опора; база; ... 5. основание, фундамент' — restored opora→support, основание→foundation"
+ }
+]

@@ -1,0 +1,139 @@
+[
+ {
+  "line": 10382,
+  "verdict": "OK"
+ },
+ {
+  "line": 10386,
+  "verdict": "REVIEW",
+  "reason": "saym: счётчик; ~и барқ электросчётчик (= counter/meter), so the book's primary sense is absent from ru 'калькулятор'; mru калькулятор calculator and men calculator 1. вычислитель, калькулятор support only a secondary modern sense, and no book body supplies the English of 'счётчик', so no book-supported corrected pair can be stated."
+ },
+ {
+  "line": 10391,
+  "verdict": "REVIEW",
+  "reason": "saym: ~ кардан наступать, атаковать, штурмовать (no 'вторгаться'); mru/men only cover вторгаться→invade/break in, and neither mru nor men gives English for наступать/атаковать/штурмовать, so the ru defect cannot be patched with book evidence."
+ },
+ {
+  "line": 10398,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "встраивать; внедрять",
+  "en": "to embed; to instill",
+  "reason": "ru has two senses but en covers only the first: mru: внедрять instill (into); mru: встраивать build; men: embed = вставлять, врезать, вделывать. Adding the mru-backed second English item restores 2↔2 parallel sense order."
+ },
+ {
+  "line": 10403,
+  "verdict": "OK"
+ },
+ {
+  "line": 10404,
+  "verdict": "REVIEW",
+  "reason": "6:6 items but misaligned: mru only covers располагать dispose, place, set; intend, purpose and размещать place. en 'to have available', 'to propose', 'to situate' have no Russian counterpart in the row and no mru body; развёртывать/вживлять/внедрять are absent from the row's mru, so no book-supported full correction can be written."
+ },
+ {
+  "line": 10408,
+  "verdict": "OK"
+ },
+ {
+  "line": 10412,
+  "verdict": "OK"
+ },
+ {
+  "line": 10413,
+  "verdict": "OK"
+ },
+ {
+  "line": 10417,
+  "verdict": "OK"
+ },
+ {
+  "line": 10418,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "терпеливый; выносливый; смиренный",
+  "en": "patient; hardy; meek",
+  "reason": "en item 2 'of great endurance' is not a Muller gloss: mru: выносливый hardy; терпеливый patient; смиренный humble, meek. Replacing the paraphrase with mru's exact adjective keeps 3↔3 sense order."
+ },
+ {
+  "line": 10419,
+  "verdict": "OK"
+ },
+ {
+  "line": 10420,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "бесспорный; неоспоримый; безусловный",
+  "en": "indisputable; incontrovertible; unconditional",
+  "reason": "mru: безусловный absolute, indisputable, unconditional; mru: бесспорный indisputable; неоспоримый incontestable. en item 3 'certain' renders only the adverb example 'безусловно, он прав he is certainly right', not the adjective sense of безусловный."
+ },
+ {
+  "line": 10421,
+  "verdict": "OK"
+ },
+ {
+  "line": 10427,
+  "verdict": "OK"
+ },
+ {
+  "line": 10428,
+  "verdict": "REVIEW",
+  "reason": "saym: грустный, тоскливый (о песне) — adjective glosses, not the row's noun phrases, and ru item 3 'мелодия' has no saym support (mru only glosses мелодия melody, tune). en item 1 'sad' is an adjective paired to the noun phrase 'грустное пение'. No book body gives English for 'пение/песня', so no book-supported correction can be stated."
+ },
+ {
+  "line": 10435,
+  "verdict": "OK"
+ },
+ {
+  "line": 10436,
+  "verdict": "OK"
+ },
+ {
+  "line": 10440,
+  "verdict": "OK"
+ },
+ {
+  "line": 10441,
+  "verdict": "OK"
+ },
+ {
+  "line": 10443,
+  "verdict": "OK"
+ },
+ {
+  "line": 10444,
+  "verdict": "OK"
+ },
+ {
+  "line": 10454,
+  "verdict": "OK"
+ },
+ {
+  "line": 10455,
+  "verdict": "OK"
+ },
+ {
+  "line": 10456,
+  "verdict": "OK"
+ },
+ {
+  "line": 10458,
+  "verdict": "REVIEW",
+  "reason": "saym sense 3 is 'весы' (scales: 1. мера, измерение; 2. равновесие, баланс; 3. кн. весы), but ru item 2 is 'вес' (weight), which saym's body does not support; mru glosses only вес weight and равновесие balance, and neither mru nor men gives English for весы, so the ru/en pair cannot be corrected from book evidence."
+ },
+ {
+  "line": 10460,
+  "verdict": "OK"
+ },
+ {
+  "line": 10464,
+  "verdict": "OK"
+ },
+ {
+  "line": 10466,
+  "verdict": "OK"
+ },
+ {
+  "line": 10467,
+  "verdict": "OK"
+ }
+]

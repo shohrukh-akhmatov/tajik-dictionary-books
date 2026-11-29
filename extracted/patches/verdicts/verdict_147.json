@@ -1,0 +1,129 @@
+[
+ {
+  "line": 9253,
+  "verdict": "OK"
+ },
+ {
+  "line": 9256,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "спина; зад; тыл",
+  "en": "back; rear part; rear",
+  "reason": "saym: пушт 1. спина; 2. задняя, тыльная часть (no 'спинка'); mru: зад back, rear part, posterior; тыл rear. Row had 4 ru items vs 3 en and en 'bottom of something' for 'зад'."
+ },
+ {
+  "line": 9260,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "путник; прохожий",
+  "en": "wayfarer; passerby",
+  "reason": "saym: раванда 1. идущий, движущийся; 2. путник, прохожий; 3. дервиш; 4. быстроходный — no 'пассажир'; mru: путник traveller, way-farer; прохожий passer-by; men: wayfarer n путник, странник."
+ },
+ {
+  "line": 9261,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "светлый; ясный; яркий; освещенный; отчётливый; чёткий",
+  "en": "light; clear; bright; lighted; distinct; definite",
+  "reason": "saym: равшан 1. светлый, ясный; 2. чёткий, ясный; 3. чистый, прозрачный — adjectival body; mru: светлый light, bright; яркий bright. pos 'adv' contradicts the adjective ru/en glosses."
+ },
+ {
+  "line": 9263,
+  "verdict": "REVIEW",
+  "reason": "saym: равғанин 1. масляный, маслянистый; жирный; 2. замасленный, засаленный (no 'сальный'); mru: маслянистый oily, buttery; сальный greasy, tallow — en greasy/lardaceous/fatty do not align with ru маслянистый/жирный/сальный."
+ },
+ {
+  "line": 9271,
+  "verdict": "REVIEW",
+  "reason": "saym: рақам 1. цифра; 2. число, номер ('~ задан писать; чертить' only as example); ru adds написание/начертание; en is crossed (номер→'writing', начертание→'digit'); mru: написание way of writing."
+ },
+ {
+  "line": 9274,
+  "verdict": "REVIEW",
+  "reason": "mru: наливать pour out vs en 'to fill'; mru has no entry for выливать/отливать/разливать, so the 6:6 pair cannot be corrected from book evidence; saym: рехтан 1. лить, наливать; 2. литься, течь."
+ },
+ {
+  "line": 9277,
+  "verdict": "REVIEW",
+  "reason": "en 'to plough' (pos. 6) matches saym sense 4 'пахать', which ru ('отгонять' at 6) lacks; en items 2-6 shifted vs ru; mru: гнать drive; погонять drive; прогонять drive away; no mru for выгонять/изгонять/отгонять."
+ },
+ {
+  "line": 9283,
+  "verdict": "OK"
+ },
+ {
+  "line": 9295,
+  "verdict": "OK"
+ },
+ {
+  "line": 9306,
+  "verdict": "REVIEW",
+  "reason": "saym: сарпарасторӣ ухаживание (за больным) only; other senses rest on сарпараст 1. попечитель, опекун; en has 4 items (nursing; tending...) vs 3 ru, so parallel order is broken; mru: ухаживание nursing, tending."
+ },
+ {
+  "line": 9307,
+  "verdict": "REVIEW",
+  "reason": "saym: сарупо 1. см. сарулибос (= одежда; комплект одежды); 2. ист. почётный халат — no 'голова и ноги'; en has 4 items vs 3 ru and no mru/men evidence for 'outfit'/'set of clothes'."
+ },
+ {
+  "line": 9319,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "недоброжелательность; злонамеренность",
+  "en": "ill will; malevolence",
+  "reason": "saym: сиёҳдилӣ недоброжелательность, злонамеренность; мстительность — no 'огорчение/печаль/неприятность'; men: ill will n недоброжелательность, враждебность. Three ru senses unsupported by the book."
+ },
+ {
+  "line": 9322,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "соответствие; пригодность; согласие; гармония",
+  "en": "compliance; suitability; agreement; harmony",
+  "reason": "mru: соответствие accordance, conformity, compliance; пригодность fitness, suitableness; men: agreement n 1. согласие; mru: гармония harmony. en had 'harmony' on согласие and 'agreement' on гармония — crossed."
+ },
+ {
+  "line": 9326,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "тень; сень; покров; защита; покровительство",
+  "en": "shadow; canopy; cover; protection; patronage",
+  "reason": "saym: соя 1. тень; сень; покров; 2. мат. проекция; 3. пер. защита, покровительство — no soy sense; 'соя/soy' is Russian-homograph contamination; mru: сень canopy; покров cover; защита protection."
+ },
+ {
+  "line": 9329,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "столб; колонна; бревно; столбец; колонка (в газете); столп",
+  "en": "pole; column; log; column; column (in a newspaper); pillar",
+  "reason": "mru: столб pillar, post; колонна column, pillar; бревно log. en had 'column' on бревно and 'log' on столбец; saym: сутун 2. столбец, колонка (в газете, книге) — aligned to saym/mru order."
+ },
+ {
+  "line": 9331,
+  "verdict": "OK"
+ },
+ {
+  "line": 9337,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "порча; разрушение; уничтожение",
+  "en": "spoilage; destruction; annihilation",
+  "reason": "saym: табоҳӣ порча, разрушение, уничтожение — no 'гибель'; mru: порча damage, spoiling; разрушение destruction; уничтожение destruction. en had 5 items (death; demise) vs 4 ru."
+ },
+ {
+  "line": 9341,
+  "verdict": "OK"
+ },
+ {
+  "line": 9344,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "теснина; узкое ущелье; чрезмерные трудности",
+  "en": "gorge; narrow gorge; excessive difficulties",
+  "reason": "saym: ТАНГНО(Й) 1. теснина, узкое ущелье; 2. пер. чрезмерные трудности; тяжёлое, затруднительное положение — no 'могила/матка'; mru: теснина gorge, ravine (not 'notch')."
+ },
+ {
+  "line": 9346,
+  "verdict": "REVIEW",
+  "reason": "en item 6 'need' pairs with ru 'состояние' (mru: состояние condition, state; 'need' = нужда); saym: тангӣ 2. стеснённость, затруднительное положение; нужда, бедность; ru lacks нужда, so the 6:6 pair cannot be fixed."
+ }
+]

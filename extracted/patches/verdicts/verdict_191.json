@@ -1,0 +1,147 @@
+[
+ {
+  "line": 15369,
+  "verdict": "OK"
+ },
+ {
+  "line": 15373,
+  "verdict": "OK"
+ },
+ {
+  "line": 15375,
+  "verdict": "REVIEW",
+  "reason": "saym gives only 3 clusters: нерассудительный, легкомысленный, неразумный; невежливый, неучтивый; наглый, нахальный, циничный. ru adds непонятливый (mru: slow-witted, dull) and невоспитанный, while en 'blunt'/'boorish' have no mru/men counterpart and the book-attested наглый/циничный sense has no en; no fully attested ru/en pair can be built."
+ },
+ {
+  "line": 15376,
+  "verdict": "OK"
+ },
+ {
+  "line": 15383,
+  "verdict": "OK"
+ },
+ {
+  "line": 15405,
+  "verdict": "OK"
+ },
+ {
+  "line": 15409,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "обладающий вкусом, со вкусом (о человеке); обладающий умом и интуицией; способный; пригодный к чему-л.",
+  "en": "tasteful (about a person); having wit and intuition; capable; suitable",
+  "reason": "ru item 'интуицией' is a broken semicolon split of 'обладающий умом; интуицией'; saym: 1. наделённый вкусом, человек с тонким вкусом; одами ~ человек со вкусом; 2. обладающий умом и интуицией; 3. способный, пригодный к чему-л. 'подобранный' (mru: подобранный neat, tidy) has no saym sense, so пригодный/suitable restores parallelism."
+ },
+ {
+  "line": 15411,
+  "verdict": "OK"
+ },
+ {
+  "line": 15422,
+  "verdict": "OK"
+ },
+ {
+  "line": 15425,
+  "verdict": "OK"
+ },
+ {
+  "line": 15426,
+  "verdict": "OK"
+ },
+ {
+  "line": 15428,
+  "verdict": "OK"
+ },
+ {
+  "line": 15446,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "вводить; ввозить; импортировать",
+  "en": "to introduce; to bring in; to import",
+  "reason": "pos n is wrong for a verb phrase, and saym: ~ кардан вводить; ввозить; импортировать (cp. ~ шудан входить; въезжать). The current ru 'посвящение; инициация' is a different headword taken from mru посвящение dedication; initiation; en items render the saym glosses."
+ },
+ {
+  "line": 15447,
+  "verdict": "REVIEW",
+  "reason": "saym: ~ шудан (гардидан) = входить; въезжать; прибывать; импортироваться, but ru 'проникать; внедряться' + en 'to infiltrate' (men: infiltrate = проникать) render another sense; mru: внедряться = be found; associate (with); no mru/men English for входить to rebuild a book-matched en list."
+ },
+ {
+  "line": 15462,
+  "verdict": "REVIEW",
+  "reason": "saym sense 1 = приятный, нежный, ласкающий слух; sense 2 is only a cross-reference 'см. гармрафтор' whose body is absent, so ru 'быстроходный' / en 'swift-footed' cannot be checked (mru: быстроходный high-speed, fast); 'swift-footed' has no English evidence."
+ },
+ {
+  "line": 15474,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. плен, пленение; поимка; 2. занятость, загруженность; 3. трудность — ru adds увлечение; страсть (not in saym) and omits senses 2-3; en has 4 items for 5 ru, and 'arrest' is not in mru плен (captivity); no mru/men evidence for занятость/трудность to build a corrected pair."
+ },
+ {
+  "line": 15484,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "соловьиная трель; громкий крик; клич; звон",
+  "en": "nightingale trill; loud cry; call; ringing",
+  "reason": "ru listed one sense twice ('пение соловья; соловьиная трель' = saym ~и булбул трель соловья), giving 5 ru items against 3 en and leaving 'клич' untranslated; saym: 1. громкий крик, плач; ... звон (колокола); mru: клич call; звон ringing; men: nightingale n соловей."
+ },
+ {
+  "line": 15487,
+  "verdict": "OK"
+ },
+ {
+  "line": 15492,
+  "verdict": "OK"
+ },
+ {
+  "line": 15515,
+  "verdict": "OK"
+ },
+ {
+  "line": 15519,
+  "verdict": "OK"
+ },
+ {
+  "line": 15534,
+  "verdict": "OK"
+ },
+ {
+  "line": 15535,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. опечаленность, огорчённость; подавленность; страдание; 2. разочарование, разочарованность — ru adds грусть, печаль, меланхолия, разбитое сердце, горе; en has 5 items for 6 ru and 'heartbreak' (for разбитое сердце) has no mru/men evidence, so no attested parallel pair can be produced."
+ },
+ {
+  "line": 15542,
+  "verdict": "OK"
+ },
+ {
+  "line": 15545,
+  "verdict": "OK"
+ },
+ {
+  "line": 15555,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "пошлый; банальный",
+  "en": "banal",
+  "reason": "men: cheesy a 1. сырный; 2. разг. дрянной; никуда не годный — 'cheesy' does not render пошлый/банальный; saym: избитый, трафаретный; mru: пошлый banal; банальный banal, commonplace, hackneyed; (избитый) trite."
+ },
+ {
+  "line": 15559,
+  "verdict": "OK"
+ },
+ {
+  "line": 15560,
+  "verdict": "OK"
+ },
+ {
+  "line": 15565,
+  "verdict": "OK"
+ },
+ {
+  "line": 15576,
+  "verdict": "OK"
+ },
+ {
+  "line": 15583,
+  "verdict": "OK"
+ }
+]

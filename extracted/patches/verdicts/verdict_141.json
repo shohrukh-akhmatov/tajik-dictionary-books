@@ -1,0 +1,132 @@
+[
+ {
+  "line": 8788,
+  "verdict": "OK"
+ },
+ {
+  "line": 8799,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "господство; власть; властвование; правление",
+  "en": "domination; power; ruling; government",
+  "reason": "mru: господство supremacy; domination; mru: правление 1 government 2 management; saym: см. ҳукмронӣ. ru has 4 items but en only 3, leaving правление with no gloss; added the mru-attested 'government'."
+ },
+ {
+  "line": 8801,
+  "verdict": "OK"
+ },
+ {
+  "line": 8802,
+  "verdict": "REVIEW",
+  "reason": "pos_mismatch: saym body is adverbial only (мастерски, искусно; умело) yet pos=n and ru/en mix adverbs with adjectives (искусный, даровитый, талантливый); mru attests only искусно→skilfully, so there is no book English for мастерски/умело to write a corrected pair."
+ },
+ {
+  "line": 8803,
+  "verdict": "REVIEW",
+  "reason": "saym gives ҳур I = гурия, райская дева and II = кн. солнце; пер. счастье; nothing in the body supports свободный/независимый, and en 'free' is unattested (mru/men only give независимый→independent)."
+ },
+ {
+  "line": 8811,
+  "verdict": "OK"
+ },
+ {
+  "line": 8812,
+  "verdict": "OK"
+ },
+ {
+  "line": 8819,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "собирание; сбор; уборка; концентрация; накапливание",
+  "en": "picking; gathering; harvesting; concentration; accumulation",
+  "reason": "mru: уборка 1 с.х. harvesting; mru: собирание collection, collecting; men: concentration n 1. концентрация. en order was shifted ('collecting' sat on уборка, 'harvesting' on концентрация); скапливание/накапливание have no separate English and are merged."
+ },
+ {
+  "line": 8828,
+  "verdict": "REVIEW",
+  "reason": "saym: серьёзность; важность, значительность; старательность; энергичность; активность; настойчивость — ru's напряжённость/острота/сосредоточенность are absent; mru: острота (остроумное выражение) joke, witticism contradicts en 'acuteness'; no book English for важность/настойчивость."
+ },
+ {
+  "line": 8831,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "родовой; видовой; половой",
+  "en": "generic; species; sexual",
+  "reason": "saym: 1. родовой, видовой; 2. половой; mru: половой 1 floor 2 sexual; kak: sexual. Book body has no натуральный/присущий натуре/природный/физический, and the ru item 'присущий натуре; природе' was split by an inner semicolon, so senses 3-6 paired wrongly (природе→sexual)."
+ },
+ {
+  "line": 8833,
+  "verdict": "REVIEW",
+  "reason": "saym: [I] астр. небесное тело; ~и мунир светило; ~ҳои осмонӣ небесные тела; [II] разг. изъян, недостаток. ru масса/плоть are unsupported by the body and there is no mru/men gloss for небесное тело, so no book-quoted pair can be written."
+ },
+ {
+  "line": 8839,
+  "verdict": "OK"
+ },
+ {
+  "line": 8846,
+  "verdict": "OK"
+ },
+ {
+  "line": 8850,
+  "verdict": "REVIEW",
+  "reason": "en has 5 items against 6 ru and the pairing is wrong (искренний→intimate, задушевный→close, близкий→deadly); 'deadly (about an enemy)' belongs to saym II (душмани ~ смертельный) yet has no ru item; mru lacks задушевный/близкий/интимный for a full corrected pair."
+ },
+ {
+  "line": 8858,
+  "verdict": "OK"
+ },
+ {
+  "line": 8861,
+  "verdict": "OK"
+ },
+ {
+  "line": 8863,
+  "verdict": "OK"
+ },
+ {
+  "line": 8866,
+  "verdict": "OK"
+ },
+ {
+  "line": 8868,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "долг; обязанность; обязательство",
+  "en": "debt; duty; obligation",
+  "reason": "mru: долг duty (обязанность); debt; mru: обязанность make it one's duty; mru: обязательство obligation. Row put 'debt' on обязанность and left 'commitment' with no ru item (3 ru vs 4 en)."
+ },
+ {
+  "line": 8871,
+  "verdict": "OK"
+ },
+ {
+  "line": 8872,
+  "verdict": "REVIEW",
+  "reason": "ru (могущество; величие; украшение; слава; честь) and en (gloom; darkness; deceit; might; grandeur; decoration) follow different sense sets: saym = 1. величие, могущество; слава, честь; 2. мрак, обман, коварство. 'украшение/decoration' is unattested and mru/men give no glory/honour/guile, so no complete book-quoted pair."
+ },
+ {
+  "line": 8873,
+  "verdict": "OK"
+ },
+ {
+  "line": 8874,
+  "verdict": "OK"
+ },
+ {
+  "line": 8881,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "временный; непостоянный; непрочный; отданный на хранение; взятый во временное пользование",
+  "en": "temporary; unstable; not strong; deposited; borrowed temporarily",
+  "reason": "men: temporary a временный; mru: непрочный unstable, not strong; saym: 1. отданный или взятый на хранение; 2. отданный или взятый во временное пользование; 3. пер. шаткий, неустойчивый. Fixed the typo непостойнный and the 3 ru / 5 en imbalance."
+ },
+ {
+  "line": 8884,
+  "verdict": "OK"
+ },
+ {
+  "line": 8889,
+  "verdict": "OK"
+ }
+]

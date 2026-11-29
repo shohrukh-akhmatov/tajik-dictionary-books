@@ -1,0 +1,129 @@
+[
+ {
+  "line": 14307,
+  "verdict": "OK"
+ },
+ {
+  "line": 14310,
+  "verdict": "REVIEW",
+  "reason": "saym body is 'распутица; слякоть' only; 'период дождей'/'rainy season' unsupported (mru: распутица 'season of bad roads'); cannot prove the first sense"
+ },
+ {
+  "line": 14312,
+  "verdict": "OK"
+ },
+ {
+  "line": 14313,
+  "verdict": "OK"
+ },
+ {
+  "line": 14314,
+  "verdict": "OK"
+ },
+ {
+  "line": 14315,
+  "verdict": "OK"
+ },
+ {
+  "line": 14316,
+  "verdict": "OK"
+ },
+ {
+  "line": 14319,
+  "verdict": "OK"
+ },
+ {
+  "line": 14321,
+  "verdict": "OK"
+ },
+ {
+  "line": 14330,
+  "verdict": "OK"
+ },
+ {
+  "line": 14340,
+  "verdict": "OK"
+ },
+ {
+  "line": 14345,
+  "verdict": "OK"
+ },
+ {
+  "line": 14349,
+  "verdict": "OK"
+ },
+ {
+  "line": 14351,
+  "verdict": "OK"
+ },
+ {
+  "line": 14352,
+  "verdict": "OK"
+ },
+ {
+  "line": 14360,
+  "verdict": "OK"
+ },
+ {
+  "line": 14376,
+  "verdict": "REVIEW",
+  "reason": "saym/osi body: 'поражение; разгром'; ru 'падение' (en 'fall') unsupported and book sense 'разгром' missing; no mru entry for разгром to rebuild en"
+ },
+ {
+  "line": 14378,
+  "verdict": "OK"
+ },
+ {
+  "line": 14380,
+  "verdict": "OK"
+ },
+ {
+  "line": 14381,
+  "verdict": "OK"
+ },
+ {
+  "line": 14392,
+  "verdict": "OK"
+ },
+ {
+  "line": 14396,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "мираб",
+  "en": "irrigation supervisor",
+  "reason": "saym: 'мираб (лицо, наблюдающее за распределением воды в оросительной системе)' — 'лицо' is only a fragment of the explanation, not a second sense"
+ },
+ {
+  "line": 14397,
+  "verdict": "OK"
+ },
+ {
+  "line": 14403,
+  "verdict": "REVIEW",
+  "reason": "saym: '1. присваивающий чужое добро, имущество; 2. жулик, мошенник'; ru 'захватывающий' and 'имущество' are fragments of that one gloss, en 'capturing' has no mru/men support (mru: захватывающий 'keen, gripping'); no book evidence for a corrected en"
+ },
+ {
+  "line": 14410,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "согласовать; согласовывать; приспособить",
+  "en": "to co-ordinate; to make agree; to adapt",
+  "reason": "mru: приспособление '(устройство) device; gadget' is a noun, not a verb sense (ru verb referenced is приспособить); saym body is the мувофиқ adj/adv, so 'приспособление'/'to appliance' cannot stand in a v row"
+ },
+ {
+  "line": 14412,
+  "verdict": "OK"
+ },
+ {
+  "line": 14415,
+  "verdict": "OK"
+ },
+ {
+  "line": 14418,
+  "verdict": "OK"
+ },
+ {
+  "line": 14425,
+  "verdict": "OK"
+ }
+]

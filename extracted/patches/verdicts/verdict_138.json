@@ -1,0 +1,144 @@
+[
+ {
+  "line": 8376,
+  "verdict": "REVIEW",
+  "reason": "evidence_missing: saym body is only '(мн. от хидмат) службы; услуги; сервис' (singular хидмат not shown); ru adds должность/деятельность/одолжение/заслуга, en has 5 items for 6 ru so 'заслуга' is unpaired — cannot restore 1:1 from the book."
+ },
+ {
+  "line": 8378,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "листопад",
+  "en": "leaf fall",
+  "reason": "saym: 'листопад; период листопада' and osi the same — no 'осень'; mru: 'листопад fall'. ru had 2 items vs 3 en ('fall; autumn' both served the unsupported 'осень'), so the book-unsupported sense is removed."
+ },
+ {
+  "line": 8389,
+  "verdict": "REVIEW",
+  "reason": "saym: '1. колоть, прокалывать, пронзать; 2. ранить; 3. царапать; скрести, скоблить' — ru adds 'вонзать; жалить' (mru: вонзать thrust, plunge; пронзать pierce, transfix) and en[3] 'to stick' fits neither; saym's 'царапать' is missing, so the 6:6 mapping cannot be verified."
+ },
+ {
+  "line": 8393,
+  "verdict": "OK"
+ },
+ {
+  "line": 8404,
+  "verdict": "OK"
+ },
+ {
+  "line": 8406,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "совок; лопатка для мусора; черпак",
+  "en": "scoop; dustpan; bucket",
+  "reason": "mru: 'совок scoop; dustpan'; men: 'dustpan n совок для мусора'; mru: 'черпак scoop; (землечерпалки, экскаватора) bucket'; saym: '~и экскаватор тех. ковш экскаватора'. en 'bagger' has no book support and en had 4 items for 3 ru."
+ },
+ {
+  "line": 8421,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "заключительный; финальный",
+  "en": "final; concluding",
+  "reason": "saym: 'заключительный, финальный; сухани ~ заключительное слово' — no 'результативный'; mru shows результативный only as the Russian trigger 'effective, efficacious', so the third pair had no Farhangi support; men: 'final a 1. конечный, заключительный'."
+ },
+ {
+  "line": 8427,
+  "verdict": "OK"
+ },
+ {
+  "line": 8433,
+  "verdict": "REVIEW",
+  "reason": "saym: '1. проливающий кровь; кровожадный; 2. кровопролитный; кровавый' — no 'закоренелый убийца'; en 'inveterate murderer' is unattested (men: inveterate = закоснелый, застарелый, an adjective) and en 4 items vs ru 5, so items 1-2 misalign; no book-supported English for 'проливающий кровь' to re-pair."
+ },
+ {
+  "line": 8434,
+  "verdict": "REVIEW",
+  "reason": "saym: 'кровожадность, жестокость; свирепость' (osi identical) — no 'лютость'/'хищность'; mru: кровожадность blood-thirstiness, свирепость fierceness/ferocity; en[4] 'fierce' is an adjective in a noun row and 'rapacity' is unattested — cannot prove the two extra senses belong to this headword."
+ },
+ {
+  "line": 8435,
+  "verdict": "OK"
+ },
+ {
+  "line": 8438,
+  "verdict": "OK"
+ },
+ {
+  "line": 8440,
+  "verdict": "OK"
+ },
+ {
+  "line": 8441,
+  "verdict": "REVIEW",
+  "reason": "saym gives only 2 senses ('1. кричать, поднимать шум и крики; 2. волноваться'); ru adds 'загораться гневом' + 'вопить' (mru вопить howl, yell) plus the aspect twin 'взволноваться' -> 6 ru vs 5 en; 'to kindle with anger' traces to men kindle (загореться, вспыхнуть), not to a Tajik sense."
+ },
+ {
+  "line": 8443,
+  "verdict": "OK"
+ },
+ {
+  "line": 8444,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "счастливая, благополучная жизнь; благополучие; приятное времяпрепровождение",
+  "en": "happy, prosperous life; well-being; pleasant pastime",
+  "reason": "ru was comma-split into 'счастливая' + 'благополучная жизнь' (en 'happy' + 'prosperous life'), i.e. one gloss 'счастливая, благополучная жизнь'; saym: 'приятное времяпрепровождение'; mru/men: благополучие well-being. Merged the split item, no sense changed."
+ },
+ {
+  "line": 8447,
+  "verdict": "OK"
+ },
+ {
+  "line": 8448,
+  "verdict": "OK"
+ },
+ {
+  "line": 8456,
+  "verdict": "OK"
+ },
+ {
+  "line": 8457,
+  "verdict": "OK"
+ },
+ {
+  "line": 8458,
+  "verdict": "OK"
+ },
+ {
+  "line": 8460,
+  "verdict": "OK"
+ },
+ {
+  "line": 8473,
+  "verdict": "OK"
+ },
+ {
+  "line": 8475,
+  "verdict": "OK"
+ },
+ {
+  "line": 8477,
+  "verdict": "REVIEW",
+  "reason": "pos/parallel doubt: saym is noun-only ('рукодельница, мастерица в вышивании и шитье') yet ru/en carry three adjectival senses ('быстрый; проворный; ловкий' / quick; agile; adroit); mru: рукодельница needlewoman; men: needlewoman швея, рукодельница — homograph vs adj entry cannot be decided from the chunk."
+ },
+ {
+  "line": 8489,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "слуга; служитель; подмастерье",
+  "en": "servant; attendant; apprentice",
+  "reason": "saym: '1. ист. слуга, служитель; 2. эпист. ваш покорный слуга'; mru: 'слуга (man)servant', 'подмастерье apprentice'. en had 4 items for 3 ru: 'journeyman' (men: journeyman 2. поденщик; 3. наемник) has no ru counterpart."
+ },
+ {
+  "line": 8492,
+  "verdict": "OK"
+ },
+ {
+  "line": 8499,
+  "verdict": "PATCH",
+  "pos": "conj",
+  "ru": "когда; как; как только; так как; потому что; подобно; как будто",
+  "en": "when; as; as soon as; since; because; like; as if",
+  "reason": "saym: '1. союз когда, как, как только; 2. союз так как, по той причине, то, потому что; 3. подобно, как, как будто'. ru kept only the causal senses while en carried 6 of the saym senses (ru 3 vs en 6); ru restored in saym order (mru: поскольку '...since', потому что 'because')."
+ }
+]

@@ -1,0 +1,155 @@
+[
+ {
+  "line": 16617,
+  "verdict": "REVIEW",
+  "reason": "sense counts differ (ru 6 / en 4): saym «1. установленность; прочность, твёрдость; устойчивость; 2. нерушимость» leaves установленность and твёрдость without English, and mru has no entries for установленность, устойчивость or нерушимость, so no fully evidenced pair can be produced."
+ },
+ {
+  "line": 16619,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "связь; зависимость",
+  "en": "connection; dependence",
+  "reason": "saym [II] «1. связь, отношение; 2. зависимость»: ru «обусловленность» has no book sense and en «linkage» is not a Muller gloss — mru: зависимость dependence, обусловленность conditionality; men: connection «1. связь»."
+ },
+ {
+  "line": 16623,
+  "verdict": "OK"
+ },
+ {
+  "line": 16628,
+  "verdict": "REVIEW",
+  "reason": "sense 2 has no book support: saym «1. небрежность, неаккуратность, неряшливость; 2. злоумышленность» has no «дурной поступок», and the mru lookup for «дурной поступок» returned an unrelated «репутация» article, so en «misconduct» cannot be checked or corrected."
+ },
+ {
+  "line": 16636,
+  "verdict": "OK"
+ },
+ {
+  "line": 16638,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "уверенность; доверие; залог; заклад",
+  "en": "confidence; trust; security; pledge",
+  "reason": "mru: залог «pledge; security (денежный)», заклад «pawning; pledge; bet» — en «mortgage» is not a Muller sense of заклад and the last two pairs are crossed; saym lists only «уверенность; доверие; убеждённость»."
+ },
+ {
+  "line": 16642,
+  "verdict": "OK"
+ },
+ {
+  "line": 16646,
+  "verdict": "OK"
+ },
+ {
+  "line": 16647,
+  "verdict": "OK"
+ },
+ {
+  "line": 16649,
+  "verdict": "OK"
+ },
+ {
+  "line": 16650,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "установление; упрочение; стабилизация; утверждение",
+  "en": "establishment; consolidation; stabilization; confirmation",
+  "reason": "ru has 4 senses but en only 3, leaving «утверждение» untranslated; mru: утверждение «1. affirmation; statement 2. юр. ratification; confirmation», установление establishment, упрочение «strengthening, consolidation», стабилизация stabilization."
+ },
+ {
+  "line": 16655,
+  "verdict": "REVIEW",
+  "reason": "saym «1. лгун, лжец; 2. лживый» supports only лгун/лжец; ru «обманщик» is beyond the body (mru: «fraud, impostor») and en «deceiver» appears in no book field (men: liar «лгун»); ru 3 vs en 2, unrepairable from evidence."
+ },
+ {
+  "line": 16660,
+  "verdict": "OK"
+ },
+ {
+  "line": 16664,
+  "verdict": "OK"
+ },
+ {
+  "line": 16665,
+  "verdict": "OK"
+ },
+ {
+  "line": 16669,
+  "verdict": "OK"
+ },
+ {
+  "line": 16671,
+  "verdict": "REVIEW",
+  "reason": "pairs are crossed: men resourceful «находчивый, изобретательный» matches ru 1, but en 2 «prudent» (men: «благоразумный, предусмотрительный») does not match ru 2 «распорядительный»; mru дальновидный far-seeing and mru руководитель leader have no en counterpart («administrator» unattested); adj headword carries the noun gloss руководитель."
+ },
+ {
+  "line": 16673,
+  "verdict": "OK"
+ },
+ {
+  "line": 16675,
+  "verdict": "OK"
+ },
+ {
+  "line": 16677,
+  "verdict": "OK"
+ },
+ {
+  "line": 16678,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "наблюдатель; зритель",
+  "en": "observer; spectator",
+  "reason": "mru: наблюдатель «observer, spectator», зритель «spectator; onlooker» — en «viewer» is not a Muller gloss for зритель, so item 2 must be «spectator»."
+ },
+ {
+  "line": 16679,
+  "verdict": "OK"
+ },
+ {
+  "line": 16686,
+  "verdict": "OK"
+ },
+ {
+  "line": 16689,
+  "verdict": "OK"
+ },
+ {
+  "line": 16690,
+  "verdict": "OK"
+ },
+ {
+  "line": 16692,
+  "verdict": "OK"
+ },
+ {
+  "line": 16694,
+  "verdict": "OK"
+ },
+ {
+  "line": 16696,
+  "verdict": "REVIEW",
+  "reason": "ru item 2 «которыми перебивают вату» is a relative-clause fragment, not a gloss, and item 3 «шерсть» is not a sense of the headword: saym gives one gloss «прут (для теребления ваты или шерсти)»; mru шерсть wool only attests the Russian word, so the 3/3 pairing cannot be repaired from book evidence."
+ },
+ {
+  "line": 16701,
+  "verdict": "OK"
+ },
+ {
+  "line": 16710,
+  "verdict": "OK"
+ },
+ {
+  "line": 16717,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "уважительный; достойный; заслуживающий прощения; принимающий извинения; прощающий",
+  "en": "valid; worthy of forgiveness; accepting apologies; forgiving",
+  "reason": "pos adj but en item 4 «forgive» is the bare verb for the participle ru 5 «прощающий» (men: forgive v «1. прощать»); saym «извинительный, простительный»; mru уважительный «valid; respectful», достойный «worthy, deserving»."
+ },
+ {
+  "line": 16719,
+  "verdict": "OK"
+ }
+]

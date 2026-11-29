@@ -1,0 +1,146 @@
+[
+ {
+  "line": 16728,
+  "verdict": "OK"
+ },
+ {
+  "line": 16731,
+  "verdict": "REVIEW",
+  "reason": "saym is only a cross-reference ('см. чандвақта'); ru 4 items vs en 5, and en 'for what time; for how long' are interrogative (another headword, чанд вақт) with no ru counterpart; mru: срок — term, date; period. Cannot build a fully book-quoted parallel pair."
+ },
+ {
+  "line": 16732,
+  "verdict": "OK"
+ },
+ {
+  "line": 16733,
+  "verdict": "OK"
+ },
+ {
+  "line": 16739,
+  "verdict": "OK"
+ },
+ {
+  "line": 16749,
+  "verdict": "OK"
+ },
+ {
+  "line": 16751,
+  "verdict": "OK"
+ },
+ {
+  "line": 16754,
+  "verdict": "OK"
+ },
+ {
+  "line": 16761,
+  "verdict": "REVIEW",
+  "reason": "en 'flourishing; prosperity' renders only ru 'расцвет' (mru: расцвет — bloom, heyday); ru 'подъём' and 'размах' (mru: размах — range, scope) have no en item, and 'разгул (напр. реакции)' (mru: разгул — revelry; violence, raging) only in en 2 items — no mru for подъём, so no fully attested pair."
+ },
+ {
+  "line": 16766,
+  "verdict": "OK"
+ },
+ {
+  "line": 16769,
+  "verdict": "REVIEW",
+  "reason": "en misaligned: mru: дерзкий — insolent; daring, so en item 3 should render дерзкий, but 'harmful' (men: вредный, пагубный) aligns with ru item 4 'причиняющий вред'; en 'wayward; capricious' both render one ru item 'своенравный' and mru has no entry for it — cannot decide which side to cut."
+ },
+ {
+  "line": 16771,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "недальновидный; непредусмотрительный; слепой",
+  "en": "short-sighted; imprudent; blind",
+  "reason": "pos 'n' but every gloss is an adjective (men: imprudent — неблагоразумный, опрометчивый; mru: недальновидный — short-sighted; слепой — прил. blind), so the tag must be adj; ru/en unchanged."
+ },
+ {
+  "line": 16772,
+  "verdict": "OK"
+ },
+ {
+  "line": 16775,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "преувеличение; хвастовство; ложь",
+  "en": "exaggeration; boasting; lie",
+  "reason": "mru: ложь — lie (no 'brag' anywhere); mru: преувеличение — exaggeration; хвастовство — boasting. Item 3 of en must render ru item 3 'ложь', so 'brag' is a wrong pairing (saym: 2. ложь; преувеличение)."
+ },
+ {
+  "line": 16777,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "слух; молва; толки; предупреждение; предостережение",
+  "en": "hearsay; rumour; gossip; warning; caution",
+  "reason": "ru has 5 senses but en only 4: mru: молва — rumour; толки — gossip; men: hearsay — слух, молва. 'толки' therefore needs its own en item 'gossip' between rumour and warning (saym: 1. напоминание; 2. предупреждение; предостережение)."
+ },
+ {
+  "line": 16780,
+  "verdict": "OK"
+ },
+ {
+  "line": 16781,
+  "verdict": "OK"
+ },
+ {
+  "line": 16782,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "зажиточность; довольство",
+  "en": "prosperity; contentment",
+  "reason": "mru: зажиточность — prosperity; easy/comfortable circumstances; mru: довольство — contentment. So en item 1 'wealth' mis-renders зажиточность and item 2 'prosperity' mis-renders довольство (men: wealth — богатство, prosperity — процветание)."
+ },
+ {
+  "line": 16788,
+  "verdict": "OK"
+ },
+ {
+  "line": 16803,
+  "verdict": "OK"
+ },
+ {
+  "line": 16807,
+  "verdict": "OK"
+ },
+ {
+  "line": 16808,
+  "verdict": "REVIEW",
+  "reason": "saym: сожалеющий; испытывающий сожаление (only adjective senses), but ru adds noun 'жалость' (mru: жалость — pity) which is not adj and has no en item; 3 ru items vs 1 en 'regretful'. Ambiguous which side is wrong, so no book-quoted patch."
+ },
+ {
+  "line": 16810,
+  "verdict": "OK"
+ },
+ {
+  "line": 16814,
+  "verdict": "OK"
+ },
+ {
+  "line": 16815,
+  "verdict": "OK"
+ },
+ {
+  "line": 16817,
+  "verdict": "OK"
+ },
+ {
+  "line": 16822,
+  "verdict": "OK"
+ },
+ {
+  "line": 16823,
+  "verdict": "OK"
+ },
+ {
+  "line": 16825,
+  "verdict": "OK"
+ },
+ {
+  "line": 16826,
+  "verdict": "OK"
+ },
+ {
+  "line": 16829,
+  "verdict": "OK"
+ }
+]

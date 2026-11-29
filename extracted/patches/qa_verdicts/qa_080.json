@@ -1,0 +1,86 @@
+[
+ {
+  "line": 14539,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14540,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14548,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14551,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14554,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14556,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14629,
+  "qa_status": "AMENDED",
+  "code": "sense_order_broken",
+  "ru": "плодовитый; плодотворный",
+  "en": "fruitful; fruitful",
+  "reason": "The ru fix is right (saym/osimi: 1. дающий много плодов; плодовитый; 2. плодотворный; ru 'благодарный' has no body support), but the patch leaves 2 ru items against 1 en item, so ru#2 'плодотворный' is unpaired. Both items are rendered 'fruitful' by the pack's own bodies (mru плодотворный fruitful; men fruitful 'a 1. плодовитый; плодородный; 2. перен. плодотворный'), and no body gives any other English rendering for плодовитый, so the attested second item is repeated to restore 2:2 parallel."
+ },
+ {
+  "line": 14668,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14676,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14688,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14706,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14715,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14768,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14813,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14816,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14820,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14859,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14915,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14916,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 14937,
+  "qa_status": "APPROVED"
+ }
+]

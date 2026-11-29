@@ -1,0 +1,142 @@
+[
+ {
+  "line": 14548,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "наставничество; воспитание; обучение",
+  "en": "mentoring; education; instruction",
+  "reason": "3 ru vs 2 en: ru#3 'обучение' (saym sense 2 'преподавание, обучение') had no English. mru: наставничество 'tutorship', воспитание 'education; upbringing', обучение 'instruction'; men: instruction n 1. обучение. 'instruction' restored after 'education' so the pairs run 1:1."
+ },
+ {
+  "line": 14551,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "щека; лицо; лик; облик",
+  "en": "cheek; face; countenance; appearance",
+  "reason": "4 ru vs 3 en, pairs shifted: mru: щека cheek; лик 'countenance; image'; облик appearance; men: face n 1. лицо, лик. 'appearance' renders ru#4 'облик' (mru облик appearance), so ru#3 'лик' had no English; 'countenance' inserted to restore 1:1."
+ },
+ {
+  "line": 14554,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "отданный или взятый напрокат; отданный или взятый взаймы; искусственный; временный; преходящий",
+  "en": "hired out or hired; lent or borrowed; artificial; temporary; transient",
+  "reason": "5 ru vs 4 en: ru#5 'преходящий' (saym sense 4 'уст. временный, происходящий') had no English. mru: преходящий transient; men: transient a 1. преходящий, мимолетный; временный. 'transient' added after 'temporary' (mru временный temporary) to restore 1:1."
+ },
+ {
+  "line": 14555,
+  "verdict": "REVIEW",
+  "reason": "no provable pair: ru 2 ('притихнуть; притихать') vs en 4; mru only attests 'притихать grow quiet'; the idioms 'to sing small'/'to pipe down' and the ungrammatical 'to grow quiet down' have no mru body and men has no entry for them; phr gives only 'ором ~ успокоиться', so the correct English set cannot be decided from the books."
+ },
+ {
+  "line": 14556,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "убранство; украшение; наряд; талант; одарённость",
+  "en": "decoration; ornament; apparel; talent; endowments",
+  "reason": "5 ru vs 4 en and shifted from ru#2: mru: убранство 'adornment; furnishings', украшение ornament, наряд 'dress, attire', одаренность 'endowments, gifts'; men: decoration n 1. украшение; убранство. en had no gloss for ru#2 'украшение', so 'apparel' (наряд) stood one place early; 'ornament' inserted."
+ },
+ {
+  "line": 14565,
+  "verdict": "OK",
+  "reason": "saym: см. охирин 1 = 'последний, конечный'; mru: последний last; конечный final; men: last a 1. последний; final a 1. конечный, заключительный — 2 ru = 2 en in order."
+ },
+ {
+  "line": 14568,
+  "verdict": "OK",
+  "reason": "saym: '~ додан мирить, примирять'; mru: мирить reconcile; помирить reconcile; men: reconcile v 1. примирять — the three ru items are aspect/synonym equivalents of one English verb, so en 'to reconcile' (all senses 'to '-marked) is faithful."
+ },
+ {
+  "line": 14569,
+  "verdict": "OK",
+  "reason": "saym: 1. волноваться, смущаться, тревожиться, беспокоиться; 2. разгневаться; 3. пер. влюбляться; mru: волноваться 'be excited; be upset, worry', беспокоиться 'worry, be anxious; bother', тревожиться 'be alarmed, be worried'; 6 ru = 6 en in order, every en sense 'to '-prefixed."
+ },
+ {
+  "line": 14573,
+  "verdict": "REVIEW",
+  "reason": "ru 5 vs en 4 and evidence missing for the extra senses: saym body is only 'понимание, постижение, уразумение', so 'догадливость' (ru#4) and 'конъектура' (ru#5) are unbooked, and muller has no entry for 'уразумение' or 'конъектура', so 'conjecture' and the missing English of ru#3 cannot be confirmed or rebuilt."
+ },
+ {
+  "line": 14585,
+  "verdict": "REVIEW",
+  "reason": "ru 1 ('ухаживать') vs en 4; saym gives the core senses '1. воспитывать, растить; выкармливать; 2. выращивать; 3. защищать; охранять, оберегать', none of which is in ru, while mru only attests 'ухаживать nurse, look after' and 'воспитывать bring up'. Several realignments are possible; none is book-decidable."
+ },
+ {
+  "line": 14591,
+  "verdict": "REVIEW",
+  "reason": "ru 5 vs en 4 and en shifted: mru сражение battle, yet en#2 'skirmish' = mru стычка, en#3 'riot' = men бунт, en#4 'offence' ~ обида; saym body is '1. битва, сражение; 2. ссора; раздор; 3. пер. насилие; угнетение, притеснение' (no бунт/обида/стычка) and muller has no entry for 'ссора'/'обида', so no fully attested realignment can be built."
+ },
+ {
+  "line": 14599,
+  "verdict": "OK",
+  "reason": "saym: 'ширь, простор'; mru: широта '1 breadth', простор 'space, room', обширность 'extensiveness; magnitude' — 3 ru = 3 en in order."
+ },
+ {
+  "line": 14609,
+  "verdict": "REVIEW",
+  "reason": "pos 'n' contradicts saym, whose body is adverbial only: '1. раньше; заранее; вперёд; 2.впереди; ~ рафтан идти вперёд'. The noun pair ru#1 'перед'/en#1 'front' rests on mru перед2 '(передняя часть) front, fore part', which no Tajik book gives for this headword, and 'раньше; заранее' have no English; pos cannot be settled from the evidence."
+ },
+ {
+  "line": 14614,
+  "verdict": "OK",
+  "reason": "saym: см. пиронсолагӣ = 'старость, преклонный возраст, престарелость' — exactly the three ru items; mru: старость 'old age', преклонный возраст 'old age'; men: senility n старость; дряхлость; 3 ru = 3 en in order."
+ },
+ {
+  "line": 14623,
+  "verdict": "OK",
+  "reason": "saym: 'много видевший; умудрённый, опытный'; mru: бывалый experienced, опытный experienced; men: experienced a опытный, знающий — 3 ru = 3 en in order."
+ },
+ {
+  "line": 14624,
+  "verdict": "OK",
+  "reason": "saym: 'способный, талантливый'; mru: талантливый 'talented, gifted', даровитый gifted; men: talented a талантливый, одаренный — 3 ru = 3 en in order."
+ },
+ {
+  "line": 14625,
+  "verdict": "OK",
+  "reason": "saym: '1. содержательный (асари ~, маърӯзаи ~); 2. содержательно'; mru: содержательный 'solid, rich', выразительный expressive; men: expressive a выразительный — 3 ru = 3 en in order."
+ },
+ {
+  "line": 14628,
+  "verdict": "OK",
+  "reason": "saym: 'терпеливость, долготерпение'; mru: терпение patience, выносливость endurance, выдержка1 (самообладание) 'self control, firmness', самообладание 'self-control' — ru#3 and ru#4 are one Muller sense, so 4 ru vs 3 en is a faithful collapse, order preserved."
+ },
+ {
+  "line": 14629,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "плодовитый; плодотворный",
+  "en": "fruitful",
+  "reason": "saym and osi: ПУРСАМАР '1. дающий много плодов; плодовитый; 2. плодотворный'. mru: плодовитый 'fruitful, fertile'; плодотворный fruitful; men: fruitful a 1. плодовитый; плодородный; 2. перен. плодотворный. ru 'благодарный' is not a Farhangi sense and 'grateful' renders the wrong Russian sense."
+ },
+ {
+  "line": 14634,
+  "verdict": "OK",
+  "reason": "saym: 'полный печали, скорби; печальный, скорбный'; mru: скорбный sorrowful, печальный 'sad, mournful'; men: mournful a печальный, скорбный — 2 ru = 2 en in order."
+ },
+ {
+  "line": 14639,
+  "verdict": "OK",
+  "reason": "saym: 'уход, отъезд, отбытие'; mru: отъезд departure, отбытие departure, отправление '(поезда) departure'; men: departure n 1. отправление, отбытие; отъезд; уход — all four ru items are synonyms of one English noun, so the 2-item en list is a faithful collapse."
+ },
+ {
+  "line": 14640,
+  "verdict": "OK",
+  "reason": "saym: см. равшандил = 'образованный, просвещённый'; mru: образованный '(well)educated', чистосердечный 'sincere, frank, candid', искренний sincere; men: enlightened a просвещённый, sincere a 'искренний, чистосердечный' — 5 ru = 5 en in order."
+ },
+ {
+  "line": 14641,
+  "verdict": "OK",
+  "reason": "saym: '1. сосуд для масла; 2. маслёнка'; mru: сосуд vessel, резервуар reservoir; men: lubricator n '…масленка', oiler n 4. тех. масленка — en expands ru#2 'маслёнка' into its English synonyms (lubricator/oiler/oilcan) with order preserved, so the extra en items are not new senses."
+ },
+ {
+  "line": 14646,
+  "verdict": "OK",
+  "reason": "saym: 'сообразительный, понятливый, догадливый; смышлёный'; mru: понятливый, сообразительный and догадливый all 'quick-witted'; men: intelligent a 2. понятливый, смышленый — ru#2 and ru#3 collapse onto one English sense, order preserved (5 ru / 4 en)."
+ },
+ {
+  "line": 14648,
+  "verdict": "REVIEW",
+  "reason": "ru 6 vs en 6 but pairs shift at #4: ru#4 'огорчение' has no English (muller has no огорчение entry, only огорчать 'distress, pain, grieve'; men has no 'distress'), while en#4 'labour' = ru#5 труд (mru труд 'labour, work') and en#5/#6 'concern'/'anxiety' = ru#6 забота (mru забота 'care; anxiety'). The missing gloss cannot be restored from the books."
+ }
+]

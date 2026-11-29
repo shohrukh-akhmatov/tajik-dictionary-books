@@ -1,0 +1,149 @@
+[
+ {
+  "line": 8504,
+  "verdict": "OK",
+  "reason": "saym: см. шубоб (only a cross-reference) but mru gives молодость youth and юность youth; men: youth n 1. юность; adolescence n юность. 2 ru glosses = 2 en (youth; adolescence), pos n, aligned monotonically."
+ },
+ {
+  "line": 8511,
+  "verdict": "OK",
+  "reason": "6:6 aligned: saym body 1. сильный, крепкий, мощный, интенсивный, напряжённый; 2. строгий, суровый; 3. жестокий, ожесточённый; mru: интенсивный intensive, злой wicked; men: intense a 1. сильный, 2. интенсивный, напряжённый. 'злой' is a loose extension of sense 3, not contradicted."
+ },
+ {
+  "line": 8521,
+  "verdict": "OK",
+  "reason": "1:1: mru шахматы chess; men/kak also chess; saym: см. шоҳмот is only a cross-reference. tg шatранҷ has no forbidden letters; pos n correct."
+ },
+ {
+  "line": 8536,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "сладости; сласти; кондитерские изделия",
+  "en": "sweets; candies; confectionery",
+  "reason": "saym: ширавор — сладости, сласти; кондитерские изделия (noun senses only); no book support for the three adjective senses 'подобный сиропу; клейкий; липкий (о жидкости)' — mru 'клейкий sticky' is a ru→en headword, not a Tajik gloss. en: mru сладости sweet things, sweets; сласти sweetmeats, амер. candy; men confectionery — кондитерские изделия."
+ },
+ {
+  "line": 8541,
+  "verdict": "OK",
+  "reason": "6:6 aligned: saym 1. красноречие; сладкоречивость 2. умение говорить приятно, ласково; ласковые, приятные речи; mru красноречие eloquence, остроумие wit, ласково kindly, tenderly; men eloquence, wit. Every ru gloss traces to the body or to a mru ru-headword; nothing contradicted."
+ },
+ {
+  "line": 8547,
+  "verdict": "OK",
+  "reason": "4 ru / 6 en is synonym fan-out at position 3 (обрадованный = 'made glad; gladdened'), so order stays monotonic: весёлый merry, радостный cheerful (men: cheerful бодрый, веселый), обрадованный joyful, довольный satisfied (mru: довольный satisfied). saym: весёлый, радостный."
+ },
+ {
+  "line": 8556,
+  "verdict": "OK",
+  "reason": "saym: отвесный, вертикальный; mru: отвесный vertical, plumb; sheer (о скале) — the en pair 'plumb; sheer' is exact fan-out of ru item 1, then вертикальный vertical, перпендикулярный perpendicular; pos adj correct."
+ },
+ {
+  "line": 8562,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "сомневающийся, подозревающий; подозрительный; недоверчивый",
+  "en": "suspecting; suspicious; mistrustful",
+  "reason": "saym: 1. сомневающийся, подозревающий; 2. подозрительный, недоверчивый — 'неуверенный' is not in the body, and mru renders неуверенный as 'diffident', not the row's 'incredulous'; mru: подозрительный suspicious, недоверчивый mistrustful. Restores a 3:3 aligned pair."
+ },
+ {
+  "line": 8567,
+  "verdict": "OK",
+  "reason": "1:1: mru жираф giraffe; men giraffe n жираф(а); saym: см. заррофа cross-reference only. pos n correct, nothing contradicted."
+ },
+ {
+  "line": 8569,
+  "verdict": "OK",
+  "reason": "4 ru / 5 en is fan-out at the last position (mru: сообразительность quick wits, quickness of wit, quick-wittedness -> 'quick-wittedness; agility of mind'); mru: сознательность consciousness, conscient iousness; трезвость sobriety, coolheadedness. saym: см. бошуурӣ only; order monotonic."
+ },
+ {
+  "line": 8571,
+  "verdict": "REVIEW",
+  "reason": "sense_count 5 ru vs 4 en: 'мужественный' has no en counterpart and 'отважный' (mru: fearless, courageous) takes 'valorous'. saym is only 'см. шуҷоъ' (no Tajik body) and the chunk has mru articles only for смелый/храбрый/отважный — none for доблестный/мужественный — so a corrected aligned pair cannot be grounded in the books."
+ },
+ {
+  "line": 8573,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "каша",
+  "en": "kasha; porridge",
+  "reason": "mru: каша boiled cereals, gruel (жидкая); porridge (овсяная) — no figurative 'jumble/mess' sense, and men: porridge n (овсяная) каша confirms only the cereal sense; saym: см. шавла. Drops the unsupported 'jumble; mess'."
+ },
+ {
+  "line": 8574,
+  "verdict": "REVIEW",
+  "reason": "4 ru vs 5 en and the ru list ends in a noun ('неудачник') under pos adj while en gives two items for it ('failure; unlucky person'); mru несчастливый unfortunate, ill-fated, ill-starred, luckless / несчастный unfortunate / неудачливый unlucky overlap, so which ru sense owns 'unhappy' vs 'unlucky' vs 'unfortunate' is undecidable; saym gives only несчастный, несчастливый; злосчастный."
+ },
+ {
+  "line": 8579,
+  "verdict": "OK",
+  "reason": "4 ru synonyms of one sense vs 2 en synonyms: mru renders разъяснительный, пояснительный and объяснительный all as 'explanatory'; men explanatory a объяснительный; толковый (о словаре) and interpretative a толковательный, объяснительный back the pair; saym: объяснительный, разъяснительный, пояснительный. No sense is contradicted."
+ },
+ {
+  "line": 8593,
+  "verdict": "OK",
+  "reason": "3:3 aligned: saym вера, убеждение, уверенность; mru убеждение conviction, belief; вера рел. faith; belief; искренность sincerity; men belief 1. вера 2. убеждение; sincerity искренность. Order monotonic, pos n."
+ },
+ {
+  "line": 8594,
+  "verdict": "OK",
+  "reason": "3:3: saym: благотворительность; mru благотворительность charity, меценатство patronage of art/literature; men charity, philanthropy n филантропия. добродеяние->philanthropy and меценатство->beneficence are loose but the three ru senses are all in the body chain; nothing provably wrong."
+ },
+ {
+  "line": 8596,
+  "verdict": "OK",
+  "reason": "4:4: saym творчество; совокупность чьих-л. произведений; mru творчество creation, work (произведения), произведение work, production, творение creation, work; men creativity способность к творчеству. Reading творчество -> creation; creativity keeps the order monotonic; nothing contradicted."
+ },
+ {
+  "line": 8612,
+  "verdict": "OK",
+  "reason": "6:6 and both sides mirror saym exactly: 1. упрямо, настойчиво, своевольно 2. упрямый, настойчивый, своевольный; mru упрямый obstinate, упорный persistent; men stubborn a упрямый, неподатливый; упорный. 'упорно; упорный' are extra but mru-backed synonyms."
+ },
+ {
+  "line": 8614,
+  "verdict": "REVIEW",
+  "reason": "ru items are search-phrase artifacts ('всё без остатка', 'всё сразу', 'всё разом') whose mru articles are unrelated fragments ('всё 1 мест. см. весь…'); 5 ru vs 6 en; saym senses 2 'постоянно, всегда', 3 'неожиданно, внезапно', 4 'одинокий; холостой' are missing from the row entirely, so no minimal verified pair can be produced."
+ },
+ {
+  "line": 8617,
+  "verdict": "OK",
+  "reason": "4:4: saym объединение, единение, единоборство; mru единение unity, объединение union/unification, соединение junction/combination; men unity 1. единение; 2. единство, association 1. соединение. 'association; connection' follow men back-translations and cover senses 2-3; pos n, nothing contradicted."
+ },
+ {
+  "line": 8619,
+  "verdict": "REVIEW",
+  "reason": "3 ru vs 4 en: mru gives only открытый open and незастроенный vacant, not built up, so 'undeveloped' and 'unbuilt' both back-translate to ru item 2 while 'unplanned' has no mru support at all; 'незасаженный' is unattested in mru/saym (saym: см. ялангӣ). Count/alignment correction not determinable from the chunk."
+ },
+ {
+  "line": 8628,
+  "verdict": "OK",
+  "reason": "2:2: помощь help; поддержка support — men: support I v 1. поддерживать; kak: help, assistance; saym: см. ёрӣ 1. The mru articles in the chunk are fragmentary ('помощь first aid 2: …'), but the ru/en pairing itself is not contradicted."
+ },
+ {
+  "line": 8633,
+  "verdict": "OK",
+  "reason": "6:6: saym гневный, пришедший в гнев, разгневанный, разъярённый; mru гневный wrathful, яростный furious, сердитый angry, cross; men wrathful a гневный, рассерженный, angry 1. разгневанный, сердитый. The en set (adj trio + adv trio) covers the ru set; no sense is unsupported enough to correct without inventing."
+ },
+ {
+  "line": 8640,
+  "verdict": "OK",
+  "reason": "5 ru / 6 en is fan-out at the head: mru неупотребительный not in use; not current, uncommon, unusual exactly yields 'not in use; uncommon; unusual', then непринятый unaccepted, неудобный inconvenient, uncomfort able -> 'uncomfortable', неподходящий inappropriate. saym: неупотребительный; необычный; непринятый; неподходящий."
+ },
+ {
+  "line": 8645,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "продажа хлеба, зерна; торговля зерном; хлеботорговля",
+  "en": "sale of corn, grain; grain trade; corn-trade",
+  "reason": "saym: ғаллафурӯшӣ — торговля зерном; mru: хлеботорговля corn-trade, торговля trade; commerce. The row had split one phrase into two items on both sides ('продажа хлеба; зерна' / 'sale of corn; grain'), giving 4 ru vs 3 en; rejoined so the three senses align 3:3."
+ },
+ {
+  "line": 8647,
+  "verdict": "OK",
+  "reason": "4:4 aligned: saym причиняющий горе, печаль; навевающий тоску, уныние; mru печаль grief, sorrow; men sorrow n 1. печаль, горе; distressing a огорчительный. ru phrases (вызывающий грусть; печаль; навевающий тоску; причиняющий огорчения) match en in order."
+ },
+ {
+  "line": 8648,
+  "verdict": "OK",
+  "reason": "6:6 aligned: saym 1. корысть, корыстное намерение 2. пристрастие, предвзятость 3. цель, намерение; mru заинтересованность interest (in); men intention намерение, умысел, interest 1. интерес, заинтересованность. Each ru item has a monotonic en rendering; nothing contradicted."
+ }
+]

@@ -1,0 +1,22 @@
+[
+  {"line": 9419, "verdict": "OK"},
+  {"line": 9438, "verdict": "REVIEW", "reason": "pos adj but saym [I] lists noun senses ('перекрёсток; куполообразный навес; крытый рынок') and [II] a scarf; 'четырёхсторонний'/'квадратный' are not the saym body ('квадратное' only qualifies a female veil); mru: квадратный square (no quadrilateral); the primary sense 'перекрёсток' is missing from ru and the last ru/en items are nouns on an adj row - no book-supported pair can be fixed without re-extracting the entry."},
+  {"line": 9439, "verdict": "OK"},
+  {"line": 9440, "verdict": "PATCH", "pos": "n", "ru": "колодец; глубокая яма; шурф; яма для хранения зерна", "en": "well; deep pit; prospect hole; pit for storage grain", "reason": "saym: '1. колодец; 2. шахта; 3. скважина; 4. яма для хранения зерна'; mru: колодец well; kak: well. en had 3 items and dropped 'well' for the primary ru sense, so 'well' was restored at item 1; the remaining en items stay in ru order."},
+  {"line": 9442, "verdict": "OK"},
+  {"line": 9443, "verdict": "OK"},
+  {"line": 9444, "verdict": "PATCH", "pos": "adj", "ru": "расшатанный; разболтанный; распущенный (о человеке)", "en": "shaky; loose; dissolute (person)", "reason": "saym: '1. расшатанный, разболтанный; 2. пер., неодобр. разболтанный, распущенный (о человеке)' - no 'утлый'; mru: утлый frail only, so the 4th ru item (and its en counterpart) had no Tajik support; trimmed to the three book-attested items."},
+  {"line": 9452, "verdict": "OK"},
+  {"line": 9456, "verdict": "OK"},
+  {"line": 9459, "verdict": "OK"},
+  {"line": 9461, "verdict": "OK"},
+  {"line": 9462, "verdict": "REVIEW", "reason": "en 'synonymic' corresponds to no ru item and the positional mapping breaks at items 4-6 (ru 'однообразный; монотонный; согласный' vs en 'synonymic; uniform; monotonous'); mru has only одноцветный/одинаковый/тождественный (one-colour / identical), and the saym body is cut at sense 5 ('иск. монохроматич...'), so 'согласный' cannot be verified - no clean book-supported pair."},
+  {"line": 9463, "verdict": "OK"},
+  {"line": 9469, "verdict": "OK"},
+  {"line": 9473, "verdict": "OK"},
+  {"line": 9474, "verdict": "PATCH", "pos": "n", "ru": "газель; красавица", "en": "gazelle; beauty", "reason": "saym: '1. зоол. газель; 2. пер. возлюбленная'; mru: газель зоол. gazelle; men: gazelle n газель. 'серна' (chamois) is not in the saym body and mru['газель'] gives gazelle only, so the unbooked animal sense and its en 'chamois' were removed."},
+  {"line": 9475, "verdict": "REVIEW", "reason": "ru 6 items vs en 5: 'угар', 'скука' and 'тоска' have no saym support (body stops at sense 3 'тонкая пыль...') and 'тоска' has no en counterpart; mru has only пыль/прах/дымка, and 'earth' renders прах as mru 'dust; ashes' - the mapping cannot be repaired from the books."},
+  {"line": 9476, "verdict": "OK"},
+  {"line": 9477, "verdict": "OK"},
+  {"line": 9478, "verdict": "OK"}
+]

@@ -1,0 +1,127 @@
+[
+ {
+  "line": 14426,
+  "verdict": "REVIEW",
+  "reason": "count mismatch: 6 ru vs 5 en, so en 'curly' has to cover both вьющийся and кудрявый. saym: '1. сцеплённый, образующий цепь; 2. непрерывный, последовательный' gives no Tajik↔Russian support for ru items 4-6 (волнистый; вьющийся; кудрявый), and the mru fields only mirror the row's own Russian words, so no book-supported 6↔6 or trimmed pair can be written."
+ },
+ {
+  "line": 14432,
+  "verdict": "OK"
+ },
+ {
+  "line": 14454,
+  "verdict": "OK"
+ },
+ {
+  "line": 14458,
+  "verdict": "OK"
+ },
+ {
+  "line": 14460,
+  "verdict": "REVIEW",
+  "reason": "ru 6 items vs en 6 but the pairing breaks at item 3: mru: незначительный 'insignificant', mru: несуразный 'awkward; absurd', mru: нестоящий 'worthless', yet en3 is 'absurd' and en1 'not worthy of attention'. en 4-6 neglected/careless/negligent render saym senses '3. нерадивый, беспечный' and '4. уст. оставленный, покинутый, заброшенный', which ru does not list, so no book-supported reorder is provable."
+ },
+ {
+  "line": 14462,
+  "verdict": "REVIEW",
+  "reason": "count mismatch 6 ru vs 5 en and no gloss for замечательный. saym: '1. величественный, пышный, великолепный; грандиозный; 2. великий, огромный, грандиозный; 3. уважаемый' contains neither блестящий nor замечательный; mru: пышный 'resplendent; magnificent', mru: великолепный 'splendid, magnificent' — so en's пышный→grandiose and величественный→great pairings are not book-supported and no complete 6-item pair can be built."
+ },
+ {
+  "line": 14463,
+  "verdict": "OK"
+ },
+ {
+  "line": 14470,
+  "verdict": "OK"
+ },
+ {
+  "line": 14473,
+  "verdict": "OK"
+ },
+ {
+  "line": 14480,
+  "verdict": "OK"
+ },
+ {
+  "line": 14483,
+  "verdict": "OK"
+ },
+ {
+  "line": 14492,
+  "verdict": "OK"
+ },
+ {
+  "line": 14493,
+  "verdict": "OK"
+ },
+ {
+  "line": 14497,
+  "verdict": "OK"
+ },
+ {
+  "line": 14508,
+  "verdict": "REVIEW",
+  "reason": "ru item 3 'деле' is not a word: the mru field under it is the 'дело' snippet ('actually, in (actual) fact…'), and saym: '1. расточитель, мот; 2. бракодел' supports only two senses. en 'spoiling material; business' has no mru/men support (mru: расточитель 'squanderer, spendthrift', мот 'spendthrift'), so the third pair cannot be built from the books."
+ },
+ {
+  "line": 14510,
+  "verdict": "OK"
+ },
+ {
+  "line": 14513,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "изнеженный; хрупкий; нежный; изящный; грациозный",
+  "en": "pampered; fragile; tender; elegant; graceful",
+  "reason": "ru 5 items but en only 4, so изящный and грациозный collapsed onto one 'graceful'. mru: изящный 'elegant'; mru: грациозный 'graceful'; men: graceful 'a 1. грациозный, изящный'. Added mru's 'elegant' as item 4 so each ru item has its own English gloss."
+ },
+ {
+  "line": 14514,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "изнеженный; хрупкий; нежный; изящный; грациозный",
+  "en": "pampered; fragile; tender; elegant; graceful",
+  "reason": "saym: 'см. нозукандом', whose row carries the same 5 ru glosses; ru 5 items vs en 4 leaves изящный without English. mru: изящный 'elegant'; mru: грациозный 'graceful'; men: graceful 'a 1. грациозный, изящный'. Item 4 restored as mru's 'elegant'."
+ },
+ {
+  "line": 14516,
+  "verdict": "OK"
+ },
+ {
+  "line": 14518,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "не относящийся к делу; неуместный; несвязный",
+  "en": "irrelevant; pointless; incoherent",
+  "reason": "en item 2 'unlinked' has no book gloss and item 3 'disconnected' ignores mru. mru: неуместный 'pointless, irrelevant'; mru: несвязный 'incoherent'; men: irrelevant 'a неуместный; не относящийся к делу'. Item 2 set to mru's 'pointless', item 3 to mru's 'incoherent'; ru order kept."
+ },
+ {
+  "line": 14521,
+  "verdict": "OK"
+ },
+ {
+  "line": 14527,
+  "verdict": "REVIEW",
+  "reason": "pos adv but en item 6 'fearless' is an adjective, and saym gives only four adverbs: '1. бесстрашно, смело, храбро; отчаянно', so ru items 5-6 (дерзко; лихо) have no Tajik↔Russian support. mru's only лихо entry is лихо1 'evil', not this sense; the ru↔en pairing for items 5-6 cannot be settled from the embedded books."
+ },
+ {
+  "line": 14528,
+  "verdict": "OK"
+ },
+ {
+  "line": 14533,
+  "verdict": "OK"
+ },
+ {
+  "line": 14539,
+  "verdict": "OK"
+ },
+ {
+  "line": 14540,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "узкая горная тропа; обрыв; пропасть",
+  "en": "narrow mountain trail; precipice; abyss",
+  "reason": "ru 3 items vs en 2: обрыв and пропасть both collapsed onto 'precipice'. mru: обрыв 'precipice'; mru: пропасть 'abyss'; men: precipice 'n 1. обрыв, пропасть'; saym: 'овринг (…проходы на отвесных участках горных троп)'. Added 'abyss' as en item 3 for пропасть."
+ }
+]

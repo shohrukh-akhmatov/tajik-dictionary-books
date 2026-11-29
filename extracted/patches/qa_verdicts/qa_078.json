@@ -1,0 +1,86 @@
+[
+ {
+  "line": 8831,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8868,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8881,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8903,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8934,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8938,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8945,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8993,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9017,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9019,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9022,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9025,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9028,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9033,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9056,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9060,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9068,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9073,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9075,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 9083,
+  "qa_status": "AMENDED",
+  "code": "drops_valid_sense",
+  "ru": "поясница; талия; пояс; кушак; склон; уступ",
+  "en": "lower back; waist; belt; sash; slope; ledge",
+  "reason": "saym_2006 sense 3 is 'седловина (горы); уступ (горы)' — 'уступ' IS in the body, so the PATCH's claim that it is not is false; dropping it loses an attested sense. Restored with mru уступ 'ledge, projection'."
+ }
+]

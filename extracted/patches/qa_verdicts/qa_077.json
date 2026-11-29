@@ -1,0 +1,84 @@
+[
+ {
+  "line": 3621,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 3972,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 7353,
+  "qa_status": "REJECTED",
+  "code": "missed_defect",
+  "reason": "OK not defensible: ru items 4-6 'исключительно; именно; особенно' (en 'exclusively; exactly; especially') appear in no Tajik book body — saym_2006 and osimi_1985 give only '1. чистый, без примеси; 2. лишь, всего лишь, только; для, ради'. Those three words exist only as Muller RU→EN headwords (mru исключительно/именно/особенно), which is not evidence for маҳз; the same standard was applied to 'результативный' (line 8421) and 'осень' (line 8378) in this pack. The row also splits the single saym gloss 'чистый, без примеси' into two items and omits the attested 'для, ради'."
+ },
+ {
+  "line": 8378,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8406,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8421,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8444,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8489,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8499,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8536,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8562,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8573,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8645,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8715,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8719,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8723,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8724,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8746,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8799,
+  "qa_status": "APPROVED"
+ },
+ {
+  "line": 8819,
+  "qa_status": "APPROVED"
+ }
+]

@@ -1,0 +1,155 @@
+[
+ {
+  "line": 14986,
+  "verdict": "REVIEW",
+  "reason": "misaligned: ru 5 vs en 6; saym body has no 'начало' sense (1. выступление, возмущение против кого-л.; 2. выход, появление; 3. астр. активность; 4. мед. приступ, обострение); men has no entry for 'sally against someone'; mru выступление = appearance, speech; cannot decide whether 'начало' is a real sense"
+ },
+ {
+  "line": 14988,
+  "verdict": "OK",
+  "reason": "saym: 1. к счастью; 2. счастливый; mru: счастливо happily, счастливый happy, fortunate/lucky, блаженный blissful, удачливый successful/lucky; 5/5 parallel"
+ },
+ {
+  "line": 14990,
+  "verdict": "OK",
+  "reason": "saym: красивый; привлекательный, изящный; mru: красивый beautiful, pretty; прекрасный beautiful; изящный elegant; 3/3 parallel (en 'nice' is a loose synonym of the хуш- word, not a false sense)"
+ },
+ {
+  "line": 14993,
+  "verdict": "OK",
+  "reason": "saym→хушлибос: нарядный, красиво одетый; щеголеватый = ru verbatim; mru: нарядный smart; щеголеватый foppish; 3/3 parallel"
+ },
+ {
+  "line": 14994,
+  "verdict": "OK",
+  "reason": "saym: частица 1. хорошо, ладно; 3. да; так = ru verbatim; pos part = частица; mru: да1 yes; 4/4 parallel"
+ },
+ {
+  "line": 14998,
+  "verdict": "REVIEW",
+  "reason": "ru 5 vs en 2; mru: вертеться turn round, whirl, spin; кружиться turn, spin round; закружиться begin to whirl/spin; no mru entries for повертеться or описывать круги, so a parallel pair cannot be rebuilt from the evidence"
+ },
+ {
+  "line": 15017,
+  "verdict": "OK",
+  "reason": "saym→шабона: 1. ночной; 2. ночью; mru: ночной night; ночью in the night, at night; en 3 vs ru 2 (nightly/nocturnal both = ночной) — all senses covered"
+ },
+ {
+  "line": 15021,
+  "verdict": "OK",
+  "reason": "saym→бошараф: почтенный, именитый, знаменитый; славный; благородный; mru: благородный noble, достойный worthy, славный glorious, знатный notable/distinguished; 5/5 parallel"
+ },
+ {
+  "line": 15022,
+  "verdict": "OK",
+  "reason": "saym→ширкат: товарищество, сообщество, компания, объединение = ru verbatim; men: partnership = товарищество, компания; mru: компания company; 4/4 parallel"
+ },
+ {
+  "line": 15035,
+  "verdict": "REVIEW",
+  "reason": "ru 4 vs en 6; mru: изгиб bend; загиб bend; завиток lock, tendril, flourish; складка fold, pleat; crease — en slots fold(3)/curl(4)/crease(5)/wrinkle(6) are shifted and no book entry gives en for twist or wrinkle"
+ },
+ {
+  "line": 15044,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "достоинство; честь; слава; касательство; отношение; сан",
+  "en": "dignity; honour; glory; connection; attitude; rank",
+  "reason": "mru: сан dignity; order, rank; касательство connection (with); слава fame, glory; men: attitude 1. позиция; отношение; dignity = достоинство. en 'attitude' sat against сан and 'concern' has no book support for отношение"
+ },
+ {
+  "line": 15050,
+  "verdict": "OK",
+  "reason": "saym→шуоъафкан: испускающий лучи; излучающий сияние, блеск; men: radiant a 1. лучистый, излучающий 2. сияющий; 2 en vs 3 ru because 'блеск' is the tail of the same book phrase"
+ },
+ {
+  "line": 15051,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "сознательный; осмысленный; трезвый; сообразительный; понятливый; разумный",
+  "en": "conscious; intelligent; sober; quick-witted; quick in the uptake; reasonable",
+  "reason": "mru: сознательный conscious; осмысленный intelligent, sensible; трезвый sober; сообразительный quick-witted; понятливый quick-witted, quick in the uptake; разумный reasonable. en had 'sane' against сообразительный and 'quick-witted' against разумный"
+ },
+ {
+  "line": 15052,
+  "verdict": "REVIEW",
+  "reason": "en 'virtue' has no book support for доблесть (mru: доблесть valour; мужество courage; храбрость courage; отвага bravery, courage); 4 ru senses collapse below 4 distinct English words, so no clean parallel list exists"
+ },
+ {
+  "line": 15053,
+  "verdict": "OK",
+  "reason": "saym→шавҳардор: замужняя; mru: замужняя married woman; men: married a замужняя; 1/1 parallel; pos adj correct"
+ },
+ {
+  "line": 15055,
+  "verdict": "OK",
+  "reason": "saym→шӯҳратманд: прославленный; знаменитый; известный; mru: прославленный famous, знаменитый famous/celebrated, известный well-known, популярный popular; en 5 vs ru 4 (extra 'glorified') but every ru sense is covered"
+ },
+ {
+  "line": 15056,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "известность; знаменитость",
+  "en": "renown; celebrity",
+  "reason": "saym→шӯҳратмандӣ: известность; знаменитость (2 senses); men: renown n слава, известность; mru: знаменитость celebrity. en had 3 items (popularity; renown; fame) and 'popularity' is unattested for известность (men: popularity = популярность)"
+ },
+ {
+  "line": 15068,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "поясной платок; кушак; повод; поводок; поводья",
+  "en": "waist scarf; sash; halter; lead; reins",
+  "reason": "saym: яккабанд — поясной платок, повязываемый поверх халата, кушак (noun glosses, so pos 'adj' is wrong). mru: кушак sash, girdle; повод 1 halter; поводок lead; натянуть ~ья to draw rein. en had 6 items for 5 ru (extra 'leash', 'bridle-rein')"
+ },
+ {
+  "line": 15069,
+  "verdict": "REVIEW",
+  "reason": "ru 3 vs en 5; mru: отбор selection; подбор selection; пересортировка reassorting; 'grading', 'screening', 'regrading' are unattested for these senses; saym: отбор, выбор; подбор; сортировка — parallel pair unclear"
+ },
+ {
+  "line": 15075,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "ранить; изранить; поранить",
+  "en": "to wound; to cover with wounds; to wound, to hurt",
+  "reason": "mru: ранить wound; изранить cover with wounds; поранить wound, hurt. saym: ~ кардан ранить. ru has 3 senses, en only one ('to injure', men injure = ушибать, ранить)"
+ },
+ {
+  "line": 15079,
+  "verdict": "OK",
+  "reason": "saym: мемуарный; адабиёти ~ мемуарная литература; men: commemorative a памятный, мемориальный; mru: памятный memorable; 2/2 parallel, pos adj"
+ },
+ {
+  "line": 15080,
+  "verdict": "OK",
+  "reason": "saym: 1. вытянуть, растянуть; протянуть; mru: вытягивать draw out, stretch; растягивать stretch, strain; высовывать put out, thrust out; en 5 vs ru 6 but all ru senses are covered by mru"
+ },
+ {
+  "line": 15086,
+  "verdict": "REVIEW",
+  "reason": "en 'vigorous' unsupported for усердный (mru: усердный zealous; ревностный zealous; старательный diligent, painstaking); saym ғайратманд = усердный, энергичный, старательный, and 'ревностный' is not in the body, so a parallel fix needs a duplicated 'zealous'"
+ },
+ {
+  "line": 15090,
+  "verdict": "OK",
+  "reason": "saym: 1. кипение, бурление; 2. волнение, возбуждение, бунт, мятеж; 3. астр. возмущение; mru: волнение unrest, брожение (недовольство) unrest, бунт revolt, men: insurrection = восстание, мятеж, бунт; 6/6 parallel"
+ },
+ {
+  "line": 15095,
+  "verdict": "OK",
+  "reason": "saym: ~ шудан печалиться, впадать в уныние, грустить, тосковать; mru: сокрушаться be distressed; men: grieve v горевать, убиваться; both en senses supported (en 2 vs ru 1)"
+ },
+ {
+  "line": 15100,
+  "verdict": "OK",
+  "reason": "saym→ғуборнок: 2. тусклый, мутный; 3. угарный; mru: тусклый dim, dull; мутный muddy, ~ взгляд dull glance; угарный газ carbon monoxide; 4 en vs 3 ru ('charcoal fumes' is the literal угар)"
+ },
+ {
+  "line": 15102,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "гудеть; загудеть; прогудеть",
+  "en": "to buzz; to begin to drone; to buzz, to hoot",
+  "reason": "mru: гудеть buzz; hoot; загудеть (начать гудеть) begin to drone / buzz / hum; прогудеть buzz; (о гудке) hoot. en 'to buss' is a mis-keyed 'buzz' (buss = поцелуй) and 'to honk' is unattested; ru 3 vs en 4"
+ }
+]

@@ -1,0 +1,113 @@
+[
+ {
+  "line": 9349,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "строгать; тесать; скоблить; обтачивать; вытачивать; точить",
+  "en": "to plane; to hew; to scrape; to grind; to sharpen; to cut",
+  "reason": "mru: строгать plane; тесать cut, hew; скоблить plane, scrape; men: to sharpen точить. 'to plan' is not a translation of строгать — the book gives 'plane'."
+ },
+ {
+  "line": 9350,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "переводчик; драгоман; толмач",
+  "en": "translator; dragoman; interpreter",
+  "reason": "mru: переводчик translator; interpreter (устный); драгоман dragoman; толмач interpreter, translator. 'linguist' has no book support and the sense order was scrambled — realigned драгоман→dragoman, толмач→interpreter."
+ },
+ {
+  "line": 9352,
+  "verdict": "OK"
+ },
+ {
+  "line": 9358,
+  "verdict": "OK"
+ },
+ {
+  "line": 9360,
+  "verdict": "OK"
+ },
+ {
+  "line": 9361,
+  "verdict": "REVIEW",
+  "reason": "mru: острота (остроумное выражение) joke, witticism — only the joke homograph is attested, so 'sharpness' is unsupported; saym: 3. едкость; резкость; крепость has no ru/en item, and 'беглость' (en fluency) is absent from saym."
+ },
+ {
+  "line": 9364,
+  "verdict": "OK"
+ },
+ {
+  "line": 9365,
+  "verdict": "REVIEW",
+  "reason": "saym is only a cross-reference ('см. тирандозӣ'), so the 5 ru senses are unverifiable; mru attests only стрельба shooting, пальба firing, обстрел fire, shelling — 'огонь; выстрел' are unattested; ru 5 items vs en 4."
+ },
+ {
+  "line": 9367,
+  "verdict": "OK"
+ },
+ {
+  "line": 9368,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "таз; чашка; миска; лохань",
+  "en": "basin; cup; bowl; washtub",
+  "reason": "mru: таз1 basin; чашка teacup; миска bowl, tureen; men: basin таз, чашка, миска. Original order gave чашка→bowl and миска→cup; realigned to the book's senses."
+ },
+ {
+  "line": 9382,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. пространство; простор; 2. атмосфера, воздух; 3. сфера — 'горизонт' and 'эфир' are not in the body, 'ether' has no support in any evidence field, and ru 4 items vs en 3 breaks the parallel order."
+ },
+ {
+  "line": 9384,
+  "verdict": "OK"
+ },
+ {
+  "line": 9386,
+  "verdict": "OK"
+ },
+ {
+  "line": 9387,
+  "verdict": "OK"
+ },
+ {
+  "line": 9388,
+  "verdict": "OK"
+ },
+ {
+  "line": 9390,
+  "verdict": "OK"
+ },
+ {
+  "line": 9392,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "бирюзовый; голубой",
+  "en": "turquoise; light blue",
+  "reason": "mru: бирюзовый turquoise; голубой light blue. English 'blue' alone corresponds to синий; the book glosses голубой as light blue."
+ },
+ {
+  "line": 9393,
+  "verdict": "OK"
+ },
+ {
+  "line": 9403,
+  "verdict": "OK"
+ },
+ {
+  "line": 9404,
+  "verdict": "OK"
+ },
+ {
+  "line": 9409,
+  "verdict": "OK"
+ },
+ {
+  "line": 9411,
+  "verdict": "OK"
+ },
+ {
+  "line": 9415,
+  "verdict": "OK"
+ }
+]

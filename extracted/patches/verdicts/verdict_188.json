@@ -1,0 +1,141 @@
+[
+ {
+  "line": 14859,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "опытник; экспериментатор; опытный",
+  "en": "experimentalist; experimenter; experienced",
+  "reason": "saym: 1. опытник, экспериментатор; 2. опытный — no бывалый/сведущий; mru: экспериментатор experimenter, experimentalist; опытный (знающий) experienced. The two extra ru items left en one short (5 ru vs 4 en); trimmed to the book's senses."
+ },
+ {
+  "line": 14864,
+  "verdict": "OK"
+ },
+ {
+  "line": 14870,
+  "verdict": "OK"
+ },
+ {
+  "line": 14874,
+  "verdict": "OK"
+ },
+ {
+  "line": 14875,
+  "verdict": "OK"
+ },
+ {
+  "line": 14888,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. незваный; нежданный; случайный, неожиданный; 2. грам. вводный; калимаҳои ~ вводные слова — no 'модальный'; en 'sudden' for неожиданный (men: unexpected) and no mru/men entry for вводный, so the pair cannot be rebuilt from book evidence."
+ },
+ {
+  "line": 14893,
+  "verdict": "OK"
+ },
+ {
+  "line": 14899,
+  "verdict": "OK"
+ },
+ {
+  "line": 14900,
+  "verdict": "OK"
+ },
+ {
+  "line": 14902,
+  "verdict": "OK"
+ },
+ {
+  "line": 14907,
+  "verdict": "REVIEW",
+  "reason": "saym: отрадный; радостный; веселящий; радующий — 'чарующий' is not in the book; en 'bewitching' merely follows mru['чарующий'], a sense the book does not have; chunk has no mru/men English for радующий to substitute."
+ },
+ {
+  "line": 14910,
+  "verdict": "OK"
+ },
+ {
+  "line": 14915,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "счастливый; благоприятный; благословенный; блаженный; цветущий; процветающий",
+  "en": "happy; auspicious; blessed; blissful; blooming; prosperous",
+  "reason": "saym: 1. счастливый, благоприятный; благословенный; 2. весёлый, радостный; mru: блаженный 1 blissful; men: auspicious a благоприятный, blooming a цветущий. ru sense блаженный had no en counterpart (6 ru vs 5 en); added mru's blissful in slot 4."
+ },
+ {
+  "line": 14916,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "вскричать; вскрикивать",
+  "en": "to exclaim; to cry out",
+  "reason": "ru has two Russian aspects but en only one gloss (2 vs 1). mru: вскричать shout, exclaim, cry; вскрикивать cry out. Added mru's 'to cry out' for the second sense; saym: фарёд ~ кардан (задан) кричать, вопить."
+ },
+ {
+  "line": 14918,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. словарь; лексикон; толковый словарь; 2. просвещение; образование; 3. культура; цивилизация — ru drops культура/цивилизация in favour of знание/разум/ум, en 'greatness' has no mru/men support, and the chunk gives no book English for просвещение/культура/цивилизация."
+ },
+ {
+  "line": 14919,
+  "verdict": "OK"
+ },
+ {
+  "line": 14930,
+  "verdict": "OK"
+ },
+ {
+  "line": 14932,
+  "verdict": "OK"
+ },
+ {
+  "line": 14933,
+  "verdict": "OK"
+ },
+ {
+  "line": 14934,
+  "verdict": "OK"
+ },
+ {
+  "line": 14937,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "фонетический",
+  "en": "phonetic",
+  "reason": "men: phonetic a фонетический; mru: фонетический phonetic — both books give an adjectival gloss (men marks 'a'), so pos must be adj, not n; saym: см. овоӣ (adj)."
+ },
+ {
+  "line": 14942,
+  "verdict": "OK"
+ },
+ {
+  "line": 14944,
+  "verdict": "OK"
+ },
+ {
+  "line": 14945,
+  "verdict": "OK"
+ },
+ {
+  "line": 14947,
+  "verdict": "OK"
+ },
+ {
+  "line": 14949,
+  "verdict": "OK"
+ },
+ {
+  "line": 14967,
+  "verdict": "OK"
+ },
+ {
+  "line": 14970,
+  "verdict": "OK"
+ },
+ {
+  "line": 14982,
+  "verdict": "OK"
+ },
+ {
+  "line": 14985,
+  "verdict": "OK"
+ }
+]

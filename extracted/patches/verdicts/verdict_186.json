@@ -1,0 +1,157 @@
+[
+ {
+  "line": 14649,
+  "verdict": "OK",
+  "reason": "saym РАНҶА n.2 'огорчение, неприятность' matches ru items 2-3 and mru беспокойство 'anxiety, uneasiness; trouble' keeps item 1 in the same vexation field; 3 ru / 3 en parallel; pos n."
+ },
+ {
+  "line": 14653,
+  "verdict": "OK",
+  "reason": "saym РАҒБАТНОК 'склонный, тяготеющий, интересующийся' = ru items 2-5 ('желающий','расположенный' derive from saym РАҒБАТ 'желание, стремление; склонность'); mru склонный inclined, расположенный disposed; 5/5 parallel; pos adj."
+ },
+ {
+  "line": 14655,
+  "verdict": "OK",
+  "reason": "saym 'освобождение, избавление, спасение'; mru освобождение 'deliverance, release, liberation; emancipation (женщины)' and men emancipation 'освобождение; эмансипация' support the 4th pair; 4/4 parallel; pos n."
+ },
+ {
+  "line": 14660,
+  "verdict": "OK",
+  "reason": "saym РЕШ '~ кардан ранить, изранить'; mru ранить wound, поранить 'wound, hurt'; men injure 'ушибать; ранить' backs en 'to injure'; verb gloss is 'to '-prefixed; pos v."
+ },
+ {
+  "line": 14661,
+  "verdict": "REVIEW",
+  "reason": "ru 4 items vs en 3: 'план' is not in saym РЕҶА ('1. чертёж; набросок, эскиз; 2. режим, порядок; график') and the book's sense 2 (режим/график) is in neither ru nor en; no mru/men body for режим/график, so no book-supported pair can be produced."
+ },
+ {
+  "line": 14666,
+  "verdict": "OK",
+  "reason": "saym РОСТ '~ кардан выпрямлять; выправлять, выравнивать'; mru выпрямлять 'straighten, rectify' covers both en items; verb glosses 'to '-prefixed; pos v."
+ },
+ {
+  "line": 14668,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "верность своему слову; правдивость",
+  "en": "adherence to one's word; truthfulness",
+  "reason": "saym РОСТҚАВЛӢ = правдивость only; ru 'обещанию' is a dangling dative fragment and en 'promise' (= обещание, not this headword) has no book support; mru верность 'faithfulness' / 'truth, correctness' and men adherence 'приверженность; верность' back the kept pair."
+ },
+ {
+  "line": 14669,
+  "verdict": "OK",
+  "reason": "saym РОҲГАРДӢ 'хождение; прогулка'; mru хождение walking, езда 'ride, riding'; men airing 2. = прогулка, so the 4th en item repeats 'walk' for the same ru item rather than adding a sense; nothing contradicted, pos n."
+ },
+ {
+  "line": 14670,
+  "verdict": "REVIEW",
+  "reason": "saym only cross-refs 'см. роҳбалад' = 'гид; проводник; провожатый' (nouns), so pos adj and ru item 1 'знающий дорогу' are unattested; en order is inverted (mru проводник 1 guide sits on ru item 1); no mru/men body for 'знающий дорогу'."
+ },
+ {
+  "line": 14671,
+  "verdict": "REVIEW",
+  "reason": "same row as 14670: saym only cross-refs 'см. роҳбалад' = 'гид; проводник; провожатый' (nouns), pos adj and ru 'знающий дорогу' unattested, and en order inverted (mru проводник 1 guide on ru item 1); no book body for 'знающий дорогу'."
+ },
+ {
+  "line": 14676,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "анат. надкостный; накостный",
+  "en": "periosteal; on the bone",
+  "reason": "saym РӮИУСТУХОНӢ 'анат. надкостный'; mru накостный = 'on the bone' — 'epipophysial' is not Muller's gloss for накостный and no embedded book field supports it."
+ },
+ {
+  "line": 14684,
+  "verdict": "OK",
+  "reason": "saym сабот → субот '1. твёрдость, устойчивость, прочность; 2. стойкость, непоколебимость; настойчивость'; mru устойчивость/прочность/стойкость give the same glosses; men hardness = твёрдость, stability = устойчивость; 6/6; pos n."
+ },
+ {
+  "line": 14685,
+  "verdict": "OK",
+  "reason": "saym САБОҲАТ I 'красота; изящество'; ru item 3 'грация' duplicates изящество (mru изящество grace, грация grace), so the 4 en items still cover every distinct ru sense; pos n."
+ },
+ {
+  "line": 14688,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "кувшин; чаша; бокал",
+  "en": "jug; bowl; glass",
+  "reason": "saym сабӯ → сабу 'кн. кувшин (для воды, вина)'; mru кувшин 'jug; pitcher', чаша 'bowl; chalice', бокал 'glass, goblet' — en 'pitcher' only repeats 'jug' and leaves чаша unrendered, 'wine cup' is not Muller's gloss."
+ },
+ {
+  "line": 14689,
+  "verdict": "OK",
+  "reason": "saym саввум → сеюм '1. третий'; mru третий third; 1:1 parallel; pos num correct."
+ },
+ {
+  "line": 14690,
+  "verdict": "REVIEW",
+  "reason": "saym САВОБДИД '1. одобрение; 2. усмотрение; 3. совет; доброе пожелание': sense 2 усмотрение is missing and replaced by 'признание правильным', a paraphrase of одобрение; mru признание = 'acknowledgement; confession' and no mru/men entry gives English for усмотрение."
+ },
+ {
+  "line": 14692,
+  "verdict": "OK",
+  "reason": "saym савтиёт → овошиносӣ = фонетика; mru фонетика phonetics; men phonetics 'n pl фонетика'; 1:1; pos n."
+ },
+ {
+  "line": 14703,
+  "verdict": "OK",
+  "reason": "saym самараовар → самар(а)нок '1. плодоносящий, плодоносный; 2. плодотворный; результативный...'; mru плодоносный 'fruit(bearing)', плодотворный fruitful; men fruitful/productive = плодоносный/плодотворный; 3/3; pos adj."
+ },
+ {
+  "line": 14706,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "тяжеловесность; тяжесть; твёрдость; выдержанность",
+  "en": "heaviness; weight; firmness; steadfastness",
+  "reason": "saym САНГИНӢ '1. тяжеловесность, тяжесть; 2. пер. твёрдость, выдержанность' (no 'сильный характер'); mru тяжеловесность heaviness, тяжесть weight, выдержанность 'firmness, steadfastness' — en puts 'firmness' on тяжесть and leaves 'weight' out."
+ },
+ {
+  "line": 14707,
+  "verdict": "OK",
+  "reason": "saym САНЪАТКОР '1. художник; мастер (в любой области искусства); 2. искусный, мастерский; образцовый'; mru художник artist, специалист specialist, искусный skilful; ru 'специалист' + en 'master' split the book's 'мастер', nothing contradicted; pos n."
+ },
+ {
+  "line": 14708,
+  "verdict": "OK",
+  "reason": "saym санҷоқ → сӯзанак II 'булавка'; mru булавка pin, шпилька hairpin; men hairpin 'n шпилька'; 2/2; pos n."
+ },
+ {
+  "line": 14710,
+  "verdict": "OK",
+  "reason": "saym сарвқад → сарвқомат 'поэт. со станом кипариса, стройная (эпитет красавицы)'; ru/en 2/2 and mru стройный 'slender, slim' backs 'slim'; pos adj."
+ },
+ {
+  "line": 14711,
+  "verdict": "OK",
+  "reason": "saym САРГАРДОНӢ '1. суета, хлопоты; мытарство; беспокойство; 2. блуждание, кружение; 3. разг. морока' — ru items 2-6 verbatim, 'головокружение' pairs with men dizziness '= головокружение'; 6/6 parallel; pos n."
+ },
+ {
+  "line": 14715,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "родоначальник; основоположник; выдающийся деятель; корифей",
+  "en": "ancestor; founder; prominent figure; coryphaeus",
+  "reason": "saym САРОМАД '1. родоначальник, основоположник; 2. выдающийся деятель (науки, искусства); корифей' — nouns only, no adjective sense; mru родоначальник 'ancestor, forefather' (not 'father'); en 'outstanding; wonderful' has no book base."
+ },
+ {
+  "line": 14728,
+  "verdict": "REVIEW",
+  "reason": "saym САХТ '~ шудан а) твердеть, отвердевать; черстветь; б) крепнуть, крепчать, усиливаться' diverges from ru 'застыть; застывать; стыть' (= to congeal), and en item 2 'to set congeal' is not an English gloss while mru застывать = 'thicken, harden'; no book-supported pair for 3 ru items."
+ },
+ {
+  "line": 14729,
+  "verdict": "OK",
+  "reason": "saym САХТДИЛ 'жестокосердный; жестокий, бессердечный, безжалостный'; men hard-hearted 'a жестокосердный; жестокий, бесчувственный', mru суровый 'severe, austere'; 2/2; pos adj."
+ },
+ {
+  "line": 14740,
+  "verdict": "OK",
+  "reason": "saym СЕЛОБА 'селевые воды; селевой поток' covers ru items 1-2; ru 3-4 'рассол (мяса); смесь вин' each have an mru entry (рассол brine, смесь mixture) and matching en items; 4/4 parallel; pos n."
+ },
+ {
+  "line": 14743,
+  "verdict": "REVIEW",
+  "reason": "en item 3 'bewaring' is not an English gloss and no mru/men entry covers ru 'опасающийся' (mru задумчивый thoughtful, нерешительный 'irresolute, undecided'; men timid 'робкий'), so the pair cannot be corrected from the books."
+ }
+]

@@ -1,0 +1,126 @@
+[
+ {
+  "line": 9479,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "тонуть; погружаться; увязать",
+  "en": "to drown; to sink; to stick",
+  "reason": "pos v: 'to drowning'/'to sinking' are gerunds, not infinitives; saym: 1. тонуть, погружаться (в воду); 2. погружаться во что-л., увязать в чём-л.; mru: тонуть drown; sink; погружаться sink, plunge (into). ru reduced to the three book senses so ru/en stay parallel."
+ },
+ {
+  "line": 9482,
+  "verdict": "OK"
+ },
+ {
+  "line": 9484,
+  "verdict": "OK"
+ },
+ {
+  "line": 9491,
+  "verdict": "OK"
+ },
+ {
+  "line": 9493,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "ящик; коробка; шкатулка; урна; картонная коробка",
+  "en": "box; case; casket; urn; carton",
+  "reason": "saym: 1. ящик, коробка; 2. урна; mru: коробка box; шкатулка box, casket. ru 'пакет' is not in the saym body and was paired with 'carton', whose Russian is 'картонная коробка' (already item 5); dropping that pair restores parallelism."
+ },
+ {
+  "line": 9501,
+  "verdict": "OK"
+ },
+ {
+  "line": 9503,
+  "verdict": "REVIEW",
+  "reason": "mru: сожительница (по комнате, квартире) — roommate, so en 'cohabitant (about woman)' rests on another sense of the Russian word (men: cohabitant — сожитель, сожительница); saym lists only 1. жена, супруга; 2. муж, супруг, with no 'сожительница'. Ambiguous: drop the sense or add 'муж/супруг'."
+ },
+ {
+  "line": 9507,
+  "verdict": "OK"
+ },
+ {
+  "line": 9509,
+  "verdict": "OK"
+ },
+ {
+  "line": 9511,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "разум; рассудок; сознание; память",
+  "en": "mind; reason; consciousness; memory",
+  "reason": "saym: 1. разум; рассудок; 2. сознание, чувство; mru: разум mind, intelligence; рассудок reason; сознание consciousness; men: memory — память. The row paired ru 'чувство' with en 'memory' and left 'ability to memorize' without book support; 'intellect' replaced by mru's 'reason'."
+ },
+ {
+  "line": 9517,
+  "verdict": "OK"
+ },
+ {
+  "line": 9520,
+  "verdict": "OK"
+ },
+ {
+  "line": 9521,
+  "verdict": "OK"
+ },
+ {
+  "line": 9525,
+  "verdict": "OK"
+ },
+ {
+  "line": 9526,
+  "verdict": "OK"
+ },
+ {
+  "line": 9527,
+  "verdict": "REVIEW",
+  "reason": "ru/en are broken parses: 'быков' stands as a separate sense although it belongs to 'пара волов; быков', and adjectival 'парный'/'forming a pair' sits in an n entry; saym also gives 2. чётный; парный and 3. чёт, чётное число, absent from both lists. No single supported correction."
+ },
+ {
+  "line": 9534,
+  "verdict": "OK"
+ },
+ {
+  "line": 9535,
+  "verdict": "OK"
+ },
+ {
+  "line": 9542,
+  "verdict": "OK"
+ },
+ {
+  "line": 9550,
+  "verdict": "OK"
+ },
+ {
+  "line": 9555,
+  "verdict": "OK"
+ },
+ {
+  "line": 9563,
+  "verdict": "OK"
+ },
+ {
+  "line": 9569,
+  "verdict": "OK"
+ },
+ {
+  "line": 9571,
+  "verdict": "REVIEW",
+  "reason": "ru/en split saym's phrase 'любитель спокойной, беззаботной жизни' into fragments ('любитель беззаботной'; 'спокойной жизни'; 'carefree'; 'calm life lover'); adjectival 'приятный' in an n entry; saym sense 3 'лентяй, лежебока' missing. Meaning recoverable but no clean minimal patch."
+ },
+ {
+  "line": 9573,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "утеха; утешение; отрада; успокоение",
+  "en": "delight; comfort, consolation; joy; calm",
+  "reason": "mru: утеха delight, pleasure (paired with 'comfort' in the row); утешение comfort, consolation; отрада delight, joy; men: appeasement — умиротворение, so 'appeasement' does not gloss успокоение. en reordered to mru's pairings, 'delight' taken from mru 'утеха'."
+ },
+ {
+  "line": 9587,
+  "verdict": "REVIEW",
+  "reason": "ru carries fragments (saym's 'умение приятно говорить, беседовать' split at the comma) plus senses absent from saym ('красота', 'образность речи'); en has only 2 items for 4 ru items. saym: сладкоречивость; красноречивость; умение приятно говорить, беседовать — no basis for a translation of 'сладкоречивость'."
+ }
+]

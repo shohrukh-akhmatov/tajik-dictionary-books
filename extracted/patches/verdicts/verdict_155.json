@@ -1,0 +1,159 @@
+[
+ {
+  "line": 10275,
+  "verdict": "OK",
+  "reason": "saym cross-ref 'см. харидуфурӯш'; mru: торговля trade; commerce; ru/en parallel 2:2 (торговля/trade, купля-продажа/buying and selling)"
+ },
+ {
+  "line": 10276,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "сокрушить; сокрушать; опустошать; разорять",
+  "en": "to smash; to shatter; to lay waste; to devastate",
+  "reason": "mru: сокрушать smash; опустошать lay waste, devastate; разорять ruin; destroy; saym: ~ кардан разрушать, разорять, опустошать; men: devastate 1. опустошать, разорять — 'to distress' is unattested for опустошать"
+ },
+ {
+  "line": 10293,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: saym only 'см. хоҳишманд' (no body); mru bodies are truncated fragments of 'охота' ('имеющий ~ to come; как ~?'); ru/en calque glosses (имеющий просьбу / having a request) unverifiable from any book field"
+ },
+ {
+  "line": 10297,
+  "verdict": "OK",
+  "reason": "saym: 1. хум (большой глиняный кувшин); 2. кн. большой барабан; mru: чан tub supports ru2 чан/en2 vat; primary sense verbatim"
+ },
+ {
+  "line": 10302,
+  "verdict": "OK",
+  "reason": "saym: 1. оптимист; 2. оптимистически настроенный; mru: бодрый brisk, cheerful; single en 'upbeat' covers both ru items"
+ },
+ {
+  "line": 10305,
+  "verdict": "REVIEW",
+  "reason": "ru 4 vs en 3; saym: [I] липкий, клейкий; [II] петля, шарнир — 'наклейка' unsupported (mru наклейка pasting) and attested sense 'петля' has no en item; no mru/men entry for петля or шарнир to patch en"
+ },
+ {
+  "line": 10306,
+  "verdict": "OK",
+  "reason": "saym cross-ref 'см. чорчӯба'; men: framework n каркас, остов; структура общества; mru: каркас frame (work), структура structure — en covers the ru cluster"
+ },
+ {
+  "line": 10307,
+  "verdict": "OK",
+  "reason": "saym: ~ кардан мерить, измерять; mru: измерять measure; оценивать estimate; single en 'to gauge' covers both ru items (verb 'to' prefix present)"
+ },
+ {
+  "line": 10308,
+  "verdict": "REVIEW",
+  "reason": "ru 5 vs en 6; mru: визжать squeal, yelp; пищать squeak, cheep; пискнуть см. пищать; saym: визгливо кричать — en screech/squall/whine/shriek unattested and mru's 'squeak' has no en item"
+ },
+ {
+  "line": 10310,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "перекрёсток; перепутье",
+  "en": "junction; crossroads",
+  "reason": "saym: перекрёсток; перепутье (no 'развязка'); mru: развязка denouement (в романе), outcome (дела) — not a road sense; men: junction 2. место, точка соединения, пересечения. en 'crossroads' matches перепутье"
+ },
+ {
+  "line": 10313,
+  "verdict": "OK",
+  "reason": "saym: тех., спорт. шайба; mru: шайба puck, washer; прокладка ... washer; men: washer n тех. шайба, прокладка — both en items are attested for the ru items"
+ },
+ {
+  "line": 10315,
+  "verdict": "OK",
+  "reason": "saym: 1. зло, вред; 2. бедствие, несчастье; mru: зло evil; harm, вред harm; бедствие disaster; men: disaster бедствие, несчастье; misfortune несчастье; 5:5 parallel"
+ },
+ {
+  "line": 10318,
+  "verdict": "OK",
+  "reason": "saym: 1. отважный, храбрый, доблестный, мужественный; 2. храбрец, герой, молодец; mru: храбрый brave, courageous; доблестный valiant; men: brave храбрый; 6:6 parallel"
+ },
+ {
+  "line": 10322,
+  "verdict": "OK",
+  "reason": "saym: остеклённый, застеклённый (дарҳои ~ застеклённые двери); mru: стеклянный glass; en 'glass; glassed-in' covers both ru items, 'glazed' is a further synonym"
+ },
+ {
+  "line": 10323,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "солить; мариновать",
+  "en": "to salt; to pickle",
+  "reason": "mru: солить 1 salt 2 (огурцы и т. п.) pickle; мариновать pickle; saym: [II] ~ кардан а) солить... — en 'to pickle' alone omits the primary sense 'солить' (salt)"
+ },
+ {
+  "line": 10330,
+  "verdict": "OK",
+  "reason": "saym: оживление; воскрешение; возрождение; mru: возрождение revival, Renaissance; воскресение revival, resurrection; men: renaissance возрождение, оживление; resurrection воскрешение — en items are the same revival/resurrection cluster"
+ },
+ {
+  "line": 10331,
+  "verdict": "OK",
+  "reason": "saym: 1. иногда, изредка, временами; 2. кое-где; men: sometimes иногда; occasionally изредка; mru: временами at times, изредка every now and then; en covers all four ru items"
+ },
+ {
+  "line": 10335,
+  "verdict": "OK",
+  "reason": "saym: объединение, объединённость; концентрация; mru: объединение (союз) union, (действие) unification; слияние blending, merging; men: association соединение, союз — en union/merger/association attested"
+ },
+ {
+  "line": 10337,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "холодильник; кожаный сундук (уст.); морозильник",
+  "en": "refrigerator; leather chest; freezer",
+  "reason": "saym: 1. холодильник; 3. уст. кожаный сундук для хранения или перевозки льда; mru: ледник геол. glacier; морозильник deep freeze; kak: refrigerator — 'ледник/glacier' is not a sense of яхдон"
+ },
+ {
+  "line": 10342,
+  "verdict": "OK",
+  "reason": "saym: см. ғамгин; mru: горестный sorrowful; печальный sad, mournful; грустный sad; men: sorrowful печальный; sad печальный — 6:6 parallel, only 'dreary' extends the sad cluster"
+ },
+ {
+  "line": 10343,
+  "verdict": "OK",
+  "reason": "saym: объятый горем, горюющий; печальный; mru: горестный sorrowful; печальный sad; грустный sad; en mirrors the same adverbial/adjectival pair list 6:6"
+ },
+ {
+  "line": 10348,
+  "verdict": "OK",
+  "reason": "saym cross-ref 'см. ғижжак'; mru: скрипка violin; men: violin n скрипка; ru2 гиджак is the instrument name rendered en2 'fiddle'"
+ },
+ {
+  "line": 10350,
+  "verdict": "OK",
+  "reason": "saym: ~ кардан заурчать, зарычать; бурчание, ворчание; тихо бурчать себе под нос; mru: бормотать mutter — en 'to mutter' 1:1 with ru 'бормотать'"
+ },
+ {
+  "line": 10351,
+  "verdict": "OK",
+  "reason": "saym: разг. ворчание, бурчание; ~ кардан ворчать, бурчать; mru: бормотать mutter; мямлить mumble — single en 'to mumble' covers both ru items"
+ },
+ {
+  "line": 10357,
+  "verdict": "OK",
+  "reason": "saym: кул. кайла (вид приправы из масла, мяса и зелени); 2. кайла (жаркое с овощами); ru items verbatim from saym; en kayla (sauce/gravy), stew render them"
+ },
+ {
+  "line": 10365,
+  "verdict": "OK",
+  "reason": "saym: 1. труба (водопроводная и т.п.); 2. траншеи для протока воды; mru: трубопровод conduit, pipeline; проток canal, duct; men: pipeline трубопровод; duct трубопровод, труба, проток — en covers ru cluster"
+ },
+ {
+  "line": 10372,
+  "verdict": "OK",
+  "reason": "saym: 1. см. ҳаваскор; 2. заинтересованный чем-л.; mru: любитель 1 lover 2 amateur; men: interested заинтересованный — 3:3 parallel, 'incentivized' extends поощряемый"
+ },
+ {
+  "line": 10373,
+  "verdict": "OK",
+  "reason": "saym: заинтересованность, интерес к чему-л.; mru: заинтересованность interest (in); стимулирование stimulation; поощрение encouragement; men: interest интерес, заинтересованность — en incentive/stimulation stay inside the ru synonym cluster"
+ },
+ {
+  "line": 10377,
+  "verdict": "REVIEW",
+  "reason": "no_evidence: saym [I] межд. о!/ох!/эй!; [II] кн. 1. племя 2. хай 3. деревня — none of ru 'подгоняние; вождение; управление'; mru: вождение (о поездах, автомашинах) driving, управление management — en 'herding/steering' unsupported"
+ }
+]

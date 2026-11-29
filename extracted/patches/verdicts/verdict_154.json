@@ -1,0 +1,167 @@
+[
+ {
+  "line": 10161,
+  "verdict": "OK",
+  "reason": "saym: см. дилсиёҳ (коварный, злонамеренный; недоброжелательный); mru: недоброжелательный malevolent, злой wicked/cross, жестокий cruel — ru/en parallel 3↔3, pos adj correct."
+ },
+ {
+  "line": 10162,
+  "verdict": "OK",
+  "reason": "saym: черноволосый; mru: брюнетка brunette, dark(haired) woman; men: brunette n брюнетка — en 'brunette' covers both ru synonyms, no sense loss."
+ },
+ {
+  "line": 10172,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "хвала; слава; прославление; славословие",
+  "en": "praise; glory; glorification; worship",
+  "reason": "men: glorification n прославление; mru: прославление glorification, хвала praise — en items 3–4 were reversed: ru3 прославление must pair with glorification, ru4 славословие with worship."
+ },
+ {
+  "line": 10173,
+  "verdict": "OK",
+  "reason": "saym: судя; mru: судья judge; men: magistrate n 1. судья (преим. мировой) — ru 'мировой судья; судья' ↔ en 'magistrate; judge' parallel, pos n."
+ },
+ {
+  "line": 10179,
+  "verdict": "OK",
+  "reason": "saym: с красновато-рыжими волосами; mru: рыжий red, auburn — ru 'рыжий; рыжая' ↔ en 'redhead' semantically exact (person with red hair)."
+ },
+ {
+  "line": 10181,
+  "verdict": "REVIEW",
+  "reason": "saym: 1. злой умысел; 2. покушение — ru 'убийство (политическое)' is not in the book body; only en 'assassination' is attested (mru: убийство murder; assassination). No book-supported ru/en pair to patch with."
+ },
+ {
+  "line": 10189,
+  "verdict": "OK",
+  "reason": "saym: насмешка; высмеивание; издевательство; mru: насмешка mockery, издевательство mockery, ирония irony — ru/en 4↔4 parallel synonym cluster; pos n."
+ },
+ {
+  "line": 10192,
+  "verdict": "REVIEW",
+  "reason": "saym is cross-ref 'см. дилтанг' (body: печальный, грустный, удручённый); ru 'унылый; скучный' unsupported; en 'grievous' is unattested for грустный (mru: печальный sad, mournful; скучный boring, dull)."
+ },
+ {
+  "line": 10202,
+  "verdict": "REVIEW",
+  "reason": "saym: тахтапӯш 1. обитый досками; 2. обл. матрасик в колыбели — no 'ставень' sense; ru/en pair is internally attested (mru/men: ставень shutter) but contradicts saym, and no book English exists for the book senses."
+ },
+ {
+  "line": 10203,
+  "verdict": "OK",
+  "reason": "saym: ~ додан организовывать, создавать, формировать (also 'составлять/состоять из' usage); mru: составлять compose; en 'to constitute' correctly prefixed for pos v."
+ },
+ {
+  "line": 10207,
+  "verdict": "OK",
+  "reason": "saym: похвальный, заслуживающий похвалы; mru: лестный flattering, хвалебный laudatory; men: complimentary 2. лестный — en 'complimentary' covers both ru items."
+ },
+ {
+  "line": 10210,
+  "verdict": "REVIEW",
+  "reason": "saym: изменение, перемена, изменяемость, переменчивость only; ru 'колебание', 'перерождение', 'непостоянство' unsupported; en items 3–4 both gloss перерождение while перемена is unmatched (mru: перемена 1 change)."
+ },
+ {
+  "line": 10211,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "режиссёр-постановщик; составитель; разработчик",
+  "en": "producer; compiler; designer",
+  "reason": "mru: составитель compiler, разработчик designer; men: producer 2. режиссер, постановщик; saym: режиссёр-постановщик — en had 4 items for 3 ru (producer/stage director both rendered ru1)."
+ },
+ {
+  "line": 10212,
+  "verdict": "OK",
+  "reason": "saym: ~ кардан анализировать, разбирать, рассматривать; mru: анализировать analyse, рассматривать consider; ru aspect pairs ↔ en analyse/analyze, all pos v senses prefixed."
+ },
+ {
+  "line": 10215,
+  "verdict": "OK",
+  "reason": "saym: 1. искажение; mru: искажение distortion, извращение misinterpretation, фальсификация falsification; men: misrepresentation n искажение — ru/en parallel 3↔3."
+ },
+ {
+  "line": 10218,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "стажировка; практика",
+  "en": "probation period; practice",
+  "reason": "mru: стажировка probation period; практика practice; saym: 1. изучение опыта; 2. прохождение практики — en 'internship' (single item) left ru2 uncovered and is unattested in mru."
+ },
+ {
+  "line": 10221,
+  "verdict": "OK",
+  "reason": "saym: подпорка; упор, деревянный брус или столб; mru: стойка post, столб pillar, распорка strut — ru/en 4↔4 parallel, pos n."
+ },
+ {
+  "line": 10223,
+  "verdict": "OK",
+  "reason": "saym: ~ кардан тихо стучать (в дверь), тиканье часов; mru: постучаться knock (at), стучаться knock, тикать tick — ru/en 3↔3, pos v with all en prefixed."
+ },
+ {
+  "line": 10224,
+  "verdict": "OK",
+  "reason": "saym: 1. чистка, очистка; mru: очистка cleaning, чистка cleaning/purge; men: cleanup n уборка, чистка — en cleanup/purge covers the cleaning cluster; pos n."
+ },
+ {
+  "line": 10225,
+  "verdict": "OK",
+  "reason": "saym: 1. бегущий, скачущий; 2. быстро; бегом; mru: стремительный swift — ru/en 3↔3 parallel, pos adj."
+ },
+ {
+  "line": 10229,
+  "verdict": "OK",
+  "reason": "saym: 1. нетерпимый, невыносимый; 2. невероятный, невозможный; mru: невыносимый unbearable, нестерпимый unbearable, непосильный beyond one's strength; men: exhausting изнурительный — ru/en 4↔4."
+ },
+ {
+  "line": 10232,
+  "verdict": "REVIEW",
+  "reason": "saym: ТӮМОР талисман, амулет; ru 'свиток'/en 'scroll' follow mru свиток roll, scroll and men scroll, but the book glosses тумор as amulet — chunk has no mru/men evidence for amulet/talisman to patch with."
+ },
+ {
+  "line": 10236,
+  "verdict": "OK",
+  "reason": "saym: обычай, правило, обыкновение; установившийся порядок; mru: обычай custom, мода fashion; men: established order — ru/en 5↔5 parallel (мода is a modern extension, not deleted)."
+ },
+ {
+  "line": 10240,
+  "verdict": "OK",
+  "reason": "saym: см. фанонопазир (нетленный, вечный); mru: вечный eternal, бессмертный immortal, нетленный imperishable — ru/en 3↔3 parallel, pos adj."
+ },
+ {
+  "line": 10250,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "блефовать; обдирать; обманывать",
+  "en": "to bluff; to fleece; to deceive",
+  "reason": "saym: ~ додан, ~ кардан обманывать, надувать; mru: обманывать 1 deceive, обдирать fleece — en had 2 items for 3 ru, so ru3 обманывать had no English."
+ },
+ {
+  "line": 10254,
+  "verdict": "OK",
+  "reason": "saym: см. фоиданок (полезный, выгодный; прибыльный, доходный, рентабельный); mru: выгодный/прибыльный/доходный profitable; men: profitable прибыльный, выгодный, доходный — en collapses the profit synonyms, healthy (о пище) at end."
+ },
+ {
+  "line": 10255,
+  "verdict": "OK",
+  "reason": "saym: см. фоиданок (полезный, выгодный); mru: выгодный profitable; men: profitable 2. полезный — ru/en 2↔2 parallel, pos adj."
+ },
+ {
+  "line": 10265,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "журналистика; корреспонденция; репортаж",
+  "en": "journalism; correspondence; reporting",
+  "reason": "mru: корреспонденция correspondence; репортаж reporting; saym: корреспонденция, обозрение — en items 2–3 were swapped (ru2 корреспонденция ↔ reporting, ru3 репортаж ↔ correspondence)."
+ },
+ {
+  "line": 10271,
+  "verdict": "OK",
+  "reason": "saym: ~ кардан нагибать, сгибать; наклонять, склонять; mru: нагибать bend, клонить bend; men: flex сгибать — en 'to bend; to flex' covers the cluster, pos v prefixed."
+ },
+ {
+  "line": 10272,
+  "verdict": "OK",
+  "reason": "saym: ~ шудан нагибаться, сгибаться; наклоняться, склоняться; mru: наклоняться bend over, горбиться stoop — ru/en parallel cluster (to lean; to bend over; to hunch), pos v prefixed."
+ }
+]

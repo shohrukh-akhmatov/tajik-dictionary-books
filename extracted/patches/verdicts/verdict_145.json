@@ -1,0 +1,110 @@
+[
+ {
+  "line": 9104,
+  "verdict": "OK"
+ },
+ {
+  "line": 9107,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "старомодная шапка; шляпа; царская шапка; венец; корона; шапка дервиша",
+  "en": "old-fashioned hat; hat; royal hat; crown; corona; dervish hat",
+  "reason": "en order shifted from item 2. mru: шляпа/шапка — hat; венец — crown, wreath; корона — crown; saym: 2. ист. шапка дервиша; 3. кн. венец, корона. So 'hat' pairs with шляпа, 'crown' with венец, and 'dervish hat' belongs to item 6, not item 5."
+ },
+ {
+  "line": 9108,
+  "verdict": "REVIEW",
+  "reason": "count mismatch: ru 5 items vs en 3 ('кусок', 'колобок', 'оладья' have no English item). saym: 1. небольшая круглая лепёшка; кулич; 2. пер. круглый — 'кусок'/'колобок' unsupported, and mru only gives блин pancake / оладья pancake; fritter, so no book-supported parallel pair can be built for лепёшка/колобок."
+ },
+ {
+  "line": 9111,
+  "verdict": "OK"
+ },
+ {
+  "line": 9112,
+  "verdict": "REVIEW",
+  "reason": "parallel order fails from item 2: mru: развязывать — undo (шнурки); men: untie — развязывать, so en 'to untie' cannot sit on ru 'раскрывать'. 'to throw away', 'to pull away', 'to unroll' have no mru/men body for ru 'растворить', 'отвязывать', 'откидывать' (saym: 4. расстилать, развёртывать). No book-supported pair constructible."
+ },
+ {
+  "line": 9113,
+  "verdict": "OK"
+ },
+ {
+  "line": 9115,
+  "verdict": "OK"
+ },
+ {
+  "line": 9117,
+  "verdict": "REVIEW",
+  "reason": "ru items 2-3 'груз; баланс' unsupported by saym ('1. якорь 2. шест (канатоходцев) 3. маятник (больших часов) 4. солидность; достоинство; выдержка 5. привязывание'), while mru attests груз load / баланс balance as Russian words; cannot tell whether they belong to this headword, and no osi body is present."
+ },
+ {
+  "line": 9121,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "хвастун; бахвал",
+  "en": "braggart; boaster",
+  "reason": "saym: 1. хвастун, бахвал; 2. хвастливый — the book has no 'болтун' sense. mru: хвастун — boaster; braggart. en 'chatterbox' is only a back-translation of 'болтун' (men: chatterbox — болтун(ья)), so ru item 2 and en item 3 are unbacked."
+ },
+ {
+  "line": 9122,
+  "verdict": "OK"
+ },
+ {
+  "line": 9129,
+  "verdict": "PATCH",
+  "pos": "v",
+  "ru": "сосать; всасывать",
+  "en": "to suck; to absorb",
+  "reason": "saym: 1. сосать, высасывать; 2. всасывать, впитывать, абсорбировать — exactly two senses; the perfective forms 'отсосать; пососать; всосать' are not attested. mru: сосать — suck; всасывать — soak up, absorb; men: suck — сосать, ~ in всасывать."
+ },
+ {
+  "line": 9133,
+  "verdict": "OK"
+ },
+ {
+  "line": 9137,
+  "verdict": "OK"
+ },
+ {
+  "line": 9142,
+  "verdict": "OK"
+ },
+ {
+  "line": 9144,
+  "verdict": "OK"
+ },
+ {
+  "line": 9153,
+  "verdict": "OK"
+ },
+ {
+  "line": 9154,
+  "verdict": "OK"
+ },
+ {
+  "line": 9155,
+  "verdict": "REVIEW",
+  "reason": "count mismatch 6 ru vs 5 en: ru item 6 'титул сына правителя' has no en counterpart (saym: 3. мирзо (титул сына правителя)). mru holds no entry for the phrase and inventing an English title from my own knowledge is not allowed, so the pair cannot be completed from book evidence."
+ },
+ {
+  "line": 9156,
+  "verdict": "OK"
+ },
+ {
+  "line": 9159,
+  "verdict": "OK"
+ },
+ {
+  "line": 9161,
+  "verdict": "OK"
+ },
+ {
+  "line": 9163,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "поганый; нечистый; гнусный; подлый; гадкий; дрянной",
+  "en": "foul; unclean; vile; base; nasty; trashy",
+  "reason": "mru: поганый — foul, unclean; гнусный — vile, disgusting; подлый — base; men: nasty — отвратительный, грязный. So en item 1 must be 'foul' (men: rotten — гнилой is a different word) and 'base' must pair with подлый; 'nasty' had no ru item at its position."
+ }
+]

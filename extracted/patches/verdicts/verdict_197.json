@@ -1,0 +1,175 @@
+[
+ {
+  "line": 16482,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "безобразие; мерзость; подлость; неприличие; непристойность",
+  "en": "ugliness; abomination; baseness; indecency; obscenity",
+  "reason": "saym: ҚАБОҲАТ «1. безобразие, мерзость, подлость; 2. неприличие, непристойность» — ru «гадость» has no book sense and no en counterpart (ru 6 vs en 5); mru lists only безобразие ugliness, мерзость abomination, подлость baseness."
+ },
+ {
+  "line": 16483,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "неурожайный год; голодный год",
+  "en": "lean year; year of famine",
+  "reason": "saym: ҚАҲТСОЛӢ «неурожайный год, засушливый год; голодный год» — ru item 1 is bare «голодный» (= hungry per mru), which cannot pair with en «lean year»; book phrase is «голодный год»."
+ },
+ {
+  "line": 16491,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "придурковатый; глуповатый; полупомешанный; сумасшедший; шалый, шальной",
+  "en": "silly; dull; half-mad; crazy; mad",
+  "reason": "saym: ҶИННИНАМО «1. придурковатый, глуповатый; 2. полупомешанный, сумасшедший; 3. шалый, шальной» — «шалый, шальной» is one book group with one en gloss (mru шальной mad), so ru 6 vs en 5 becomes 5/5."
+ },
+ {
+  "line": 16492,
+  "verdict": "REVIEW",
+  "reason": "saym: ҶОНБОЗӢ «самоотверженность, храбрость, отвага; бесстрашие» — no «геройский подвиг»; mru геройский = heroic only (no «deed»), so the third en sense has no book support and no attested substitute."
+ },
+ {
+  "line": 16495,
+  "verdict": "OK",
+  "reason": "saym cross-ref кӯтоҳақл; mru скудоумный feeble-minded, dull; men feebleminded слабоумный; ru/en parallel 2/2."
+ },
+ {
+  "line": 16505,
+  "verdict": "REVIEW",
+  "reason": "saym: БУЗУРГЗОДА only «благородного происхождения»; row has ru 2 senses vs en 1 «noble origin»; mru знатный = notable, distinguished (not noble), so no book-supported corrected pair."
+ },
+ {
+  "line": 16508,
+  "verdict": "OK",
+  "reason": "saym: ГАВ I см. гов, II кн. см. гавд; mru богатырь hero, strong man; витязь knight, hero; «bogatyr» is the established English loan for богатырь — no provable defect."
+ },
+ {
+  "line": 16520,
+  "verdict": "OK",
+  "reason": "saym: МАВҶЗАН «волнующийся, бурный, неспокойный (о море)»; mru бурный stormy, violent; «rough» renders волнующийся (sea); parallel 2/2."
+ },
+ {
+  "line": 16524,
+  "verdict": "OK",
+  "reason": "saym: МАҲМУЛ «...3. предикат (в логике)»; mru сказуемое грам. predicate; men predicate лог./грам. сказуемое, предикат; parallel 3/3."
+ },
+ {
+  "line": 16525,
+  "verdict": "OK",
+  "reason": "saym cross-ref моликият; mru собственность property; men property имущество, собственность; possession владение; parallel 2/2."
+ },
+ {
+  "line": 16527,
+  "verdict": "PATCH",
+  "pos": "adj",
+  "ru": "освещающий, озаряющий; лучезарный; блестящий; сверкающий",
+  "en": "illuminating; radiant; brilliant; sparkling",
+  "reason": "saym: МУНИР «освещающий, озаряющий; лучезарный, сверкающий» groups освещающий/озаряющий (one sense); mru лучезарный radiant, блестящий brilliant; en 4 for ru 5 → merge gives 4/4 parallel."
+ },
+ {
+  "line": 16535,
+  "verdict": "OK",
+  "reason": "saym: ОТИЛ «1. лишённый украшений; 2. праздный, ничем не занятый»; ru 6 / en 6 parallel and every en sense is mru-attested (негодный worthless, непригодный unfit, бесполезный useless); book index simply shorter."
+ },
+ {
+  "line": 16537,
+  "verdict": "OK",
+  "reason": "saym: ПЕШРАФТ «1. развитый, передовой; 2. выдающийся...»; mru передовой advanced, progressive; прогрессивный progressive; развитой developed; parallel 3/3."
+ },
+ {
+  "line": 16538,
+  "verdict": "OK",
+  "reason": "saym: ПОКГАВҲАР см. поксиришт («благородный; чистый; великодушный»); mru благородный noble; generous; ru/en parallel 2/2 (men snippet for «of noble birth» is extraction noise)."
+ },
+ {
+  "line": 16539,
+  "verdict": "OK",
+  "reason": "saym: ПОКЗОТ см. поксиришт («благородный; чистый; великодушный»); mru благородный noble; generous; ru/en parallel 2/2."
+ },
+ {
+  "line": 16540,
+  "verdict": "OK",
+  "reason": "saym: ПОКНИҲОД см. поксиришт («благородный; чистый; великодушный»); mru благородный noble; generous; ru/en parallel 2/2."
+ },
+ {
+  "line": 16543,
+  "verdict": "OK",
+  "reason": "saym: ПОКТИНАТ см. поксиришт; mru чистосердечный sincere, frank, candid; добродетельный virtuous; благородный noble; «pure-hearted» renders чистосердечный; parallel 3/3."
+ },
+ {
+  "line": 16562,
+  "verdict": "OK",
+  "reason": "saym: СИТУДАН «хвалить, прославлять»; mru хвалить praise, восхвалять praise, прославлять glorify; men praise/glorify; en senses all prefixed «to »; ru lists aspect pairs of the same two senses."
+ },
+ {
+  "line": 16565,
+  "verdict": "OK",
+  "reason": "saym: ТАМАЪКОР «алчный, жадный; ... корыстный, корыстолюбивый»; mru корыстолюбивый mercenary-minded, корыстный mercenary, алчный avid; men greedy/ covetous жадный, алчный; parallel 4/4."
+ },
+ {
+  "line": 16574,
+  "verdict": "OK",
+  "reason": "saym: ХАСИСОНА «1. скупо, скаредно; 2. скупой, скаредный»; all four ru items are mru/men-attested (скупо stingily, жадно greedily, скупой stingy, greedy жадный) and en is parallel 4/4."
+ },
+ {
+  "line": 16581,
+  "verdict": "OK",
+  "reason": "saym: ЧОБУКДАСТ «1. проворный, ловкий, расторопный; 2. искусный, умелый»; mru проворный agile/quick, ловкий smart, расторопный efficient, sharp; men dexterous ловкий, проворный; parallel 4/4."
+ },
+ {
+  "line": 16583,
+  "verdict": "OK",
+  "reason": "saym: ШАРМГИН «стыдливый, застенчивый; скромный»; mru застенчивый = «shy; bashful» (one ru sense with two English glosses), скромный modest; 3 ru / 4 en is not a misalignment."
+ },
+ {
+  "line": 16584,
+  "verdict": "OK",
+  "reason": "saym: ШАРМНОК см. шармгин («стыдливый, застенчивый; скромный»); mru застенчивый = «shy; bashful» (one ru sense, two English glosses); 3 ru / 4 en is not a misalignment."
+ },
+ {
+  "line": 16587,
+  "verdict": "OK",
+  "reason": "saym: ШАЪШААДОР «освещающий, озаряющий; блестящий, сияющий, яркий»; mru блестящий brilliant, сияющий shining/beaming, лучезарный radiant; ru/en parallel 5/5."
+ },
+ {
+  "line": 16591,
+  "verdict": "REVIEW",
+  "reason": "en 6 vs ru 5 and «glittering» is unattested in mru/men; saym: ШӮЪЛАВАР «1. горящий, пылающий; 2. сверкающий, сияющий; блестящий; 3. пер. пламенный» does not let a unique corrected pairing be stated."
+ },
+ {
+  "line": 16592,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "одновременность; одновременный",
+  "en": "simultaneity; simultaneous",
+  "reason": "saym: ЯКВАҚТӢ «1. одновременность; 2. одновременный» — no «единовременный» sense; mru единовременный entry is truncated with no English, men gives only simultaneity/simultaneous (mru одновременность simultaneity, одновременный simultaneous)."
+ },
+ {
+  "line": 16593,
+  "verdict": "PATCH",
+  "pos": "n",
+  "ru": "отсутствие; скрытость; невидимость",
+  "en": "absence; being hidden; invisibility",
+  "reason": "saym: ҒОИБӢ «1. отсутствие; 2. скрытость, невидимость» — «отлучка»/«сокровенность» are not in the body (mru отлучка merely repeats absence); 3/3 gives a parallel pair (mru отсутствие absence, невидимость invisibility)."
+ },
+ {
+  "line": 16598,
+  "verdict": "OK",
+  "reason": "saym: ҲИНД «р. Инд»; kak: synonym of Ҳиндустон (India); mru Индия India; ru/en parallel 2/2 (Индия supported by kak)."
+ },
+ {
+  "line": 16601,
+  "verdict": "OK",
+  "reason": "saym: ҲИНДУӢ «индусский»; mru индийский Indian, индусский Hindu; ru/en parallel 2/2."
+ },
+ {
+  "line": 16604,
+  "verdict": "REVIEW",
+  "reason": "ru 5 vs en 3 (ignorance; lack of knowledge; anger); saym: ҶАҲЛ groups «невежество, неведение» and «гнев, злоба», so незнание and one of гнев/злоба have no en gloss — corrected pairing ambiguous, no clean book-supported fix."
+ },
+ {
+  "line": 16609,
+  "verdict": "OK",
+  "reason": "saym: АФСОНАВӢ «сказочный, легендарный; фантастический»; mru сказочный = «fabulous, fairytale» (one ru sense with two English glosses), легендарный legendary, фантастический fantastic; 3 ru / 4 en is not a misalignment."
+ }
+]
