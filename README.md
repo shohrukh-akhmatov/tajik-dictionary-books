@@ -41,6 +41,7 @@ python scripts/extract_supporting.py       # Osimi 1985, Ministry 2022, Wiktiona
 python scripts/build_trilingual_shards.py  # 93 shards x 200 rows = all 18,487 CSV rows
 python scripts/preclassify.py              # deterministic triage of all rows
 python scripts/build_review_chunks.py      # compact work units for auditor agents
+python scripts/build_partner_ranks.py     # EN/RU usage ranks -> app data/source/partner_ranks.csv
 ```
 
 Then the guarded merge (only after an audit exists):
